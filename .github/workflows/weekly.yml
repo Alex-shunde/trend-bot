@@ -16,6 +16,10 @@ on:
         type: boolean
         required: false
         default: false
+      only:
+        description: "只跑指定源，逗号分隔：amazon,exploding,nrf,pinterest,rising,etsy,tiktok_shop,tiktok；留空跑全部"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -59,17 +63,18 @@ jobs:
 
       - name: 采集
         env:
+          # 这两个都是可选的，不配也能跑；配了才启用对应源
           ETSY_API_KEY: ${{ secrets.ETSY_API_KEY }}
+          RISINGTRENDS_API_KEY: ${{ secrets.RISINGTRENDS_API_KEY }}
         run: |
-          if [ -n "${{ inputs.regions }}" ]; then
-            python run.py --regions "${{ inputs.regions }}"
-          else
-            python run.py
-          fi
+          ARGS=""
+          if [ -n "${{ inputs.regions }}" ]; then ARGS="$ARGS --regions ${{ inputs.regions }}"; fi
+          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
+          python run.py $ARGS
 
       - name: 校验产出
         run: |
-          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json; do
+          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json; do
             test -s "$f" || { echo "缺少产出：$f"; exit 1; }
           done
           python - <<'PY'
@@ -79,6 +84,8 @@ jobs:
           meta = json.load(open("output/workbench/latest_meta.json", encoding="utf-8"))
           print(f"关键词 {len(kw)} · 资讯 {len(news['items'])} · 生成于 {meta['generated_at']}")
           print("数据源：" + ", ".join(f"{s['name']}={s['status']}({s['count']})" for s in meta["sources"]))
+          rank = json.load(open("output/workbench/latest_rank.json", encoding="utf-8"))
+          print(f"榜单 {len(rank['boards'])} 个 / {rank.get('total', 0)} 条商品")
           PY
 
       - name: 把结果提交回仓库

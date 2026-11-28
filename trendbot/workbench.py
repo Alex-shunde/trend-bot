@@ -131,8 +131,43 @@ def build_news(etsy_results, shop_rows, logs):
     return items[:12]
 
 
-def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir):
-    """写出交接文件：两个给工作台吃，一个说明这次跑得怎么样。
+def _merge_keywords(primary, extra, cap=240):
+    """按关键词去重合并。同名词保留先出现的（Etsy/TikTok 有排名信息，更有价值）。"""
+    out, seen = [], set()
+    for row in list(primary) + list(extra or []):
+        keyword = (row.get("keyword") or "").strip()
+        if not keyword:
+            continue
+        key = keyword.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(row)
+        if len(out) >= cap:
+            break
+    return out
+
+
+def _merge_news(primary, extra, cap=30):
+    """按标题去重；重要的排前面，同类内部保持原有顺序。"""
+    out, seen = [], set()
+    for row in list(extra or []) + list(primary):
+        title = (row.get("title") or "").strip()
+        if not title:
+            continue
+        key = title.lower()[:60]
+        if key in seen:
+            continue
+        seen.add(key)
+        row.setdefault("date", _today())
+        out.append(row)
+    out.sort(key=lambda r: 0 if (r.get("importance") == "重要") else 1)
+    return out[:cap]
+
+
+def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
+           extra_keywords=None, extra_news=None, charts=None):
+    """写出交接文件：给工作台吃的数据包 + 一份运行说明。
 
     文件名全部用 ASCII，避免 jsDelivr / raw.githubusercontent 上的 URL 编码问题。
     """
@@ -141,15 +176,22 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir):
     today = time.strftime("%Y%m%d")
     stamp = _stamp()
 
-    keywords = build_keywords(etsy_results, tiktok_rows)
-    news = build_news(etsy_results, shop_rows, logs)
+    keywords = _merge_keywords(build_keywords(etsy_results, tiktok_rows), extra_keywords)
+    news = _merge_news(build_news(etsy_results, shop_rows, logs), extra_news)
+
+    by_source = {}
+    for row in keywords:
+        name = row.get("source") or "未标注"
+        by_source[name] = by_source.get(name, 0) + 1
 
     meta = {
         "generated_at": stamp,
         "date": _today(),
         "counts": {"keywords": len(keywords), "news": len(news),
                    "etsy_regions": len(etsy_results), "tiktok_shop": len(shop_rows),
-                   "tiktok_hashtags": len(tiktok_rows)},
+                   "tiktok_hashtags": len(tiktok_rows),
+                   "charts": len(charts or [])},
+        "keywords_by_source": by_source,
         "etsy_report_dates": [(p.get("region") or "").upper() + ":" + (p.get("report_date") or "未识别")
                               for p in etsy_results],
         "sources": [{"name": l["source"], "status": l["status"], "count": l["count"],
@@ -171,5 +213,16 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir):
     dump("latest_keywords.json", keywords)
     dump("latest_news.json", {"items": news, "updated": stamp})
     dump("latest_meta.json", meta)
+
+    # Amazon 全量榜单，工作台「实时榜单」直接读这个
+    if charts:
+        merged_items = sum(len(c.get("items") or []) for c in charts)
+        rank = {
+            "updated": time.strftime("%Y-%m-%d %H:%M"),
+            "generated_at": stamp,
+            "boards": charts,
+            "total": merged_items,
+        }
+        dump("latest_rank.json", rank)
 
     return paths, len(keywords), len(news)

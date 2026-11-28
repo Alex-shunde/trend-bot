@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "title": "Exploding Topics 热度榜：Charger camera 12 个月 +1150%",
+      "source": "Exploding Topics",
+      "category": "行业趋势",
+      "summary": "按 12 个月搜索增长排序，本周前五：Charger camera（+1150%）、Magnetic Shelf（+712%）、Twin floor bed（+600%）、Smart Power Strip（+562%）、Portable Laptop Monitor（+525%）。口径是美国 Google 月搜索量，已剔掉软件/平台类非商品词。",
+      "link": "https://explodingtopics.com/",
+      "importance": "重要",
+      "verified": "已核实 · explodingtopics.com 接口 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "NRF 预测 2026 假日零售增长 4.2%，总额 1.013 万亿美元",
+      "source": "NRF",
+      "category": "行业趋势",
+      "summary": "NRF 年度假日预测：2026 年 11-12 月零售额同比增长 4.2%，对应总支出 1.013 万亿美元（不含汽车经销商、加油站、餐饮）。这是备货节奏与备货量的基准，不是单品类预测。 同期预计 182.7 百万消费者在感恩节周末购物。",
+      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
+      "importance": "重要",
+      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "NRF 礼物品类偏好：礼品卡 最受欢迎（47%）",
+      "source": "NRF",
+      "category": "选品机会",
+      "summary": "假日季消费者最想收到的礼物：礼品卡 47%、服装 44%、书与影音 25%、个护美妆 24%。品类顺序可以直接反推圣诞季备货优先级。",
+      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
+      "importance": "重要",
+      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "Pinterest Predicts 2026：21 条趋势，居家向是 Neo Deco、Afrohemian Decor、FunHaus",
+      "source": "Pinterest",
+      "category": "行业趋势",
+      "summary": "Pinterest 年度趋势报告共 21 条趋势。对你做的家居家具品类，居家分类下的 Neo Deco、Afrohemian Decor、FunHaus 优先看。搜索增长最快的是 80s luxury +225%、the poet aesthetic +175%、jelly blush +130%、jelly candy aesthetic +100%、baggy suit +90%。",
+      "link": "https://pinterestpredicts.com/",
+      "importance": "重要",
+      "verified": "静态快照 · 2026-11-28（实时抓取失败）",
+      "date": "2026-11-28"
+    },
+    {
       "title": "Etsy 本月热词榜：christmas 居首，shirt、crochet pattern 紧随",
       "source": "Etsy",
       "date": "2026-11-28",
@@ -8,16 +48,6 @@
       "summary": "eRank 发布的 Etsy 美国站月度 Top 20 中，christmas 排第一。前十依次为 christmas、shirt、crochet pattern、digital products、halloween、wall art、tshirt、png、furniture、necklace。报告日期 3 November 2026，脚本抓取日期 2026-11-28。",
       "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
       "importance": "重要",
-      "verified": "已核实 · eRank 报告页 3 November 2026"
-    },
-    {
-      "title": "「furniture」冲进 Etsy 前 20：第 34 名 → 第 9 名",
-      "source": "Etsy",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "furniture 本月升至第 9 名，较上月上升 25 位。上升幅度大的词往往对应一个正在起量的细分需求。",
-      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
-      "importance": "一般",
       "verified": "已核实 · eRank 报告页 3 November 2026"
     },
     {
@@ -31,6 +61,156 @@
       "verified": "已核实 · eRank 报告页 3 November 2026"
     },
     {
+      "title": "畅销榜 · 家居厨房总榜 第 1 名：STANLEY Quencher H2.0 Flow State Tumbler",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 家居厨房总榜 第 1 名是 STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free，价格 $299.37，评分 4.7（208,309 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0CP9Z1S51",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 家居厨房总榜 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 家居厨房总榜 第 1 名：YETI Rambler 16 oz Travel Bottle - Stain",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 家居厨房总榜 第 1 名是 YETI Rambler 16 oz Travel Bottle - Stainless Steel, Riverhead Green | Double-Wall Vacuum Insulated, LeakProof Commuter Cap, Spill Proof, BPA-Free, Dishwasher Safe, Hot &amp; Cold, ，价格 $359.96，评分 4.6（3,157 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0HC429YGR",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 家居厨房总榜 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "畅销榜 · 家具 第 1 名：Niagara Sleep Solution Queen Ultra Soft ",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 家具 第 1 名是 Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl，价格 $386.56，评分 4.3（64,445 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0FVYBPSWY",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 家具 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 家具 第 1 名：YORWEN 14 In Queen Bed Frame, Metal Plat",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 家具 第 1 名是 YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo Setup | 1560 lbs capacity ,11 points support ,Design For Quieter Sleep,12.4-Inch Underbed Storage,Easy To Disassembl，价格 $284.30，评分 4.7（14,579 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0HKX1PZKB",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 家具 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "畅销榜 · 家居装饰 第 1 名：Amazon Echo Show 5 (newest model), Smart",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 家居装饰 第 1 名是 Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal，价格 $274.90，评分 4.2（74,546 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B09B2SBHQK",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 家居装饰 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 家居装饰 第 1 名：Amazon Echo Time (all-new), Customizable",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 家居装饰 第 1 名是 Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Graphite，价格 $666.52，评分 4.0（150 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0FRPDXJYC",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 家居装饰 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "畅销榜 · 床品 第 1 名：Queen Size 4 Piece Sheet Set - Comfy Bre",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 床品 第 1 名是 Queen Size 4 Piece Sheet Set - Comfy Breathable &amp; Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wr，价格 未标价，评分 4.5（465,695 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B01M16WBW1",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 床品 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 床品 第 1 名：2027 New Portable Heated Shawl, Heated S",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 床品 第 1 名是 2027 New Portable Heated Shawl, Heated Shawl Wraps for Women (Khaki) | Portable USB Heated Blanket Shawl, Cordless Ceated Blanket Soft Zipper Heated Shawl Wraps with 3 Heat Setting，价格 $259.90，评分 5.0（0 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0HRDTGB8N",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 床品 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "畅销榜 · 厨房餐厅 第 1 名：Owala FreeSip Stainless Steel Water Bott",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 厨房餐厅 第 1 名是 Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow，价格 $213.24，评分 4.6（154,520 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B085DV8T75",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 厨房餐厅 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 厨房餐厅 第 1 名：HydroJug Sport 32 oz Insulated Stainless",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 厨房餐厅 第 1 名是 HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Mocha Tortoise | Ceramic-lined, triple wall vacuum insulated, circular flip straw, leak-resistant, swivel handle, BPA-f，价格 未标价，评分 4.5（7,546 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0HKYH5TF2",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 厨房餐厅 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "畅销榜 · 墙面装饰 第 1 名：Photo Prints - Glossy - 4x6 - Standard S",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "畅销榜 · 墙面装饰 第 1 名是 Photo Prints - Glossy - 4x6 - Standard Size - Upload Your Own Photos - Personalized Picture Prints - Custom Printed Photos for Home Decor - Made in the USA - Custom Prints for Pict，价格 $5.67，评分 4.7（2,961 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0DH3YYC5F",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 畅销榜 · 墙面装饰 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "新品榜 · 墙面装饰 第 1 名：Santa Holding Toilet Paper Canvas Wall A",
+      "source": "Amazon 榜单",
+      "category": "选品机会",
+      "summary": "新品榜 · 墙面装饰 第 1 名是 Santa Holding Toilet Paper Canvas Wall Art, Christmas Bathroom Wall Art | Funny Winter Holiday Artwork, Farmhouse Christmas Decorations for Bathroom Bedroom Living Room, Ready to H，价格 未标价，评分 4.8（59 条评价）。榜单抓取时间 2026-11-28 17:47。",
+      "link": "https://www.amazon.com/dp/B0HJLZ9XL4",
+      "importance": "一般",
+      "verified": "已核实 · Amazon 新品榜 · 墙面装饰 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "56% 的假日消费者表示经济状况会影响支出计划",
+      "source": "NRF",
+      "category": "行业趋势",
+      "summary": "NRF 消费者调查：56% 的人说经济状况会影响今年假日支出，意味着价格敏感度上升、促销依赖加重。 另有 43% 的人计划 11 月前就开始买。定价与套装策略要往「看起来更划算」的方向做。",
+      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
+      "importance": "一般",
+      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "NRF 洞察：Winter Holidays FAQs",
+      "source": "NRF",
+      "category": "行业趋势",
+      "summary": "NRF 假日数据页当期新增条目，点链接看全文。",
+      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays/winter-holiday-faqs",
+      "importance": "一般",
+      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
+      "date": "2026-11-28"
+    },
+    {
+      "title": "「furniture」冲进 Etsy 前 20：第 34 名 → 第 9 名",
+      "source": "Etsy",
+      "date": "2026-11-28",
+      "category": "选品机会",
+      "summary": "furniture 本月升至第 9 名，较上月上升 25 位。上升幅度大的词往往对应一个正在起量的细分需求。",
+      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "importance": "一般",
+      "verified": "已核实 · eRank 报告页 3 November 2026"
+    },
+    {
       "title": "「personalized gift」冲进 Etsy 前 20：第 21 名 → 第 13 名",
       "source": "Etsy",
       "date": "2026-11-28",
@@ -39,17 +219,7 @@
       "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
       "importance": "一般",
       "verified": "已核实 · eRank 报告页 3 November 2026"
-    },
-    {
-      "title": "本周有 2 个数据源未取到，榜单可能不完整",
-      "source": "采集脚本",
-      "date": "2026-11-28",
-      "category": "行业趋势",
-      "summary": "TikTok Shop 官方榜 (US)：https://shop.tiktok.com/us/events/ranking-list 获取失败（SSLError；TikTok Creative Center (US)：https://ads.tiktok.com/creative_radar_api/v1/popular_trend/h",
-      "link": "",
-      "importance": "一般",
-      "verified": "运行日志 · 2026-11-28"
     }
   ],
-  "updated": "2026-11-28T17:21:53+0800"
+  "updated": "2026-11-28T17:48:44+0800"
 }

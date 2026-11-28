@@ -15,7 +15,8 @@ sys.path.insert(0, ROOT)
 
 from openpyxl import load_workbook  # noqa: E402
 
-from trendbot import etsy, report, tiktok, tiktokshop  # noqa: E402
+from trendbot import (amazon, etsy, exploding, nrf, pinterest, report, rising,  # noqa: E402
+                      tiktok, tiktokshop, workbench)
 
 FIXTURES = os.path.join(ROOT, "tests", "fixtures")
 
@@ -185,6 +186,176 @@ def test_full_report():
         shutil.rmtree(work, ignore_errors=True)
 
 
+def test_amazon_parser():
+    html = """
+    <div id="gridItemRoot" class="x">
+      <span class="zg-bdg-text">#1</span>
+      <a href="/dp/B0TEST0001/ref=x"><img alt="Test Tumbler 40 oz" src="https://x/a.jpg"></a>
+      <span class="a-price"><span class="a-price-whole">29<span class="a-price-decimal">.</span></span>
+        <span class="a-price-fraction">37</span></span>
+      <i class="a-icon-star"><span>4.7 out of 5 stars</span></i>
+      <span class="a-size-small">1,234</span>
+    </div>
+    <div id="gridItemRoot" class="x">
+      <span class="zg-bdg-text">#2</span>
+      <a href="/dp/B0TEST0002/ref=x"><img alt="Second Item" src="https://x/b.jpg"></a>
+      <span class="a-price"><span class="a-price-whole">449</span>
+        <span class="a-price-fraction">00</span></span>
+      <span class="a-size-small">56</span>
+    </div>
+    """
+    items = amazon.parse(html, 10)
+    assert len(items) == 2, items
+    assert items[0]["rank"] == 1 and items[0]["price"] == "$29.37", items[0]
+    assert items[0]["rating"] == "4.7" and items[0]["reviews"] == "1,234"
+    assert items[0]["asin"] == "B0TEST0001"
+    assert items[1]["price"] == "$449.00", items[1]
+    # 数字节点必须带父类目 slug，否则 404
+    assert amazon.board_url("bestsellers", "1063306") == \
+        "https://www.amazon.com/gp/bestsellers/home-garden/1063306"
+    assert amazon.board_url("new-releases", "home-garden") == \
+        "https://www.amazon.com/gp/new-releases/home-garden"
+    print(f"  [ok] Amazon 解析：{len(items)} 条，价格 {items[0]['price']} / {items[1]['price']}，"
+          f"数值节点自动补父类目")
+
+
+def test_exploding_parser():
+    def hist(values):
+        return [{"time": 1700000000 + i * 2592000, "value": v} for i, v in enumerate(values)]
+
+    payload = {"trends": [
+        {"keyword": "Magnetic Shelf", "path": "magnetic-shelf",
+         "briefDescription": "A shelf that attaches with magnets.",
+         "keywordDataGlobal": {"vol": 9900},
+         "dateLastUpdated": {"keywordDataGlobal": 1794824732},
+         "searchHistory": hist([10, 10, 10, 10, 10, 10, 20, 20, 20, 30, 30, 30, 30])},
+        {"keyword": "Some SaaS tool", "path": "saas",
+         "briefDescription": "A software platform for teams.",
+         "keywordDataGlobal": {"vol": 5000},
+         "searchHistory": hist([10] * 13)},
+        {"keyword": "Twin floor bed", "path": "twin-floor-bed",
+         "briefDescription": "A low bed frame.",
+         "keywordDataGlobal": {"vol": 8100},
+         "searchHistory": hist([40, 40, 40, 40, 40, 40, 40, 40, 40, 80, 80, 80, 80])},
+    ]}
+    rows = exploding.parse(payload, 10)
+    # 软件类被剔除
+    assert [r["keyword"] for r in rows] == ["Magnetic Shelf", "Twin floor bed"], rows
+    top = rows[0]
+    assert top["growth_12m"] == 200, top          # 10 → 30
+    assert top["recent_6m"] == 50, top
+    assert top["volume"] == 9900 and top["type"] == "长尾"
+    assert top["competition"] == "", top          # 没有竞争度数据就不编
+    assert "12 个月 +200%" in top["note"]
+    assert rows[1]["growth_12m"] == 100, rows[1]  # 40 → 80
+    print(f"  [ok] Exploding Topics 解析：{len(rows)} 条，软件词已剔除，"
+          f"12 个月增长 {top['growth_12m']}%，月搜 {top['volume']}")
+
+
+def test_nrf_parser():
+    html = """<html><body><h2>Winter Holiday Data and Trends</h2>
+    <p>NRF predicts retail sales in November and December will grow 4.2% over 2025,
+    equating to total spending of $1.013 trillion</p>
+    <p>An estimated 182.7 million consumers plan to shop during the Thanksgiving weekend this year</p>
+    <p>47% of holiday shoppers say they would like to receive gift cards this holiday season
+    followed by clothing (44%), books and other media (25%) and personal care or beauty items (24%)</p>
+    <p>56% of holiday shoppers say the state of the economy will affect their holiday spending plans this year</p>
+    <p>43% of holiday shoppers plan to start before November</p>
+    <a href="/research-insights/holiday-data-and-trends/winter-holidays/faq">Winter Holiday FAQs and definitions</a>
+    </body></html>"""
+    parsed = nrf.parse(html)
+    keys = {f["key"] for f in parsed["facts"]}
+    assert keys == {"forecast", "shoppers", "gifts", "economy", "early"}, keys
+    forecast = [f for f in parsed["facts"] if f["key"] == "forecast"][0]
+    assert forecast["growth"] == 4.2 and forecast["trillion"] == 1.013, forecast
+    gifts = [f for f in parsed["facts"] if f["key"] == "gifts"][0]
+    assert gifts["rows"][0] == ("礼品卡", 47) and gifts["rows"][3] == ("个护美妆", 24), gifts
+    assert parsed["insights"] and "faq" in parsed["insights"][0]["url"]
+    print(f"  [ok] NRF 解析：{len(parsed['facts'])} 组数字 "
+          f"(增长 {forecast['growth']}% / {forecast['trillion']} 万亿)，"
+          f"{len(parsed['insights'])} 条洞察链接")
+
+
+def test_pinterest_parser():
+    html = """<html><body>
+    <h2>Gimme Gummy: New Pinterest Predicts Trend for 2026</h2>
+    <p>What people are searching for: jelly blush +130% gummy bears aesthetic +50%</p>
+    <h2>Neo Deco: New Pinterest Predicts Trend for 2026</h2>
+    </body></html>"""
+    parsed = pinterest.parse(html)
+    assert parsed["names"] == ["Gimme Gummy", "Neo Deco"], parsed["names"]
+    terms = {t["term"]: t["growth"] for t in parsed["terms"]}
+    assert terms.get("jelly blush") == 130, terms
+    assert terms.get("gummy bears aesthetic") == 50, terms
+
+    snap = pinterest.load_snapshot()
+    assert snap and len(snap["trends"]) == 21, (snap or {}).get("trends")
+    names = [t["name"] for t in snap["trends"]]
+    assert "FunHaus" in names and "Afrohemian Decor" in names and "Poetcore" in names
+    rows, news = pinterest._build(snap, False, snap["source_url"])
+    assert len(rows) >= 21 + 15, len(rows)      # 21 条趋势 + 至少 15 个搜索词
+    assert news and "Neo Deco" in news[0]["summary"] or "FunHaus" in news[0]["summary"]
+    print(f"  [ok] Pinterest：实时解析 {len(parsed['names'])} 条趋势 / "
+          f"快照 {len(snap['trends'])} 条 → {len(rows)} 条关键词")
+
+
+def test_rising_without_key():
+    os.environ.pop("RISINGTRENDS_API_KEY", None)
+    rows, news, log = rising.collect(None, api_key=None)
+    assert rows == [] and news == []
+    assert log["status"] == "跳过" and "RISINGTRENDS_API_KEY" in log["note"]
+    print("  [ok] Rising Trends 无 Key 时标记「跳过」，不报错也不中断")
+
+
+def test_workbench_merge_and_rank():
+    work = tempfile.mkdtemp(prefix="wb_")
+    try:
+        extra_kw = [
+            {"keyword": "Magnetic Shelf", "source": "Exploding Topics", "site": "US",
+             "type": "长尾", "competition": "", "volume": 9900, "note": "12 个月 +712%"},
+            {"keyword": "magnetic shelf", "source": "Pinterest Predicts 2026", "site": "US",
+             "type": "趋势词", "competition": "", "note": "重复词，应被合并"},
+            {"keyword": "Neo Deco", "source": "Pinterest Predicts 2026", "site": "US",
+             "type": "趋势词", "competition": "", "note": "居家分类"},
+        ]
+        extra_news = [
+            {"title": "NRF 预测假日增长 4.2%", "source": "NRF", "category": "行业趋势",
+             "summary": "总额 1.013 万亿", "link": "https://nrf.com/", "importance": "重要",
+             "verified": "已核实 · nrf.com"},
+            {"title": "NRF 预测假日增长 4.2%", "source": "NRF", "category": "行业趋势",
+             "summary": "重复标题", "link": "https://nrf.com/", "importance": "一般"},
+        ]
+        charts = [{"key": "bestsellers_home", "name": "畅销榜 · 家居厨房总榜",
+                   "platform": "amazon", "status": "ok", "url": "https://www.amazon.com/x",
+                   "fetchedAt": "2026-11-28 17:00",
+                   "items": [{"rank": 1, "title": "T", "price": "$29.37", "rating": "4.7",
+                              "reviews": "1,234", "asin": "B0TEST0001",
+                              "url": "https://www.amazon.com/dp/B0TEST0001"}]}]
+        logs = [{"source": "Exploding Topics", "status": "成功", "strategy": "JSON API",
+                 "count": 2, "seconds": 1.0, "note": ""}]
+
+        paths, kw_n, news_n = workbench.export([], [], [], logs, work,
+                                               extra_keywords=extra_kw,
+                                               extra_news=extra_news, charts=charts)
+        kws = json.load(open(os.path.join(work, "workbench", "latest_keywords.json"),
+                             encoding="utf-8"))
+        assert kw_n == 2 and len(kws) == 2, kws          # 大小写重复被合并
+        assert kws[0]["competition"] == "", kws[0]
+        rank = json.load(open(os.path.join(work, "workbench", "latest_rank.json"),
+                              encoding="utf-8"))
+        assert rank["boards"][0]["status"] == "ok" and rank["total"] == 1
+        news = json.load(open(os.path.join(work, "workbench", "latest_news.json"),
+                              encoding="utf-8"))
+        assert len(news["items"]) == 1, news["items"]     # 同标题去重
+        meta = json.load(open(os.path.join(work, "workbench", "latest_meta.json"),
+                              encoding="utf-8"))
+        assert meta["keywords_by_source"]["Exploding Topics"] == 1
+        print(f"  [ok] 导出合并：关键词 {kw_n} 条（去重）、资讯 {news_n} 条、"
+              f"榜单 {len(rank['boards'])} 个")
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+
+
 if __name__ == "__main__":
     print("离线自测开始")
     test_etsy_parser()
@@ -192,4 +363,10 @@ if __name__ == "__main__":
     test_tiktokshop_parser()
     test_manual_csv()
     test_full_report()
+    test_amazon_parser()
+    test_exploding_parser()
+    test_nrf_parser()
+    test_pinterest_parser()
+    test_rising_without_key()
+    test_workbench_merge_and_rank()
     print("全部通过")

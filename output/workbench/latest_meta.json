@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-11-28T17:21:53+0800",
+  "generated_at": "2026-11-28T17:48:44+0800",
   "date": "2026-11-28",
   "counts": {
-    "keywords": 20,
-    "news": 5,
+    "keywords": 116,
+    "news": 22,
     "etsy_regions": 1,
     "tiktok_shop": 0,
-    "tiktok_hashtags": 0
+    "tiktok_hashtags": 0,
+    "charts": 12
+  },
+  "keywords_by_source": {
+    "Etsy": 20,
+    "Exploding Topics": 60,
+    "Pinterest Predicts 2026": 36
   },
   "etsy_report_dates": [
     "US:3 November 2026"
@@ -19,16 +25,34 @@
       "note": "报告日期 3 November 2026"
     },
     {
-      "name": "TikTok Shop 官方榜 (US)",
-      "status": "失败",
-      "count": 0,
-      "note": "https://shop.tiktok.com/us/events/ranking-list 获取失败（SSLError: HTTPSConnectionPool(host='shop.tiktok.com', port=443): Max retries exceeded with url: /us/events/ranking-list (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))）"
+      "name": "Amazon 榜单",
+      "status": "成功",
+      "count": 360,
+      "note": "12 个榜 × 前 30 名"
     },
     {
-      "name": "TikTok Creative Center (US)",
-      "status": "失败",
+      "name": "Exploding Topics",
+      "status": "成功",
+      "count": 60,
+      "note": "起量词 60 个（类目 home，已剔除非商品词）"
+    },
+    {
+      "name": "NRF 假日调查",
+      "status": "成功",
+      "count": 4,
+      "note": "抽到 5 组数字"
+    },
+    {
+      "name": "Pinterest Predicts",
+      "status": "成功",
+      "count": 36,
+      "note": "实时抓取失败（pinterestpredicts.com：https://pinterestpredicts.com/ 获取失败（ConnectionError: HTTPSCo；business.pinterest.com：https://business.pinterest.com/pinterest-predicts/ 获取失败（Conn），已用 2026-11-28 快照：21 条趋势"
+    },
+    {
+      "name": "Rising Trends",
+      "status": "跳过",
       "count": 0,
-      "note": "https://ads.tiktok.com/creative_radar_api/v1/popular_trend/hashtag/list 获取失败（ProxyError: HTTPSConnectionPool(host='ads.tiktok.com', port=443): Max retries exceeded with url: /creative_radar_api/v1/popular_trend/hashtag/list?page=1&limit=20&period=7&country_code=US&sort_by=popular (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 502 Bad Gateway')))） / 未安装 playwright，跳过浏览器兜底"
+      "note": "未配置 RISINGTRENDS_API_KEY（Pro 才开放），上升信号由 Amazon 新品榜承担"
     }
   ]
 }

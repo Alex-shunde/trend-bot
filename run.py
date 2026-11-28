@@ -15,7 +15,8 @@ import time
 
 import yaml
 
-from trendbot import etsy, report, tiktok, tiktokshop, workbench
+from trendbot import (amazon, etsy, exploding, nrf, pinterest, report, rising,
+                      tiktok, tiktokshop, workbench)
 from trendbot.net import SourceError, make_session
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -76,6 +77,8 @@ def main():
     parser.add_argument("--out", default=os.path.join(ROOT, "output"))
     parser.add_argument("--regions", default="",
                         help="逗号分隔的地区代码，覆盖 config.yaml，如 us,uk")
+    parser.add_argument("--only", default="",
+                        help="只跑指定数据源，逗号分隔：amazon,exploding,nrf,pinterest,rising,etsy,tiktok_shop,tiktok")
     parser.add_argument("--strict", action="store_true")
     args = parser.parse_args()
 
@@ -87,6 +90,14 @@ def main():
             cfg.setdefault("tiktok_shop", {})["regions"] = picked
             cfg.setdefault("tiktok", {})["countries"] = [r.upper() for r in picked]
             print(f"本次只跑地区：{', '.join(picked)}")
+    only = {x.strip().lower() for x in args.only.split(",") if x.strip()}
+
+    def want(key, default=True):
+        """--only 优先；否则看 config.yaml 里各源的 enabled。"""
+        if only:
+            return key in only
+        return (cfg.get(key) or {}).get("enabled", default)
+
     snapshot_dir = os.path.join(ROOT, "data", "snapshots")
     session = make_session()
     started = time.time()
@@ -94,7 +105,7 @@ def main():
     etsy_results, tiktok_rows, shop_rows, logs = [], [], [], []
 
     # ---- Etsy
-    if (cfg.get("etsy") or {}).get("enabled", True):
+    if want("etsy"):
         regions = (cfg["etsy"].get("regions") or ["us"])
         try:
             results, etsy_logs = etsy.collect(session, regions)
@@ -108,13 +119,13 @@ def main():
     # ---- Etsy Open API（可选）
     listing_counts = {}
     watch_keywords = ((cfg.get("watch") or {}).get("keywords")) or []
-    if (cfg.get("etsy") or {}).get("use_open_api") and watch_keywords:
+    if want("etsy") and (cfg.get("etsy") or {}).get("use_open_api") and watch_keywords:
         listing_counts, api_log = etsy.fetch_open_api(
             session, watch_keywords, os.environ.get("ETSY_API_KEY"))
         logs.append(api_log)
 
     # ---- TikTok Shop 官方榜（首选：服务端渲染，不需要浏览器和签名）
-    if (cfg.get("tiktok_shop") or {}).get("enabled", True):
+    if want("tiktok_shop"):
         ts = cfg.get("tiktok_shop") or {}
         try:
             rows, shop_logs = tiktokshop.collect(session, ts.get("regions") or ["us"])
@@ -126,8 +137,8 @@ def main():
                          "strategy": "SSR JSON", "count": 0, "seconds": 0, "note": note})
 
     # ---- TikTok 热门话题（备选：需要 Creative Center 接口或浏览器）
-    if (cfg.get("tiktok") or {}).get("enabled", True):
-        tc = cfg["tiktok"]
+    if want("tiktok"):
+        tc = cfg.get("tiktok") or {}
         try:
             rows, tk_logs = tiktok.collect(
                 session,
@@ -151,6 +162,63 @@ def main():
             logs.append(manual_log)
             tiktok_rows.extend(manual_rows)
 
+    # ---- Amazon 榜单（畅销榜 + 新品榜；选品的硬信号，也是工作台「实时榜单」的数据源）
+    extra_keywords, extra_news, charts = [], [], []
+    if want("amazon"):
+        ac = cfg.get("amazon") or {}
+        try:
+            chart_rows, chart_news, chart_log = amazon.collect(
+                session,
+                ac.get("categories"),
+                tuple(ac.get("kinds") or ["bestsellers", "new-releases"]),
+                int(ac.get("top") or 30),
+            )
+            charts.extend(chart_rows)
+            extra_news.extend(chart_news)
+            logs.append(chart_log)
+        except Exception as exc:  # noqa: BLE001
+            logs.append({"source": "Amazon 榜单", "status": "失败", "strategy": "SSR HTML",
+                         "count": 0, "seconds": 0,
+                         "note": (str(exc) or type(exc).__name__)[:180]})
+
+    # ---- Exploding Topics（正在起量的搜索词）
+    if want("exploding"):
+        ec = cfg.get("exploding") or {}
+        rows, news_rows, log = exploding.collect(
+            session, int(ec.get("limit") or 60), ec.get("categories") or None)
+        extra_keywords.extend(rows)
+        extra_news.extend(news_rows)
+        logs.append(log)
+
+    # ---- NRF 冬季假日数据（预测值 + 消费者调查 + 礼物品类偏好）
+    if want("nrf"):
+        news_rows, log = nrf.collect(session)
+        extra_news.extend(news_rows)
+        logs.append(log)
+
+    # ---- Pinterest Predicts（年度报告；实时抓不到用本地快照）
+    if want("pinterest"):
+        pc = cfg.get("pinterest") or {}
+        rows, news_rows, log = pinterest.collect(
+            session, allow_snapshot=bool(pc.get("allow_snapshot", True)))
+        extra_keywords.extend(rows)
+        extra_news.extend(news_rows)
+        logs.append(log)
+
+    # ---- Rising Trends（Pro API；没 Key 就跳过，交给 Amazon 新品榜）
+    if want("rising"):
+        rc = cfg.get("rising") or {}
+        rows, news_rows, log = rising.collect(
+            session, rc.get("api_key") or None,
+            rc.get("timeframe") or "1y",
+            int(rc.get("limit") or 50),
+            rc.get("types"),
+            rc.get("min_volume"),
+        )
+        extra_keywords.extend(rows)
+        extra_news.extend(news_rows)
+        logs.append(log)
+
     # ---- 对比 + 出报告
     prev = report.load_latest(snapshot_dir)
     watch_rows = build_watch_rows(watch_keywords, etsy_results, tiktok_rows,
@@ -161,7 +229,8 @@ def main():
 
     # 导出工作台能直接吃的数据包（由本地每周一的定时任务取走）
     wb_paths, kw_count, news_count = workbench.export(
-        etsy_results, shop_rows, tiktok_rows, logs, args.out)
+        etsy_results, shop_rows, tiktok_rows, logs, args.out,
+        extra_keywords=extra_keywords, extra_news=extra_news, charts=charts)
 
     if etsy_results or tiktok_rows or shop_rows:
         report.save_snapshot(snapshot_dir, {
@@ -175,26 +244,31 @@ def main():
     # ---- 控制台摘要
     ok = [l for l in logs if l["status"] == "成功"]
     bad = [l for l in logs if l["status"] == "失败"]
+    skip = [l for l in logs if l["status"] == "跳过"]
     print(f"\n运行完成，耗时 {time.time() - started:.1f}s")
-    print(f"  成功源 {len(ok)} 个，失败源 {len(bad)} 个")
+    print(f"  成功源 {len(ok)} 个，失败源 {len(bad)} 个，跳过 {len(skip)} 个")
     print(f"  Etsy 关键词 {sum(len(p['top20']) for p in etsy_results)} 条")
     for p in etsy_results:
         print(f"    · {(p.get('region') or '').upper()} 报告日期 {p.get('report_date') or '未识别'}")
     print(f"  TikTok 官方热销 {len(shop_rows)} 条")
     print(f"  TikTok 话题 {len(tiktok_rows)} 条")
+    print(f"  Amazon 榜单 {len(charts)} 个（{sum(len(c['items']) for c in charts)} 条商品）")
+    print(f"  其它源关键词 {len(extra_keywords)} 条 / 资讯 {len(extra_news)} 条")
     print(f"  工作台数据包：关键词 {kw_count} 个 / 资讯 {news_count} 条")
     print(f"  报表 {xlsx_path}")
     for l in bad:
         print(f"  [失败] {l['source']}：{l['note'][:120]}")
 
-    _write_step_summary(etsy_results, shop_rows, tiktok_rows, logs, kw_count, news_count)
+    _write_step_summary(etsy_results, shop_rows, tiktok_rows, logs, kw_count,
+                        news_count, extra_keywords, charts)
 
     if args.strict and not ok:
         return 1
     return 0
 
 
-def _write_step_summary(etsy_results, shop_rows, tiktok_rows, logs, kw_count, news_count):
+def _write_step_summary(etsy_results, shop_rows, tiktok_rows, logs, kw_count,
+                        news_count, extra_keywords=None, charts=None):
     """GitHub Actions 的运行页上显示一张摘要表，省得每次都点进日志找。"""
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
@@ -204,6 +278,10 @@ def _write_step_summary(etsy_results, shop_rows, tiktok_rows, logs, kw_count, ne
              f"（报告日期 {'; '.join(p.get('report_date') or '未识别' for p in etsy_results) or '—'}）",
              f"- TikTok Shop 官方热销：{len(shop_rows)} 条",
              f"- TikTok 热门话题：{len(tiktok_rows)} 条",
+             (f"- Amazon 榜单：{len(charts)} 个榜 / "
+              f"{sum(len(c.get('items') or []) for c in charts)} 条商品" if charts else
+              "- Amazon 榜单：未采集"),
+             f"- 其它源关键词：{len(extra_keywords or [])} 条",
              f"- 工作台数据包：关键词 {kw_count} 个 / 资讯 {news_count} 条", "",
              "| 数据源 | 状态 | 条数 | 备注 |", "| --- | --- | --- | --- |"]
     for l in logs:

@@ -31,3 +31,51 @@ watch:
     - home decor
     - storage organizer
     - camping
+
+# ---------- 新增：Amazon 美区榜单（选品的硬信号）----------
+# 畅销榜 = 现存需求规模；新品榜 = 最近上架且卖得最快，市场正在投票。
+# 12 个榜 × 前 30 名，跑一次约 40 秒。Amazon 不提供搜索词，所以它不产出关键词。
+amazon:
+  enabled: true
+  top: 30
+  kinds: [bestsellers, new-releases]
+  categories:
+    - {key: home,      name: 家居厨房总榜, node: home-garden}
+    - {key: furniture, name: 家具,        node: "1063306"}
+    - {key: decor,     name: 家居装饰,    node: "1063278"}
+    - {key: bedding,   name: 床品,        node: "1063252"}
+    - {key: kitchen,   name: 厨房餐厅,    node: "284507"}
+    - {key: wall,      name: 墙面装饰,    node: "3736081"}
+
+# ---------- 新增：Exploding Topics（正在起量的搜索词）----------
+# 走它前端的 JSON 接口，不需要登录。热度是相对指数，不是绝对搜索量。
+exploding:
+  enabled: true
+  limit: 60
+  # 类目 slug，实测有效：home / fashion / beauty / food-beverage / sports /
+  # technology …（见 /api/allCategoryCounts）。只留 home 时里面就是
+  # Japandi lamp、Twin floor bed、Magnetic Shelf 这类直接能开品的词。
+  categories: [home]
+
+# ---------- 新增：NRF 冬季假日数据 ----------
+# 年度预测 + 消费者调查 + 礼物品类偏好。每年 10-11 月更新，一周抓一次足够。
+nrf:
+  enabled: true
+
+# ---------- 新增：Pinterest Predicts（年度趋势报告）----------
+# 实时抓 pinterestpredicts.com；抓不到就用 data/pinterest_predicts_2026.json 快照。
+pinterest:
+  enabled: true
+  allow_snapshot: true
+
+# ---------- 新增：Rising Trends（需 Pro API Key）----------
+# Key 在 risingtrends.co/dashboard/api 生成，只显示一次；也可用环境变量
+# RISINGTRENDS_API_KEY（GitHub Actions 里配 Secret，别写进仓库）。
+# 没 Key 不会报错，只会标「跳过」，上升信号由 Amazon 新品榜承担。
+rising:
+  enabled: true
+  api_key: ""
+  timeframe: 1y            # 3m / 6m / 1y / 2y / 5y
+  limit: 50
+  types: [products, physical]
+  min_volume: 0

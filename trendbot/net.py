@@ -6,6 +6,7 @@
 失败要第一时间暴露在报告里，而不是死磕到被封。
 """
 
+import os
 import random
 import time
 
@@ -44,6 +45,10 @@ def make_session():
     s = requests.Session()
     s.headers.update(BASE_HEADERS)
     s.headers["user-agent"] = random.choice(UA_POOL)
+    # 默认不信系统代理：本机常见的 http_proxy=127.0.0.1:xxxx 会把境外站
+    # 直接变成 502，而且报错信息藏得很深。GitHub Actions 没有代理变量，
+    # 关掉也没有副作用。确实要走代理时设 TREND_USE_PROXY=1。
+    s.trust_env = os.environ.get("TREND_USE_PROXY", "0") == "1"
     return s
 
 
@@ -62,7 +67,12 @@ def get(session, url, retries=3, timeout=25, **kwargs):
     last = "未知错误"
     for attempt in range(retries):
         try:
-            resp = session.get(url, timeout=timeout, **kwargs)
+            try:
+                resp = session.get(url, timeout=timeout, **kwargs)
+            except requests.exceptions.ProxyError:
+                # 代理挂了但直连可能通，切一次再试
+                session.trust_env = False
+                resp = session.get(url, timeout=timeout, **kwargs)
             if resp.status_code == 200:
                 return resp
             last = f"HTTP {resp.status_code}"

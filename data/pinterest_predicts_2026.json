@@ -1,0 +1,48 @@
+{
+  "_note": "Pinterest Predicts 2026 静态快照。趋势名与分类来自 pinterestpredicts.com 官方微站（2026 年度报告，21 条）；带 growth 的搜索词只收录官方微站上逐个趋势页给出的原始数字，未收录二手转述。脚本在 GitHub Actions 里会优先实时抓取，抓不到才回退到这份快照。",
+  "source_url": "https://pinterestpredicts.com/",
+  "report": "Pinterest Predicts 2026",
+  "captured": "2026-11-28",
+  "year": 2026,
+  "trends": [
+    {"name": "Cool Blue", "category": "跨品类", "terms": []},
+    {"name": "Extra Celestial", "category": "跨品类", "terms": []},
+    {"name": "Gimme Gummy", "category": "跨品类", "terms": [
+      {"term": "gummy bears aesthetic", "growth": 50},
+      {"term": "yokan", "growth": 60},
+      {"term": "agar agar", "growth": 35},
+      {"term": "jelly blush", "growth": 130},
+      {"term": "jelly candy aesthetic", "growth": 100}
+    ]},
+    {"name": "Glitchy Glam", "category": "跨品类", "terms": []},
+    {"name": "Laced Up", "category": "跨品类", "terms": []},
+    {"name": "Pen Pals", "category": "跨品类", "terms": []},
+    {"name": "Poetcore", "category": "跨品类", "terms": [
+      {"term": "the poet aesthetic", "growth": 175},
+      {"term": "poet core", "growth": 75},
+      {"term": "cape outfit", "growth": 65},
+      {"term": "satchel bags aesthetic", "growth": 85},
+      {"term": "tie accessories", "growth": 85}
+    ]},
+    {"name": "Wilderkind", "category": "跨品类", "terms": []},
+    {"name": "Brooched", "category": "时尚", "terms": []},
+    {"name": "Glamoratti", "category": "时尚", "terms": [
+      {"term": "chunky belt", "growth": 65},
+      {"term": "baggy suit", "growth": 90},
+      {"term": "high collar jacket", "growth": 60},
+      {"term": "gold cuff", "growth": 50},
+      {"term": "80s luxury", "growth": 225}
+    ]},
+    {"name": "Khaki Coded", "category": "时尚", "terms": []},
+    {"name": "Vamp Romantic", "category": "美妆", "terms": []},
+    {"name": "Scent Stacking", "category": "美妆", "terms": []},
+    {"name": "Neo Deco", "category": "居家", "terms": []},
+    {"name": "Afrohemian Decor", "category": "居家", "terms": []},
+    {"name": "FunHaus", "category": "居家", "terms": []},
+    {"name": "Cabbage Crush", "category": "饮食", "terms": []},
+    {"name": "Darecations", "category": "旅行", "terms": []},
+    {"name": "Mystic Outlands", "category": "旅行", "terms": []},
+    {"name": "Opera Aesthetic", "category": "庆典", "terms": []},
+    {"name": "Throwback Kid", "category": "亲子", "terms": []}
+  ]
+}

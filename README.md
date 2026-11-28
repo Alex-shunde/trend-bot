@@ -1,6 +1,21 @@
-# TikTok / Etsy 每周热搜词采集
+# 跨境电商趋势采集（8 个数据源 → 每周 GitHub Actions）
 
-每周一自动跑一次，生成一份 Excel：Etsy 热搜 Top 20 与上升榜、TikTok 热门话题榜、你自己盯的那几个词有没有上榜、以及每个数据源的运行日志。它会保存每周快照，所以能看到排名变化、掉榜、播放量涨跌。
+每周一在 GitHub Actions 里自动跑一次，产出三样东西：一份 Excel 报表、一份工作台能直接吃的数据包（关键词 / 资讯 / 榜单 JSON）、以及每个数据源的运行日志。因为跑在境外机房，Etsy、TikTok、Pinterest 这些在国内直连不到的站点，在这里能拿到；结果通过 jsDelivr 分发，你在国内打开工作台就能读。
+
+## 八个数据源，各自能拿到什么
+
+| 数据源 | 拿到什么 | 口径 / 更新频率 | 国内直连 |
+| --- | --- | --- | --- |
+| **Amazon 榜单** | 6 个类目 × 畅销榜 + 新品榜，每榜前 30 名：标题、价格、评分、评论数、ASIN、链接 | Amazon 页面实时（每次跑都是最新） | ✅ 能 |
+| **Exploding Topics** | 正在起量的搜索词：12 个月 / 近 6 个月增长率、美国月搜索量 | 官方接口，按月更新 | ✅ 能 |
+| **NRF 假日调查** | 年度假日零售预测（增长 4.2% / 1.013 万亿美元）、感恩节周末人流、礼物品类偏好、消费者信心 | NRF 官网数据页，每年 10-11 月更新 | ✅ 能 |
+| **Pinterest Predicts** | 21 条年度趋势 + 官方给出的搜索增长词（如 jelly blush +130%） | 年度报告，一年一变 | ❌ 需 Actions |
+| **Etsy 热词** | 美国站月度 Top 20 + 上升最快榜 | eRank 月报（第三方估算，月更） | ✅ 能（走 eRank） |
+| **TikTok Shop 美区** | 官方热销榜近 30 天前 19 个商品：销量、评分、店铺、链接 | 官方页面，服务端渲染 | ❌ 需 Actions |
+| **TikTok 话题榜** | 热门话题与播放量（备选，可能失败） | Creative Center，需浏览器兜底 | ❌ 需 Actions |
+| **Rising Trends** | 按增长排名的美国 Google 搜索需求（Pro API） | 官方 API，月更；需 Key | ✅ 能（要 Key） |
+
+「国内直连」这一列是**实测**：本机网络下 `explodingtopics.com`、`nrf.com`、`help.erank.com`、`amazon.com`、`www.risingtrends.co` 都能直连；`pinterestpredicts.com`、`shop.tiktok.com`、`www.etsy.com` 解析被拦。所以在 GitHub Actions 里跑，不是为了「绕过反爬」，而是因为这些站在部分网络环境里根本到不了。
 
 ## 先说清楚它能给你什么、不能给你什么
 
@@ -80,6 +95,34 @@ git push -u origin main
 
 `config.yaml` 里把 `etsy.use_open_api` 改成 true，再去 [developers.etsy.com](https://developers.etsy.com/) 免费申请一个 API key，加到仓库 Secrets 里命名 `ETSY_API_KEY`。这样每个关键词还能拿到「Etsy 在售 listing 数」——不是搜索量，但能当竞争强度的代理指标，而且它是官方接口，不受反爬影响。
 
+## 配密钥（都可选，不配也能跑）
+
+到仓库 **Settings → Secrets and variables → Actions → New repository secret**，加两个：
+
+| Secret | 作用 | 不配会怎样 |
+| --- | --- | --- |
+| `ETSY_API_KEY` | 查 Etsy 在售 listing 数，当竞争强度代理指标 | 跳过这一项，其它照常 |
+| `RISINGTRENDS_API_KEY` | 启用 Rising Trends（`rt_live_...`，Pro 才有） | 日志标「跳过」，上升信号由 Amazon 新品榜承担 |
+
+Key 只存在 Secrets 里，不进代码、不进仓库、不会出现在 Actions 日志里（脚本没有打印它）。**任何时候都不需要账号密码**——这里要的是可随时吊销的 Key。
+
+## 国内 IP 怎么读到这些数据
+
+这是整套方案存在的理由，所以说清楚链路：
+
+```
+GitHub Actions（境外机房）→ 抓 8 个源 → 提交 output/workbench/*.json 回仓库
+        ↓
+jsDelivr CDN（testingcf 节点国内可直连）
+        ↓
+工作台「从 GitHub 拉最新」→ 关键词 / 资讯 / 榜单三块一起更新
+```
+
+- **不用代理、不用 VPN。** 你国内打开工作台，它去 `testingcf.jsdelivr.net` 取 JSON，这条路是通的。
+- **四个 CDN 域名自动切换**：testingcf → cdn → fastly → raw.githubusercontent，前一个不通就换下一个。
+- **拿不到就明说。** 某个源失败时，`latest_meta.json` 里会写 `status=失败` 和原因，工作台上会显示「X 源 失败」，不会用旧数据冒充新数据（Pinterest 例外：它会明确标注「用的是 2026-11-28 快照」）。
+- **想手动刷新**：Actions 页 → `weekly-trend-crawl` → Run workflow，可选只跑某几个源（`only` 参数）。
+
 ## 接进你的工作台
 
 工作台是离线单文件 HTML，但它**能联网 fetch**，所以不需要本地定时任务：直接在设置里填仓库名，工作台打开时自己去拉。
@@ -139,16 +182,22 @@ trend-bot/
 ├── run.py                    主入口
 ├── config.yaml               国家、地区、盯的词
 ├── trendbot/
-│   ├── net.py                HTTP 重试与限速
+│   ├── net.py                HTTP 重试与限速（默认不信系统代理）
+│   ├── amazon.py             畅销榜 + 新品榜（6 类目 × 2）
+│   ├── exploding.py          Exploding Topics 起量词（类目可配）
+│   ├── nrf.py                NRF 冬季假日数据
+│   ├── pinterest.py          Pinterest Predicts（实时 + 快照兜底）
+│   ├── rising.py             Rising Trends 官方 API（需 Key）
 │   ├── etsy.py               eRank 报告解析 + Etsy Open API
 │   ├── tiktokshop.py         TikTok Shop 官方榜（首选，SSR JSON）
 │   ├── tiktok.py             Creative Center 话题榜 + 浏览器兜底 + CSV 兜底
 │   ├── report.py             快照对比、Excel/CSV 生成
 │   └── workbench.py          导出工作台能直接吃的 JSON 包
 ├── data/
+│   ├── pinterest_predicts_2026.json   Pinterest 年度报告静态快照（21 条）
 │   └── tiktok_manual.example.csv
 ├── tests/test_offline.py     不联网跑通全流程
 └── .github/workflows/weekly.yml
 ```
 
-改完代码先跑 `python tests/test_offline.py`，六个断言全过再提交，能挡住大部分手误。
+改完代码先跑 `python tests/test_offline.py`，11 项断言全过再提交，能挡住大部分手误。

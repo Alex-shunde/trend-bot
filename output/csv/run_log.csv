@@ -1,4 +1,7 @@
 ﻿数据源,状态,策略,条数,耗时(秒),备注
-eRank 月度报告 (US),成功,静态页面解析,20,9.3,报告日期 3 November 2026
-TikTok Shop 官方榜 (US),失败,SSR JSON,0,11.7,"https://shop.tiktok.com/us/events/ranking-list 获取失败（SSLError: HTTPSConnectionPool(host='shop.tiktok.com', port=443): Max retries exceeded with url: /us/events/ranking-list (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1032)')))）"
-TikTok Creative Center (US),失败,策略A+B,0,27.2,"https://ads.tiktok.com/creative_radar_api/v1/popular_trend/hashtag/list 获取失败（ProxyError: HTTPSConnectionPool(host='ads.tiktok.com', port=443): Max retries exceeded with url: /creative_radar_api/v1/popular_trend/hashtag/list?page=1&limit=20&period=7&country_code=US&sort_by=popular (Caused by ProxyError('Unable to connect to proxy', OSError('Tunnel connection failed: 502 Bad Gateway')))） / 未安装 playwright，跳过浏览器兜底"
+eRank 月度报告 (US),成功,静态页面解析,20,4.1,报告日期 3 November 2026
+Amazon 榜单,成功,SSR HTML,360,38.1,12 个榜 × 前 30 名
+Exploding Topics,成功,JSON API,60,11.5,起量词 60 个（类目 home，已剔除非商品词）
+NRF 假日调查,成功,SSR HTML,4,0.7,抽到 5 组数字
+Pinterest Predicts,成功,本地快照,36,33.7,实时抓取失败（pinterestpredicts.com：https://pinterestpredicts.com/ 获取失败（ConnectionError: HTTPSCo；business.pinterest.com：https://business.pinterest.com/pinterest-predicts/ 获取失败（Conn），已用 2026-11-28 快照：21 条趋势
+Rising Trends,跳过,官方 API,0,0.0,未配置 RISINGTRENDS_API_KEY（Pro 才开放），上升信号由 Amazon 新品榜承担
