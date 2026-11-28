@@ -1,9 +1,9 @@
 ﻿数据源,状态,策略,条数,耗时(秒),备注
-eRank 月度报告 (US),成功,静态页面解析,20,1.9,报告日期 3 November 2026
-TikTok Shop 官方榜 (US),成功,SSR JSON,19,0.8,前 3 名：Toplux Magnesium Compl / [Dr.Melaxin Official]  / Goli Zero Sugar Best S
-TikTok Creative Center (US),失败,策略A+B,0,18.8,"TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但没有截获到标签数据接口"
-Amazon 榜单,成功,SSR HTML,360,30.9,12 个榜 × 前 30 名
-Exploding Topics,成功,JSON API,60,0.5,起量词 60 个（类目 home，已剔除非商品词）
+eRank 月度报告 (US),成功,静态页面解析,20,3.4,报告日期 3 November 2026
+TikTok Shop 官方榜 (US),成功,SSR JSON,19,0.9,前 3 名：Toplux Magnesium Compl / [Dr.Melaxin Official]  / Goli Zero Sugar Best S
+TikTok Creative Center (US),失败,策略A+B,0,19.8,"TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但没有截获到标签数据接口"
+Amazon 榜单,成功,SSR HTML,360,27.5,12 个榜 × 前 30 名
+Exploding Topics,成功,JSON API,60,0.6,起量词 60 个（类目 home，已剔除非商品词）
 NRF 假日调查,成功,SSR HTML,4,0.3,抽到 5 组数字
-Pinterest Predicts,成功,SSR HTML,36,0.7,21 条趋势 / 0 个搜索词（实时）
+Pinterest Predicts,成功,SSR HTML,36,1.2,21 条趋势 / 0 个搜索词（实时）
 Rising Trends,跳过,官方 API,0,0.0,未配置 RISINGTRENDS_API_KEY（Pro 才开放），上升信号由 Amazon 新品榜承担

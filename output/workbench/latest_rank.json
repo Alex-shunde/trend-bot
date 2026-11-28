@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-28 18:17",
-  "generated_at": "2026-11-28T18:17:38+0800",
+  "updated": "2026-11-28 18:30",
+  "generated_at": "2026-11-28T18:30:32+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -24,7 +24,7 @@
           "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
           "price": "",
           "rating": "4.6",
-          "reviews": "154,520",
+          "reviews": "154,521",
           "asin": "B085DV8T75",
           "url": "https://www.amazon.com/dp/B085DV8T75"
         },
@@ -33,7 +33,7 @@
           "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable &amp; Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wr",
           "price": "",
           "rating": "4.5",
-          "reviews": "465,695",
+          "reviews": "465,689",
           "asin": "B01M16WBW1",
           "url": "https://www.amazon.com/dp/B01M16WBW1"
         },
@@ -69,7 +69,7 @@
           "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio, Designed for Alexa+, Graphite",
           "price": "",
           "rating": "4.2",
-          "reviews": "9,610",
+          "reviews": "9,611",
           "asin": "B0DC8ZMR1P",
           "url": "https://www.amazon.com/dp/B0DC8ZMR1P"
         },
@@ -78,7 +78,7 @@
           "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Of",
           "price": "",
           "rating": "4.6",
-          "reviews": "29,554",
+          "reviews": "29,555",
           "asin": "B0BPLB81LX",
           "url": "https://www.amazon.com/dp/B0BPLB81LX"
         },
@@ -96,7 +96,7 @@
           "title": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, Washable, 100% Cotton Washable Cover, Comfy, 20x28, OEKO-TEX",
           "price": "",
           "rating": "4.3",
-          "reviews": "265,968",
+          "reviews": "265,967",
           "asin": "B01LYNW421",
           "url": "https://www.amazon.com/dp/B01LYNW421"
         },
@@ -114,7 +114,7 @@
           "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
           "price": "",
           "rating": "4.4",
-          "reviews": "45,554",
+          "reviews": "45,553",
           "asin": "B0BQR2BQYZ",
           "url": "https://www.amazon.com/dp/B0BQR2BQYZ"
         },
@@ -123,7 +123,7 @@
           "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.",
           "price": "",
           "rating": "4.7",
-          "reviews": "186,834",
+          "reviews": "186,833",
           "asin": "B00FLYWNYQ",
           "url": "https://www.amazon.com/dp/B00FLYWNYQ"
         },
@@ -141,7 +141,7 @@
           "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Cases Grey | Silky Pillowcase for Hair and Skin, Decorative Covers, Room Decor, Gift for Women Men, Christmas Stock",
           "price": "",
           "rating": "4.5",
-          "reviews": "323,952",
+          "reviews": "323,950",
           "asin": "B0725WFLMB",
           "url": "https://www.amazon.com/dp/B0725WFLMB"
         },
@@ -177,7 +177,7 @@
           "title": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods",
           "price": "",
           "rating": "4.3",
-          "reviews": "53,425",
+          "reviews": "53,426",
           "asin": "B09715G57M",
           "url": "https://www.amazon.com/dp/B09715G57M"
         },
@@ -195,7 +195,7 @@
           "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
           "price": "",
           "rating": "4.8",
-          "reviews": "240,112",
+          "reviews": "240,111",
           "asin": "B00FXNABPI",
           "url": "https://www.amazon.com/dp/B00FXNABPI"
         },
@@ -222,7 +222,7 @@
           "title": "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34dB Quiet, 12H Timer, 5 Mode, Remote, 1500W PTC Ceramic Fast Safety Heat for Office Be",
           "price": "",
           "rating": "4.6",
-          "reviews": "22,369",
+          "reviews": "22,372",
           "asin": "B0C6FCKQML",
           "url": "https://www.amazon.com/dp/B0C6FCKQML"
         },
@@ -249,7 +249,7 @@
           "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl",
           "price": "",
           "rating": "4.3",
-          "reviews": "64,445",
+          "reviews": "64,444",
           "asin": "B0FVYBPSWY",
           "url": "https://www.amazon.com/dp/B0FVYBPSWY"
         },
@@ -267,7 +267,7 @@
           "title": "KitchenAid Classic Multifunction Can Opener and Bottle Opener Easy to Use, Razor Sharp Stainless Steel Cutting Wheel, Soft Ergonomic Handles, Black",
           "price": "",
           "rating": "4.6",
-          "reviews": "92,879",
+          "reviews": "92,877",
           "asin": "B07YP2VH4B",
           "url": "https://www.amazon.com/dp/B07YP2VH4B"
         },
@@ -288,14 +288,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
           "title": "YETI Rambler 16 oz Travel Bottle - Stainless Steel, Riverhead Green | Double-Wall Vacuum Insulated, LeakProof Commuter Cap, Spill Proof, BPA-Free, Dishwasher Safe, Hot &amp; Cold, ",
           "price": "",
           "rating": "4.6",
-          "reviews": "3,157",
+          "reviews": "3,158",
           "asin": "B0HC429YGR",
           "url": "https://www.amazon.com/dp/B0HC429YGR"
         },
@@ -349,7 +349,7 @@
           "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green | Stainless steel self heating sage green mug, dishwasher safe, lid included, temperature control on Embe",
           "price": "",
           "rating": "3.6",
-          "reviews": "78",
+          "reviews": "79",
           "asin": "B0HJ95JL6Z",
           "url": "https://www.amazon.com/dp/B0HJ95JL6Z"
         },
@@ -464,7 +464,7 @@
         {
           "rank": 20,
           "title": "Zak Designs Disney Princess Siply 20oz Leak-Proof Straw Insulated Tumbler | BPA Free, Stainless Steel, Handle, Cupholder Friendly, Dishwasher Safe, Kids Water Bottle For School, Ho",
-          "price": "$19.99",
+          "price": "",
           "rating": "4.7",
           "reviews": "220",
           "asin": "B0H332XQ9H",
@@ -475,7 +475,7 @@
           "title": "Frost Buddy Universal Buddy Can Cooler (Georgia Bulldogs Legacy Black) | Officially Licensed University of Georgia UGA Gift, Fits Slim Cans &amp; Bottles, Beer Can Holder, 20x Cold",
           "price": "",
           "rating": "4.8",
-          "reviews": "987",
+          "reviews": "988",
           "asin": "B0H8R3QJJP",
           "url": "https://www.amazon.com/dp/B0H8R3QJJP"
         },
@@ -568,14 +568,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
           "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl",
           "price": "",
           "rating": "4.3",
-          "reviews": "64,445",
+          "reviews": "64,444",
           "asin": "B0FVYBPSWY",
           "url": "https://www.amazon.com/dp/B0FVYBPSWY"
         },
@@ -611,7 +611,7 @@
           "title": "Amazon Basics Full Motion Articulating TV Wall Mount, with Swivel and Tilt, for 26&quot; to 55&quot; TVs and Flat Panels up to 80 Lbs, VESA Compatible, Single Stud, Black",
           "price": "",
           "rating": "4.6",
-          "reviews": "61,757",
+          "reviews": "61,758",
           "asin": "B01KBEOL5E",
           "url": "https://www.amazon.com/dp/B01KBEOL5E"
         },
@@ -719,7 +719,7 @@
           "title": "Handy Laundry Folding Step Stool 9 Inch, Grey, Non-Slip Holds 300 lbs | Foldable Collapsible Step Stool, Kitchen Bathroom Bedroom, Adults",
           "price": "",
           "rating": "4.7",
-          "reviews": "84,996",
+          "reviews": "84,995",
           "asin": "B0C7WP54RR",
           "url": "https://www.amazon.com/dp/B0C7WP54RR"
         },
@@ -773,7 +773,7 @@
           "title": "USX Mount Full Motion TV Wall Mount for 42-90 inch TV Holds up to 132lbs | TV Mount Bracket Dual Swivel Articulating Tilt 6 Arms, Max 16&quot; Wood Studs, VESA 600x400mm, Fits 55/6",
           "price": "",
           "rating": "4.7",
-          "reviews": "50,686",
+          "reviews": "50,685",
           "asin": "B07CXF452P",
           "url": "https://www.amazon.com/dp/B07CXF452P"
         },
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -953,8 +953,8 @@
           "rank": 12,
           "title": "VASAGLE Queen Bed Frame, Heavy Duty Metal Platform, Matte Black | Headboard Compatible, 79.9 x 60.2 x 14 in, Noise-Free, Under-Bed Storage, Bedroom, CONNER Collection URMB751B101S",
           "price": "",
-          "rating": "4.1",
-          "reviews": "28",
+          "rating": "4.2",
+          "reviews": "29",
           "asin": "B0HMRPHKB6",
           "url": "https://www.amazon.com/dp/B0HMRPHKB6"
         },
@@ -999,7 +999,7 @@
           "title": "DUMOS 43 Inch Foldable Storage Ottoman Bench, Large Ottoman with Storage | Storage Chest with Thicker Foam Padded Seat, End of Bed Foot Rest Stool for Bedroom Living Room Entryway,",
           "price": "",
           "rating": "4.6",
-          "reviews": "376",
+          "reviews": "377",
           "asin": "B0HJ2GVS9R",
           "url": "https://www.amazon.com/dp/B0HJ2GVS9R"
         },
@@ -1128,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -1144,7 +1144,7 @@
           "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio, Designed for Alexa+, Graphite",
           "price": "",
           "rating": "4.2",
-          "reviews": "9,610",
+          "reviews": "9,611",
           "asin": "B0DC8ZMR1P",
           "url": "https://www.amazon.com/dp/B0DC8ZMR1P"
         },
@@ -1162,7 +1162,7 @@
           "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
           "price": "",
           "rating": "4.4",
-          "reviews": "45,554",
+          "reviews": "45,553",
           "asin": "B0BQR2BQYZ",
           "url": "https://www.amazon.com/dp/B0BQR2BQYZ"
         },
@@ -1180,7 +1180,7 @@
           "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washable Bath Mat for Bathroom Floor, Tub and Shower, Home Decor Ac",
           "price": "",
           "rating": "4.4",
-          "reviews": "57,005",
+          "reviews": "57,006",
           "asin": "B0CFGYFCYL",
           "url": "https://www.amazon.com/dp/B0CFGYFCYL"
         },
@@ -1234,7 +1234,7 @@
           "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjustable Wax Warmer,Christmas Decorations House Warming Gifts N",
           "price": "",
           "rating": "4.6",
-          "reviews": "7,588",
+          "reviews": "7,589",
           "asin": "B0DZFGTCLR",
           "url": "https://www.amazon.com/dp/B0DZFGTCLR"
         },
@@ -1243,7 +1243,7 @@
           "title": "BAYKA Black Floating Shelves 15.7in, Set of 3, Wall Mount Wood Shelf | Easy Install, Space Saving, Hidden Bracket, Wall Shelving for Lego Plant Dorm Laundry Display, Over The Toile",
           "price": "",
           "rating": "4.5",
-          "reviews": "11,836",
+          "reviews": "11,837",
           "asin": "B0BQHV84H6",
           "url": "https://www.amazon.com/dp/B0BQHV84H6"
         },
@@ -1261,7 +1261,7 @@
           "title": "Utopia Bedding 18x18 pillow inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for bed, sofa &amp; couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,368",
+          "reviews": "220,367",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1408,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -1688,14 +1688,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
           "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable &amp; Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wr",
           "price": "",
           "rating": "4.5",
-          "reviews": "465,695",
+          "reviews": "465,689",
           "asin": "B01M16WBW1",
           "url": "https://www.amazon.com/dp/B01M16WBW1"
         },
@@ -1713,7 +1713,7 @@
           "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Of",
           "price": "",
           "rating": "4.6",
-          "reviews": "29,554",
+          "reviews": "29,555",
           "asin": "B0BPLB81LX",
           "url": "https://www.amazon.com/dp/B0BPLB81LX"
         },
@@ -1722,7 +1722,7 @@
           "title": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, Washable, 100% Cotton Washable Cover, Comfy, 20x28, OEKO-TEX",
           "price": "",
           "rating": "4.3",
-          "reviews": "265,968",
+          "reviews": "265,967",
           "asin": "B01LYNW421",
           "url": "https://www.amazon.com/dp/B01LYNW421"
         },
@@ -1740,7 +1740,7 @@
           "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Cases Grey | Silky Pillowcase for Hair and Skin, Decorative Covers, Room Decor, Gift for Women Men, Christmas Stock",
           "price": "",
           "rating": "4.5",
-          "reviews": "323,952",
+          "reviews": "323,950",
           "asin": "B0725WFLMB",
           "url": "https://www.amazon.com/dp/B0725WFLMB"
         },
@@ -1758,7 +1758,7 @@
           "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl",
           "price": "",
           "rating": "4.3",
-          "reviews": "64,445",
+          "reviews": "64,444",
           "asin": "B0FVYBPSWY",
           "url": "https://www.amazon.com/dp/B0FVYBPSWY"
         },
@@ -1803,7 +1803,7 @@
           "title": "Extra Deep Queen Sheet Set - 6 Piece Breathable and Cooling Sheets - Grey | Hotel Luxury Bed Sheets Set, Easy &amp; Secure Fit, Ultra-Soft, Wrinkle &amp; Fade Free, Comfy Sheets Se",
           "price": "",
           "rating": "4.4",
-          "reviews": "107,236",
+          "reviews": "107,235",
           "asin": "B07F97MPYT",
           "url": "https://www.amazon.com/dp/B07F97MPYT"
         },
@@ -1812,7 +1812,7 @@
           "title": "Bedsure Cloud Bubble Throw Blanket, Pink Christmas Decor Gifts, 50&quot;×60&quot; | Lightweight Decorative, Christmas Birthday Gift for Teen Girls, Pink Gifts for Women/Girls, Flee",
           "price": "",
           "rating": "4.3",
-          "reviews": "2,351",
+          "reviews": "2,352",
           "asin": "B0F6SZF9XM",
           "url": "https://www.amazon.com/dp/B0F6SZF9XM"
         },
@@ -1884,7 +1884,7 @@
           "title": "Utopia Bedding 18x18 pillow inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for bed, sofa &amp; couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,368",
+          "reviews": "220,367",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1938,7 +1938,7 @@
           "title": "UGG Nita Throw Blanket, Fluffy &amp; Soft Fleece, 50&quot; x 70&quot;, Charcoal Grey | Plush Fleece Face, White UGGfluff Reverse, Box Stitched Fill, Oversized Throw Blanket, Ultra ",
           "price": "",
           "rating": "4.6",
-          "reviews": "711",
+          "reviews": "710",
           "asin": "B0DPJKFD81",
           "url": "https://www.amazon.com/dp/B0DPJKFD81"
         },
@@ -1968,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -2248,14 +2248,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
           "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
           "price": "",
           "rating": "4.6",
-          "reviews": "154,520",
+          "reviews": "154,521",
           "asin": "B085DV8T75",
           "url": "https://www.amazon.com/dp/B085DV8T75"
         },
@@ -2273,7 +2273,7 @@
           "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
           "price": "$44.91",
           "rating": "4.7",
-          "reviews": "208,309",
+          "reviews": "208,308",
           "asin": "B0CP9Z1S51",
           "url": "https://www.amazon.com/dp/B0CP9Z1S51"
         },
@@ -2309,7 +2309,7 @@
           "title": "Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging May Vary",
           "price": "",
           "rating": "4.7",
-          "reviews": "63,774",
+          "reviews": "63,773",
           "asin": "B0C2CY22B8",
           "url": "https://www.amazon.com/dp/B0C2CY22B8"
         },
@@ -2336,7 +2336,7 @@
           "title": "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls, 108 Sheets Per Roll | Absorbent, Deep-Cleaning Ridges, Virtually Lint-Free, Reliable",
           "price": "",
           "rating": "4.6",
-          "reviews": "50,993",
+          "reviews": "50,994",
           "asin": "B0DF8RSVJK",
           "url": "https://www.amazon.com/dp/B0DF8RSVJK"
         },
@@ -2390,7 +2390,7 @@
           "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.",
           "price": "",
           "rating": "4.7",
-          "reviews": "186,834",
+          "reviews": "186,833",
           "asin": "B00FLYWNYQ",
           "url": "https://www.amazon.com/dp/B00FLYWNYQ"
         },
@@ -2408,7 +2408,7 @@
           "title": "Bounty Essentials Select-A-Size Paper Towels, 6 Double Rolls, White, 108 Sheets Per Roll",
           "price": "",
           "rating": "4.6",
-          "reviews": "25,929",
+          "reviews": "25,928",
           "asin": "B0CZ5THL73",
           "url": "https://www.amazon.com/dp/B0CZ5THL73"
         },
@@ -2426,7 +2426,7 @@
           "title": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods",
           "price": "",
           "rating": "4.3",
-          "reviews": "53,425",
+          "reviews": "53,426",
           "asin": "B09715G57M",
           "url": "https://www.amazon.com/dp/B09715G57M"
         },
@@ -2444,7 +2444,7 @@
           "title": "YETI Rambler 16 oz Travel Bottle - Stainless Steel, Royal Blue | Double-Wall Vacuum Insulated, LeakProof Commuter Cap, Spill Proof, BPA-Free, Dishwasher Safe, Hot &amp; Cold, Porta",
           "price": "",
           "rating": "4.6",
-          "reviews": "3,157",
+          "reviews": "3,158",
           "asin": "B0GP8SDMNW",
           "url": "https://www.amazon.com/dp/B0GP8SDMNW"
         },
@@ -2498,7 +2498,7 @@
           "title": "Nespresso Original, Variety Pack, Mixed Roast, 50-Count Espresso Pods | Mixed-Roast Coffee Capsules, Balanced, creamy and intense espresso flavors",
           "price": "",
           "rating": "4.7",
-          "reviews": "46,658",
+          "reviews": "46,657",
           "asin": "B0099HD3YA",
           "url": "https://www.amazon.com/dp/B0099HD3YA"
         },
@@ -2507,7 +2507,7 @@
           "title": "Sparkle Pick-A-Size Paper Towels, 2-Ply, 6 Double Rolls, 660 Sheets | Strong, absorbent kitchen paper towels for wiping spills and quick cleanups, kitchen towels for everyday clean",
           "price": "",
           "rating": "4.7",
-          "reviews": "57,640",
+          "reviews": "57,639",
           "asin": "B09NW92T8Q",
           "url": "https://www.amazon.com/dp/B09NW92T8Q"
         },
@@ -2528,12 +2528,12 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
           "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Mocha Tortoise | Ceramic-lined, triple wall vacuum insulated, circular flip straw, leak-resistant, swivel handle, BPA-f",
-          "price": "$58.76",
+          "price": "",
           "rating": "4.5",
           "reviews": "7,546",
           "asin": "B0HKYH5TF2",
@@ -2580,7 +2580,7 @@
           "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green | Stainless steel self heating sage green mug, dishwasher safe, lid included, temperature control on Embe",
           "price": "",
           "rating": "3.6",
-          "reviews": "78",
+          "reviews": "79",
           "asin": "B0HJ95JL6Z",
           "url": "https://www.amazon.com/dp/B0HJ95JL6Z"
         },
@@ -2632,7 +2632,7 @@
         {
           "rank": 12,
           "title": "Zak Designs Disney Princess Siply 20oz Leak-Proof Straw Insulated Tumbler | BPA Free, Stainless Steel, Handle, Cupholder Friendly, Dishwasher Safe, Kids Water Bottle For School, Ho",
-          "price": "$19.99",
+          "price": "",
           "rating": "4.7",
           "reviews": "220",
           "asin": "B0H332XQ9H",
@@ -2643,7 +2643,7 @@
           "title": "Frost Buddy Universal Buddy Can Cooler (Georgia Bulldogs Legacy Black) | Officially Licensed University of Georgia UGA Gift, Fits Slim Cans &amp; Bottles, Beer Can Holder, 20x Cold",
           "price": "",
           "rating": "4.8",
-          "reviews": "987",
+          "reviews": "988",
           "asin": "B0H8R3QJJP",
           "url": "https://www.amazon.com/dp/B0H8R3QJJP"
         },
@@ -2723,8 +2723,8 @@
           "rank": 22,
           "title": "imarku Knife Set- japanese knife set with block, 15pcs | Ultra Sharp Professional Chef’s Knife, Well-Balanced &amp; Saddle Brown, Dishwasher Safe",
           "price": "",
-          "rating": "",
-          "reviews": "",
+          "rating": "4.7",
+          "reviews": "2,245",
           "asin": "B0HMRKNT3L",
           "url": "https://www.amazon.com/dp/B0HMRKNT3L"
         },
@@ -2808,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -3088,7 +3088,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-11-28 18:17",
+      "fetchedAt": "2026-11-28 18:30",
       "items": [
         {
           "rank": 1,
@@ -3291,7 +3291,7 @@
         {
           "rank": 23,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "$9.99",
+          "price": "",
           "rating": "",
           "reviews": "",
           "asin": "B0HQ5B8SC6",
