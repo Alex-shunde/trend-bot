@@ -3,6 +3,11 @@ name: weekly-trend-crawl
 # 定时：每周一 UTC 00:00（北京时间周一 08:00）
 # 手动：Actions 页 → 选本工作流 → Run workflow
 on:
+  # 改了代码/配置推到 main 也跑一次（output 的自动提交被排除，不会循环触发）
+  push:
+    branches: [main]
+    paths-ignore:
+      - "output/**"
   schedule:
     - cron: "0 0 * * 1"
   workflow_dispatch:
