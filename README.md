@@ -113,15 +113,18 @@ Key 只存在 Secrets 里，不进代码、不进仓库、不会出现在 Action
 ```
 GitHub Actions（境外机房）→ 抓 8 个源 → 提交 output/workbench/*.json 回仓库
         ↓
-jsDelivr CDN（testingcf 节点国内可直连）
-        ↓
-工作台「从 GitHub 拉最新」→ 关键词 / 资讯 / 榜单三块一起更新
+工作台（本地双击打开，file:// 也能跑）→ 按顺序试这几条路
+        ① GitHub 接口 api.github.com（实时，无缓存）← 填了 Token 就走这条
+        ② 匿名 GitHub 接口（60 次/时，一次同步花 4 次）
+        ③ jsDelivr 镜像 testingcf → fastly → cdn（有 CDN 缓存）
+        ④ raw.githubusercontent.com（国内多半不通，纯兜底）
 ```
 
-- **不用代理、不用 VPN。** 你国内打开工作台，它去 `testingcf.jsdelivr.net` 取 JSON，这条路是通的。
-- **四个 CDN 域名自动切换**：testingcf → cdn → fastly → raw.githubusercontent，前一个不通就换下一个。
+- **不用代理、不用 VPN。** 本机实测：`api.github.com`、`testingcf.jsdelivr.net`、`fastly.jsdelivr.net` 直连都通；`cdn.jsdelivr.net` 和 `raw.githubusercontent.com` 连不上（所以它们排在后面）。
+- **为什么要有 Token**：匿名接口 60 次/小时是**按 IP** 算的，机房/公司出口很容易被别人占满——实测直接返回 `403 API rate limit exceeded`。填一个 Token 后是 5000 次/小时，基本不会撞上。
+- **镜像有缓存，别把它当主源**：jsDelivr 对 `@main` 分支引用有最长 12 小时缓存，实测调 `purge.jsdelivr.net` 也清不干净（返回 finished，内容还是旧的）。所以工作台把 GitHub 接口放第一位，镜像只做兜底。workflow 里仍然会请求一次 purge，算多一层尝试。
 - **拿不到就明说。** 某个源失败时，`latest_meta.json` 里会写 `status=失败` 和原因，工作台上会显示「X 源 失败」，不会用旧数据冒充新数据（Pinterest 例外：它会明确标注「用的是 2026-11-28 快照」）。
-- **想手动刷新**：Actions 页 → `weekly-trend-crawl` → Run workflow，可选只跑某几个源（`only` 参数）。
+- **想手动刷新**：Actions 页 → `weekly-trend-crawl` → Run workflow，可选只跑某几个源（`only` 参数）。工作台的「立即同步」只负责**读**仓库，不会触发 Actions（浏览器拿不到你的 PAT 写权限）。
 
 ## 接进你的工作台
 
@@ -139,24 +142,26 @@ output/workbench/news_YYYYMMDD.json
 
 **接法（已内置在 `工作台.html` 里）**：
 
-1. 工作台 → 设置 → 「趋势数据 · GitHub 自动同步」→ 填 `你的用户名/trend-bot` → 保存。
-2. 点「立即同步」，或直接打开工作台（默认每天自动同步一次）。
-3. 关键词并入「关键词」模块，资讯并入「跨境资讯」，**按关键词 / 标题去重，只增不删**；重复同步不会产生重复行。
+1. 工作台 → 设置 → 「趋势数据 · GitHub 自动同步」→ 填 `你的用户名/trend-bot`。
+2. 下面那个 Token 框，粘一个**只读** fine-grained PAT（GitHub → Settings → Developer settings → Fine-grained tokens → 只勾这个仓库的 **Contents: Read-only**）。填了走 5000 次/小时，不填走匿名 60 次/小时。
+3. 保存 → 点「立即同步」；或者下次打开工作台时自动同步（每天最多一次）。
+4. 关键词并入「关键词」，资讯并入「跨境资讯」，榜单进「实时榜单」，**按关键词 / 标题去重，只增不删**，重复同步不会产生重复行。
 
-拉取走多域名自动切换，前一个不通就换下一个：
+拉取按顺序试，前一条不通就换下一条：
 
 ```
-https://testingcf.jsdelivr.net/gh/<用户>/<仓库>@main/output/workbench/   ← 国内最稳
-https://cdn.jsdelivr.net/gh/...
-https://fastly.jsdelivr.net/gh/...
-https://raw.githubusercontent.com/...                                    ← 兜底
+https://api.github.com/repos/<用户>/<仓库>/contents/output/workbench/     ← 实时，无缓存（首选）
+https://testingcf.jsdelivr.net/gh/<用户>/<仓库>@main/output/workbench/    ← 国内直连，但有 12h 缓存
+https://fastly.jsdelivr.net/gh/<用户>/<仓库>@main/output/workbench/
+https://cdn.jsdelivr.net/gh/<用户>/<仓库>@main/output/workbench/          ← 本机实测不通
+https://raw.githubusercontent.com/<用户>/<仓库>/main/output/workbench/    ← 兜底
 ```
 
 也可以把仓库地址填成 `https://github.com/你的用户名/trend-bot`，工作台会自动归一化；填其它完整 URL 则直接当数据源根目录用（自建反代、内网镜像都行）。
 
-**关于仓库公开还是私有：** 想让工作台自动拉 JSON，建议设成 **public**。仓库里没有任何密钥——`ETSY_API_KEY` 存在 Actions 的 Secrets 里，不会进代码，也不会出现在仓库文件中。私有仓库也能用，但拉取要带 token，每周维护一个 token 不值得。
+**关于仓库公开还是私有：** 工作台要自动拉 JSON，仓库设成 **public** 最省事（只能用 public 的匿名接口；私有仓库的接口必须带 Token）。仓库里没有任何密钥——`ETSY_API_KEY` 存在 Actions 的 Secrets 里，不会进代码，也不会出现在仓库文件中。
 
-**jsDelivr 的缓存**：首次访问某个文件会有几分钟到几小时的 CDN 缓存，属正常。要立刻看到新数据，把仓库名换成自建源，或者直接在「跨境资讯」点「导入资讯包」用 JSON 文件导入。
+**CDN 缓存的实话**：jsDelivr 对 `@main` 有最长 12 小时缓存，实测 `purge.jsdelivr.net` 也清不干净（返回 finished 但内容还是旧的）。所以「数据生成时间」以工作台状态条上那个 `generated_at` 为准——如果显示的是上周的，说明走的是镜像旧缓存，点「立即同步」重试，或者把 Token 填上换实时接口。
 
 ## 故障排查
 
