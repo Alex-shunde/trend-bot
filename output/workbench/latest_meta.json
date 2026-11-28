@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T17:48:44+0800",
+  "generated_at": "2026-11-28T18:17:38+0800",
   "date": "2026-11-28",
   "counts": {
     "keywords": 116,
-    "news": 22,
+    "news": 28,
     "etsy_regions": 1,
-    "tiktok_shop": 0,
+    "tiktok_shop": 19,
     "tiktok_hashtags": 0,
     "charts": 12
   },
@@ -23,6 +23,18 @@
       "status": "成功",
       "count": 20,
       "note": "报告日期 3 November 2026"
+    },
+    {
+      "name": "TikTok Shop 官方榜 (US)",
+      "status": "成功",
+      "count": 19,
+      "note": "前 3 名：Toplux Magnesium Compl / [Dr.Melaxin Official]  / Goli Zero Sugar Best S"
+    },
+    {
+      "name": "TikTok Creative Center (US)",
+      "status": "失败",
+      "count": 0,
+      "note": "TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但没有截获到标签数据接口"
     },
     {
       "name": "Amazon 榜单",
@@ -46,7 +58,7 @@
       "name": "Pinterest Predicts",
       "status": "成功",
       "count": 36,
-      "note": "实时抓取失败（pinterestpredicts.com：https://pinterestpredicts.com/ 获取失败（ConnectionError: HTTPSCo；business.pinterest.com：https://business.pinterest.com/pinterest-predicts/ 获取失败（Conn），已用 2026-11-28 快照：21 条趋势"
+      "note": "21 条趋势 / 0 个搜索词（实时）"
     },
     {
       "name": "Rising Trends",
