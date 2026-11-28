@@ -1,0 +1,54 @@
+{
+  "items": [
+    {
+      "title": "Etsy 本月热词榜：christmas 居首，shirt、crochet pattern 紧随",
+      "source": "Etsy",
+      "date": "2026-11-28",
+      "category": "行业趋势",
+      "summary": "eRank 发布的 Etsy 美国站月度 Top 20 中，christmas 排第一。前十依次为 christmas、shirt、crochet pattern、digital products、halloween、wall art、tshirt、png、furniture、necklace。报告日期 3 November 2026，脚本抓取日期 2026-11-28。",
+      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "importance": "重要",
+      "verified": "已核实 · eRank 报告页 3 November 2026"
+    },
+    {
+      "title": "「furniture」冲进 Etsy 前 20：第 34 名 → 第 9 名",
+      "source": "Etsy",
+      "date": "2026-11-28",
+      "category": "选品机会",
+      "summary": "furniture 本月升至第 9 名，较上月上升 25 位。上升幅度大的词往往对应一个正在起量的细分需求。",
+      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "importance": "一般",
+      "verified": "已核实 · eRank 报告页 3 November 2026"
+    },
+    {
+      "title": "「jewelry」冲进 Etsy 前 20：第 53 名 → 第 12 名",
+      "source": "Etsy",
+      "date": "2026-11-28",
+      "category": "选品机会",
+      "summary": "jewelry 本月升至第 12 名，较上月上升 41 位。上升幅度大的词往往对应一个正在起量的细分需求。",
+      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "importance": "重要",
+      "verified": "已核实 · eRank 报告页 3 November 2026"
+    },
+    {
+      "title": "「personalized gift」冲进 Etsy 前 20：第 21 名 → 第 13 名",
+      "source": "Etsy",
+      "date": "2026-11-28",
+      "category": "选品机会",
+      "summary": "personalized gift 本月升至第 13 名，较上月上升 8 位。上升幅度大的词往往对应一个正在起量的细分需求。",
+      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "importance": "一般",
+      "verified": "已核实 · eRank 报告页 3 November 2026"
+    },
+    {
+      "title": "本周有 2 个数据源未取到，榜单可能不完整",
+      "source": "采集脚本",
+      "date": "2026-11-28",
+      "category": "行业趋势",
+      "summary": "TikTok Shop 官方榜 (US)：https://shop.tiktok.com/us/events/ranking-list 获取失败（SSLError；TikTok Creative Center (US)：https://ads.tiktok.com/creative_radar_api/v1/popular_trend/h",
+      "link": "",
+      "importance": "一般",
+      "verified": "运行日志 · 2026-11-28"
+    }
+  ]
+}

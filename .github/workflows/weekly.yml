@@ -1,0 +1,105 @@
+name: weekly-trend-crawl
+
+# 定时：每周一 UTC 00:00（北京时间周一 08:00）
+# 手动：Actions 页 → 选本工作流 → Run workflow
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+    inputs:
+      regions:
+        description: "地区代码，逗号分隔（如 us,uk），留空用 config.yaml"
+        required: false
+        default: ""
+      no_browser:
+        description: "跳过 Chromium 兜底（更快，但拿不到话题榜）"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trend-crawl
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Shanghai
+  PYTHONIOENCODING: utf-8
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: 拉取仓库
+        uses: actions/checkout@v4
+
+      - name: 安装 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: 安装依赖
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: 离线自测（不联网，先确认解析和出报表没坏）
+        run: python tests/test_offline.py
+
+      # 浏览器只服务「话题榜」这一条备选路，装失败不该拖垮整个任务
+      - name: 安装 Chromium（话题榜兜底用，允许失败）
+        if: ${{ inputs.no_browser != true }}
+        continue-on-error: true
+        run: python -m playwright install --with-deps chromium
+
+      - name: 采集
+        env:
+          ETSY_API_KEY: ${{ secrets.ETSY_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.regions }}" ]; then
+            python run.py --regions "${{ inputs.regions }}"
+          else
+            python run.py
+          fi
+
+      - name: 校验产出
+        run: |
+          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json; do
+            test -s "$f" || { echo "缺少产出：$f"; exit 1; }
+          done
+          python - <<'PY'
+          import json
+          kw = json.load(open("output/workbench/latest_keywords.json", encoding="utf-8"))
+          news = json.load(open("output/workbench/latest_news.json", encoding="utf-8"))
+          meta = json.load(open("output/workbench/latest_meta.json", encoding="utf-8"))
+          print(f"关键词 {len(kw)} · 资讯 {len(news['items'])} · 生成于 {meta['generated_at']}")
+          print("数据源：" + ", ".join(f"{s['name']}={s['status']}({s['count']})" for s in meta["sources"]))
+          PY
+
+      - name: 把结果提交回仓库
+        run: |
+          git config user.name "trend-bot"
+          git config user.email "trend-bot@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "本周无变化，跳过提交"
+          else
+            git commit -m "trend snapshot $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: 上传报表（Actions 运行页可直接下载）
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trend-report
+          path: |
+            output/trend_report.xlsx
+            output/csv/
+            output/workbench/
+          retention-days: 30

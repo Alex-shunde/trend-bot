@@ -1,0 +1,33 @@
+# 采集配置。改完直接 commit，下次定时任务就生效。
+
+# TikTok Shop 官方排行榜（首选，已验证：服务端渲染，不需要浏览器）
+tiktok_shop:
+  enabled: true
+  regions: [us]              # 目前只验证了 us；其它地区未测，加了可能返回空
+
+# TikTok Creative Center 热门话题榜（备选，需要浏览器渲染）
+# 拿不到就让它失败，不影响上面的官方榜
+tiktok:
+  enabled: true
+  countries: [US]            # 想加别的市场就往后加，如 GB / DE / FR / JP
+  period: "7"                # 7 / 30 / 120，单位天
+  limit: 20                  # 每个国家取前几名
+  use_browser: true          # 接口拿不到时用无头浏览器兜底（慢 ~30 秒/国家）
+
+etsy:
+  enabled: true
+  regions: [us]              # 可选 us / uk / au / ca，每多一个地区多一次请求
+  use_open_api: false        # 想启用需先申请 Etsy API key 并配 secret ETSY_API_KEY
+
+watch:
+  # 你重点盯的词。每周脚本会检查它们有没有出现在任何榜单上。
+  # 词要写得宽一点（贴纸打印机就写 sticker printer，别写 "mini sticker printer machine"），
+  # 太长的长尾词永远上不了 Top20，只会得到一片「未上榜」。
+  keywords:
+    - sticker printer
+    - christmas pajamas
+    - party card game
+    - personalized gift
+    - home decor
+    - storage organizer
+    - camping

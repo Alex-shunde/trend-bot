@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# 人工兜底的私有数据，不进仓库
+data/tiktok_manual.csv
+# 本地调试产物
+_smoke.html

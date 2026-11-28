@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-28",
+  "etsy": {
+    "us": {
+      "top20": [
+        "christmas",
+        "shirt",
+        "crochet pattern",
+        "digital products",
+        "halloween",
+        "wall art",
+        "tshirt",
+        "png",
+        "furniture",
+        "necklace",
+        "pokemon",
+        "jewelry",
+        "personalized gift",
+        "stickers",
+        "mug",
+        "planner",
+        "sweatshirt",
+        "earrings",
+        "digital",
+        "poster"
+      ],
+      "climbers": [
+        {
+          "rank": 9,
+          "keyword": "furniture",
+          "prev_rank": 34
+        },
+        {
+          "rank": 12,
+          "keyword": "jewelry",
+          "prev_rank": 53
+        },
+        {
+          "rank": 13,
+          "keyword": "personalized gift",
+          "prev_rank": 21
+        },
+        {
+          "rank": 15,
+          "keyword": "mug",
+          "prev_rank": 66
+        },
+        {
+          "rank": 16,
+          "keyword": "planner",
+          "prev_rank": 29
+        },
+        {
+          "rank": 17,
+          "keyword": "sweatshirt",
+          "prev_rank": 37
+        },
+        {
+          "rank": 19,
+          "keyword": "digital",
+          "prev_rank": 26
+        },
+        {
+          "rank": 20,
+          "keyword": "poster",
+          "prev_rank": 79
+        }
+      ]
+    }
+  },
+  "tiktok": [],
+  "tiktok_shop": []
+}

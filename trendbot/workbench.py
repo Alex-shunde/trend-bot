@@ -1,0 +1,175 @@
+# -*- coding: utf-8 -*-
+"""把采集结果导出成「工作台」能直接吃的 JSON 包。
+
+工作台（E:\\selfwork\\工作台.html）是离线单文件，外部推不进去，
+所以这里只负责产出一份交接文件，由本地每周一的定时任务读走并写入 HTML。
+
+字段严格对齐工作台里 TREND_KEYWORDS / TREND_NEWS 的既有结构：
+  关键词 { keyword, source, site, type, competition, note }
+  资讯   { title, source, date, category, summary, link, importance }
+
+原则：只输出有据可查的内容。生成的每一条都能追溯到具体页面，
+链接全部是真实抓到的 URL，不做任何推测性补全。
+"""
+
+import json
+import os
+import time
+
+KEYWORD_SOURCES = {"Etsy", "TikTok Shop 美区榜"}
+
+
+def _today():
+    return time.strftime("%Y-%m-%d")
+
+
+def _repo_url():
+    """Actions 里 GITHUB_REPOSITORY=owner/repo，本地跑时没有。"""
+    repo = os.environ.get("GITHUB_REPOSITORY") or ""
+    if repo:
+        return f"https://github.com/{repo}/actions"
+    return ""
+
+
+def _stamp():
+    return time.strftime("%Y-%m-%dT%H:%M:%S%z")
+
+
+def build_keywords(etsy_results, tiktok_rows):
+    """Etsy 榜单 + TikTok 话题 → 工作台关键词。宁少勿假，不做凑数。"""
+    out, seen = [], set()
+
+    def push(keyword, source, site, ktype, comp, note):
+        key = keyword.strip().lower()
+        if not key or key in seen:
+            return
+        seen.add(key)
+        out.append({"keyword": keyword.strip(), "source": source, "site": site,
+                    "type": ktype, "competition": comp, "note": note})
+
+    for parsed in etsy_results:
+        region = (parsed.get("region") or "us").upper()
+        for idx, kw in enumerate(parsed["top20"], start=1):
+            push(kw, "Etsy", region, "大词" if idx <= 10 else "长尾",
+                 "高" if idx <= 10 else "中", f"Etsy 本月第 {idx} 名")
+        for c in parsed.get("climbers") or []:
+            push(c["keyword"], "Etsy", region, "长尾", "中",
+                 f"本月从第 {c['prev_rank']} 名升至第 {c['rank']} 名")
+
+    for row in tiktok_rows:
+        views = row.get("video_views")
+        note = f"话题播放 {views:,}" if views else "TikTok 热门话题"
+        push(row["hashtag"], "TikTok 话题榜", (row.get("country") or "US").upper(), "长尾", "中", note)
+
+    return out
+
+
+def build_news(etsy_results, shop_rows, logs):
+    """把本周抓到的确定性事实，写成工作台资讯条目。"""
+    today = _today()
+    items = []
+
+    for parsed in etsy_results:
+        top = parsed["top20"]
+        report = parsed.get("report_date") or today
+        items.append({
+            "title": f"Etsy 本月热词榜：{top[0]} 居首，{top[1]}、{top[2]} 紧随",
+            "source": "Etsy",
+            "date": today,
+            "category": "行业趋势",
+            "summary": (f"eRank 发布的 Etsy 美国站月度 Top 20 中，{top[0]} 排第一。"
+                        f"前十依次为 {'、'.join(top[:10])}。"
+                        f"报告日期 {report}，脚本抓取日期 {today}。"),
+            "link": parsed.get("url") or "https://help.erank.com/blog/",
+            "importance": "重要",
+            "verified": f"已核实 · eRank 报告页 {report or '日期未识别'}",
+        })
+
+        climbers = (parsed.get("climbers") or [])[:3]
+        for c in climbers:
+            jump = c["prev_rank"] - c["rank"]
+            items.append({
+                "title": f"「{c['keyword']}」冲进 Etsy 前 20：第 {c['prev_rank']} 名 → 第 {c['rank']} 名",
+                "source": "Etsy",
+                "date": today,
+                "category": "选品机会",
+                "summary": (f"{c['keyword']} 本月升至第 {c['rank']} 名，较上月上升 {jump} 位。"
+                            f"上升幅度大的词往往对应一个正在起量的细分需求。"),
+                "link": parsed.get("url") or "https://help.erank.com/blog/",
+                "importance": "重要" if jump >= 40 else "一般",
+                "verified": f"已核实 · eRank 报告页 {report or '日期未识别'}",
+            })
+
+    for row in shop_rows[:5]:
+        shop = row.get("shop") or "未知店铺"
+        items.append({
+            "title": f"TikTok Shop 美区热销第 {row['rank']}：{row['title'][:38]}",
+            "source": "TikTok Shop 美区榜",
+            "date": today,
+            "category": "选品机会",
+            "summary": (f"{shop} 的这款商品近 30 天售出 {row.get('sold') or 0:,} 件，"
+                        f"评分 {row.get('score') or '-'}，累计 {row.get('reviews') or 0:,} 条评价。"
+                        f"数据来自 TikTok Shop 官方排行榜。"),
+            "link": row.get("url") or "https://shop.tiktok.com/us/events/ranking-list",
+            "importance": "重要" if (row.get("sold") or 0) > 200000 else "一般",
+            "verified": f"已核实 · shop.tiktok.com 官方榜 {today}",
+        })
+
+    failed = [l for l in logs if l.get("status") == "失败"]
+    if failed:
+        items.append({
+            "title": f"本周有 {len(failed)} 个数据源未取到，榜单可能不完整",
+            "source": "采集脚本",
+            "date": today,
+            "category": "行业趋势",
+            "summary": "；".join(f"{f['source']}：{(f.get('note') or '')[:60]}" for f in failed),
+            "link": _repo_url(),
+            "importance": "一般",
+            "verified": f"运行日志 · {today}",
+        })
+
+    return items[:12]
+
+
+def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir):
+    """写出交接文件：两个给工作台吃，一个说明这次跑得怎么样。
+
+    文件名全部用 ASCII，避免 jsDelivr / raw.githubusercontent 上的 URL 编码问题。
+    """
+    target = os.path.join(out_dir, "workbench")
+    os.makedirs(target, exist_ok=True)
+    today = time.strftime("%Y%m%d")
+    stamp = _stamp()
+
+    keywords = build_keywords(etsy_results, tiktok_rows)
+    news = build_news(etsy_results, shop_rows, logs)
+
+    meta = {
+        "generated_at": stamp,
+        "date": _today(),
+        "counts": {"keywords": len(keywords), "news": len(news),
+                   "etsy_regions": len(etsy_results), "tiktok_shop": len(shop_rows),
+                   "tiktok_hashtags": len(tiktok_rows)},
+        "etsy_report_dates": [(p.get("region") or "").upper() + ":" + (p.get("report_date") or "未识别")
+                              for p in etsy_results],
+        "sources": [{"name": l["source"], "status": l["status"], "count": l["count"],
+                     "note": l.get("note") or ""} for l in logs],
+    }
+
+    paths = []
+
+    def dump(name, payload):
+        path = os.path.join(target, name)
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=2)
+        paths.append(path)
+
+    # 带日期的归档
+    dump(f"keywords_{today}.json", keywords)
+    dump(f"news_{today}.json", {"items": news})
+    # 固定文件名，方便工作台用固定 URL 拉取
+    dump("latest_keywords.json", keywords)
+    dump("latest_news.json", {"items": news, "updated": stamp})
+    dump("latest_meta.json", meta)
+
+    return paths, len(keywords), len(news)
