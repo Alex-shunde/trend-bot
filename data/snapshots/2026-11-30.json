@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-30",
+  "etsy": {
+    "us": {
+      "top20": [
+        "christmas",
+        "shirt",
+        "crochet pattern",
+        "digital products",
+        "halloween",
+        "wall art",
+        "tshirt",
+        "png",
+        "furniture",
+        "necklace",
+        "pokemon",
+        "jewelry",
+        "personalized gift",
+        "stickers",
+        "mug",
+        "planner",
+        "sweatshirt",
+        "earrings",
+        "digital",
+        "poster"
+      ],
+      "climbers": [
+        {
+          "rank": 9,
+          "keyword": "furniture",
+          "prev_rank": 34
+        },
+        {
+          "rank": 12,
+          "keyword": "jewelry",
+          "prev_rank": 53
+        },
+        {
+          "rank": 13,
+          "keyword": "personalized gift",
+          "prev_rank": 21
+        },
+        {
+          "rank": 15,
+          "keyword": "mug",
+          "prev_rank": 66
+        },
+        {
+          "rank": 16,
+          "keyword": "planner",
+          "prev_rank": 29
+        },
+        {
+          "rank": 17,
+          "keyword": "sweatshirt",
+          "prev_rank": 37
+        },
+        {
+          "rank": 19,
+          "keyword": "digital",
+          "prev_rank": 26
+        },
+        {
+          "rank": 20,
+          "keyword": "poster",
+          "prev_rank": 79
+        }
+      ]
+    }
+  },
+  "tiktok": [],
+  "tiktok_shop": [
+    {
+      "region": "US",
+      "product_id": "1729448464509734958",
+      "title": "Toplux Magnesium Complex 8 Essential Magnesium Supplement",
+      "sold": 2348745,
+      "score": 4.6,
+      "reviews": 186458,
+      "price": "14.97",
+      "shop": "Toplux Nutrition",
+      "url": "https://shop.tiktok.com/us/pdp/1729448464509734958",
+      "rank": 1
+    },
+    {
+      "region": "US",
+      "product_id": "1729718141631565851",
+      "title": "[Dr.Melaxin Official] Calcium Multi Balm Eye Care Routine Korean Skin Care Anti-aging Cosmetics Collagen Eye Stick 9g, Persea Gratissima (Avocado) Oil, Normal, Moisturizing, Olea Europaea (Olive) Fruit Oil",
+      "sold": 1213452,
+      "score": 4.2,
+      "reviews": 85855,
+      "price": "11.40",
+      "shop": "Dr.Melaxin",
+      "url": "https://shop.tiktok.com/us/pdp/1729718141631565851",
+      "rank": 2
+    },
+    {
+      "region": "US",
+      "product_id": "1731194857673101831",
+      "title": "Goli Zero Sugar Best Seller Trio – Daily Gut & Wellness Support with Pre, Post & Probiotics, Apple Cider Vinegar, Ashwagandha & L-Theanine Gummies",
+      "sold": 1055919,
+      "score": 4.5,
+      "reviews": 49665,
+      "price": "29.98",
+      "shop": "Goli Nutrition",
+      "url": "https://shop.tiktok.com/us/pdp/1731194857673101831",
+      "rank": 3
+    },
+    {
+      "region": "US",
+      "product_id": "1731006372333326477",
+      "title": "NeoCell Collagen Peptides Powder 20oz - Grassfed Protein Supplement - Advanced with 18 Essential Amino Acids",
+      "sold": 884463,
+      "score": 4.7,
+      "reviews": 94844,
+      "price": "26.59",
+      "shop": "NeoCell Collagen",
+      "url": "https://shop.tiktok.com/us/pdp/1731006372333326477",
+      "rank": 4
+    },
+    {
+      "region": "US",
+      "product_id": "1731572915654201371",
+      "title": "[Dr.Melaxin Official] Peel Shot Keratin Care Spray 200ml, Kojic Acid Turmeric Formula, Pore Clearing Exfoliating Skin Repair Scrub, Body Care Products, Exfoliating Solution Body Peels, Dead Skin Treatment, Dark Spots Treatment, Gentle Exfoliant, Dead Skin",
+      "sold": 800885,
+      "score": 4.3,
+      "reviews": 58665,
+      "price": "16.70",
+      "shop": "Dr.Melaxin",
+      "url": "https://shop.tiktok.com/us/pdp/1731572915654201371",
+      "rank": 5
+    },
+    {
+      "region": "US",
+      "product_id": "1730227578434589155",
+      "title": "Caramela Beauty Cyperus Rotundus Oil - 50ml/1.7oz Naturally Derived Gentle Moisturizing Hair Inhibitor, Body & Massage Oil for Sensitive Skin, Waxing Aftercare, Strawberry Skin Fix, Smooth Silky Beauty Products, Daily Hairs Removal Treatment Hair Removal",
+      "sold": 620637,
+      "score": 4.2,
+      "reviews": 44608,
+      "price": "23.02",
+      "shop": "Caramela Beauty",
+      "url": "https://shop.tiktok.com/us/pdp/1730227578434589155",
+      "rank": 6
+    },
+    {
+      "region": "US",
+      "product_id": "1731236289885213002",
+      "title": "SEESE | 6-in-1 Cordless Pressure Washer Gun, 1000 PSI Portable Electric Power Washer with 1 Rechargeable 21V Battery, Foam Sprayer,Winter Road Salt Removal, Car Washing, Fences, Driveways, Patios & Home Cleaning Christmas Gift, BlackFriday",
+      "sold": 610097,
+      "score": 4.2,
+      "reviews": 41252,
+      "price": "37.88",
+      "shop": "SEESE Store",
+      "url": "https://shop.tiktok.com/us/pdp/1731236289885213002",
+      "rank": 7
+    },
+    {
+      "region": "US",
+      "product_id": "1731493330376168096",
+      "title": "LeeFar Cutting Drink Mix |30 Servings",
+      "sold": 565940,
+      "score": 4.3,
+      "reviews": 37749,
+      "price": "16.99",
+      "shop": "Leefar Supplements",
+      "url": "https://shop.tiktok.com/us/pdp/1731493330376168096",
+      "rank": 8
+    },
+    {
+      "region": "US",
+      "product_id": "1731997246433955867",
+      "title": "[Dr.Melaxin Official] Gifted Collagen Boost Set Pore Spot Skin Care Calcium Collagen Volume Firming Balm for Enhanced Skin Health routine, Skin Products, Moisturizer For Face",
+      "sold": 551387,
+      "score": 4.5,
+      "reviews": 38899,
+      "price": "46.50",
+      "shop": "Dr.Melaxin",
+      "url": "https://shop.tiktok.com/us/pdp/1731997246433955867",
+      "rank": 9
+    },
+    {
+      "region": "US",
+      "product_id": "1730265456935932567",
+      "title": "SEESE Turbo Jet Leaf Blower,Cordless Leaf Blower, Violent Turbo Fan, Pure Copper Motor,Car Drying After Wash, Handheld Snow Blower,Cordless Turbo Power Air Duster,Home Improve,Garden Mainte Holiday gifts, Christmas Gifts",
+      "sold": 449037,
+      "score": 4.4,
+      "reviews": 38043,
+      "price": "47.98",
+      "shop": "SEESE OS",
+      "url": "https://shop.tiktok.com/us/pdp/1730265456935932567",
+      "rank": 10
+    },
+    {
+      "region": "US",
+      "product_id": "1729438233542234865",
+      "title": "Shilucheng Bamboo Sheet Set - 4/6 Pc Bedding Set with 16'' Deep Pocket Lightweight, Twill, Smooth Fitted Sheets, Cooling Breathable, Hotel Luxury Super Silky Soft, Wrinkle & Fade Resistant",
+      "sold": 443365,
+      "score": 4.4,
+      "reviews": 47153,
+      "price": "21.90",
+      "shop": "Shilucheng Home",
+      "url": "https://shop.tiktok.com/us/pdp/1729438233542234865",
+      "rank": 11
+    },
+    {
+      "region": "US",
+      "product_id": "1731610554383569260",
+      "title": "SHAPERX Shapewear for Women Tummy Control Bodysuits Zip-Up Comfort Ultra Stretch Fabric Customizable Fit Breathable Mesh Design Comfortable Fit",
+      "sold": 427999,
+      "score": 4.6,
+      "reviews": 60620,
+      "price": "27.15",
+      "shop": "SHAPERX",
+      "url": "https://shop.tiktok.com/us/pdp/1731610554383569260",
+      "rank": 12
+    },
+    {
+      "region": "US",
+      "product_id": "1731494860163420306",
+      "title": "LeeFar Cutting Drink Mix | 30 Servings",
+      "sold": 407958,
+      "score": 4.3,
+      "reviews": 26478,
+      "price": "16.99",
+      "shop": "Leefar Nutrition Co.",
+      "url": "https://shop.tiktok.com/us/pdp/1731494860163420306",
+      "rank": 13
+    },
+    {
+      "region": "US",
+      "product_id": "1731494787917189767",
+      "title": "LeeFar Cutting Drink Mix | 30 Servings",
+      "sold": 346115,
+      "score": 4.4,
+      "reviews": 25290,
+      "price": "16.99",
+      "shop": "Leefar US",
+      "url": "https://shop.tiktok.com/us/pdp/1731494787917189767",
+      "rank": 14
+    },
+    {
+      "region": "US",
+      "product_id": "1729553368065741562",
+      "title": "HydroJug Traveler | Leak-Proof Insulated Tumbler with Flip Straw & Cup Holder Fit Flasks Lid Drinkware Leakproof Tumbler Ergonomic Handle Ergonomic Handle",
+      "sold": 331006,
+      "score": 4.8,
+      "reviews": 29144,
+      "price": "29.99",
+      "shop": "HydroJug",
+      "url": "https://shop.tiktok.com/us/pdp/1729553368065741562",
+      "rank": 15
+    },
+    {
+      "region": "US",
+      "product_id": "1729449578219344482",
+      "title": "Sloosh-L/XL Inflatable Tanning Pool Lounge Float With Cup Holder, 70“X46”/85″ x 57″ Extra Large Pool Floats Adult with Pillow, 4 in 1 Suntan Tub Raft Floatie, Sunbathing Bed Lounge for Water Blow Up Kids Ball Pit Party Gifts, inflatable Sofa Summervibes",
+      "sold": 197628,
+      "score": 4.7,
+      "reviews": 11971,
+      "price": "51.99",
+      "shop": "Sloosh",
+      "url": "https://shop.tiktok.com/us/pdp/1729449578219344482",
+      "rank": 16
+    },
+    {
+      "region": "US",
+      "product_id": "1730542930203939533",
+      "title": "First Saturday Lime Insect Repellent, Multi-Purpose Pet Friendly Pest Control & Deodorizer for Home, Garden, Yard & Chicken Coop Protect Homes And Other Buildings Protect Yards From Ticks Garden Bug Repellent",
+      "sold": 142942,
+      "score": 4.4,
+      "reviews": 9957,
+      "price": "28.49",
+      "shop": "First Saturday Lime",
+      "url": "https://shop.tiktok.com/us/pdp/1730542930203939533",
+      "rank": 17
+    },
+    {
+      "region": "US",
+      "product_id": "1731884673280217282",
+      "title": "Shapermint Truekind Convertible Strapless Bandeau Bra with Wireless Comfort, Anti-Slip Grip & Removable Straps Fit Outfits Fabric Soft Customized Lightweight",
+      "sold": 123155,
+      "score": 4.2,
+      "reviews": 12333,
+      "price": "31.99",
+      "shop": "Shapermint US",
+      "url": "https://shop.tiktok.com/us/pdp/1731884673280217282",
+      "rank": 18
+    },
+    {
+      "region": "US",
+      "product_id": "1732211811415856062",
+      "title": "Crocs Women's Saturday Two-Strap Sandals",
+      "sold": 91738,
+      "score": 4.8,
+      "reviews": 9407,
+      "price": "24.99",
+      "shop": "CROCS US SHOP",
+      "url": "https://shop.tiktok.com/us/pdp/1732211811415856062",
+      "rank": 19
+    }
+  ]
+}
