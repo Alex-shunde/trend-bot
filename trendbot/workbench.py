@@ -64,8 +64,30 @@ def build_keywords(etsy_results, tiktok_rows):
     return out
 
 
+def build_status_news(logs):
+    """数据源异常提示：哪一源没取到、为什么。放在资讯列表最前面。"""
+    failed = [l for l in logs if l.get("status") == "失败"]
+    if not failed:
+        return []
+    today = _today()
+    return [{
+        "title": f"本周有 {len(failed)} 个数据源未取到，对应内容不完整",
+        "source": "采集脚本",
+        "date": today,
+        "category": "行业趋势",
+        "summary": "；".join(f"{f['source']}：{(f.get('note') or '')[:60]}" for f in failed),
+        "link": _repo_url(),
+        "importance": "一般",
+        "verified": f"运行日志 · {today}",
+    }]
+
+
 def build_news(etsy_results, shop_rows, logs):
-    """把本周抓到的确定性事实，写成工作台资讯条目。"""
+    """没有媒体资讯源时的兜底：把本周抓到的确定性事实写成资讯条目。
+
+    有「跨境资讯」源（雨果网 / 亿邦动力 / AMZ123 / Amazon 公告）时，
+    export() 不会走这条兜底路径——资讯页只放媒体资讯。
+    """
     today = _today()
     items = []
 
@@ -117,16 +139,7 @@ def build_news(etsy_results, shop_rows, logs):
 
     failed = [l for l in logs if l.get("status") == "失败"]
     if failed:
-        items.append({
-            "title": f"本周有 {len(failed)} 个数据源未取到，榜单可能不完整",
-            "source": "采集脚本",
-            "date": today,
-            "category": "行业趋势",
-            "summary": "；".join(f"{f['source']}：{(f.get('note') or '')[:60]}" for f in failed),
-            "link": _repo_url(),
-            "importance": "一般",
-            "verified": f"运行日志 · {today}",
-        })
+        items.extend(build_status_news(logs))
 
     return items[:12]
 
@@ -165,9 +178,21 @@ def _merge_news(primary, extra, cap=30):
     return out[:cap]
 
 
+def _count_by(rows, field):
+    out = {}
+    for row in rows or []:
+        name = row.get(field) or "未标注"
+        out[name] = out.get(name, 0) + 1
+    return out
+
+
 def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
-           extra_keywords=None, extra_news=None, charts=None):
+           extra_keywords=None, extra_news=None, charts=None, media_news=None):
     """写出交接文件：给工作台吃的数据包 + 一份运行说明。
+
+    media_news：跨境资讯源（雨果网 / 亿邦动力 / AMZ123 / Amazon 公告）的条目。
+    传了就以它为准——资讯页只放媒体资讯，榜单衍生条目不再混进来；没传则沿用
+    原来的「榜单衍生资讯」兜底，保证老流程不会因为新源挂了而变空。
 
     文件名全部用 ASCII，避免 jsDelivr / raw.githubusercontent 上的 URL 编码问题。
     """
@@ -177,7 +202,12 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
     stamp = _stamp()
 
     keywords = _merge_keywords(build_keywords(etsy_results, tiktok_rows), extra_keywords)
-    news = _merge_news(build_news(etsy_results, shop_rows, logs), extra_news)
+    if media_news:
+        news = _merge_news(build_status_news(logs), media_news)
+        news_mode = "media"
+    else:
+        news = _merge_news(build_news(etsy_results, shop_rows, logs), extra_news)
+        news_mode = "rank"
 
     by_source = {}
     for row in keywords:
@@ -192,6 +222,8 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
                    "tiktok_hashtags": len(tiktok_rows),
                    "charts": len(charts or [])},
         "keywords_by_source": by_source,
+        "news_by_source": _count_by(news, "source"),
+        "news_mode": news_mode,
         "etsy_report_dates": [(p.get("region") or "").upper() + ":" + (p.get("report_date") or "未识别")
                               for p in etsy_results],
         "sources": [{"name": l["source"], "status": l["status"], "count": l["count"],

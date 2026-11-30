@@ -15,7 +15,7 @@ import time
 
 import yaml
 
-from trendbot import (amazon, etsy, exploding, nrf, pinterest, report, rising,
+from trendbot import (amazon, etsy, exploding, newscn, nrf, pinterest, report, rising,
                       tiktok, tiktokshop, workbench)
 from trendbot.net import SourceError, make_session
 
@@ -78,7 +78,8 @@ def main():
     parser.add_argument("--regions", default="",
                         help="逗号分隔的地区代码，覆盖 config.yaml，如 us,uk")
     parser.add_argument("--only", default="",
-                        help="只跑指定数据源，逗号分隔：amazon,exploding,nrf,pinterest,rising,etsy,tiktok_shop,tiktok")
+                        help="只跑指定数据源，逗号分隔：amazon,exploding,nrf,pinterest,rising,"
+                             "etsy,tiktok_shop,tiktok,news_cn")
     parser.add_argument("--strict", action="store_true")
     args = parser.parse_args()
 
@@ -219,6 +220,20 @@ def main():
         extra_news.extend(news_rows)
         logs.append(log)
 
+    # ---- 跨境资讯（雨果网 / 亿邦动力 / AMZ123 / Amazon 官方公告）
+    # 资讯页要的是行业新闻，不是榜单摘要，所以这一路单独产出，优先级高于榜单衍生资讯
+    media_news = []
+    if want("news_cn"):
+        nc = cfg.get("news_cn") or {}
+        try:
+            media_news, news_logs = newscn.collect(
+                session, int(nc.get("per_source") or 8), nc.get("sources") or None)
+            logs.extend(news_logs)
+        except Exception as exc:  # noqa: BLE001
+            logs.append({"source": "跨境资讯", "status": "失败", "strategy": "列表页解析",
+                         "count": 0, "seconds": 0,
+                         "note": (str(exc) or type(exc).__name__)[:180]})
+
     # ---- 对比 + 出报告
     prev = report.load_latest(snapshot_dir)
     watch_rows = build_watch_rows(watch_keywords, etsy_results, tiktok_rows,
@@ -230,7 +245,8 @@ def main():
     # 导出工作台能直接吃的数据包（由本地每周一的定时任务取走）
     wb_paths, kw_count, news_count = workbench.export(
         etsy_results, shop_rows, tiktok_rows, logs, args.out,
-        extra_keywords=extra_keywords, extra_news=extra_news, charts=charts)
+        extra_keywords=extra_keywords, extra_news=extra_news, charts=charts,
+        media_news=media_news)
 
     if etsy_results or tiktok_rows or shop_rows:
         report.save_snapshot(snapshot_dir, {
@@ -254,6 +270,7 @@ def main():
     print(f"  TikTok 话题 {len(tiktok_rows)} 条")
     print(f"  Amazon 榜单 {len(charts)} 个（{sum(len(c['items']) for c in charts)} 条商品）")
     print(f"  其它源关键词 {len(extra_keywords)} 条 / 资讯 {len(extra_news)} 条")
+    print(f"  跨境资讯 {len(media_news)} 条（雨果网 / 亿邦动力 / AMZ123 / Amazon 公告）")
     print(f"  工作台数据包：关键词 {kw_count} 个 / 资讯 {news_count} 条")
     print(f"  报表 {xlsx_path}")
     for l in bad:

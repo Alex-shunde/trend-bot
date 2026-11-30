@@ -22,7 +22,7 @@ on:
         required: false
         default: false
       only:
-        description: "只跑指定源，逗号分隔：amazon,exploding,nrf,pinterest,rising,etsy,tiktok_shop,tiktok；留空跑全部"
+        description: "只跑指定源，逗号分隔：amazon,exploding,nrf,pinterest,rising,etsy,tiktok_shop,tiktok,news_cn；留空跑全部"
         required: false
         default: ""
 

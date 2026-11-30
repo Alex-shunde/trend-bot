@@ -9,14 +9,15 @@ import os
 import shutil
 import sys
 import tempfile
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
 from openpyxl import load_workbook  # noqa: E402
 
-from trendbot import (amazon, etsy, exploding, nrf, pinterest, report, rising,  # noqa: E402
-                      tiktok, tiktokshop, workbench)
+from trendbot import (amazon, etsy, exploding, newscn, nrf, pinterest, report,  # noqa: E402
+                      rising, tiktok, tiktokshop, workbench)
 
 FIXTURES = os.path.join(ROOT, "tests", "fixtures")
 
@@ -307,6 +308,40 @@ def test_rising_without_key():
     print("  [ok] Rising Trends 无 Key 时标记「跳过」，不报错也不中断")
 
 
+def test_newscn_parsers():
+    """跨境资讯四个源的解析（雨果网 / 亿邦动力 / AMZ123 / Amazon 官方公告）。"""
+    cif = newscn.parse_cifnews(
+        open(os.path.join(FIXTURES, "cifnews_sample.html"), encoding="utf-8").read(), 5)
+    assert len(cif) == 2, cif
+    assert cif[0]["source"] == "雨果网" and cif[0]["date"] == "2026-11-29", cif[0]
+    assert cif[0]["link"] == "https://www.cifnews.com/article/190403", cif[0]
+    assert cif[1]["category"] == "物流关税", cif[1]        # 标题含「燃油附加费」，先归物流
+
+    ebr = newscn.parse_ebrun(
+        open(os.path.join(FIXTURES, "ebrun_sample.html"), encoding="utf-8").read(), 5)
+    assert len(ebr) == 2, ebr
+    assert ebr[0]["date"] == "2026-11-30", ebr[0]
+    assert "SHEIN" in ebr[0]["title"] and ebr[0]["summary"].startswith("SHEIN上市"), ebr[0]
+
+    amz = newscn.parse_amz123(
+        open(os.path.join(FIXTURES, "amz123_sample.html"), encoding="utf-8").read(), 5)
+    assert len(amz) == 2, amz
+    assert amz[0]["source"] == "AMZ123" and amz[0]["link"] == "https://www.amz123.com/kx/6tT8LgZB"
+    assert amz[0]["category"] == "物流关税", amz[0]
+    assert not amz[0]["summary"].startswith("AMZ123获悉"), amz[0]   # 前缀被洗掉
+    assert amz[0]["date"] == time.strftime("%Y-%m-%d"), amz[0]     # 分组标题写的是今天
+
+    sm = newscn.parse_amazon_sitemap(
+        open(os.path.join(FIXTURES, "amazon_sitemap_sample.xml"), encoding="utf-8").read())
+    assert len(sm) == 1 and sm[0][1] == "2026-11-20", sm       # 只留 announcements
+    title, desc = newscn.parse_amazon_page(
+        open(os.path.join(FIXTURES, "amazon_announcement_sample.html"), encoding="utf-8").read())
+    assert "Holiday Shopping Season" in title and desc, (title, desc)
+
+    print(f"  [ok] 跨境资讯解析：雨果网 {len(cif)} / 亿邦 {len(ebr)} / "
+          f"AMZ123 {len(amz)} / Amazon 公告 {len(sm)} 条，分类与日期都对")
+
+
 def test_workbench_merge_and_rank():
     work = tempfile.mkdtemp(prefix="wb_")
     try:
@@ -368,5 +403,6 @@ if __name__ == "__main__":
     test_nrf_parser()
     test_pinterest_parser()
     test_rising_without_key()
+    test_newscn_parsers()
     test_workbench_merge_and_rank()
     print("全部通过")

@@ -2,7 +2,7 @@
 
 每周一在 GitHub Actions 里自动跑一次，产出三样东西：一份 Excel 报表、一份工作台能直接吃的数据包（关键词 / 资讯 / 榜单 JSON）、以及每个数据源的运行日志。因为跑在境外机房，Etsy、TikTok、Pinterest 这些在国内直连不到的站点，在这里能拿到；结果通过 jsDelivr 分发，你在国内打开工作台就能读。
 
-## 八个数据源，各自能拿到什么
+## 九个数据源，各自能拿到什么
 
 | 数据源 | 拿到什么 | 口径 / 更新频率 | 国内直连 |
 | --- | --- | --- | --- |
@@ -14,8 +14,27 @@
 | **TikTok Shop 美区** | 官方热销榜近 30 天前 19 个商品：销量、评分、店铺、链接 | 官方页面，服务端渲染 | ❌ 需 Actions |
 | **TikTok 话题榜** | 热门话题与播放量（备选，可能失败） | Creative Center，需浏览器兜底 | ❌ 需 Actions |
 | **Rising Trends** | 按增长排名的美国 Google 搜索需求（Pro API） | 官方 API，月更；需 Key | ✅ 能（要 Key） |
+| **跨境资讯** | 雨果网 / 亿邦动力 / AMZ123 / Amazon 官方卖家公告的最新条目：标题、摘要、日期、原文链接 | 四个站点的列表页，每次跑都是最新 | ✅ 能 |
 
 「国内直连」这一列是**实测**：本机网络下 `explodingtopics.com`、`nrf.com`、`help.erank.com`、`amazon.com`、`www.risingtrends.co` 都能直连；`pinterestpredicts.com`、`shop.tiktok.com`、`www.etsy.com` 解析被拦。所以在 GitHub Actions 里跑，不是为了「绕过反爬」，而是因为这些站在部分网络环境里根本到不了。
+
+## 跨境资讯只认四个常用来源
+
+工作台「跨境资讯」页要的是行业新闻，不是「Etsy 第 2 名升到第 1 名」这种榜单摘要。所以 `news_cn` 这一路单独抓四个站点，写进同一个 `latest_news.json`（字段不变，工作台不用改）：
+
+| 源 | 抓哪儿 | 关键点 |
+| --- | --- | --- |
+| 雨果网 | `cifnews.com` 首页头条 / 最新 | 服务端渲染，时间在 `data-cifnews-time` |
+| 亿邦动力 | `ebrun.com/label/6` 跨境电商频道 | 首次请求返回一段设 `C3VK` Cookie 的 JS，脚本自动带着重试一次 |
+| AMZ123 | `amz123.com/kx` 跨境快讯 | 正文、相对时间、详情链接都在 HTML 里；日期按分组标题（今天 / 昨日）推算 |
+| Amazon 卖家公告 | `sell.amazon.com/blog/announcements` | **`sellercentral.amazon.com/news` 要卖家账号登录，匿名抓不到**，所以改抓 Amazon 官方公开的公告页（sitemap 有 lastmod） |
+
+规则：
+
+- 三个中文站 + Amazon 公告，每个源取 `per_source` 条（默认 8），按日期倒序合并，跨源同题去重，导出按 30 条封顶。
+- 分类按标题关键词判：运费 / 关税 / 航运 → 物流关税；亚马逊 / 新规 / 合规 / 侵权 / FBA → 平台政策；其余 → 行业趋势。
+- 只要 `news_cn` 有内容，资讯包就**只放媒体资讯**，原来的「榜单衍生资讯」不再混进来；四个源全挂时才退回旧逻辑，保证页面不会突然变空。
+- 单源失败不影响其它源，状态与原因写进 `latest_meta.json` 的 `sources`，工作台同步后会显示在数据源那一行。
 
 ## 先说清楚它能给你什么、不能给你什么
 

@@ -32,6 +32,18 @@ watch:
     - storage organizer
     - camping
 
+# ---------- 新增：跨境资讯（工作台「跨境资讯」页的唯一数据来源）----------
+# 只读这四个常用来源的列表页，不碰榜单。优先级高于原来的「榜单衍生资讯」：
+# 只要这一路有内容，资讯页就只放媒体资讯；一路全挂才退回旧的榜单摘要兜底。
+# 单个源失败不影响其它源，状态会写进 latest_meta.json 的 sources。
+news_cn:
+  enabled: true
+  per_source: 8               # 每个源取最近几条（4 源 × 8 ≈ 32 条，导出时按 30 条封顶）
+  sources: [cifnews, ebrun, amz123, amazon]
+  # cifnews = 雨果网首页；ebrun = 亿邦动力「跨境电商」频道（有 Cookie 校验，脚本自动过）；
+  # amz123 = 跨境快讯；amazon = Amazon 官方卖家公告（sell.amazon.com/blog/announcements）——
+  # sellercentral 的「卖家中心公告」需要卖家账号登录，匿名抓不到，所以用官方公开页。
+
 # ---------- 新增：Amazon 美区榜单（选品的硬信号）----------
 # 畅销榜 = 现存需求规模；新品榜 = 最近上架且卖得最快，市场正在投票。
 # 12 个榜 × 前 30 名，跑一次约 40 秒。Amazon 不提供搜索词，所以它不产出关键词。
