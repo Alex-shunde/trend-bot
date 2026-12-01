@@ -1,285 +1,931 @@
 {
   "items": [
     {
-      "title": "Exploding Topics 热度榜：Charger camera 12 个月 +1150%",
-      "source": "Exploding Topics",
+      "title": "爆单即下架？灯饰旺季专利高发，这类单品却在稳定出单",
+      "source": "雨果网",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "价差近6倍、单月破万单！灯饰长线爆款逻辑变了",
+      "link": "https://www.cifnews.com/article/190421",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-01",
+      "fit_score": 6,
+      "fit_tags": [
+        "下架",
+        "专利"
+      ],
+      "relevant": true,
+      "author": "产业带探厂"
+    },
+    {
+      "title": "爆款被抄一年痛失300万？12.09来深圳，教你用TRO反杀拿回利润",
+      "source": "雨果网",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.cifnews.com/article/190426",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-01",
+      "fit_score": 7,
+      "fit_tags": [
+        "tro",
+        "利润",
+        "爆款"
+      ],
+      "relevant": true,
+      "author": ""
+    },
+    {
+      "title": "攀岩粉袋新隐患！3款美国外观专利正式生效！",
+      "source": "雨果网",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.cifnews.com/article/190422",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-01",
+      "fit_score": 10,
+      "fit_tags": [
+        "美国",
+        "外观专利",
+        "专利"
+      ],
+      "relevant": true,
+      "author": ""
+    },
+    {
+      "title": "第三方数据：亚马逊及沃尔玛的AI购物助手对品牌负面评价率高于ChatGPT",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "Azoma研究显示零售商AI购物助手对品牌负面评价达8.7%，是ChatGPT等答案引擎的3.8倍，沃尔玛Sparky达4.6倍。因依赖用户评论，超半数回答中性，品牌易被答案引擎偏正面评价误导。",
+      "link": "https://www.ebrun.com/20261201/727418.shtml",
+      "importance": "重要",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": 5,
+      "fit_tags": [
+        "亚马逊",
+        "品牌"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "# 超级话题 # 黑五网一大促已经正式开启，不知道大家后台目前的表现怎么样？欢迎各位大佬和同行在评论区分享一下实时体感，互相打打气！",
+      "source": "知无不言",
+      "date": "2026-12-01",
       "category": "行业趋势",
-      "summary": "按 12 个月搜索增长排序，本周前五：Charger camera（+1150%）、Magnetic Shelf（+712%）、Twin floor bed（+600%）、Smart Power Strip（+562%）、Portable Laptop Monitor（+525%）。口径是美国 Google 月搜索量，已剔掉软件/平台类非商品词。",
-      "link": "https://explodingtopics.com/",
+      "summary": "社区讨论 · Amazon · 189 个回复 · 27596 次浏览",
+      "link": "https://www.wearesellers.com/question/126675",
       "importance": "重要",
-      "verified": "已核实 · explodingtopics.com 接口 2026-11-28",
-      "date": "2026-11-28"
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 6,
+      "fit_tags": [
+        "黑五",
+        "网一"
+      ],
+      "relevant": true
     },
     {
-      "title": "NRF 预测 2026 假日零售增长 4.2%，总额 1.013 万亿美元",
-      "source": "NRF",
+      "title": "亚马逊AI玩具大扫荡，全面下架",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 9 个回复 · 4544 次浏览",
+      "link": "https://www.wearesellers.com/question/126905",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 6,
+      "fit_tags": [
+        "亚马逊",
+        "下架"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "碰到了一次离谱的专利侵权，什么都没有，但是就把我链接下架了， 现在正在考虑做不做律师声明，问了下服务商，要么开价1万，要么2万，要么5万，问题是还不包过……",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 13 个回复 · 1996 次浏览",
+      "link": "https://www.wearesellers.com/question/126967",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 6,
+      "fit_tags": [
+        "下架",
+        "侵权"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "有大佬知道这是怎么操作的？这条链接美国站只显示种子链接评论，切换到其他站点可以看到有本身链接的评论",
+      "source": "知无不言",
+      "date": "2026-12-01",
       "category": "行业趋势",
-      "summary": "NRF 年度假日预测：2026 年 11-12 月零售额同比增长 4.2%，对应总支出 1.013 万亿美元（不含汽车经销商、加油站、餐饮）。这是备货节奏与备货量的基准，不是单品类预测。 同期预计 182.7 百万消费者在感恩节周末购物。",
-      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
+      "summary": "社区讨论 · Amazon · 4 个回复 · 1413 次浏览",
+      "link": "https://www.wearesellers.com/question/126939",
       "importance": "重要",
-      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
-      "date": "2026-11-28"
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 8,
+      "fit_tags": [
+        "美国",
+        "美国站"
+      ],
+      "relevant": true
     },
     {
-      "title": "NRF 礼物品类偏好：礼品卡 最受欢迎（47%）",
-      "source": "NRF",
-      "category": "选品机会",
-      "summary": "假日季消费者最想收到的礼物：礼品卡 47%、服装 44%、书与影音 25%、个护美妆 24%。品类顺序可以直接反推圣诞季备货优先级。",
-      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
-      "importance": "重要",
-      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "Pinterest Predicts 2026：21 条趋势，居家向是 Neo Deco、Afrohemian Decor、FunHaus",
-      "source": "Pinterest",
+      "title": "【雨果快报】美国黑五线上131亿美元创新高！家用体检用品海外销量涨373%",
+      "source": "雨果网",
+      "date": "2026-11-30",
       "category": "行业趋势",
-      "summary": "Pinterest 年度趋势报告共 21 条趋势。对你做的家居家具品类，居家分类下的 Neo Deco、Afrohemian Decor、FunHaus 优先看。搜索增长最快的是 80s luxury +225%、the poet aesthetic +175%、jelly blush +130%、jelly candy aesthetic +100%、baggy suit +90%。",
-      "link": "https://pinterestpredicts.com/",
+      "summary": "今日快报速览",
+      "link": "https://www.cifnews.com/article/190419",
       "importance": "重要",
-      "verified": "已核实 · pinterestpredicts.com 2026-11-28",
-      "date": "2026-11-28"
+      "verified": "已核实 · cifnews.com 列表页 2026-11-30",
+      "fit_score": 9,
+      "fit_tags": [
+        "美国",
+        "黑五",
+        "销量"
+      ],
+      "relevant": true,
+      "author": ""
     },
     {
-      "title": "Etsy 本月热词榜：christmas 居首，shirt、crochet pattern 紧随",
-      "source": "Etsy",
-      "date": "2026-11-28",
+      "title": "快自查！大批亚马逊账号年审被【拒死】，如何重开入口并成功激活账户？",
+      "source": "雨果网",
+      "date": "2026-11-30",
+      "category": "平台政策",
+      "summary": "申诉实操及高频问答",
+      "link": "https://www.cifnews.com/article/190415",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-11-30",
+      "fit_score": 6,
+      "fit_tags": [
+        "亚马逊",
+        "账号"
+      ],
+      "relevant": true,
+      "author": "雨果快报"
+    },
+    {
+      "title": "国人卖家起诉35家店铺！这款床头柜外观需排查！",
+      "source": "雨果网",
+      "date": "2026-11-30",
       "category": "行业趋势",
-      "summary": "eRank 发布的 Etsy 美国站月度 Top 20 中，christmas 排第一。前十依次为 christmas、shirt、crochet pattern、digital products、halloween、wall art、tshirt、png、furniture、necklace。报告日期 3 November 2026，脚本抓取日期 2026-11-28。",
-      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
+      "summary": "",
+      "link": "https://www.cifnews.com/article/190413",
       "importance": "重要",
-      "verified": "已核实 · eRank 报告页 3 November 2026"
+      "verified": "已核实 · cifnews.com 列表页 2026-11-30",
+      "fit_score": 7,
+      "fit_tags": [
+        "起诉",
+        "卖家",
+        "店铺"
+      ],
+      "relevant": true,
+      "author": ""
     },
     {
-      "title": "「jewelry」冲进 Etsy 前 20：第 53 名 → 第 12 名",
-      "source": "Etsy",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "jewelry 本月升至第 12 名，较上月上升 41 位。上升幅度大的词往往对应一个正在起量的细分需求。",
-      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
-      "importance": "重要",
-      "verified": "已核实 · eRank 报告页 3 November 2026"
-    },
-    {
-      "title": "TikTok Shop 美区热销第 1：Toplux Magnesium Complex 8 Essential M",
-      "source": "TikTok Shop 美区榜",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "Toplux Nutrition 的这款商品近 30 天售出 2,340,537 件，评分 4.6，累计 186,638 条评价。数据来自 TikTok Shop 官方排行榜。",
-      "link": "https://shop.tiktok.com/us/pdp/1729448464509734958",
-      "importance": "重要",
-      "verified": "已核实 · shop.tiktok.com 官方榜 2026-11-28"
-    },
-    {
-      "title": "TikTok Shop 美区热销第 2：[Dr.Melaxin Official] Calcium Multi Ba",
-      "source": "TikTok Shop 美区榜",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "Dr.Melaxin 的这款商品近 30 天售出 1,206,265 件，评分 4.2，累计 85,349 条评价。数据来自 TikTok Shop 官方排行榜。",
-      "link": "https://shop.tiktok.com/us/pdp/1729718141631565851",
-      "importance": "重要",
-      "verified": "已核实 · shop.tiktok.com 官方榜 2026-11-28"
-    },
-    {
-      "title": "TikTok Shop 美区热销第 3：Goli Zero Sugar Best Seller Trio – Dai",
-      "source": "TikTok Shop 美区榜",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "Goli Nutrition 的这款商品近 30 天售出 1,054,818 件，评分 4.5，累计 49,624 条评价。数据来自 TikTok Shop 官方排行榜。",
-      "link": "https://shop.tiktok.com/us/pdp/1731194857673101831",
-      "importance": "重要",
-      "verified": "已核实 · shop.tiktok.com 官方榜 2026-11-28"
-    },
-    {
-      "title": "TikTok Shop 美区热销第 4：NeoCell Collagen Peptides Powder 20oz ",
-      "source": "TikTok Shop 美区榜",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "NeoCell Collagen 的这款商品近 30 天售出 882,616 件，评分 4.7，累计 94,673 条评价。数据来自 TikTok Shop 官方排行榜。",
-      "link": "https://shop.tiktok.com/us/pdp/1731006372333326477",
-      "importance": "重要",
-      "verified": "已核实 · shop.tiktok.com 官方榜 2026-11-28"
-    },
-    {
-      "title": "TikTok Shop 美区热销第 5：[Dr.Melaxin Official] Peel Shot Kerati",
-      "source": "TikTok Shop 美区榜",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "Dr.Melaxin 的这款商品近 30 天售出 793,870 件，评分 4.3，累计 58,189 条评价。数据来自 TikTok Shop 官方排行榜。",
-      "link": "https://shop.tiktok.com/us/pdp/1731572915654201371",
-      "importance": "重要",
-      "verified": "已核实 · shop.tiktok.com 官方榜 2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 家居厨房总榜 第 1 名：STANLEY Quencher H2.0 Flow State Tumbler",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 家居厨房总榜 第 1 名是 STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free，价格 $44.91，评分 4.7（208,309 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0CP9Z1S51",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 家居厨房总榜 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 家居厨房总榜 第 1 名：YETI Rambler 16 oz Travel Bottle - Stain",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 家居厨房总榜 第 1 名是 YETI Rambler 16 oz Travel Bottle - Stainless Steel, Riverhead Green | Double-Wall Vacuum Insulated, LeakProof Commuter Cap, Spill Proof, BPA-Free, Dishwasher Safe, Hot &amp; Cold, ，价格 未标价，评分 4.6（3,158 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0HC429YGR",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 家居厨房总榜 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 家具 第 1 名：Niagara Sleep Solution Queen Ultra Soft ",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 家具 第 1 名是 Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl，价格 未标价，评分 4.3（64,444 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0FVYBPSWY",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 家具 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 家具 第 1 名：YORWEN 14 In Queen Bed Frame, Metal Plat",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 家具 第 1 名是 YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo Setup | 1560 lbs capacity ,11 points support ,Design For Quieter Sleep,12.4-Inch Underbed Storage,Easy To Disassembl，价格 未标价，评分 4.7（14,579 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0HKX1PZKB",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 家具 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 家居装饰 第 1 名：Amazon Echo Show 5 (newest model), Smart",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 家居装饰 第 1 名是 Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal，价格 未标价，评分 4.2（74,546 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B09B2SBHQK",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 家居装饰 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 家居装饰 第 1 名：Amazon Echo Time (all-new), Customizable",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 家居装饰 第 1 名是 Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Graphite，价格 未标价，评分 4.0（150 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0FRPDXJYC",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 家居装饰 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 床品 第 1 名：Queen Size 4 Piece Sheet Set - Comfy Bre",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 床品 第 1 名是 Queen Size 4 Piece Sheet Set - Comfy Breathable &amp; Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wr，价格 未标价，评分 4.5（465,689 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B01M16WBW1",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 床品 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 床品 第 1 名：2027 New Portable Heated Shawl, Heated S",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 床品 第 1 名是 2027 New Portable Heated Shawl, Heated Shawl Wraps for Women (Khaki) | Portable USB Heated Blanket Shawl, Cordless Ceated Blanket Soft Zipper Heated Shawl Wraps with 3 Heat Setting，价格 未标价，评分 5.0（0 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0HRDTGB8N",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 床品 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 厨房餐厅 第 1 名：Owala FreeSip Stainless Steel Water Bott",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 厨房餐厅 第 1 名是 Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow，价格 未标价，评分 4.6（154,521 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B085DV8T75",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 厨房餐厅 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 厨房餐厅 第 1 名：HydroJug Sport 32 oz Insulated Stainless",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 厨房餐厅 第 1 名是 HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Mocha Tortoise | Ceramic-lined, triple wall vacuum insulated, circular flip straw, leak-resistant, swivel handle, BPA-f，价格 未标价，评分 4.5（7,546 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0HKYH5TF2",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 厨房餐厅 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "畅销榜 · 墙面装饰 第 1 名：Photo Prints - Glossy - 4x6 - Standard S",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "畅销榜 · 墙面装饰 第 1 名是 Photo Prints - Glossy - 4x6 - Standard Size - Upload Your Own Photos - Personalized Picture Prints - Custom Printed Photos for Home Decor - Made in the USA - Custom Prints for Pict，价格 未标价，评分 4.7（2,961 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0DH3YYC5F",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 畅销榜 · 墙面装饰 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "新品榜 · 墙面装饰 第 1 名：Santa Holding Toilet Paper Canvas Wall A",
-      "source": "Amazon 榜单",
-      "category": "选品机会",
-      "summary": "新品榜 · 墙面装饰 第 1 名是 Santa Holding Toilet Paper Canvas Wall Art, Christmas Bathroom Wall Art | Funny Winter Holiday Artwork, Farmhouse Christmas Decorations for Bathroom Bedroom Living Room, Ready to H，价格 未标价，评分 4.8（59 条评价）。榜单抓取时间 2026-11-28 18:30。",
-      "link": "https://www.amazon.com/dp/B0HJLZ9XL4",
-      "importance": "一般",
-      "verified": "已核实 · Amazon 新品榜 · 墙面装饰 2026-11-28",
-      "date": "2026-11-28"
-    },
-    {
-      "title": "56% 的假日消费者表示经济状况会影响支出计划",
-      "source": "NRF",
+      "title": "小红书“种草”走向全球，杭州跨境电商打开品牌出海新空间",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
       "category": "行业趋势",
-      "summary": "NRF 消费者调查：56% 的人说经济状况会影响今年假日支出，意味着价格敏感度上升、促销依赖加重。 另有 43% 的人计划 11 月前就开始买。定价与套装策略要往「看起来更划算」的方向做。",
-      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays",
-      "importance": "一般",
-      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
-      "date": "2026-11-28"
+      "summary": "小红书跨境电商平台Redshop正式上线，标志着小红书从“商家出海”进一步迈向“平台出海”。2025年初，小红书全资子公司棋行科技落地杭州西湖区，为杭州跨境电商产业拓展品牌出海新路径提供了新的案例",
+      "link": "https://www.ebrun.com/20261130/727388.shtml",
+      "importance": "重要",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": 4,
+      "fit_tags": [
+        "跨境",
+        "品牌"
+      ],
+      "relevant": true
     },
     {
-      "title": "NRF 洞察：Winter Holidays FAQs",
-      "source": "NRF",
+      "title": "跨境电商精英班第二十期政策与合规、国际市场拓展与风险防控策略专题课在中心举行",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
+      "category": "平台政策",
+      "summary": "2026年9月18日至19日跨境电商精英人才培育工程第二十期跨境电商政策与合规专题课、国际市场拓展与风险防控策略专题课在杭州全球跨境电商知识服务中心举办。",
+      "link": "https://www.ebrun.com/20261130/727386.shtml",
+      "importance": "重要",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": 5,
+      "fit_tags": [
+        "合规",
+        "跨境"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "26年美国黑五当日线上消费达131亿美元，创历史新高",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
       "category": "行业趋势",
-      "summary": "NRF 假日数据页当期新增条目，点链接看全文。",
-      "link": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays/winter-holiday-faqs",
-      "importance": "一般",
-      "verified": "已核实 · nrf.com 假日数据页 2026-11-28",
-      "date": "2026-11-28"
+      "summary": "",
+      "link": "https://www.amz123.com/t/fDCQUyFA",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": 7,
+      "fit_tags": [
+        "美国",
+        "黑五"
+      ],
+      "relevant": true
     },
     {
-      "title": "「furniture」冲进 Etsy 前 20：第 34 名 → 第 9 名",
-      "source": "Etsy",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "furniture 本月升至第 9 名，较上月上升 25 位。上升幅度大的词往往对应一个正在起量的细分需求。",
-      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
-      "importance": "一般",
-      "verified": "已核实 · eRank 报告页 3 November 2026"
-    },
-    {
-      "title": "「personalized gift」冲进 Etsy 前 20：第 21 名 → 第 13 名",
-      "source": "Etsy",
-      "date": "2026-11-28",
-      "category": "选品机会",
-      "summary": "personalized gift 本月升至第 13 名，较上月上升 8 位。上升幅度大的词往往对应一个正在起量的细分需求。",
-      "link": "https://help.erank.com/blog/top-keywords-on-etsy/",
-      "importance": "一般",
-      "verified": "已核实 · eRank 报告页 3 November 2026"
-    },
-    {
-      "title": "本周有 1 个数据源未取到，榜单可能不完整",
-      "source": "采集脚本",
-      "date": "2026-11-28",
+      "title": "TikTok Shop美国站新增视频搜索优化功能",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
       "category": "行业趋势",
-      "summary": "TikTok Creative Center (US)：TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但",
-      "link": "https://github.com/Alex-shunde/trend-bot/actions",
+      "summary": "",
+      "link": "https://www.amz123.com/t/CFOrrBrb",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": 8,
+      "fit_tags": [
+        "美国",
+        "美国站"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "SHEIN暂停美东部分地区GOFO渠道，卖家反映新泽西仓库疑遭查处",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/HUsgMzTN",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": 6,
+      "fit_tags": [
+        "美东",
+        "卖家"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "中越友谊关口岸年贸易额突破600亿美元，通关时间缩短逾半",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "中越边境友谊关口岸的通关效率持续提升。在越南一侧的友谊国际口岸，满载货物的卡车有序进入查验通道，通关时间较此前压缩超过一半。友谊国际口岸海关副队长裴功成介绍，截至11月中旬，经该口岸实现的进出口贸易总额已突破600亿美元。今年以来，途经该口岸的货运车辆累计超过60万车次，日均通行量达千辆以上。友谊关口岸是中越两国重要的陆路连接节点，中国一侧称友谊关口岸，越南一侧称友谊国际口岸。随着智慧化口岸建设的持续推进，该通道的查验与放行效率得到进一步提升。",
+      "link": "https://www.amz123.com/kx/XK2yr2XL",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 14分钟前",
+      "fit_score": 6,
+      "fit_tags": [
+        "海关",
+        "中国"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "TikTok Shop美英泰三国第48周热销榜单出炉",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "TikTok Shop美国、英国、泰国三国第48周（11月23日至29日）热门商品周榜正式发布，各项GMV均为预估区间数据。美区榜单中，Nex Playground游戏主机活动系统以730万至900万美元的GMV位居榜首。Anua传明酸维C提亮精华以680万至840万美元排名第二，Comfrt减压毛毯以560万至680万美元位列第三。美区前十中韩系美妆品牌占据较高比重，medicube视黄醇精华、身体护理套装与NAD+紧致精华各占一席，美蒂珂官方店铺的提亮套装与化妆棉两款产品亦同时上榜。英国榜单方面，Momcozy",
+      "link": "https://www.amz123.com/kx/3DQVs01r",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 6,
+      "fit_tags": [
+        "美国",
+        "店铺"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "eBay卖家退货期限表述矛盾，遭行业协会索赔6285欧元",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "德国一名经营邮票用品的eBay卖家因退货期限表述前后矛盾，被合计索赔6285.60欧元。索赔方为德国邮票交易者协会（APHV），其中合同违约金6000欧元、警告费用285.60欧元。争议焦点在于其商品列表页面：页面上方标注的退货期限为30天，而链接内的撤销声明却仅注明14天。该协会认为，消费者因此无法准确判断撤销权的实际适用期限，构成《反不正当竞争法》意义上的误导行为。此案索赔金额之所以升至上述水平，是因为涉事卖家此前已就同一问题出具过停止侵权声明，再次被发现相同做法即触发合同罚金条款。",
+      "link": "https://www.amz123.com/kx/VrDiZiA1",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 8,
+      "fit_tags": [
+        "退货",
+        "索赔",
+        "卖家"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "京东与中国东航签署战略合作协议，共建一体化跨境物流体系",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "物流关税",
+      "summary": "京东集团与中国东方航空集团近日在北京正式签署战略合作协议。自2017年双方建立合作关系以来，已在航空客票、企业物资采购、货运物流及购票支付等多个领域推进合作。本次合作升级重点聚焦航空网络及生态体系建设、跨境消费与供应链体系建设、数智化解决方案与乡村振兴等方向。双方将深化航空网络资源整合与航空冷链产品合作，并在高端生鲜上行与医药冷链运输领域协同推进创新。在物流层面，双方将共同推进多式联运模式，探索涵盖干线运输、海外仓配及末端配送的一体化跨境物流体系。对于依赖航空干线出运的跨境卖家而言，航司与电商物流的深度融合有望改变",
+      "link": "https://www.amz123.com/kx/9EqFmXfV",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 7,
+      "fit_tags": [
+        "物流",
+        "中国",
+        "跨境"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "万海JTS航线撤销香港挂靠港 调整为南沙停靠",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "万海航运已将中国香港从其连接日本、中国台湾及东南亚的JTS航线挂靠港中移除。此次调整发生在此前撤除深圳蛇口挂靠港之后。调整后的航线保留南沙挂靠，船舶在高雄之后、新加坡之前停靠南沙。具体挂港顺序为：东京、横滨、名古屋、清水、台北、高雄、南沙、新加坡、巴生港、台中、台北、东京。此次调整直接影响华南及香港出口日本与东南亚的挂港及中转安排。货主需重新核查经由该航线的订舱计划，并关注南沙及周边港口的堆场与疏港承接能力。",
+      "link": "https://www.amz123.com/kx/RhOf6j90",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 5,
+      "fit_tags": [
+        "港口",
+        "中国"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "这类产品快下架！已有116家店铺涉案",
+      "source": "雨果网",
+      "date": "2026-11-29",
+      "category": "平台政策",
+      "summary": "一周侵权盘点。",
+      "link": "https://www.cifnews.com/article/190403",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-11-29",
+      "fit_score": 5,
+      "fit_tags": [
+        "下架",
+        "店铺"
+      ],
+      "relevant": true,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "3个月营收35亿！跨境大卖靠AI预判爆款",
+      "source": "雨果网",
+      "date": "2026-11-29",
+      "category": "行业趋势",
+      "summary": "试错门槛被拉平了。",
+      "link": "https://www.cifnews.com/article/190405",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-11-29",
+      "fit_score": 4,
+      "fit_tags": [
+        "跨境",
+        "爆款"
+      ],
+      "relevant": true,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "园艺需求升温，亚马逊10款月销量过万庭院产品盘点",
+      "source": "AMZ123 早报",
+      "date": "2026-11-29",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/t/eMvEpxwI",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-29",
+      "fit_score": 5,
+      "fit_tags": [
+        "亚马逊",
+        "销量"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "美国联邦法院认定亚马逊FBA为分销商，须召回逾40万件危险品",
+      "source": "AMZ123 早报",
+      "date": "2026-11-29",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/4a0x47sh",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-29",
+      "fit_score": 10,
+      "fit_tags": [
+        "美国",
+        "亚马逊",
+        "fba"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "TikTok Shop前三季度美国玩具销售额达16亿美元，跻身第四大玩具零售商",
+      "source": "AMZ123 早报",
+      "date": "2026-11-29",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/l0BjSh5a",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-29",
+      "fit_score": 4,
+      "fit_tags": [
+        "美国"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "TikTok Shop黑五促销启动，直播商品折扣最高达60%",
+      "source": "AMZ123 早报",
+      "date": "2026-11-29",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/8jPJBxyS",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-29",
+      "fit_score": 6,
+      "fit_tags": [
+        "黑五",
+        "促销"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "Preparing for the 2026 Holiday Shopping Season with Amazon’s Selling Partner plugin & Ads MCP",
+      "source": "Amazon 卖家公告",
+      "date": "2026-11-20",
+      "category": "平台政策",
+      "summary": "Sellers preparing for the holidays now have two new AI tools that actively help manage holiday operations and advertising: the Amazon Selling Partner plugin and the Amazon Ads MCP Server.",
+      "link": "https://sell.amazon.com/blog/announcements/amazons-selling-partner-plugin-ads-mcp",
+      "importance": "重要",
+      "verified": "已核实 · sell.amazon.com 官方公告 2026-11-20",
+      "fit_score": 6,
+      "fit_tags": [
+        "amazon",
+        "holiday"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "近2000跨境决策者想拿“大结果”！2027雨果大会报名用户画像分析",
+      "source": "雨果网",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "把报名数据拆开来看，浮现出的不是一份泛泛的参会名单。",
+      "link": "https://www.cifnews.com/article/190442",
       "importance": "一般",
-      "verified": "运行日志 · 2026-11-28"
+      "verified": "已核实 · cifnews.com 列表页 2026-12-01",
+      "fit_score": -1,
+      "fit_tags": [
+        "跨境"
+      ],
+      "relevant": false,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "乐其创新SmallRig联合创始人高海燕确认出席2027雨果大会",
+      "source": "雨果网",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "在 AI 之前必定有真实影像发生，AI 是效率工具，但满足不了人们对真实影像的需求。",
+      "link": "https://www.cifnews.com/article/190432",
+      "importance": "一般",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-01",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "TikTok墨西哥试水先买后付 分期支付渐成拉美电商标配",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "TikTok Shop正在墨西哥试点“先买后付”（BNPL）服务，允许符合条件的用户先下单、再分期还款。",
+      "link": "https://www.ebrun.com/20261201/727481.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "百森咨询冉涛：从产品红利到管理红利 企业怎么继续长大？",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "企业每向前一步，都要把过去集中在少数人身上的判断和经验，变成更多人可以承担的经营职责",
+      "link": "https://www.ebrun.com/20261201/727471.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "速卖通联手比亚迪在英国卖车",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "速卖通首度在英国售整车，联手比亚迪推限时激励：前100名预订指定车型可抵1000英镑订金并获200英镑购物券。借力比亚迪英国月销破2万辆势头，以线上预订、线下提车模式切入汽车市场。",
+      "link": "https://www.ebrun.com/20261201/727420.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "TikTok Shop在英国牛津街举办科技周 六大电子品牌轮番直播",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "TikTok Shop在伦敦牛津街举办科技周，六大电子品牌轮番直播，扫码下单打通线上线下。活动横跨年末购物季，延续其直播购物增长势头——英国日均超6000场，销售额年增55%。",
+      "link": "https://www.ebrun.com/20261201/727422.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": -1,
+      "fit_tags": [
+        "品牌"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "12月1日电商早报：国内首款口服减重药物在美团买药开启预售；千问办公向送会员",
+      "source": "亿邦动力",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "国内首款口服减重药物在美团买药开启预售；千问办公向全国商家送会员",
+      "link": "https://www.ebrun.com/20261201/727433.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-01",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "【报名沙龙送亚马逊峰会门票】去厦门参加亚马逊峰会？12月18日再留一天，聊聊AI怎么用到利润和运营里",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 0 个回复 · 425 次浏览",
+      "link": "https://www.wearesellers.com/question/126995",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 2,
+      "fit_tags": [
+        "亚马逊",
+        "利润"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "AI 大模型和工具越用越多，卖家如何把分散应用沉淀为团队能力？",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "社区讨论 · AI应用与场景 · 0 个回复 · 453 次浏览",
+      "link": "https://www.wearesellers.com/question/127003",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 2,
+      "fit_tags": [
+        "卖家"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "muse应用实践2: 安装skill, 今天装一个最实用的FNSKU标签生成skill",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "行业趋势",
+      "summary": "社区讨论 · AI能力与技能 · 7 个回复 · 1420 次浏览",
+      "link": "https://www.wearesellers.com/question/126927",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "利用AI研究完亚马逊官方广告文档和论文后，我把亚马逊广告的底层算法原理捋了一遍",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 6 个回复 · 3159 次浏览",
+      "link": "https://www.wearesellers.com/question/126898",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 3,
+      "fit_tags": [
+        "亚马逊"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "# 超级话题 # 我想知道codex和其他ai工具的出现，能帮助亚马逊创业者做到哪些地步？",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · AI发展与生态 · 181 个回复 · 28211 次浏览",
+      "link": "https://www.wearesellers.com/question/124794",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 3,
+      "fit_tags": [
+        "亚马逊"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "Temu资质审核急急急，如果资料确实不全，按常理平台应该驳回并提示补件，为什么会出现既不通过也不退回、一点反馈都没有的静默卡住？",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "平台政策",
+      "summary": "社区讨论 · Temu · 7 个回复 · 914 次浏览",
+      "link": "https://www.wearesellers.com/question/126915",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "发send物流的邮箱，电话，邮箱地址，是否需要跟后台保持一致？",
+      "source": "知无不言",
+      "date": "2026-12-01",
+      "category": "物流关税",
+      "summary": "社区讨论 · Amazon · 4 个回复 · 773 次浏览",
+      "link": "https://www.wearesellers.com/question/126938",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
+      "fit_score": 3,
+      "fit_tags": [
+        "物流"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "8XL大码男装在欧美卖爆！他让老客户半年复购41次",
+      "source": "雨果网",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "大码男装不止黑白灰：ElevenOasis每周上新近20款.",
+      "link": "https://www.cifnews.com/article/190418",
+      "importance": "一般",
+      "verified": "已核实 · cifnews.com 列表页 2026-11-30",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "和安克、绿联在欧洲抢生意！Lemorele的老品居然越卖越好",
+      "source": "雨果网",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "一款产品能卖五年，比冲上一次榜单更难，也更值得琢磨。",
+      "link": "https://www.cifnews.com/article/190416",
+      "importance": "一般",
+      "verified": "已核实 · cifnews.com 列表页 2026-11-30",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false,
+      "author": "雨果网的朋友们"
+    },
+    {
+      "title": "微信小店最高200万点激励 拼多多短保商品赔付新规 | 邦小白日报",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
+      "category": "平台政策",
+      "summary": "微信小店双12最高奖200万点，拼多多短保商品签收新规生效；美团Q3扭亏净利20.7亿，龙行天下鞋厂年入58亿冲IPO；黑五直邮税费反超货值，AI购物代理交易量增36%。",
+      "link": "https://www.ebrun.com/20261130/727390.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": 3,
+      "fit_tags": [
+        "黑五"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "潮起钱塘 | 第十届全球跨境电商峰会在杭州举办",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "2026年7月23日，潮起钱塘 | 第十届全球跨境电商峰会暨2026全球化新品牌AI竞争力大会在杭州举办。",
+      "link": "https://www.ebrun.com/20261130/727389.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": -1,
+      "fit_tags": [
+        "跨境"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "外贸青蓝计划·品牌跃迁第一期第三课在知识服务中心举办",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "2026年10月20日，外贸青蓝计划·品牌跃迁第一期第三课在全球跨境电商知识服务中心举办。课上，CISMEA联合创始人李金虎先向现场企业抛出了一个问题：“如果明天商超给你下一个订单，你做好准备了吗？”",
+      "link": "https://www.ebrun.com/20261130/727387.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": 2,
+      "fit_tags": [
+        "品牌"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "外贸青蓝计划·品牌跃迁第一期第二课在知识服务中心举办",
+      "source": "亿邦动力",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "2026年9月17日，外贸青蓝计划·品牌跃迁第一期第二课在杭州全球跨境电商知识服务中心举办。里斯品类创新战略咨询海外事业部总监温玉川作为课程讲师分享了从跟随爆款走向品类创新的方法。",
+      "link": "https://www.ebrun.com/20261130/727385.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-11-30",
+      "fit_score": 2,
+      "fit_tags": [
+        "品牌"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "TikTok Shop越南要求创作者提交税务资料以获取预扣税凭证",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/29EeZuUw",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": 1,
+      "fit_tags": [
+        "税务"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "新加坡两起TikTok店铺盗刷案损失1.93万新元，一男子被控串谋欺骗罪",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/RuluFBJy",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": -1,
+      "fit_tags": [
+        "店铺"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "Shopee在巴西日均约2万场直播，押注内容发现型购物",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/tcis6hUP",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "eBay Live德国上线首年月成交额运行率增逾七倍",
+      "source": "AMZ123 早报",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/SdtO7mzH",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-30",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "阳明海运批准建造6艘24000TEU船，首轮招标12月13日截止",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "物流关税",
+      "summary": "阳明海运董事会已批准6艘24000TEU级LNG双燃料集装箱船的建造及运营计划，并授权经营团队正式启动招标程序，首轮投标截止日期为12月13日。上述新船计划部署于亚洲至北欧及地中海航线。目前，阳明海运共运营99艘船舶，合计运力约77.1万TEU。若6艘新船订单落地，将新增14.4万TEU运力，约占现有船队规模的近两成。航运分析机构Linerlytica指出，独立运营一条亚欧航线至少需要12艘24000TEU级船舶，此次仅订购6艘，意味着阳明海运在欧线运营上仍需依赖Premier联盟伙伴提供舱位支持。",
+      "link": "https://www.amz123.com/kx/xQn6K6hB",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 14分钟前",
+      "fit_score": 3,
+      "fit_tags": [
+        "海运"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "比利时法院开审耐克关税案，当局索赔约15亿欧元进口税",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "物流关税",
+      "summary": "比利时哈瑟尔特法院于11月30日正式开审一起关税追缴案件，税务与海关当局向耐克提出约15亿欧元的索赔。本案争议核心在于进口商品的完税价格认定。当局指出，耐克自2017年起以亚洲工厂向新加坡办事处的较低出售价格作为计税依据，而非商品进入欧盟时的最终价值，此举被认定存在少缴关税行为，并导致增值税损失。涉案三家公司均在荷兰希尔弗瑟姆注册，均与位于拉克达尔的欧洲配送中心存在关联，该配送中心覆盖逾40个国家和地区。对此，耐克否认上述指控。首次销售价计税方式在欧洲海关合规领域长期存在争议，经第三方中转进入欧盟的货物，其定价与单",
+      "link": "https://www.amz123.com/kx/d8EkgoFl",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 14分钟前",
+      "fit_score": 3,
+      "fit_tags": [
+        "关税",
+        "进口税",
+        "索赔"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "英国11月零售超越12月成全年最旺月，四大品类销量同比增长20.7%",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "英国零售商全年销售旺季正逐步从12月向11月迁移。据英国供应链软件企业Virtualstock的系统监测数据，2025年11月其追踪的四个品类销量同比增长20.7%。其中，房屋与园艺品类增幅最高，达40.7%；消费电子增长35.2%；DIY用品增长32.8%；综合百货增长7.5%。DIY板块原本以7月为全年销售峰值月，目前同样被11月所取代。黑色星期五当日的销售件数已超过网络星期一5.5%，而2024年这两个促销节点的销量几乎持平。黑色星期五的销售件数同比增长16.8%，从促销日前一周的周一至网络星期一的八天周期内",
+      "link": "https://www.amz123.com/kx/FQQw8jlX",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": -1,
+      "fit_tags": [
+        "销量"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "TikTok Shop泰国站第48周榜单：数码占三席，AI带货视频表现超越美区",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "TikTok Shop泰国站第48周小店周榜正式发布，榜单GMV均为预估区间。手机数码店Namkang mobile以220万至260万美元位居榜首，TCL泰国家电店以160万至200万美元列第二，珠宝店Aurora、数码店IRON KING与家纺店MAPLE'S HOME分别以150万至180万美元紧随其后。Top10中手机数码类目占据3席，加上家电与家装建材，硬核类目合计占比过半。泰国站榜首GMV仅220万至260万美元，与美区单一小店可达6000万美元以上的体量形成明显差距，但也反映出头部集中度较低、榜单竞争",
+      "link": "https://www.amz123.com/kx/a7Q5Bgb7",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "极智嘉相继签约西班牙与爱尔兰合作伙伴，深化欧洲仓储自动化布局",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "物流关税",
+      "summary": "极智嘉与西班牙本地物流集成商Inerttia Robotics达成深度合作。双方将极智嘉的AI与机器人技术，与后者在本地部署、系统集成及售后支持方面的能力相结合，为西班牙本土仓库提供可灵活扩展的自动化解决方案。该方案旨在降低拣选差错率，减少高峰期对人力资源的依赖，同时提升订单处理效率与作业稳定性。与此同时，极智嘉还与英国自动化企业FAST Technologies达成合作协议，共同拓展爱尔兰市场，重点面向制药、快消与零售企业输出机器人仓储方案。目前，中国仓储自动化厂商正普遍采用轻资产合作模式进入欧洲市场，由本地集成",
+      "link": "https://www.amz123.com/kx/yUGXKUFm",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 0,
+      "fit_tags": [
+        "仓储"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "Lazada菲律宾LazMall大促期间平均订单价值较平日高出50%",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "Lazada菲律宾公布了11.11大促的相关数据。活动期间，LazMall平均订单价值较平日提升50%，电子产品与食品杂货是平台表现相对突出的品类。本次活动依据销售表现、营销能力及品类领导力等维度进行评选，奖项覆盖逾40个类别，涵盖手机平板、数码产品、小家电、家居用品、儿童时尚及母婴等领域。平台表示，部分获奖品牌与卖家实现了两位数乃至三位数的同比增长。Lazada指出，菲律宾消费者除关注折扣外，同样重视商品质量、正品保障、支付方式及售后服务。针对电子产品等高客单价商品，先买后付与分期付款为消费者提供了更多支付选择。",
+      "link": "https://www.amz123.com/kx/mglDt2GJ",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 0,
+      "fit_tags": [
+        "大促"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "深圳卖家电子相框登上TikTok热推榜，累计成交近900万元",
+      "source": "AMZ123",
+      "date": "2026-11-30",
+      "category": "行业趋势",
+      "summary": "TikTok美区一款支持多人绑定、可通过手机App远程共享照片的电子相框，目前已登上居家日用大类热推榜第3位。该产品由品牌Fangor推出，生产商为深圳市科金明电子股份有限公司。该产品搭载10.1英寸1280×800 IPS触控屏，支持桌面摆放与壁挂两种使用方式，内置16GB存储空间并配备32GB云空间。单次最多可发送100张照片，支持最长2分钟的视频内容，并可智能识别照片方向，自动调整横竖展示。App绑定人数不设上限，分布各地的家庭成员均可远程更新相框内容。",
+      "link": "https://www.amz123.com/kx/IxqkQId2",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 1小时前",
+      "fit_score": 2,
+      "fit_tags": [
+        "卖家"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "亚马逊德国11个物流站点黑五期间遭遇罢工",
+      "source": "AMZ123 早报",
+      "date": "2026-11-29",
+      "category": "物流关税",
+      "summary": "",
+      "link": "https://www.amz123.com/t/kXAAfp6p",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境早报 2026-11-29",
+      "fit_score": 3,
+      "fit_tags": [
+        "亚马逊",
+        "物流"
+      ],
+      "relevant": false
     }
   ],
-  "updated": "2026-11-28T18:30:32+0800"
+  "updated": "2026-12-01T12:04:21+0800"
 }

@@ -38,11 +38,15 @@ watch:
 # 单个源失败不影响其它源，状态会写进 latest_meta.json 的 sources。
 news_cn:
   enabled: true
-  per_source: 8               # 每个源取最近几条（4 源 × 8 ≈ 32 条，导出时按 30 条封顶）
-  sources: [cifnews, ebrun, amz123, amazon]
+  per_source: 12              # 每个源取最近几条（5 源 × 12，AMZ123 早报+长文各 12）
+  sources: [cifnews, ebrun, amz123, wearesellers, amazon]
   # cifnews = 雨果网首页；ebrun = 亿邦动力「跨境电商」频道（有 Cookie 校验，脚本自动过）；
-  # amz123 = 跨境快讯；amazon = Amazon 官方卖家公告（sell.amazon.com/blog/announcements）——
+  # amz123 = 跨境快讯（含每日「跨境早报」一句话短讯 + 长文）；
+  # wearesellers = 知无不言卖家社区问答流（杂项多，靠相关性打分挡掉）；
+  # amazon = Amazon 官方卖家公告（sell.amazon.com/blog/announcements）——
   # sellercentral 的「卖家中心公告」需要卖家账号登录，匿名抓不到，所以用官方公开页。
+  # 相关性口径见 trendbot/newscn.py 的 FIT_WEIGHTS：美国 / 关税 / 清关 / 税务 /
+  # 亚马逊平台政策 / 物流费用。工作台默认只显示相关条目。
 
 # ---------- 新增：Amazon 美区榜单（选品的硬信号）----------
 # 畅销榜 = 现存需求规模；新品榜 = 最近上架且卖得最快，市场正在投票。

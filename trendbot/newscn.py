@@ -1,9 +1,14 @@
 # -*- coding: utf-8 -*-
-"""跨境资讯采集：雨果网 / 亿邦动力 / AMZ123 / Amazon 官方卖家公告。
+"""跨境资讯采集：雨果网 / 亿邦动力 / AMZ123（早报+快讯）/ 知无不言 / Amazon 官方公告。
 
-工作台「跨境资讯」要的是行业新闻，不是榜单摘要。所以这里只读这四个常用来源的
+工作台「跨境资讯」要的是行业新闻，不是榜单摘要。所以这里只读这几个常用来源的
 列表页，产出工作台资讯条目（字段与 workbench.py 完全一致）：
-  { title, source, date, category, summary, link, importance, verified }
+  { title, source, date, category, summary, link, importance, verified,
+    fit_score, fit_tags, relevant }
+
+相关性：只关心影响「中国卖家出口美国」的信息（美国/关税/清关/税务/亚马逊平台政策/
+物流与费用）。fit_score 命中累加，>= FIT_THRESHOLD 记为 relevant。采集端不删条目，
+工作台默认只显示 related，可切「全部」。
 
 口径：
 - 每条都带列表页上真实存在的 URL 与时间；列表页没给时间就用抓取日，并在
@@ -15,7 +20,7 @@
   链接仍然留在工作台「常用来源」那一行。
 
 四个源里只有亿邦动力带反爬：首次请求返回一段 JS 设 Cookie C3VK，带上它重试
-就正常。AMZ123 快讯是服务端渲染的，条目带标题 / 正文 / 相对时间 / 详情链接。
+就正常。AMZ123 快讯是服务端渲染的，早报在 .zb-box 的 a.zb-item，长文在 .kx-item。
 """
 
 import json
@@ -30,6 +35,7 @@ from .net import SourceError, get, polite_sleep
 SITE_CIFNEWS = "https://www.cifnews.com/"
 SITE_EBRUN = "https://www.ebrun.com/label/6"
 SITE_AMZ123 = "https://www.amz123.com/kx"
+SITE_WARESE = "https://www.wearesellers.com/"
 SITE_AMAZON_SITEMAP = "https://sell.amazon.com/blog/sitemap-%s.xml"
 
 TODAY = lambda: time.strftime("%Y-%m-%d")  # noqa: E731
@@ -50,6 +56,82 @@ def _text(node):
     return re.sub(r"\s+", " ", node.get_text(" ", strip=True) if node else "").strip()
 
 
+# ---------------------------------------------------------------- 相关性打分
+# 只关心「会影响中国卖家出口美国」的资讯。打分命中即累加，达到 FIT_THRESHOLD 算相关。
+# 分级而不是一刀切：美国/关税/清关/税这类是最强信号（4 分），亚马逊平台与物流费用
+# 次之（3 分），泛跨境经营词最弱（2 分）；社区杂项与非美地区做减分，避免刷屏。
+FIT_WEIGHTS = (
+    (4, ("美国", "对美", "赴美", "美国站", "北美", "美东", "美西", "美中", "关税", "加征",
+         "反倾销", "双反", "对等关税", "清关", "报关", "海关", "hs编码", "hts", "税率",
+         "退税", "税务", "纳税", "报税", "进口税", "关税豁免", "800美元", "de minimis",
+         "tariff", "customs", "import duty", "u.s. market")),
+    (3, ("亚马逊", "amazon", "fba", "卖家中心", "listing", "封号", "下架", "账号", "侵权",
+         "外观专利", "专利", "tro", "律师函", "起诉", "合规", "cpc认证", "ul认证", "认证",
+         "佣金", "费率", "仓储费", "配送费", "广告费", "库容", "物流", "海运", "运价",
+         "运费", "仓储", "配送", "头程", "尾程", "海外仓", "ups", "fedex", "usps",
+         "港口", "供应链", "旺季", "黑五", "网一", "prime day", "大促", "促销", "退货",
+         "索赔", "贴标", "库存绩效")),
+    (2, ("中国", "国产", "出口", "跨境", "卖家", "成本", "费用", "利润", "毛利", "涨价",
+         "降价", "定价", "库存", "备货", "工厂", "供应商", "选品", "店铺", "销量", "爆款",
+         "品牌", "收款", "回款", "汇率")),
+    # Amazon 官方公告是英文的，中文规则一条都命中不了，单列一组英文词。
+    (4, ("tariff", "customs", "import duty", "de minimis", "u.s.", "united states",
+         "import tax", "trade policy", "section 301")),
+    (3, ("fulfillment", "referral fee", "fees", "holiday", "prime", "shipping",
+         "seller", "compliance", "policy", "announcement", "regulatory", "listing")),
+)
+FIT_PENALTY = (-3, ("招聘", "找人", "求职", "简历", "沙龙", "报名", "课程", "直播预约",
+                    "抽奖", "福利", "讲座", "答疑会", "微信群", "圈子", "自我介绍",
+                    "新人报到", "打卡", "积分", "大会", "峰会", "论坛", "展会", "门票"))
+REGION_PENALTY = (-3, ("越南", "印尼", "菲律宾", "泰国", "马来西亚", "新加坡", "日本",
+                       "韩国", "印度", "巴西", "墨西哥", "沙特", "中东", "欧洲", "欧盟",
+                       "英国", "德国", "法国", "西班牙", "意大利", "荷兰", "波兰",
+                       "比利时", "瑞典", "挪威", "丹麦", "瑞士", "奥地利", "土耳其",
+                       "俄罗斯", "澳洲", "非洲", "shopee", "lazada", "tokopedia"))
+# 出现这些词才算「真在讲美国」，用来给地区减分兜底：
+# 非美地区的亚马逊/物流新闻（德国罢工、巴西建仓）不该占用首页版面。
+US_WORDS = ("美国", "对美", "赴美", "美国站", "北美", "美东", "美西", "美中",
+            "us站", "u.s.", "america", "amazon.com")
+FIT_THRESHOLD = 4
+
+
+def fit_score(title, summary=""):
+    """给一条资讯打「出口美国相关度」。返回 (分数, 命中标签列表, 是否相关)。
+
+    计分：每层命中的词按 weight × min(命中数, 2) 累加——「亚马逊账号年审」这种
+    同时命中亚马逊和账号的，才是真正该看的，不能被当成一个词处理。
+    标题没命中才看摘要（摘要长，容易虚高）。
+    地区兜底：出现非美地区词且没有任何美国词时，分数封顶 3，一律算不相关。
+    """
+    blob = _text_str(title).lower()
+    score, tags = 0, []
+    for weight, words in FIT_WEIGHTS:
+        hits = [w for w in words if w in blob]
+        if hits:
+            score += weight * min(len(hits), 2)
+            tags.extend(hits[:2])
+    if score == 0 and summary:
+        s = _text_str(summary).lower()
+        for weight, words in FIT_WEIGHTS:
+            hits = [w for w in words if w in s]
+            if hits:
+                score += weight * min(len(hits), 1)
+                tags.extend(hits[:1])
+    for weight, words in (FIT_PENALTY, REGION_PENALTY):
+        if any(w in blob for w in words):
+            score += weight
+    region_hit = any(w in blob for w in REGION_PENALTY[1])
+    us_hit = any(w in blob for w in US_WORDS)
+    if region_hit and not us_hit:
+        score = min(score, FIT_THRESHOLD - 1)
+    uniq = []
+    for t in tags:
+        if t not in uniq:
+            uniq.append(t)
+    return score, uniq[:4], score >= FIT_THRESHOLD
+
+
+
 def guess_category(title, summary=""):
     """按标题判分类，判不出来归「行业趋势」。摘要只在标题完全无信号时兜底。"""
     blob = _text_str(title).lower()
@@ -63,6 +145,7 @@ def _item(title, source, date, summary, link, verified, importance=None):
     title = _text_str(title)
     if not title:
         return None
+    score, tags, relevant = fit_score(title, summary)
     return {
         "title": title[:120],
         "source": source,
@@ -70,8 +153,11 @@ def _item(title, source, date, summary, link, verified, importance=None):
         "category": guess_category(title, summary),
         "summary": _text_str(summary)[:260],
         "link": link or "",
-        "importance": importance or ("重要" if guess_category(title, summary) != "行业趋势" else "一般"),
+        "importance": importance or ("重要" if relevant or score >= 6 else "一般"),
         "verified": verified,
+        "fit_score": score,
+        "fit_tags": tags,
+        "relevant": relevant,
     }
 
 
@@ -191,10 +277,42 @@ def _parse_ebrun_jsonld(soup, limit):
 
 # ---------------------------------------------------------------- AMZ123
 def parse_amz123(html, limit=8):
-    """AMZ123「跨境快讯」：条目 .kx-item，日期分组 .zb-header-date + 今天/昨日。"""
+    """AMZ123「跨境快讯」页其实有两种内容，都要抓：
+
+    1) 每日「跨境早报」：.zb-box 里的 a.zb-item，一条一句话（如「26年美国黑五当日
+       线上消费达131亿美元」），链接指向该条快讯。一天 8 条左右，密度最高。
+    2) 快讯长文：.kx-item，带标题 / 时间 / 摘要。
+
+    以前只抓 .kx-item，早报整块漏掉，所以「信息不够多」——早报往往才是当天最该看的。
+    """
     soup = BeautifulSoup(html, "html.parser")
     rows, seen = [], set()
+
+    # ---- 1) 早报短讯 ----
+    brief = 0
+    for box in soup.select(".zb-box"):
+        head = box.select_one(".zb-header-date")
+        date = _amz123_group_date(head) if head else ""
+        for a in box.select(".zb-list a.zb-item"):
+            title = _text(a.select_one(".zb-item-title") or a)
+            key = _text_str(title)[:40]
+            if not title or key in seen:
+                continue
+            seen.add(key)
+            href = a.get("href") or ""
+            if href.startswith("/"):
+                href = "https://www.amz123.com" + href
+            item = _item(title, "AMZ123 早报", date or TODAY(), "", href,
+                         "已核实 · amz123.com 跨境早报%s" % ((" " + date) if date else ""))
+            if item:
+                rows.append(item)
+                brief += 1
+        if brief >= limit:
+            break
+
+    # ---- 2) 快讯长文 ----
     cur_date = ""
+    long_n = 0
     for node in soup.select(".zb-header-date, .kx-item"):
         classes = node.get("class") or []
         if "zb-header-date" in classes:
@@ -214,30 +332,74 @@ def parse_amz123(html, limit=8):
         time_text = _text(node.select_one(".kx-item-time"))
         desc = _text(node.select_one(".kx-item-description"))
         desc = re.sub(r"^AMZ123获悉[，,]\s*", "", desc)
-        rows.append(_item(
+        item = _item(
             title, "AMZ123", cur_date or TODAY(), desc, href,
             "已核实 · amz123.com 跨境快讯%s" % ((" " + time_text) if time_text else ""),
-        ))
-        if len(rows) >= limit:
+        )
+        if item:
+            rows.append(item)
+            long_n += 1
+        if long_n >= limit:
             break
     return rows
 
 
 def _amz123_group_date(node):
-    """分组标题里有「28 日」+「昨日/今天」；只按日号猜，跨月靠外部兜底。"""
+    """分组标题形如「11 月 29 日 · 星期日 02:11 今日」/「11 月 28 日 · 星期六 昨日」。
+
+    有明确月日就以页面写的为准——页面的「今日」是按站点时区标的分组，不能拿本机
+    日期去反推，否则「昨日」那一组会被算成本地昨天，和页面标的 28 日对不上。
+    只有真的没写月日时，才退回按「今日/昨日」推断。
+    """
     text = _text(node.parent.parent if node.parent else node)
     m = re.search(r"(\d{1,2})\s*月\s*(\d{1,2})\s*日", text)
-    suffix = "昨日" if "昨" in text else ("今天" if "今天" in text else "")
     today = datetime.now()
-    if suffix == "昨日":
+    if m:
+        month, day = int(m.group(1)), int(m.group(2))
+        year = today.year if month <= today.month else today.year - 1
+        return "%04d-%02d-%02d" % (year, month, day)
+    if "昨" in text:
         return (today - timedelta(days=1)).strftime("%Y-%m-%d")
-    if suffix == "今天":
-        return today.strftime("%Y-%m-%d")
-    if not m:
-        return today.strftime("%Y-%m-%d")
-    month, day = int(m.group(1)), int(m.group(2))
-    year = today.year if month <= today.month else today.year - 1
-    return "%04d-%02d-%02d" % (year, month, day)
+    return today.strftime("%Y-%m-%d")
+
+
+# ---------------------------------------------------------------- 知无不言
+def parse_wearesellers(html, limit=10):
+    """知无不言（wearesellers.com）首页问答流：.aw-common-list > .aw-item。
+
+    标题在 .aw-question-content h4 > a[href*='/question/']，发布时间在
+    p span.text-color-999（「… • 2026-11-09 21:19发布」），分类在 a.aw-question-tags。
+    这是卖家社区，帖子质量参差（有招聘、沙龙报名），所以全部走相关性打分，
+    不相关的会在工作台默认隐藏，不会污染资讯列表。
+    """
+    soup = BeautifulSoup(html, "html.parser")
+    rows, seen = [], set()
+    for node in soup.select(".aw-common-list .aw-item"):
+        content = node.select_one(".aw-question-content") or node
+        link = content.select_one("h4 a[href*='/question/']")
+        if not link:
+            continue
+        title = _text(link)
+        href = link.get("href") or ""
+        key = _text_str(title)[:40]
+        if not title or key in seen:
+            continue
+        seen.add(key)
+        meta = _text(content.select_one("p span.text-color-999") or content.select_one("p"))
+        m = re.search(r"(\d{4}-\d{2}-\d{2})", meta)
+        date = m.group(1) if m else TODAY()
+        tag = _text(content.select_one("a.aw-question-tags"))
+        reply = re.search(r"(\d+)\s*个回复", meta)
+        view = re.search(r"(\d+)\s*次浏览", meta)
+        bits = [b for b in (tag, (reply.group(1) + " 个回复") if reply else "",
+                            (view.group(1) + " 次浏览") if view else "") if b]
+        item = _item(title, "知无不言", date, "社区讨论 · " + " · ".join(bits) if bits else "",
+                     href, "已核实 · wearesellers.com 社区帖子 %s" % date)
+        if item:
+            rows.append(item)
+        if len(rows) >= limit:
+            break
+    return rows
 
 
 # ---------------------------------------------------------------- Amazon 官方公告
@@ -324,14 +486,37 @@ def _amz123(session, limit):
         return [], _log("AMZ123", "失败", 0, started, str(exc) or type(exc).__name__)
 
 
+def _warese(session, limit):
+    started = time.time()
+    try:
+        html = _html(get(session, SITE_WARESE, timeout=30))
+        rows = parse_wearesellers(html, limit)
+        if not rows:
+            raise SourceError("首页问答流没解析到帖子")
+        rel = sum(1 for r in rows if r.get("relevant"))
+        return rows, _log("知无不言", "成功", len(rows), started,
+                          "社区首页 %d 条（其中出口美国相关 %d 条）" % (len(rows), rel))
+    except Exception as exc:  # noqa: BLE001
+        return [], _log("知无不言", "失败", 0, started, str(exc) or type(exc).__name__)
+
+
+def _month_keys(count):
+    """最近 count 个月（含本月）的 YYYYMM。必须按「减一天再取 1 号」倒推：
+    直接减 31 天会从 12/1 落到 10/31，把 11 月整月跳过（Amazon 公告就是这么漏的）。"""
+    d = datetime.now().replace(day=1)
+    out = []
+    for _ in range(count):
+        out.append(d.strftime("%Y%m"))
+        d = (d - timedelta(days=1)).replace(day=1)
+    return out
+
+
 def _amazon(session, limit):
     """Amazon 卖家中心公告需登录，改用官方公开的卖家公告页（sitemap + 详情页）。"""
     started = time.time()
     try:
-        now = datetime.now()
-        months = [(now.replace(day=1) - timedelta(days=31 * i)).strftime("%Y%m") for i in range(2)]
         picked = []
-        for month in months:
+        for month in _month_keys(3):
             try:
                 xml = get(session, SITE_AMAZON_SITEMAP % month, timeout=20).text
             except SourceError:
@@ -357,9 +542,14 @@ def _amazon(session, limit):
 
 
 def collect(session, limit=8, sources=None):
-    """依次跑四个源，单个源失败不影响其它源。返回 (资讯条目, 运行日志列表)。"""
+    """依次跑五个源，单个源失败不影响其它源。返回 (资讯条目, 运行日志列表)。
+
+    产出按「日期倒序、同日相关优先」排。relevant / fit_score / fit_tags 三个字段
+    交给工作台做「只看出口美国相关」筛选，采集端不删数据。
+    """
     picked = [s.strip().lower() for s in (sources or []) if s.strip()]
-    plan = [("cifnews", _cifnews), ("ebrun", _ebrun), ("amz123", _amz123), ("amazon", _amazon)]
+    plan = [("cifnews", _cifnews), ("ebrun", _ebrun), ("amz123", _amz123),
+            ("wearesellers", _warese), ("amazon", _amazon)]
     rows, logs, seen = [], [], set()
     for key, fn in plan:
         if picked and key not in picked:
@@ -377,7 +567,7 @@ def collect(session, limit=8, sources=None):
             log["note"] = (log.get("note") or "") + "；跨源去重 %d 条" % (len(items) - kept)
             log["count"] = kept
         logs.append(log)
-    rows.sort(key=lambda r: (r.get("date") or ""), reverse=True)
+    rows.sort(key=lambda r: ((r.get("date") or ""), 1 if r.get("relevant") else 0), reverse=True)
     return rows, logs
 
 

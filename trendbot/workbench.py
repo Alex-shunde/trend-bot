@@ -161,8 +161,12 @@ def _merge_keywords(primary, extra, cap=240):
     return out
 
 
-def _merge_news(primary, extra, cap=30):
-    """按标题去重；重要的排前面，同类内部保持原有顺序。"""
+def _merge_news(primary, extra, cap=60):
+    """按标题去重；出口美国相关的排前面，其次重要的，同类内部按日期新到旧。
+
+    以前 cap=30 且只按「重要」排序——媒体源一天就能出十几条，30 条很容易被
+    泛行业新闻占满，真正要看的关税/平台政策反而被截掉。现在先按相关度分组。
+    """
     out, seen = [], set()
     for row in list(extra or []) + list(primary):
         title = (row.get("title") or "").strip()
@@ -174,7 +178,9 @@ def _merge_news(primary, extra, cap=30):
         seen.add(key)
         row.setdefault("date", _today())
         out.append(row)
-    out.sort(key=lambda r: 0 if (r.get("importance") == "重要") else 1)
+    out.sort(key=lambda r: (r.get("date") or ""), reverse=True)
+    out.sort(key=lambda r: (0 if r.get("relevant") else 1,
+                            0 if r.get("importance") == "重要" else 1))
     return out[:cap]
 
 
