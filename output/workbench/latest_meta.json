@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T14:02:24+0800",
+  "generated_at": "2026-12-07T14:12:15+0800",
   "date": "2026-12-07",
   "counts": {
     "keywords": 116,
     "news": 57,
     "etsy_regions": 1,
-    "tiktok_shop": 19,
+    "tiktok_shop": 0,
     "tiktok_hashtags": 0,
-    "charts": 11
+    "charts": 12
   },
   "keywords_by_source": {
     "Etsy": 20,
@@ -36,9 +36,9 @@
     },
     {
       "name": "TikTok Shop 官方榜 (US)",
-      "status": "成功",
-      "count": 19,
-      "note": "前 3 名：Toplux Magnesium Compl / [Dr.Melaxin Official]  / Goli Zero Sugar Best S"
+      "status": "失败",
+      "count": 0,
+      "note": "官方榜页面里没有 __MODERN_ROUTER_DATA__（收到 5534 字符，页面结构可能变了或被降级）"
     },
     {
       "name": "TikTok Creative Center (US)",
@@ -49,8 +49,8 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 330,
-      "note": "新品榜 · 家居厨房总榜：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
+      "count": 360,
+      "note": "12 个榜 × 前 30 名"
     },
     {
       "name": "Exploding Topics",

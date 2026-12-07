@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 14:02",
-  "generated_at": "2026-12-07T14:02:24+0800",
+  "updated": "2026-12-07 14:12",
+  "generated_at": "2026-12-07T14:12:15+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -283,12 +283,292 @@
       ]
     },
     {
+      "key": "new-releases_home",
+      "name": "新品榜 · 家居厨房总榜",
+      "platform": "amazon",
+      "status": "ok",
+      "url": "https://www.amazon.com/gp/new-releases/home-garden",
+      "fetchedAt": "2026-12-07 14:11",
+      "items": [
+        {
+          "rank": 1,
+          "title": "2027 New Heated Shawl Wrap for Women, USB-Powered Wearable Blanket | 3 Heat Settings, Front Zipper, Soft Lining, 59 x 31 Inches，Home Outdoor Office Use, A great choice for parents",
+          "price": "",
+          "rating": "2.4",
+          "reviews": "13",
+          "asin": "B0HR4LLR7Q",
+          "url": "https://www.amazon.com/dp/B0HR4LLR7Q"
+        },
+        {
+          "rank": 2,
+          "title": "FAOGO 990,000 RPM Cordless Leaf Blower with 2 Batteries &amp; Charger - Electric Handheld Blower, Lightweight, Double Run Time for Lawn, Yard, Patio, Garden Cleaning Green 1",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "976",
+          "asin": "B0GX4T18J1",
+          "url": "https://www.amazon.com/dp/B0GX4T18J1"
+        },
+        {
+          "rank": 3,
+          "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 14 oz, Sage Green | Stainless steel self heating sage green mug, dishwasher safe, lid included, temperature control on Embe",
+          "price": "",
+          "rating": "4.0",
+          "reviews": "183",
+          "asin": "B0HJ95JL6Z",
+          "url": "https://www.amazon.com/dp/B0HJ95JL6Z"
+        },
+        {
+          "rank": 4,
+          "title": "Kitsch Satin Pillowcase with Zipper - Standard Size, Kittens | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine Washable, 19",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "5,104",
+          "asin": "B0HJ4JPHZ4",
+          "url": "https://www.amazon.com/dp/B0HJ4JPHZ4"
+        },
+        {
+          "rank": 5,
+          "title": "650ml Insulated Food Jar with Handle, Stainless Steel Thermal Lunch Container for Hot and Cold Food, Leak Resistant Portable Soup Container for Home Office Travel Picnic",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "",
+          "asin": "B0HQ761T1X",
+          "url": "https://www.amazon.com/dp/B0HQ761T1X"
+        },
+        {
+          "rank": 6,
+          "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Rodent Deterrent for Car Engine, RV, Garage, Attic, Pantry - 4",
+          "price": "",
+          "rating": "3.9",
+          "reviews": "5,116",
+          "asin": "B0H81WQBHR",
+          "url": "https://www.amazon.com/dp/B0H81WQBHR"
+        },
+        {
+          "rank": 7,
+          "title": "Lomexi Steamer for Clothes, 15s Fast Heat Up Travel Handheld Garment Iron with Leak-Proof Water Tank,Steamer＆Iron 2 In 1,5 Adjustable Temperature Settings from Dry Iron to High Ste",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "257",
+          "asin": "B0HQ4L14HX",
+          "url": "https://www.amazon.com/dp/B0HQ4L14HX"
+        },
+        {
+          "rank": 8,
+          "title": "Mintac Redreer Snow Blower, Snow Remover for Cars, Cordless Turbine Blower | Handheld Turbine Blower with Adjustable Airflow for Windshields, Driveways, Leaves and Dust",
+          "price": "",
+          "rating": "5.0",
+          "reviews": "",
+          "asin": "B0HRTXL5VK",
+          "url": "https://www.amazon.com/dp/B0HRTXL5VK"
+        },
+        {
+          "rank": 9,
+          "title": "Bonnie Plants® Red Waxed Sovereign Amaryllis Bulb",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "291",
+          "asin": "B0HGTQC3K7",
+          "url": "https://www.amazon.com/dp/B0HGTQC3K7"
+        },
+        {
+          "rank": 10,
+          "title": "4Pcs Thickened Stainless Steel Food Storage Containers with adjust Lids Reusable Meal Prep Containers Leak Resistant Metal Boxes for Kitchen Refrigerator Food Storage",
+          "price": "",
+          "rating": "3.6",
+          "reviews": "10",
+          "asin": "B0HQ79D5VB",
+          "url": "https://www.amazon.com/dp/B0HQ79D5VB"
+        },
+        {
+          "rank": 11,
+          "title": "Missleep Cervical Neck Pillow, Memory Foam Pillows for Neck and Shoulder Pain Relief, 2 Heights Ergonomic Pillow with Breathable Ice Silk Cover, Neck Support Pillow for Side Sleepe",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "391",
+          "asin": "B0HJQJZRPS",
+          "url": "https://www.amazon.com/dp/B0HJQJZRPS"
+        },
+        {
+          "rank": 12,
+          "title": "Christmas Tree Topper Star, 8&quot; Gold Glitter Sparkling Holiday Decor | Gold Star for Christmas Tree Decorations, Shatterproof Small Xmas Tree Topper for Home, Parties, Offices&",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "623",
+          "asin": "B0HBQHWRLG",
+          "url": "https://www.amazon.com/dp/B0HBQHWRLG"
+        },
+        {
+          "rank": 13,
+          "title": "24pack Mouse Repellent Pouches, Squirrel Repellent Indoor &amp; Outdoor | Peppermint Oil Repellent for Rat Mice, Spider, Squirrel, Ant, Roach, for House, Garage, Car Engine, RV, At",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "203",
+          "asin": "B0HF7WNFW5",
+          "url": "https://www.amazon.com/dp/B0HF7WNFW5"
+        },
+        {
+          "rank": 14,
+          "title": "2027 New Heated Shawl Wrap for Women, USB-Powered Wearable Blanket | Soft Fleece Heated Cape for Women, Zip Front for Home Office Travel Parent Wife Bestie",
+          "price": "",
+          "rating": "1.7",
+          "reviews": "77",
+          "asin": "B0HQZW1F34",
+          "url": "https://www.amazon.com/dp/B0HQZW1F34"
+        },
+        {
+          "rank": 15,
+          "title": "COSTWAY 4FT Pre-Lit Artificial Christmas with 100 Warm White LED Lights | Small Realistic Spruce Xmas Tree with 230 Full Branch Tips, Indoor &amp; Outdoor Holiday Decoration for Ho",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "764",
+          "asin": "B0HP14H58C",
+          "url": "https://www.amazon.com/dp/B0HP14H58C"
+        },
+        {
+          "rank": 16,
+          "title": "OLIXIS Gaming Chair with Footrest, Ergonomic Lumbar Support Desk Chair | High Back Ergonomic, PU Leather, Adjustable Headrest, Linkage Armrest, Height Adjustable, 360 Swivel, Blue",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "",
+          "asin": "B0HMRM3YVS",
+          "url": "https://www.amazon.com/dp/B0HMRM3YVS"
+        },
+        {
+          "rank": 17,
+          "title": "Meatmeet Wireless Meat Thermometer Bluetooth, 6-Sensor, ±1°F Accuracy | Replaceable AAA Batteries, AI Guidance, Magnetic Mounting, an IPX8 Ultra-Thin Probe for BBQ, Grill, Oven, Sm",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "1,239",
+          "asin": "B0GYDCV3DM",
+          "url": "https://www.amazon.com/dp/B0GYDCV3DM"
+        },
+        {
+          "rank": 18,
+          "title": "5 Pack Closet Organizers and Storage, Reinforced Stackable Closet 16.73&quot; in | Foldable Closet Storage Bins for Clothes, Towels, Stackable Wardrobe Shelf Organizer for Bedroom ",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "5,449",
+          "asin": "B0HLG4L7ZS",
+          "url": "https://www.amazon.com/dp/B0HLG4L7ZS"
+        },
+        {
+          "rank": 19,
+          "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Graphite",
+          "price": "",
+          "rating": "3.9",
+          "reviews": "266",
+          "asin": "B0FRPDXJYC",
+          "url": "https://www.amazon.com/dp/B0FRPDXJYC"
+        },
+        {
+          "rank": 20,
+          "title": "YORWEN 14 In Queen Bed Frame, Metal Platform Bed 15-Minute Solo Setup | 1560 lbs capacity ,11 points support ,Design For Quieter Sleep,12.4-Inch Underbed Storage,Easy To Disassembl",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "14,603",
+          "asin": "B0HKX1PZKB",
+          "url": "https://www.amazon.com/dp/B0HKX1PZKB"
+        },
+        {
+          "rank": 21,
+          "title": "Mouse Rodent Repellent, 25 Pack Peppermint Oil Mouse Traps for Rat Mice, Ant, Roach, Spider, Squirrel, Nature Mouse Deterrent for Indoor Outdoor Use, for Garden &amp; Home YL 20",
+          "price": "",
+          "rating": "5.0",
+          "reviews": "44",
+          "asin": "B0HMDBMK3X",
+          "url": "https://www.amazon.com/dp/B0HMDBMK3X"
+        },
+        {
+          "rank": 22,
+          "title": "Bemaytar Personalized Christmas Ornaments with Photo &amp; Text, Xmas Gifts | Made in USA, personalized ornaments, Custom Ornaments, Photo Ornament, Christmas Tree Decor, Personali",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "2,034",
+          "asin": "B0HK7FHJSY",
+          "url": "https://www.amazon.com/dp/B0HK7FHJSY"
+        },
+        {
+          "rank": 23,
+          "title": "BEDRED Dehumidifier, 95Oz Dehumidifier for Home 1000 Sq.Ft | Quiet, Auto Shutoff, Sleep Mode, 7 Color Ambient Light for Bedroom, Bathroom, Basement (Black)",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "5,671",
+          "asin": "B0HLFNYM1V",
+          "url": "https://www.amazon.com/dp/B0HLFNYM1V"
+        },
+        {
+          "rank": 24,
+          "title": "Christmas Stockings with Letters A 18&quot; Large Monogram Knitted Xmas Stocking | Personalized Stocking Red Knitted with White Letter Embroidered Christmas Fireplace Family Decor ",
+          "price": "",
+          "rating": "3.8",
+          "reviews": "55",
+          "asin": "B0H693TSZK",
+          "url": "https://www.amazon.com/dp/B0H693TSZK"
+        },
+        {
+          "rank": 25,
+          "title": "11-Inch Stainless Steel Kitchen Tongs with Textured Handles, Slim Food Tweezers for Grilling, Pasta and Plating(L)",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "23",
+          "asin": "B0HQZJHN1S",
+          "url": "https://www.amazon.com/dp/B0HQZJHN1S"
+        },
+        {
+          "rank": 26,
+          "title": "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulated, 100% Leakproof Stronghold Lid, Easy-Grip Handle, Cupholder Compatible, Dishwashe",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "29",
+          "asin": "B0HGTMX8ZF",
+          "url": "https://www.amazon.com/dp/B0HGTMX8ZF"
+        },
+        {
+          "rank": 27,
+          "title": "SHEHIM Christmas Nativity Ornament Holy Family Birch Bark Resin Wooden 4&#x27;&#x27; | Rustic Religious Christian Ornament Christmas Tree Decorations Holiday Xmas Gift for Women Ma",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "112",
+          "asin": "B0H7641XJD",
+          "url": "https://www.amazon.com/dp/B0H7641XJD"
+        },
+        {
+          "rank": 28,
+          "title": "Personalized Christmas Stockings with Letters M, Monogram Knitted Stockings | 8.2&quot; Xmas Red Knitted with White Cuff Embroidered Christmas Party Fireplace Family Decor Hanging ",
+          "price": "",
+          "rating": "3.9",
+          "reviews": "48",
+          "asin": "B0H6FGT7PG",
+          "url": "https://www.amazon.com/dp/B0H6FGT7PG"
+        },
+        {
+          "rank": 29,
+          "title": "Ships Next Day, Personalized Blanket for Teen Girls - Printed in USA, Custom Name Flannel Blanket Ultra-Soft &amp; Cozy Blankets Customized Gifts for Girl Kids Adult",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "609",
+          "asin": "B0HP5C2G3J",
+          "url": "https://www.amazon.com/dp/B0HP5C2G3J"
+        },
+        {
+          "rank": 30,
+          "title": "26.97 * 15.59&quot; Village Christmas Window Clings, Winter White House Stickers | 4 Sheets Extra Large Window Decals for Glass Windows &amp; Doors, Xmas Snowflakes Holiday Decorat",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "1,747",
+          "asin": "B0HCYF2HMQ",
+          "url": "https://www.amazon.com/dp/B0HCYF2HMQ"
+        }
+      ]
+    },
+    {
       "key": "bestsellers_furniture",
       "name": "畅销榜 · 家具",
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -568,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -848,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -1128,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -1408,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-07 14:01",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -1688,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-07 14:02",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -1968,7 +2248,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-07 14:02",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -2248,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-07 14:02",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -2298,7 +2578,7 @@
         {
           "rank": 6,
           "title": "Hefty Party On Disposable Cups, Assorted Holiday Colors and Print, 76ct | 16oz and 18oz Plastic Cups, Disposable, Easy Cleanup, Seasonal Colors and Holiday Tree Print, Great for Ho",
-          "price": "$13.98",
+          "price": "",
           "rating": "4.9",
           "reviews": "44",
           "asin": "B0HKLLTWSP",
@@ -2528,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-07 14:02",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -2808,7 +3088,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-07 14:02",
+      "fetchedAt": "2026-12-07 14:11",
       "items": [
         {
           "rank": 1,
@@ -3083,5 +3363,5 @@
       ]
     }
   ],
-  "total": 330
+  "total": 360
 }
