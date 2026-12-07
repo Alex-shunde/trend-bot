@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:21:25+0800",
+  "generated_at": "2026-12-07T14:24:56+0800",
   "date": "2026-12-07",
   "counts": {
     "keywords": 116,
@@ -7,7 +7,7 @@
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
-    "charts": 10
+    "charts": 12
   },
   "keywords_by_source": {
     "Etsy": 20,
@@ -49,8 +49,8 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 300,
-      "note": "畅销榜 · 家居装饰：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）；畅销榜 · 厨房餐厅：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
+      "count": 360,
+      "note": "12 个榜 × 前 30 名"
     },
     {
       "name": "Exploding Topics",
