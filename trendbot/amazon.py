@@ -16,7 +16,7 @@ Amazon 不提供搜索词数据，所以这里只产出榜单与商品事实，�
 import re
 import time
 
-from .net import SourceError, get, polite_sleep
+from .net import SourceError, get, polite_sleep, rotate_ua
 
 BOARD_URL = "https://www.amazon.com/gp/{kind}/{node}"
 # 数字节点必须带父类目 slug，否则 404：/gp/bestsellers/home-garden/1063306
@@ -117,11 +117,22 @@ def collect(session, categories=None, kinds=("bestsellers", "new-releases"), top
         for kind in kinds:
             url = board_url(kind, cat["node"])
             label = "%s · %s" % (KIND_NAME.get(kind, kind), cat["name"])
-            try:
-                resp = get(session, url, timeout=30)
-                items = parse(resp.text, top)
-            except Exception as exc:  # noqa: BLE001
-                errors.append("%s：%s" % (label, (str(exc) or type(exc).__name__)[:90]))
+            # 两个坑：①验证码页返回的是 200 + 3~4KB 内容，HTTP 层重试看不出来，
+            # ②同一个出口 IP 短时间内反复抓会被降级。所以按「解析成不成功」再试一次，
+            # 换 UA 并等 4 秒——2026-12-07 一天连跑三次时，正是这一步救了 2 个掉队的榜。
+            items, last_err = None, None
+            for attempt in range(2):
+                try:
+                    resp = get(session, url, timeout=30)
+                    items = parse(resp.text, top)
+                    break
+                except Exception as exc:  # noqa: BLE001
+                    last_err = exc
+                    if attempt == 0:
+                        rotate_ua(session)
+                        time.sleep(4.0)
+            if items is None:
+                errors.append("%s：%s" % (label, (str(last_err) or type(last_err).__name__)[:90]))
                 continue
             # Amazon 会把废弃节点重定向到父类目，这时拿到的就是总榜。
             # 用总榜前 10 个 ASIN 做指纹，重复的直接丢弃，不假装抓到了子类目。
