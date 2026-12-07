@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T13:01:36+0800",
-  "date": "2026-11-30",
+  "generated_at": "2026-12-07T14:02:24+0800",
+  "date": "2026-12-07",
   "counts": {
     "keywords": 116,
-    "news": 26,
+    "news": 57,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
-    "charts": 12
+    "charts": 11
   },
   "keywords_by_source": {
     "Etsy": 20,
@@ -15,22 +15,24 @@
     "Pinterest Predicts 2026": 36
   },
   "news_by_source": {
-    "雨果网": 8,
-    "亿邦动力": 8,
-    "AMZ123": 8,
+    "雨果网": 12,
+    "亿邦动力": 12,
+    "知无不言": 12,
+    "AMZ123 早报": 7,
+    "AMZ123": 12,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
   },
   "news_mode": "media",
   "etsy_report_dates": [
-    "US:3 November 2026"
+    "US:4 December 2026"
   ],
   "sources": [
     {
       "name": "eRank 月度报告 (US)",
       "status": "成功",
       "count": 20,
-      "note": "报告日期 3 November 2026"
+      "note": "报告日期 4 December 2026"
     },
     {
       "name": "TikTok Shop 官方榜 (US)",
@@ -47,8 +49,8 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 360,
-      "note": "12 个榜 × 前 30 名"
+      "count": 330,
+      "note": "新品榜 · 家居厨房总榜：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
     },
     {
       "name": "Exploding Topics",
@@ -60,7 +62,7 @@
       "name": "NRF 假日调查",
       "status": "成功",
       "count": 4,
-      "note": "抽到 5 组数字"
+      "note": "抽到 3 组数字"
     },
     {
       "name": "Pinterest Predicts",
@@ -77,20 +79,26 @@
     {
       "name": "雨果网",
       "status": "成功",
-      "count": 8,
-      "note": "首页头条/最新 8 条"
+      "count": 12,
+      "note": "首页头条/最新 12 条"
     },
     {
       "name": "亿邦动力",
       "status": "成功",
-      "count": 8,
-      "note": "跨境电商频道 8 条"
+      "count": 12,
+      "note": "跨境电商频道 12 条"
     },
     {
       "name": "AMZ123",
       "status": "成功",
-      "count": 8,
-      "note": "跨境快讯 8 条"
+      "count": 19,
+      "note": "跨境快讯 19 条"
+    },
+    {
+      "name": "知无不言",
+      "status": "成功",
+      "count": 12,
+      "note": "社区首页 12 条（其中出口美国相关 7 条）"
     },
     {
       "name": "Amazon 卖家公告",

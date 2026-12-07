@@ -16,7 +16,7 @@
     "note": "Etsy 本月第 2 名"
   },
   {
-    "keyword": "crochet pattern",
+    "keyword": "gift",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -24,7 +24,7 @@
     "note": "Etsy 本月第 3 名"
   },
   {
-    "keyword": "digital products",
+    "keyword": "crochet pattern",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -32,7 +32,7 @@
     "note": "Etsy 本月第 4 名"
   },
   {
-    "keyword": "halloween",
+    "keyword": "digital products",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -40,7 +40,7 @@
     "note": "Etsy 本月第 5 名"
   },
   {
-    "keyword": "wall art",
+    "keyword": "ornament",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -48,7 +48,7 @@
     "note": "Etsy 本月第 6 名"
   },
   {
-    "keyword": "tshirt",
+    "keyword": "wall art",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -56,7 +56,7 @@
     "note": "Etsy 本月第 7 名"
   },
   {
-    "keyword": "png",
+    "keyword": "personalized gift",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -64,7 +64,7 @@
     "note": "Etsy 本月第 8 名"
   },
   {
-    "keyword": "furniture",
+    "keyword": "tshirt",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -72,7 +72,7 @@
     "note": "Etsy 本月第 9 名"
   },
   {
-    "keyword": "necklace",
+    "keyword": "gta 6",
     "source": "Etsy",
     "site": "US",
     "type": "大词",
@@ -80,7 +80,7 @@
     "note": "Etsy 本月第 10 名"
   },
   {
-    "keyword": "pokemon",
+    "keyword": "christmas decor",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -88,7 +88,7 @@
     "note": "Etsy 本月第 11 名"
   },
   {
-    "keyword": "jewelry",
+    "keyword": "stickers",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -96,7 +96,7 @@
     "note": "Etsy 本月第 12 名"
   },
   {
-    "keyword": "personalized gift",
+    "keyword": "christmas png",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -104,7 +104,7 @@
     "note": "Etsy 本月第 13 名"
   },
   {
-    "keyword": "stickers",
+    "keyword": "advent calendar",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -112,7 +112,7 @@
     "note": "Etsy 本月第 14 名"
   },
   {
-    "keyword": "mug",
+    "keyword": "furniture",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -120,7 +120,7 @@
     "note": "Etsy 本月第 15 名"
   },
   {
-    "keyword": "planner",
+    "keyword": "pokemon",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -128,7 +128,7 @@
     "note": "Etsy 本月第 16 名"
   },
   {
-    "keyword": "sweatshirt",
+    "keyword": "png",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -136,7 +136,7 @@
     "note": "Etsy 本月第 17 名"
   },
   {
-    "keyword": "earrings",
+    "keyword": "crochet",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -144,7 +144,7 @@
     "note": "Etsy 本月第 18 名"
   },
   {
-    "keyword": "digital",
+    "keyword": "necklace",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -152,7 +152,7 @@
     "note": "Etsy 本月第 19 名"
   },
   {
-    "keyword": "poster",
+    "keyword": "keychain",
     "source": "Etsy",
     "site": "US",
     "type": "长尾",
@@ -172,6 +172,20 @@
     "growth_12m": 1150,
     "recent_6m": 650,
     "monthly_volume": 2900
+  },
+  {
+    "keyword": "Red light shower head",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 5400,
+    "note": "12 个月 +1138% · 近 6 个月 +50% · 月搜 5,400 · 更新 2026-12-05",
+    "link": "https://explodingtopics.com/topic/red-light-shower-head",
+    "description": "Showerhead product that combines red and near-infrared LED lighting with water filtration, positioned as a wellness or beauty accessory. It integrates light exp",
+    "growth_12m": 1138,
+    "recent_6m": 50,
+    "monthly_volume": 5400
   },
   {
     "keyword": "Magnetic Shelf",
@@ -342,6 +356,20 @@
     "monthly_volume": 18100
   },
   {
+    "keyword": "Talking out of Turn",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 4400,
+    "note": "12 个月 +128% · 近 6 个月 +59% · 月搜 4,400 · 更新 2026-12-04",
+    "link": "https://explodingtopics.com/topic/talking-out-of-turn",
+    "description": "Brand specializing in the creation and sale of totes, pouches, and desk products. Talking Out of Turn differentiates itself by offering a variety of colorful an",
+    "growth_12m": 128,
+    "recent_6m": 59,
+    "monthly_volume": 4400
+  },
+  {
     "keyword": "Foam sprayer",
     "source": "Exploding Topics",
     "site": "US",
@@ -354,20 +382,6 @@
     "growth_12m": 123,
     "recent_6m": 176,
     "monthly_volume": 49500
-  },
-  {
-    "keyword": "Talking out of Turn",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 5400,
-    "note": "12 个月 +109% · 近 6 个月 +52% · 月搜 5,400 · 更新 2026-11-04",
-    "link": "https://explodingtopics.com/topic/talking-out-of-turn",
-    "description": "Brand specializing in the creation and sale of totes, pouches, and desk products. Talking Out of Turn differentiates itself by offering a variety of colorful an",
-    "growth_12m": 109,
-    "recent_6m": 52,
-    "monthly_volume": 5400
   },
   {
     "keyword": "Arched mirror",
@@ -404,7 +418,7 @@
     "type": "长尾",
     "competition": "",
     "volume": 27100,
-    "note": "12 个月 +97% · 近 6 个月 +50% · 月搜 27,100 · 更新 2026-11-04",
+    "note": "12 个月 +97% · 近 6 个月 +50% · 月搜 27,100 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/rattan-basket",
     "description": "A woven container made from the stems of the rattan vine, known for its durability and flexibility. Rattan baskets are valued for their natural aesthetic and st",
     "growth_12m": 97,
@@ -445,13 +459,27 @@
     "site": "US",
     "type": "长尾",
     "competition": "",
-    "volume": 14800,
-    "note": "12 个月 +94% · 近 6 个月 +19% · 月搜 14,800 · 更新 2026-11-04",
+    "volume": 22200,
+    "note": "12 个月 +94% · 近 6 个月 +19% · 月搜 22,200 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/scent-beads",
     "description": "Dissolvable beads or crystals used in washing machines to enhance and extend the fragrance of clothes, towels, and bedding. They come in a variety of fragrances",
     "growth_12m": 94,
     "recent_6m": 19,
-    "monthly_volume": 14800
+    "monthly_volume": 22200
+  },
+  {
+    "keyword": "papablic",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 12100,
+    "note": "12 个月 +80% · 近 6 个月 -9% · 月搜 12,100 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/papablic",
+    "description": "Papablic is a brand that focuses on providing parenting products and promoting active fatherhood. The brand differentiates itself by encouraging fathers to take",
+    "growth_12m": 80,
+    "recent_6m": -9,
+    "monthly_volume": 12100
   },
   {
     "keyword": "Mobile dog grooming",
@@ -515,13 +543,13 @@
     "site": "US",
     "type": "长尾",
     "competition": "",
-    "volume": 22200,
-    "note": "12 个月 +50% · 近 6 个月 -5% · 月搜 22,200 · 更新 2026-11-04",
+    "volume": 33100,
+    "note": "12 个月 +50% · 近 6 个月 -5% · 月搜 33,100 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/heated-eye-mask",
     "description": "A heated eye mask is a device designed to provide relief from dry eyes and other eye conditions by applying gentle heat to the eye area. These masks often featu",
     "growth_12m": 50,
     "recent_6m": -5,
-    "monthly_volume": 22200
+    "monthly_volume": 33100
   },
   {
     "keyword": "Funky mirror",
@@ -571,13 +599,13 @@
     "site": "US",
     "type": "大词",
     "competition": "",
-    "volume": 246000,
-    "note": "12 个月 +45% · 近 6 个月 +19% · 月搜 246,000 · 更新 2026-11-04",
+    "volume": 301000,
+    "note": "12 个月 +45% · 近 6 个月 +19% · 月搜 301,000 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/osmanthus",
     "description": "Osmanthus is a flowering plant known for its small, highly fragrant blossoms, particularly varieties of Osmanthus fragrans native to parts of Asia. Its flowers ",
     "growth_12m": 45,
     "recent_6m": 19,
-    "monthly_volume": 246000
+    "monthly_volume": 301000
   },
   {
     "keyword": "No Drill Curtain Rod Brackets",
@@ -613,13 +641,13 @@
     "site": "US",
     "type": "长尾",
     "competition": "",
-    "volume": 14800,
-    "note": "12 个月 +40% · 近 6 个月 +25% · 月搜 14,800 · 更新 2026-11-04",
+    "volume": 40500,
+    "note": "12 个月 +40% · 近 6 个月 +25% · 月搜 40,500 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/under-desk-foot-rest",
     "description": "Ergonomic accessory designed to improve comfort for individuals who spend long periods seated at a desk or workstation. It helps align posture by providing supp",
     "growth_12m": 40,
     "recent_6m": 25,
-    "monthly_volume": 14800
+    "monthly_volume": 40500
   },
   {
     "keyword": "Coverless duvet",
@@ -692,6 +720,20 @@
     "monthly_volume": 6600
   },
   {
+    "keyword": "midea",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "大词",
+    "competition": "",
+    "volume": 673000,
+    "note": "12 个月 +27% · 近 6 个月 -20% · 月搜 673,000 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/midea",
+    "description": "Chinese multinational corporation specializing in the production of electrical appliances, including air conditioners, refrigerators, washing machines, and smal",
+    "growth_12m": 27,
+    "recent_6m": -20,
+    "monthly_volume": 673000
+  },
+  {
     "keyword": "Meat Masher",
     "source": "Exploding Topics",
     "site": "US",
@@ -712,7 +754,7 @@
     "type": "长尾",
     "competition": "",
     "volume": 2400,
-    "note": "12 个月 +24% · 近 6 个月 -23% · 月搜 2,400 · 更新 2026-11-04",
+    "note": "12 个月 +24% · 近 6 个月 -23% · 月搜 2,400 · 更新 2026-12-04",
     "link": "https://explodingtopics.com/topic/anti-colic-baby-bottle",
     "description": "A baby bottle designed to minimize the amount of air ingested by infants during feeding, thereby reducing gas bubbles in the stomach. This type of bottle helps ",
     "growth_12m": 24,
@@ -732,6 +774,20 @@
     "growth_12m": 24,
     "recent_6m": -28,
     "monthly_volume": 22200
+  },
+  {
+    "keyword": "Gourmand scent",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 8100,
+    "note": "12 个月 +23% · 近 6 个月 +20% · 月搜 8,100 · 更新 2026-11-24",
+    "link": "https://explodingtopics.com/topic/gourmand-scent",
+    "description": "Perfumes characterized by sweet, edible notes such as vanilla, chocolate, and caramel, designed to evoke dessert-like aromas. These scents are distinguished by ",
+    "growth_12m": 23,
+    "recent_6m": 20,
+    "monthly_volume": 8100
   },
   {
     "keyword": "Microwave air fryer",
@@ -790,6 +846,20 @@
     "monthly_volume": 246000
   },
   {
+    "keyword": "heroclip",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 8100,
+    "note": "12 个月 +20% · 近 6 个月 -36% · 月搜 8,100 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/heroclip",
+    "description": "Versatile gear clip designed to help manage and organize outdoor gear. It supports up to 100 lbs and is ideal for hanging bulky and heavy items like kayaks, coo",
+    "growth_12m": 20,
+    "recent_6m": -36,
+    "monthly_volume": 8100
+  },
+  {
     "keyword": "Wall panelling",
     "source": "Exploding Topics",
     "site": "US",
@@ -802,6 +872,34 @@
     "growth_12m": 18,
     "recent_6m": 28,
     "monthly_volume": 673000
+  },
+  {
+    "keyword": "Japandi",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "大词",
+    "competition": "",
+    "volume": 135000,
+    "note": "12 个月 +18% · 近 6 个月 -20% · 月搜 135,000 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/japandi",
+    "description": "Design aesthetic that blends the minimalism and natural elements of Japanese and Scandinavian styles, emphasizing simplicity, functionality, and a calming atmos",
+    "growth_12m": 18,
+    "recent_6m": -20,
+    "monthly_volume": 135000
+  },
+  {
+    "keyword": "imusa",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 49500,
+    "note": "12 个月 +14% · 近 6 个月 -37% · 月搜 49,500 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/imusa",
+    "description": "Brand specializing in cookware and kitchen appliances, known for its products that cater to Latin American cuisine. IMUSA differentiates itself by offering a wi",
+    "growth_12m": 14,
+    "recent_6m": -37,
+    "monthly_volume": 49500
   },
   {
     "keyword": "Barndo",
@@ -874,20 +972,6 @@
     "monthly_volume": 720
   },
   {
-    "keyword": "Japandi",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "大词",
-    "competition": "",
-    "volume": 135000,
-    "note": "12 个月 +9% · 近 6 个月 -28% · 月搜 135,000 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/japandi",
-    "description": "Design aesthetic that blends the minimalism and natural elements of Japanese and Scandinavian styles, emphasizing simplicity, functionality, and a calming atmos",
-    "growth_12m": 9,
-    "recent_6m": -28,
-    "monthly_volume": 135000
-  },
-  {
     "keyword": "Umow",
     "source": "Exploding Topics",
     "site": "US",
@@ -902,102 +986,18 @@
     "monthly_volume": 12100
   },
   {
-    "keyword": "Bioactive terrarium",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 4400,
-    "note": "12 个月 +3% · 近 6 个月 -27% · 月搜 4,400 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/bioactive-terrarium",
-    "description": "A self-sustaining ecosystem designed to mimic natural environments, incorporating animals and various microorganisms. This setup often includes live plants, ben",
-    "growth_12m": 3,
-    "recent_6m": -27,
-    "monthly_volume": 4400
-  },
-  {
-    "keyword": "Soundproofing",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 27100,
-    "note": "12 个月 -1% · 近 6 个月 -18% · 月搜 27,100 · 更新 2026-11-04",
-    "link": "https://explodingtopics.com/topic/soundproofing",
-    "description": "Soundproofing involves various techniques and materials designed to reduce or block sound transmission from one area to another. Common methods include the use ",
-    "growth_12m": -1,
-    "recent_6m": -18,
-    "monthly_volume": 27100
-  },
-  {
-    "keyword": "blurams",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 9900,
-    "note": "12 个月 -1% · 近 6 个月 -24% · 月搜 9,900 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/blurams",
-    "description": "Brand specializing in smart home security products, including smart home security cameras, smart video doorbells, and indoor and outdoor WiFi cameras. Blurams d",
-    "growth_12m": -1,
-    "recent_6m": -24,
-    "monthly_volume": 9900
-  },
-  {
     "keyword": "The Pink Stuff",
     "source": "Exploding Topics",
     "site": "US",
     "type": "大词",
     "competition": "",
     "volume": 135000,
-    "note": "12 个月 -3% · 近 6 个月 -33% · 月搜 135,000 · 更新 2026-11-16",
+    "note": "12 个月 +7% · 近 6 个月 -29% · 月搜 135,000 · 更新 2026-11-16",
     "link": "https://explodingtopics.com/topic/the-pink-stuff",
     "description": "Versatile and effective cleaning product available in both paste and liquid spray forms. It is highly rated by users for its ability to tackle various household",
-    "growth_12m": -3,
-    "recent_6m": -33,
+    "growth_12m": 7,
+    "recent_6m": -29,
     "monthly_volume": 135000
-  },
-  {
-    "keyword": "Macanta",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 720,
-    "note": "12 个月 -5% · 近 6 个月 +7% · 月搜 720 · 更新 2026-11-04",
-    "link": "https://explodingtopics.com/topic/macanta",
-    "description": "Resort-style community located in Castle Rock, Colorado, featuring a collection of single and two-story homes. Macanta offers homes ranging from 1,700 to 4,200 ",
-    "growth_12m": -5,
-    "recent_6m": 7,
-    "monthly_volume": 720
-  },
-  {
-    "keyword": "Togo sofa",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "大词",
-    "competition": "",
-    "volume": 60500,
-    "note": "12 个月 -7% · 近 6 个月 -7% · 月搜 60,500 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/togo-sofa",
-    "description": "A distinctive piece of furniture designed by Michel Ducaroy for Ligne Roset in 1973, known for its unique design and comfort. It features a hunk of foam generou",
-    "growth_12m": -7,
-    "recent_6m": -7,
-    "monthly_volume": 60500
-  },
-  {
-    "keyword": "Fold out desk",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 6600,
-    "note": "12 个月 -8% · 近 6 个月 -33% · 月搜 6,600 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/fold-out-desk",
-    "description": "A fold-out desk is a space-saving furniture item designed to provide a functional work surface that can be folded away when not in use. These desks are often mo",
-    "growth_12m": -8,
-    "recent_6m": -33,
-    "monthly_volume": 6600
   },
   {
     "keyword": "Cool Blue",
