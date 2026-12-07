@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07 14:12",
-  "generated_at": "2026-12-07T14:12:15+0800",
+  "updated": "2026-12-07 14:21",
+  "generated_at": "2026-12-07T14:21:25+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -1123,292 +1123,12 @@
       ]
     },
     {
-      "key": "bestsellers_decor",
-      "name": "畅销榜 · 家居装饰",
-      "platform": "amazon",
-      "status": "ok",
-      "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-07 14:11",
-      "items": [
-        {
-          "rank": 1,
-          "title": "Yankee Candle MidSummer&#x27;s Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn",
-          "price": "$32.95",
-          "rating": "4.6",
-          "reviews": "2,515",
-          "asin": "B0F3DQSZKT",
-          "url": "https://www.amazon.com/dp/B0F3DQSZKT"
-        },
-        {
-          "rank": 2,
-          "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "45,792",
-          "asin": "B0BQR2BQYZ",
-          "url": "https://www.amazon.com/dp/B0BQR2BQYZ"
-        },
-        {
-          "rank": 3,
-          "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11&quot; display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "9,887",
-          "asin": "B0DC91H3JK",
-          "url": "https://www.amazon.com/dp/B0DC91H3JK"
-        },
-        {
-          "rank": 4,
-          "title": "Yankee Candle Balsam &amp; Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Gi",
-          "price": "$32.00",
-          "rating": "4.6",
-          "reviews": "3,145",
-          "asin": "B0F3DPXQP1",
-          "url": "https://www.amazon.com/dp/B0F3DPXQP1"
-        },
-        {
-          "rank": 5,
-          "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gi",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "12,776",
-          "asin": "B0CTJGJL2T",
-          "url": "https://www.amazon.com/dp/B0CTJGJL2T"
-        },
-        {
-          "rank": 6,
-          "title": "OLANLY Bathroom Rugs 30x20, Extra Soft Absorbent Chenille Bath Rugs | Grey, Quick-Drying Rubber Backing, Machine Washable Bath Mat for Bathroom Floor, Tub and Shower, Home Decor Ac",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "57,321",
-          "asin": "B0CFGYFCYL",
-          "url": "https://www.amazon.com/dp/B0CFGYFCYL"
-        },
-        {
-          "rank": 7,
-          "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "47,721",
-          "asin": "B0BFC7WQ6R",
-          "url": "https://www.amazon.com/dp/B0BFC7WQ6R"
-        },
-        {
-          "rank": 8,
-          "title": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "74,876",
-          "asin": "B09B2SBHQK",
-          "url": "https://www.amazon.com/dp/B09B2SBHQK"
-        },
-        {
-          "rank": 9,
-          "title": "Yankee Candle Vanilla Cupcake Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Gifta",
-          "price": "$29.99",
-          "rating": "4.6",
-          "reviews": "1,281",
-          "asin": "B0F3DPKTVT",
-          "url": "https://www.amazon.com/dp/B0F3DPKTVT"
-        },
-        {
-          "rank": 10,
-          "title": "Candle Warmer Lamp with Timer Home Decor Birthday Gifts for Women | Dimmable Candle Warmer for Jar Candles, Height Adjustable Wax Warmer,Christmas Decorations House Warming Gifts N",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "7,754",
-          "asin": "B0DZFGTCLR",
-          "url": "https://www.amazon.com/dp/B0DZFGTCLR"
-        },
-        {
-          "rank": 11,
-          "title": "Utopia Bedding 18x18 pillow inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for bed, sofa &amp; couch, Extra Filled, Supportive &amp; F",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "220,528",
-          "asin": "B01NBNDC1T",
-          "url": "https://www.amazon.com/dp/B01NBNDC1T"
-        },
-        {
-          "rank": 12,
-          "title": "Sattiyrch 15 Inch Steel Wreath Hanger for Front Door, Over the Door Hook | 0.039-Inch Ultra-Slim Profile, Fits Doors up to 2 Inches Thick, Supports 22 lbs; No Drilling or Screws,Bl",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "30,773",
-          "asin": "B07H4HHNQK",
-          "url": "https://www.amazon.com/dp/B07H4HHNQK"
-        },
-        {
-          "rank": 13,
-          "title": "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dual Power, Clear View for Makeup, Skincare. Dorm Room Essentials. Birthday Gifts for W",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "22,129",
-          "asin": "B09F2J4SX1",
-          "url": "https://www.amazon.com/dp/B09F2J4SX1"
-        },
-        {
-          "rank": 14,
-          "title": "LaVie Home 11x14 Picture Frame for Wall Display, 11 x 14 Black Picture Frame with HD Plexiglass, 11 by 14 Poster Frame 1 Pack, Display Frame for Vertical or Horizontal, Classic Col",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "12,612",
-          "asin": "B0D4LNZJ5K",
-          "url": "https://www.amazon.com/dp/B0D4LNZJ5K"
-        },
-        {
-          "rank": 15,
-          "title": "Utopia Bedding Throw Pillows, Decorative 18x18 pillow inserts, Set of 4 | Down alternative pillow insert with plush fluffy fill for beds sofas couches and chairs. Suitable for indo",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "129,652",
-          "asin": "B0714K41PB",
-          "url": "https://www.amazon.com/dp/B0714K41PB"
-        },
-        {
-          "rank": 16,
-          "title": "60 Positive Pickle Cards Jar, Stocking Stuffers, White Elephant Gifts, Birthday Gifts For Women, Teens, Adults, Christmas Gift For Women Mom, Teen Girl Gift Trendy Stuff",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "2,080",
-          "asin": "B0DTQ34TKQ",
-          "url": "https://www.amazon.com/dp/B0DTQ34TKQ"
-        },
-        {
-          "rank": 17,
-          "title": "12Pcs Burgundy Velvet Ribbon Bows Christmas Tree Decorations,5in x 10in Xmas Ornaments for Tree Home Party Front Door Wreath Garland Holiday Decor",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "1,394",
-          "asin": "B0FP16QMYR",
-          "url": "https://www.amazon.com/dp/B0FP16QMYR"
-        },
-        {
-          "rank": 18,
-          "title": "BAYKA Black Floating Shelves 15.7in, Set of 3, Wall Mount Wood Shelf | Easy Install, Space Saving, Hidden Bracket, Wall Shelving for Lego Plant Dorm Laundry Display, Over The Toile",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "11,963",
-          "asin": "B0BQHV84H6",
-          "url": "https://www.amazon.com/dp/B0BQHV84H6"
-        },
-        {
-          "rank": 19,
-          "title": "Yankee Candle Sparkling Cinnamon Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Gi",
-          "price": "$31.48",
-          "rating": "4.6",
-          "reviews": "1,308",
-          "asin": "B0F3DRYY1N",
-          "url": "https://www.amazon.com/dp/B0F3DRYY1N"
-        },
-        {
-          "rank": 20,
-          "title": "Seenlast Candle Warmer Lamp with Timer, Christmas Birthday Gifts for Women | Dimmable＆Height Adjustable Wax Warmer for Jar Candle, 2/4/8H Auto-Off, Vintage Home Bedroom Decor, Gift",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "4,769",
-          "asin": "B0CDRDK6MR",
-          "url": "https://www.amazon.com/dp/B0CDRDK6MR"
-        },
-        {
-          "rank": 21,
-          "title": "Rabenda Rug Tape Gripper for Hardwood Floors No Damage, 12 Pcs Carpet Tape | Double Sided Rug Stickers for Wood Floor, Non Slip Rug Pads for Area Rugs, Reusable, Keeps Corners Flat",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "42,591",
-          "asin": "B092VC7VK2",
-          "url": "https://www.amazon.com/dp/B092VC7VK2"
-        },
-        {
-          "rank": 22,
-          "title": "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, OEKO-TEX Certified | HuffPost 2026 Shopping Awards Winner, 3.8M Sold, Absorbent Chenille Bathmat, Bath Rug Mat, Bathroom Mats",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "95,193",
-          "asin": "B07FPQZG6V",
-          "url": "https://www.amazon.com/dp/B07FPQZG6V"
-        },
-        {
-          "rank": 23,
-          "title": "Hatch Restore 3 | Science-Backed Sleep Audio, Circadian Lighting (Putty) | White noise machine &amp; sunrise alarm light, 80+ sleep sounds, screen-free bedtime routine with meditat",
-          "price": "",
-          "rating": "4.1",
-          "reviews": "3,537",
-          "asin": "B0DLLSCVZW",
-          "url": "https://www.amazon.com/dp/B0DLLSCVZW"
-        },
-        {
-          "rank": 24,
-          "title": "Milimot 24 Pcs Burgundy Velvet Bows,5x7 Inch Dark Red Christmas Tree Bows | Burgundy Bows for Christmas Tree,Pre-Tied Velvet Bows for Tree Ornaments,Gift Wrapping,Wreath,Vintage Ho",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "175",
-          "asin": "B0H944QP73",
-          "url": "https://www.amazon.com/dp/B0H944QP73"
-        },
-        {
-          "rank": 25,
-          "title": "Scentsicles White Winter Fir Scented Christmas Ornaments 2 Pack | 12 Sticks and Hooks Total",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "7,532",
-          "asin": "B015DJ5JV2",
-          "url": "https://www.amazon.com/dp/B015DJ5JV2"
-        },
-        {
-          "rank": 26,
-          "title": "Bath &amp; Body Works 3-Wick Candle, Mahogany Teakwood Intense, 2 Pack | Room-Filling Warm Home Scent with Strong Throw, Exclusively Fragranced Soy Wax Blend, Burns Up to 45 Hours,",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "9,293",
-          "asin": "B07K2S7HBT",
-          "url": "https://www.amazon.com/dp/B07K2S7HBT"
-        },
-        {
-          "rank": 27,
-          "title": "2x6 Hallway Washable Runner Rug : Vintage Soft Kitchen Laundry Runner with Non Slip Backing Farmhouse Entryway Living Room Floor Mat Stain Resistant Carpet for Bedroom Bathroom Dis",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "12,031",
-          "asin": "B0D89V1RX1",
-          "url": "https://www.amazon.com/dp/B0D89V1RX1"
-        },
-        {
-          "rank": 28,
-          "title": "OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft | Soft Fluffy Shaggy Bedside Rug, Indoor Floor Carpet for Kids, Girls and Boys, Dorms, Aesthetic Home Decor",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "13,179",
-          "asin": "B0D9GFYJBV",
-          "url": "https://www.amazon.com/dp/B0D9GFYJBV"
-        },
-        {
-          "rank": 29,
-          "title": "Wreath Hanger,Christmas Decorations Adjustable Wreath Hanger for Front Door | Over The Door Hooks Organizer 20 lbs, Home Decor from 14.9-25&quot; Larger Doors Wreaths Hanger Hallow",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "5,379",
-          "asin": "B07F897P1G",
-          "url": "https://www.amazon.com/dp/B07F897P1G"
-        },
-        {
-          "rank": 30,
-          "title": "Scentsicles White Winter Fir Scented Christmas Ornaments | 6 Sticks and Hooks Total",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "6,933",
-          "asin": "B014J7UQ9E",
-          "url": "https://www.amazon.com/dp/B014J7UQ9E"
-        }
-      ]
-    },
-    {
       "key": "new-releases_decor",
       "name": "新品榜 · 家居装饰",
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -1688,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:20",
       "items": [
         {
           "rank": 1,
@@ -1968,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:21",
       "items": [
         {
           "rank": 1,
@@ -2243,292 +1963,12 @@
       ]
     },
     {
-      "key": "bestsellers_kitchen",
-      "name": "畅销榜 · 厨房餐厅",
-      "platform": "amazon",
-      "status": "ok",
-      "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-07 14:11",
-      "items": [
-        {
-          "rank": 1,
-          "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wa",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "149,741",
-          "asin": "B085DTZQNZ",
-          "url": "https://www.amazon.com/dp/B085DTZQNZ"
-        },
-        {
-          "rank": 2,
-          "title": "Bounty Paper Towels Quick Size, White, 16 Family Rolls = 40 Regular Rolls",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "239,050",
-          "asin": "B079VP6DH5",
-          "url": "https://www.amazon.com/dp/B079VP6DH5"
-        },
-        {
-          "rank": 3,
-          "title": "Nespresso Vertuo, Variety Pack, Mixed Roast, 30-Count Coffee Pods | Mixed-Roast Coffee Capsules, Spicy, woody, cereal and honeyed notes",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "68,329",
-          "asin": "B01N05APQY",
-          "url": "https://www.amazon.com/dp/B01N05APQY"
-        },
-        {
-          "rank": 4,
-          "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "27,642",
-          "asin": "B0DQYR6X8R",
-          "url": "https://www.amazon.com/dp/B0DQYR6X8R"
-        },
-        {
-          "rank": 5,
-          "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwashe",
-          "price": "$41.82",
-          "rating": "4.6",
-          "reviews": "22,269",
-          "asin": "B0CQVWW5QK",
-          "url": "https://www.amazon.com/dp/B0CQVWW5QK"
-        },
-        {
-          "rank": 6,
-          "title": "Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging May Vary",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "64,181",
-          "asin": "B0C2CY22B8",
-          "url": "https://www.amazon.com/dp/B0C2CY22B8"
-        },
-        {
-          "rank": 7,
-          "title": "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls, 108 Sheets Per Roll | Absorbent, Deep-Cleaning Ridges, Virtually Lint-Free, Reliable",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "51,381",
-          "asin": "B0DF8RSVJK",
-          "url": "https://www.amazon.com/dp/B0DF8RSVJK"
-        },
-        {
-          "rank": 8,
-          "title": "Lavazza Super Crema Whole Bean Coffee, Medium Espresso Roast, Arabica and Robusta Blend, 2.2 lb Bag, Package May Vary (Pack of 1)",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "44,203",
-          "asin": "B000SDKDM4",
-          "url": "https://www.amazon.com/dp/B000SDKDM4"
-        },
-        {
-          "rank": 9,
-          "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insu",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "15,359",
-          "asin": "B0FK124QCT",
-          "url": "https://www.amazon.com/dp/B0FK124QCT"
-        },
-        {
-          "rank": 10,
-          "title": "Dixie Paper Plates 8.5 Inch, Medium Disposable Plates, 90 Count | Durable paper plates, microwave-safe, soak-proof, cut-resistant, party plates, dessert plates, picnics, easy clean",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "70,313",
-          "asin": "B0748J34WZ",
-          "url": "https://www.amazon.com/dp/B0748J34WZ"
-        },
-        {
-          "rank": 11,
-          "title": "Amazon Basics 2-Ply Flex-Sheets Paper Towels, 12 Basics Rolls = 40 Regular Rolls, Everyday Value with 150 Sheets per Roll, Packaging May Vary",
-          "price": "",
-          "rating": "4.1",
-          "reviews": "77,492",
-          "asin": "B09BWFX1L6",
-          "url": "https://www.amazon.com/dp/B09BWFX1L6"
-        },
-        {
-          "rank": 12,
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "208,918",
-          "asin": "B0CJZW65R3",
-          "url": "https://www.amazon.com/dp/B0CJZW65R3"
-        },
-        {
-          "rank": 13,
-          "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls | Strong, absorbent, and durable to tackle any tough mess",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "9,148",
-          "asin": "B0DFHMZ922",
-          "url": "https://www.amazon.com/dp/B0DFHMZ922"
-        },
-        {
-          "rank": 14,
-          "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "16,930",
-          "asin": "B0DF472VMZ",
-          "url": "https://www.amazon.com/dp/B0DF472VMZ"
-        },
-        {
-          "rank": 15,
-          "title": "Bounty Essentials Select-A-Size Paper Towels, 6 Double Rolls, White, 108 Sheets Per Roll",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "26,238",
-          "asin": "B0CZ5THL73",
-          "url": "https://www.amazon.com/dp/B0CZ5THL73"
-        },
-        {
-          "rank": 16,
-          "title": "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "19,216",
-          "asin": "B07NYQ6ML7",
-          "url": "https://www.amazon.com/dp/B07NYQ6ML7"
-        },
-        {
-          "rank": 17,
-          "title": "Bounty Paper Napkins, White, 200 Count, Packaging may vary",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "43,983",
-          "asin": "B000VCFB0G",
-          "url": "https://www.amazon.com/dp/B000VCFB0G"
-        },
-        {
-          "rank": 18,
-          "title": "Sparkle Pick-A-Size Paper Towels, 2-Ply, 6 Double Rolls, 660 Sheets | Strong, absorbent kitchen paper towels for wiping spills and quick cleanups, kitchen towels for everyday clean",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "57,832",
-          "asin": "B09NW92T8Q",
-          "url": "https://www.amazon.com/dp/B09NW92T8Q"
-        },
-        {
-          "rank": 19,
-          "title": "Twinings English Breakfast Black Tea Individually Wrapped Bags, 100 Count (Pack of 1), Smooth, Flavourful, and Robust, Caffeinated, Enjoy Hot or Iced, 100 Teabags",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "20,402",
-          "asin": "B001GM60LE",
-          "url": "https://www.amazon.com/dp/B001GM60LE"
-        },
-        {
-          "rank": 20,
-          "title": "Nespresso Vertuo, Barista Flavored Pack, Medium Roast, 30-Count Coffee Pods | Medium-Roast Coffee Capsules, Caramel, roasted hazelnut and sweet vanilla flavors",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "9,689",
-          "asin": "B0BZJVFFNM",
-          "url": "https://www.amazon.com/dp/B0BZJVFFNM"
-        },
-        {
-          "rank": 21,
-          "title": "Dixie Ultra Large Paper Plates 10 Inch, Heavy Duty Disposable Plates, 172ct | Large paper plates: microwave-safe; sturdy disposable dinner plates; durable, soak-proof, cut resistan",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "41,000",
-          "asin": "B099BWGZBP",
-          "url": "https://www.amazon.com/dp/B099BWGZBP"
-        },
-        {
-          "rank": 22,
-          "title": "MED PRIDE Blue Nitrile Exam Gloves Latex &amp; Powder-Free, Medium, 100 Count | Medical Gloves, Non-Sterile, Textured Fingertips, Ambidextrous, for Healthcare, Dental, Tattoo &amp;",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "105,589",
-          "asin": "B00GS8W3T4",
-          "url": "https://www.amazon.com/dp/B00GS8W3T4"
-        },
-        {
-          "rank": 23,
-          "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof (IP67), Pre-Calibrated &amp; Read",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "93,834",
-          "asin": "B00S93EQUK",
-          "url": "https://www.amazon.com/dp/B00S93EQUK"
-        },
-        {
-          "rank": 24,
-          "title": "Sparkle Tear-A-Square Paper Towels, 12 Double Rolls - Strong 2-Ply Towels for Kitchen Cleanup and Everyday Messes",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "58,242",
-          "asin": "B0FN5154SV",
-          "url": "https://www.amazon.com/dp/B0FN5154SV"
-        },
-        {
-          "rank": 25,
-          "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Brown Leopard | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "7,592",
-          "asin": "B0H136VQCZ",
-          "url": "https://www.amazon.com/dp/B0H136VQCZ"
-        },
-        {
-          "rank": 26,
-          "title": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot &amp; Extra Wide, Oatmilk",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "23,876",
-          "asin": "B0CYJBB2JQ",
-          "url": "https://www.amazon.com/dp/B0CYJBB2JQ"
-        },
-        {
-          "rank": 27,
-          "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Blush Pink, 20 oz | Personal 20-Oz. Size, Spill-Free Lid, Soft-Touch Exterior, Dishwasher-Safe Parts",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "14,113",
-          "asin": "B09BDGQYW5",
-          "url": "https://www.amazon.com/dp/B09BDGQYW5"
-        },
-        {
-          "rank": 28,
-          "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam Maker Stick, Hand Blender Whisker, Hand Frother for Protein",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "239,193",
-          "asin": "B082314NFL",
-          "url": "https://www.amazon.com/dp/B082314NFL"
-        },
-        {
-          "rank": 29,
-          "title": "McCafe Premium Roast Medium Roast Coffee, K-Cup Pods, 96 Count | Rich Aroma Smooth Body and Clean Finish, Responsibly Sourced, Compatible with all Keurig Brewers, 4 Packs of 24",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "67,909",
-          "asin": "B08DBYJKVW",
-          "url": "https://www.amazon.com/dp/B08DBYJKVW"
-        },
-        {
-          "rank": 30,
-          "title": "Starbucks K-Cup Coffee Pods, Medium Roast Hot or Iced Coffee, Pike Place Roast, 96 Keurig Pods ​",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "39,999",
-          "asin": "B009GDBNF8",
-          "url": "https://www.amazon.com/dp/B009GDBNF8"
-        }
-      ]
-    },
-    {
       "key": "new-releases_kitchen",
       "name": "新品榜 · 厨房餐厅",
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:21",
       "items": [
         {
           "rank": 1,
@@ -2808,7 +2248,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:21",
       "items": [
         {
           "rank": 1,
@@ -3088,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-07 14:11",
+      "fetchedAt": "2026-12-07 14:21",
       "items": [
         {
           "rank": 1,
@@ -3363,5 +2803,5 @@
       ]
     }
   ],
-  "total": 360
+  "total": 300
 }
