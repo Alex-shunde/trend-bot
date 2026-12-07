@@ -103,18 +103,23 @@ def collect(session, regions):
         url = BASE.format(region=region)
         data, last_err = None, None
         # 这个站偶尔会返回 200 但内容不对（不是完整页面），所以按「内容对不对」重试，
-        # 而不是只看状态码
-        for attempt in range(2):
+        # 而不是只看状态码。
+        # 2026-12-07 实测：正常页约 900KB，被降级时只有 5.5KB 空壳；
+        # 同一天连跑两次（第二次是文档提交顺带触发的）就出现过降级，
+        # 说明除了 UA 还有 IP 频次因素。三次 + 逐次拉长间隔，比两次更扛。
+        for attempt in range(3):
             try:
                 html = get(session, url, retries=2).text
                 data = parse(html, region)
                 break
             except SourceError as err:
                 last_err = err
-                if attempt == 0:
-                    # 换 UA 再试：这个站会按 UA 返回不同版本的页面
+                if attempt < 2:
+                    # 换 UA 再试：这个站会按 UA 返回不同版本的页面；
+                    # 顺手带一个 referer，让它看起来像从 tiktok.com 点进来的
                     rotate_ua(session)
-                    time.sleep(2.5)
+                    session.headers["referer"] = "https://www.tiktok.com/"
+                    time.sleep(3.0 * (attempt + 1))
 
         if data:
             rows.extend(data)
