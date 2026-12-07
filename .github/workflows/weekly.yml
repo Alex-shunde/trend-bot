@@ -8,6 +8,8 @@ on:
     branches: [main]
     paths-ignore:
       - "output/**"
+      # 只改文档不该触发一次完整采集（每次约 3-5 分钟额度）
+      - "**.md"
   schedule:
     - cron: "0 0 * * 1"
   workflow_dispatch:

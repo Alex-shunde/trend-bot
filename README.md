@@ -1,4 +1,4 @@
-# 跨境电商趋势采集（8 个数据源 → 每周 GitHub Actions）
+# 跨境电商趋势采集（9 个数据源 → 每周 GitHub Actions）
 
 每周一在 GitHub Actions 里自动跑一次，产出三样东西：一份 Excel 报表、一份工作台能直接吃的数据包（关键词 / 资讯 / 榜单 JSON）、以及每个数据源的运行日志。因为跑在境外机房，Etsy、TikTok、Pinterest 这些在国内直连不到的站点，在这里能拿到；结果通过 jsDelivr 分发，你在国内打开工作台就能读。
 
@@ -14,26 +14,29 @@
 | **TikTok Shop 美区** | 官方热销榜近 30 天前 19 个商品：销量、评分、店铺、链接 | 官方页面，服务端渲染 | ❌ 需 Actions |
 | **TikTok 话题榜** | 热门话题与播放量（备选，可能失败） | Creative Center，需浏览器兜底 | ❌ 需 Actions |
 | **Rising Trends** | 按增长排名的美国 Google 搜索需求（Pro API） | 官方 API，月更；需 Key | ✅ 能（要 Key） |
-| **跨境资讯** | 雨果网 / 亿邦动力 / AMZ123 / Amazon 官方卖家公告的最新条目：标题、摘要、日期、原文链接 | 四个站点的列表页，每次跑都是最新 | ✅ 能 |
+| **跨境资讯** | 雨果网 / 亿邦动力 / AMZ123 / 知无不言 / Amazon 官方卖家公告的最新条目：标题、摘要、日期、原文链接，外加「出口美国相关性」打分 | 五个站点的列表页，每次跑都是最新 | ✅ 能 |
 
 「国内直连」这一列是**实测**：本机网络下 `explodingtopics.com`、`nrf.com`、`help.erank.com`、`amazon.com`、`www.risingtrends.co` 都能直连；`pinterestpredicts.com`、`shop.tiktok.com`、`www.etsy.com` 解析被拦。所以在 GitHub Actions 里跑，不是为了「绕过反爬」，而是因为这些站在部分网络环境里根本到不了。
 
-## 跨境资讯只认四个常用来源
+## 跨境资讯只认五个常用来源
 
-工作台「跨境资讯」页要的是行业新闻，不是「Etsy 第 2 名升到第 1 名」这种榜单摘要。所以 `news_cn` 这一路单独抓四个站点，写进同一个 `latest_news.json`（字段不变，工作台不用改）：
+工作台「跨境资讯」页要的是行业新闻，不是「Etsy 第 2 名升到第 1 名」这种榜单摘要。所以 `news_cn` 这一路单独抓五个站点，写进同一个 `latest_news.json`：
 
 | 源 | 抓哪儿 | 关键点 |
 | --- | --- | --- |
 | 雨果网 | `cifnews.com` 首页头条 / 最新 | 服务端渲染，时间在 `data-cifnews-time` |
 | 亿邦动力 | `ebrun.com/label/6` 跨境电商频道 | 首次请求返回一段设 `C3VK` Cookie 的 JS，脚本自动带着重试一次 |
-| AMZ123 | `amz123.com/kx` 跨境快讯 | 正文、相对时间、详情链接都在 HTML 里；日期按分组标题（今天 / 昨日）推算 |
+| AMZ123 | `amz123.com/kx` 跨境快讯 | 正文、相对时间、详情链接都在 HTML 里；日期按分组标题（今天 / 昨日）推算。另有「跨境早报」（`a.zb-item`）是一组每日一句话短讯，单独解析、来源标「AMZ123 早报」 |
+| 知无不言 | `wearesellers.com` 卖家社区问答流 | 杂项多（招聘、培训、课程、展会），靠下面的相关性打分挡掉 |
 | Amazon 卖家公告 | `sell.amazon.com/blog/announcements` | **`sellercentral.amazon.com/news` 要卖家账号登录，匿名抓不到**，所以改抓 Amazon 官方公开的公告页（sitemap 有 lastmod） |
 
 规则：
 
-- 三个中文站 + Amazon 公告，每个源取 `per_source` 条（默认 8），按日期倒序合并，跨源同题去重，导出按 30 条封顶。
+- 四个中文站 + Amazon 公告，每个源取 `per_source` 条（默认 12），按日期倒序合并，跨源同题去重，导出按 60 条封顶。
+- 每条打一个「出口美国相关性」分（`fit_score` / `fit_tags` / `relevant`，权重表在 `trendbot/newscn.py` 的 `FIT_WEIGHTS`）：美国 / 关税 / 清关 / 税务 / 亚马逊平台政策 / 物流费用这类加分；招聘、培训班、专题课、展会门票，以及越南 / 印尼 / 欧元区这种跟中国出口美国无关的地域消息减分。打分是**累加命中数**，不是「每层取一个」，所以「亚马逊 + 账号 + 封号」能到 10 分而不是 3 分。
+- 工作台默认不拆页签，一个列表全显示，相关优先排序，不相关的带灰色「相关性低」徽章靠后。
 - 分类按标题关键词判：运费 / 关税 / 航运 → 物流关税；亚马逊 / 新规 / 合规 / 侵权 / FBA → 平台政策；其余 → 行业趋势。
-- 只要 `news_cn` 有内容，资讯包就**只放媒体资讯**，原来的「榜单衍生资讯」不再混进来；四个源全挂时才退回旧逻辑，保证页面不会突然变空。
+- 只要 `news_cn` 有内容，资讯包就**只放媒体资讯**，原来的「榜单衍生资讯」不再混进来；五个源全挂时才退回旧逻辑，保证页面不会突然变空。
 - 单源失败不影响其它源，状态与原因写进 `latest_meta.json` 的 `sources`，工作台同步后会显示在数据源那一行。
 
 ## 先说清楚它能给你什么、不能给你什么
@@ -130,7 +133,7 @@ Key 只存在 Secrets 里，不进代码、不进仓库、不会出现在 Action
 这是整套方案存在的理由，所以说清楚链路：
 
 ```
-GitHub Actions（境外机房）→ 抓 8 个源 → 提交 output/workbench/*.json 回仓库
+GitHub Actions（境外机房）→ 抓 9 个源 → 提交 output/workbench/*.json 回仓库
         ↓
 工作台（本地双击打开，file:// 也能跑）→ 按顺序试这几条路
         ① GitHub 接口 api.github.com（实时，无缓存）← 填了 Token 就走这条
@@ -144,6 +147,7 @@ GitHub Actions（境外机房）→ 抓 8 个源 → 提交 output/workbench/*.j
 - **镜像有缓存，别把它当主源**：jsDelivr 对 `@main` 分支引用有最长 12 小时缓存，实测调 `purge.jsdelivr.net` 也清不干净（返回 finished，内容还是旧的）。所以工作台把 GitHub 接口放第一位，镜像只做兜底。workflow 里仍然会请求一次 purge，算多一层尝试。
 - **拿不到就明说。** 某个源失败时，`latest_meta.json` 里会写 `status=失败` 和原因，工作台上会显示「X 源 失败」，不会用旧数据冒充新数据（Pinterest 例外：它会明确标注「用的是 2026-11-28 快照」）。
 - **想手动刷新**：Actions 页 → `weekly-trend-crawl` → Run workflow，可选只跑某几个源（`only` 参数）。工作台的「立即同步」只负责**读**仓库，不会触发 Actions（浏览器拿不到你的 PAT 写权限）。
+- **只改了文档也会触发一次采集**，为了不浪费额度，workflow 的 `paths-ignore` 里列了 `output/**` 和 `**.md`：只改 README 的提交不会跑采集。
 
 ## 接进你的工作台
 
@@ -186,6 +190,7 @@ https://raw.githubusercontent.com/<用户>/<仓库>/main/output/workbench/    �
 
 | 现象 | 原因 | 处理 |
 |---|---|---|
+| 同步提示成功，但「数据生成」还是上周的日期，关键词新增 0 | 那周 Actions 其实失败了：旧版「离线自测」是硬门禁，里面一条写死日期的断言过了 fixture 那天就必红，于是「采集」被跳过，仓库里一直是旧 JSON | 打开 Actions 看哪一步是红叉。自 2026-12-07 起「离线自测」改成 `continue-on-error`，测试红只提醒不拦采集；工作台状态条超过 7.2 天也会变红并给 Actions 直达链接 |
 | 官方榜报「页面里没有 `__MODERN_ROUTER_DATA__`」，页面上千字节而不是 90 万 | 换了 UA，被站点降级返回空壳页（HTTP 200 但没数据） | `net.py` 的 `UA_POOL` 里只留验过的 Windows UA；换 UA 前先在那个站上实测一遍 |
 | 运行日志里 Etsy 显示「所有候选 URL 均未命中」 | eRank 改了文章 URL 规则 | 打开 help.erank.com/blog/ 找到最新一篇，把 slug 加进 `etsy.py` 的 `EVERGREEN`（常青页优先，它会自动指向最新一期） |
 | 工作台点「立即同步」报 404 | 仓库还没跑过 Action，`output/workbench/` 不存在；或分支不是 `main` | 先手动 Run workflow 一次；分支不是 main 就改 `工作台.html` 里 `TREND_CDN_HOSTS` 的 `@main` |
@@ -203,8 +208,9 @@ https://raw.githubusercontent.com/<用户>/<仓库>/main/output/workbench/    �
 
 ```
 trend-bot/
-├── run.py                    主入口
-├── config.yaml               国家、地区、盯的词
+├── run.py                    主入口（全量：关键词 / 资讯 / 榜单）
+├── refresh_news.py           只刷资讯，不动关键词和榜单（调资讯源后单独验用）
+├── config.yaml               国家、地区、盯的词、资讯源与每条条数
 ├── trendbot/
 │   ├── net.py                HTTP 重试与限速（默认不信系统代理）
 │   ├── amazon.py             畅销榜 + 新品榜（6 类目 × 2）
@@ -215,6 +221,7 @@ trend-bot/
 │   ├── etsy.py               eRank 报告解析 + Etsy Open API
 │   ├── tiktokshop.py         TikTok Shop 官方榜（首选，SSR JSON）
 │   ├── tiktok.py             Creative Center 话题榜 + 浏览器兜底 + CSV 兜底
+│   ├── newscn.py             五个跨境资讯源解析 + 出口美国相关性打分
 │   ├── report.py             快照对比、Excel/CSV 生成
 │   └── workbench.py          导出工作台能直接吃的 JSON 包
 ├── data/
@@ -224,4 +231,6 @@ trend-bot/
 └── .github/workflows/weekly.yml
 ```
 
-改完代码先跑 `python tests/test_offline.py`，11 项断言全过再提交，能挡住大部分手误。
+改完代码先跑 `python tests/test_offline.py`，断言全过再提交，能挡住大部分手误。
+
+**一条硬规矩**：测试里的日期断言必须相对「运行当天」算，绝不能写死某一天。2026-12-01 起连续两周没采到关键词，就是因为 fixture 是 11-30 抓的、断言却是 `== 今天`，过了那天每次跑必红，而旧版 workflow 把「离线自测」当硬门禁，直接跳过「采集」——数据在仓库里一动不动，页面却显示「同步成功」。
