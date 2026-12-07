@@ -329,7 +329,8 @@ def test_newscn_parsers():
     assert amz[0]["source"] == "AMZ123" and amz[0]["link"] == "https://www.amz123.com/kx/6tT8LgZB"
     assert amz[0]["category"] == "物流关税", amz[0]
     assert not amz[0]["summary"].startswith("AMZ123获悉"), amz[0]   # 前缀被洗掉
-    assert amz[0]["date"] == time.strftime("%Y-%m-%d"), amz[0]     # 分组标题写的是今天
+    # 分组标题写的是「11 月 30 日」，与跑测试的当天无关；只比月日，避免跨年时年份推算不同
+    assert amz[0]["date"].endswith("-11-30"), amz[0]
 
     sm = newscn.parse_amazon_sitemap(
         open(os.path.join(FIXTURES, "amazon_sitemap_sample.xml"), encoding="utf-8").read())
