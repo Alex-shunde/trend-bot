@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-11T11:44:18+0800",
+  "week": "2026-W49",
+  "count": 0,
+  "platforms": {},
+  "categories": {},
+  "records_with_signal_phrases": 0,
+  "files": [
+    "output/consumer/latest_consumer_content.csv",
+    "output/consumer/latest_consumer_content.json",
+    "output/consumer/weekly_opportunity_prompt.md",
+    "output/workbench/latest_consumer_keywords.json"
+  ]
+}

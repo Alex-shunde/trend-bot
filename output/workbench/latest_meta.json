@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T14:24:56+0800",
-  "date": "2026-12-07",
+  "generated_at": "2026-12-11T11:44:18+0800",
+  "date": "2026-12-11",
   "counts": {
-    "keywords": 116,
-    "news": 57,
+    "keywords": 221,
+    "news": 60,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
@@ -12,13 +12,13 @@
   "keywords_by_source": {
     "Etsy": 20,
     "Exploding Topics": 60,
-    "Pinterest Predicts 2026": 36
+    "Pinterest Predicts 2026": 141
   },
   "news_by_source": {
     "雨果网": 12,
+    "知无不言": 11,
     "亿邦动力": 12,
-    "知无不言": 12,
-    "AMZ123 早报": 7,
+    "AMZ123 早报": 11,
     "AMZ123": 12,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
@@ -67,8 +67,8 @@
     {
       "name": "Pinterest Predicts",
       "status": "成功",
-      "count": 36,
-      "note": "21 条趋势 / 0 个搜索词（实时）"
+      "count": 141,
+      "note": "21 条趋势 / 105 个搜索词（实时）"
     },
     {
       "name": "Rising Trends",
@@ -86,25 +86,31 @@
       "name": "亿邦动力",
       "status": "成功",
       "count": 12,
-      "note": "跨境电商频道 12 条"
+      "note": "跨境电商频道 12 条（已过 Cookie 校验）"
     },
     {
       "name": "AMZ123",
       "status": "成功",
-      "count": 19,
-      "note": "跨境快讯 19 条"
+      "count": 26,
+      "note": "跨境快讯 26 条"
     },
     {
       "name": "知无不言",
       "status": "成功",
       "count": 12,
-      "note": "社区首页 12 条（其中出口美国相关 7 条）"
+      "note": "社区首页 12 条（其中出口美国相关 3 条）"
     },
     {
       "name": "Amazon 卖家公告",
       "status": "成功",
       "count": 1,
       "note": "官方公告 1 条（卖家中心需登录，改抓公开公告页）"
+    },
+    {
+      "name": "消费者公开内容（人工导入）",
+      "status": "跳过",
+      "count": 0,
+      "note": "未找到 data/consumer_inbox.csv；请复制 example 模板后填入公开内容。"
     }
   ]
 }
