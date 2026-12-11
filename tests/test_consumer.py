@@ -39,7 +39,9 @@ class ConsumerIntakeTests(unittest.TestCase):
             summary, _ = process(root, os.path.join(root, "output"))
             self.assertEqual(summary["count"], 0)
             self.assertTrue(os.path.isfile(os.path.join(root, "output", "consumer",
-                                                        "weekly_opportunity_prompt.md")))\n            self.assertTrue(os.path.isfile(os.path.join(root, "output", "workbench",\n                                                        "latest_consumer_keywords.json")))
+                                                        "weekly_opportunity_prompt.md")))
+            self.assertTrue(os.path.isfile(os.path.join(root, "output", "workbench",
+                                                        "latest_consumer_keywords.json")))
 
 
 if __name__ == "__main__":
