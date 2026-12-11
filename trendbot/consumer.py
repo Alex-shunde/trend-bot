@@ -9,7 +9,7 @@ import time
 from collections import Counter
 
 FIELDS = ["platform", "category", "content_type", "title", "url",
-          "published_at", "raw_text", "views", "likes", "collected_at"]
+          "published_at", "raw_text", "candidate_keywords", "views", "likes", "collected_at"]
 ALIASES = {"平台":"platform", "品类":"category", "类目":"category",
            "内容类型":"content_type", "标题":"title", "链接":"url",
            "原文链接":"url", "发布时间":"published_at", "原文":"raw_text",
@@ -107,6 +107,31 @@ def process(root_dir, out_dir):
             writer.writerow({key: item.get(key, "") for key in writer.fieldnames})
     with open(os.path.join(target, "weekly_opportunity_prompt.md"), "w", encoding="utf-8") as fh:
         fh.write(_build_prompt(rows, week))
+    # Stable machine-readable keyword feed for downstream Skills.
+    # Only explicitly curated candidate_keywords are exported; no speculative
+    # keyword extraction is presented as consumer evidence.
+    keyword_rows, seen_keywords = [], set()
+    for row in rows:
+        for term in re.split(r"[;；|、,，]", row.get("candidate_keywords", "")):
+            term = _clean(term)
+            key = term.casefold()
+            if not term or key in seen_keywords:
+                continue
+            seen_keywords.add(key)
+            keyword_rows.append({
+                "keyword": term,
+                "source": "Consumer Demand Radar",
+                "site": "US",
+                "type": "消费者需求候选词",
+                "competition": "待验证",
+                "note": "人工/AI复核后录入；证据来源条数：" + "1",
+            })
+    workbench_dir = os.path.join(out_dir, "workbench")
+    os.makedirs(workbench_dir, exist_ok=True)
+    with open(os.path.join(workbench_dir, "latest_consumer_keywords.json"),
+              "w", encoding="utf-8") as fh:
+        json.dump(keyword_rows, fh, ensure_ascii=False, indent=2)
+
     summary = {
         "generated_at": stamp, "week": week, "count": len(rows),
         "platforms": dict(Counter(r["platform"] for r in rows)),
@@ -114,7 +139,7 @@ def process(root_dir, out_dir):
         "records_with_signal_phrases": sum(bool(r["signal_flags"]) for r in rows),
         "files": ["output/consumer/latest_consumer_content.csv",
                   "output/consumer/latest_consumer_content.json",
-                  "output/consumer/weekly_opportunity_prompt.md"],
+                  "output/consumer/weekly_opportunity_prompt.md",\n                  "output/workbench/latest_consumer_keywords.json"],
     }
     with open(os.path.join(target, "latest_consumer_meta.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=2)
