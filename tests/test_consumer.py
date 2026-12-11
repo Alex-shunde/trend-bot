@@ -15,7 +15,7 @@ class ConsumerIntakeTests(unittest.TestCase):
                 ["reddit", "Home", "comment", "A", "https://reddit.com/a", "2026-12-10",
                  "I hate that the hooks keep falling off. I need a better option.", "removable wall hooks", "", "", ""],
                 ["reddit", "Home", "comment", "A", "https://reddit.com/a", "2026-12-10",
-                 "I hate that the hooks keep falling off. I need a better option.", "", "", ""],
+                 "I hate that the hooks keep falling off. I need a better option.", "", "", "", ""],
                 ["youtube", "Decor", "post", "B", "https://youtube.com/b", "2026-12-09",
                  "A neutral product review.", "", "", "", ""],
             ]
@@ -35,11 +35,11 @@ class ConsumerIntakeTests(unittest.TestCase):
             os.makedirs(os.path.join(root, "data"))
             with open(os.path.join(root, "data", "consumer_inbox.csv"), "w",
                       encoding="utf-8") as fh:
-                fh.write("platform,category,content_type,title,url,published_at,raw_text,views,likes,collected_at\n")
+                fh.write("platform,category,content_type,title,url,published_at,raw_text,candidate_keywords,views,likes,collected_at\n")
             summary, _ = process(root, os.path.join(root, "output"))
             self.assertEqual(summary["count"], 0)
             self.assertTrue(os.path.isfile(os.path.join(root, "output", "consumer",
-                                                        "weekly_opportunity_prompt.md")))
+                                                        "weekly_opportunity_prompt.md")))\n            self.assertTrue(os.path.isfile(os.path.join(root, "output", "workbench",\n                                                        "latest_consumer_keywords.json")))
 
 
 if __name__ == "__main__":
