@@ -15,7 +15,7 @@ import time
 
 import yaml
 
-from trendbot import (amazon, etsy, exploding, newscn, nrf, pinterest, report, rising,
+from trendbot import (amazon, consumer, etsy, exploding, newscn, nrf, pinterest, report, rising,
                       tiktok, tiktokshop, workbench)
 from trendbot.net import SourceError, make_session
 
@@ -79,7 +79,7 @@ def main():
                         help="逗号分隔的地区代码，覆盖 config.yaml，如 us,uk")
     parser.add_argument("--only", default="",
                         help="只跑指定数据源，逗号分隔：amazon,exploding,nrf,pinterest,rising,"
-                             "etsy,tiktok_shop,tiktok,news_cn")
+                             "etsy,tiktok_shop,tiktok,news_cn,consumer")
     parser.add_argument("--strict", action="store_true")
     args = parser.parse_args()
 
@@ -232,6 +232,17 @@ def main():
         except Exception as exc:  # noqa: BLE001
             logs.append({"source": "跨境资讯", "status": "失败", "strategy": "列表页解析",
                          "count": 0, "seconds": 0,
+                         "note": (str(exc) or type(exc).__name__)[:180]})
+
+    # ---- 消费者需求雷达（零付费：读取人工整理的公开内容 CSV）
+    if want("consumer"):
+        try:
+            consumer_summary, consumer_log = consumer.process(ROOT, args.out)
+            logs.append(consumer_log)
+            print(f"  消费者内容 {consumer_summary['count']} 条，信号预标记 {consumer_summary['records_with_signal_phrases']} 条")
+        except Exception as exc:  # noqa: BLE001
+            logs.append({"source": "消费者公开内容（人工导入）", "status": "失败",
+                         "strategy": "CSV 导入", "count": 0, "seconds": 0,
                          "note": (str(exc) or type(exc).__name__)[:180]})
 
     # ---- 对比 + 出报告
