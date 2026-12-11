@@ -84,9 +84,13 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
           python run.py $ARGS
 
+      - name: 消费者需求模块离线测试
+        continue-on-error: true
+        run: python -m unittest discover -s tests -p 'test_consumer.py'
+
       - name: 校验产出
         run: |
-          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json; do
+          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json output/consumer/latest_consumer_meta.json; do
             test -s "$f" || { echo "缺少产出：$f"; exit 1; }
           done
           python - <<'PY'
@@ -130,4 +134,5 @@ jobs:
             output/trend_report.xlsx
             output/csv/
             output/workbench/
+            output/consumer/
           retention-days: 30
