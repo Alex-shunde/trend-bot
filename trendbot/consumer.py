@@ -110,22 +110,23 @@ def process(root_dir, out_dir):
     # Stable machine-readable keyword feed for downstream Skills.
     # Only explicitly curated candidate_keywords are exported; no speculative
     # keyword extraction is presented as consumer evidence.
-    keyword_rows, seen_keywords = [], set()
+    keyword_evidence = {}
     for row in rows:
         for term in re.split(r"[;；|、,，]", row.get("candidate_keywords", "")):
             term = _clean(term)
             key = term.casefold()
-            if not term or key in seen_keywords:
+            if not term:
                 continue
-            seen_keywords.add(key)
-            keyword_rows.append({
-                "keyword": term,
-                "source": "Consumer Demand Radar",
-                "site": "US",
-                "type": "消费者需求候选词",
-                "competition": "待验证",
-                "note": "人工/AI复核后录入；证据来源条数：" + "1",
-            })
+            entry = keyword_evidence.setdefault(key, {"keyword": term, "urls": set()})
+            entry["urls"].add(row["url"])
+    keyword_rows = [{
+        "keyword": entry["keyword"],
+        "source": "Consumer Demand Radar",
+        "site": "US",
+        "type": "消费者需求候选词",
+        "competition": "待验证",
+        "note": "经人工/AI复核后录入；独立证据链接数：" + str(len(entry["urls"])),
+    } for entry in keyword_evidence.values()]
     workbench_dir = os.path.join(out_dir, "workbench")
     os.makedirs(workbench_dir, exist_ok=True)
     with open(os.path.join(workbench_dir, "latest_consumer_keywords.json"),
