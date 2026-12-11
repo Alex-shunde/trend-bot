@@ -95,3 +95,7 @@ rising:
   limit: 50
   types: [products, physical]
   min_volume: 0
+
+# ---------- 消费者需求雷达（零付费人工导入）----------
+consumer:
+  enabled: true             # 读取 data/consumer_inbox.csv；不需要平台 API 或付费服务

@@ -128,6 +128,22 @@ git push -u origin main
 
 Key 只存在 Secrets 里，不进代码、不进仓库、不会出现在 Actions 日志里（脚本没有打印它）。**任何时候都不需要账号密码**——这里要的是可随时吊销的 Key。
 
+## 消费者需求雷达：给其他 Skill 的固定数据出口
+
+新增的消费者需求模块不会覆盖原来的 `output/workbench/latest_keywords.json`，避免改变旧 Skill 正在使用的数据口径。它单独发布以下固定文件：
+
+| 文件 | 用途 |
+| --- | --- |
+| `output/workbench/latest_consumer_keywords.json` | 经人工/AI复核后填写的消费者需求候选关键词，字段兼容原关键词对象结构 |
+| `output/consumer/latest_consumer_content.json` | 原始公开内容证据，含平台、链接、原文和信号预标记 |
+| `output/consumer/weekly_opportunity_prompt.md` | 每周 JTBD / 痛点聚类分析提示词 |
+
+合并到 `main` 后，其他 Skill 可通过以下固定地址读取消费者关键词：
+
+`https://cdn.jsdelivr.net/gh/Alex-shunde/trend-bot@main/output/workbench/latest_consumer_keywords.json`
+
+注意：`candidate_keywords` 必须在 `data/consumer_inbox.csv` 中经过人工/AI复核后填写，多个词用分号分隔。系统不会把原始评论里的任意词语自动伪装成已验证关键词。原来的 `latest_keywords.json` 路径、字段和内容保持不变。
+
 ## 国内 IP 怎么读到这些数据
 
 这是整套方案存在的理由，所以说清楚链路：

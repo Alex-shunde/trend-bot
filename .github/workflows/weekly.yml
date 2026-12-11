@@ -84,9 +84,13 @@ jobs:
           if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
           python run.py $ARGS
 
+      - name: 消费者需求模块离线测试
+        continue-on-error: true
+        run: python -m unittest discover -s tests -p 'test_consumer.py'
+
       - name: 校验产出
         run: |
-          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json; do
+          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json output/consumer/latest_consumer_meta.json output/workbench/latest_consumer_keywords.json; do
             test -s "$f" || { echo "缺少产出：$f"; exit 1; }
           done
           python - <<'PY'
@@ -117,7 +121,7 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          for f in latest_keywords.json latest_news.json latest_meta.json latest_rank.json; do
+          for f in latest_keywords.json latest_news.json latest_meta.json latest_rank.json latest_consumer_keywords.json; do
             curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/$f" -o /dev/null && echo "purge $f ok" || echo "purge $f 失败（不影响）"
           done
 
@@ -130,4 +134,5 @@ jobs:
             output/trend_report.xlsx
             output/csv/
             output/workbench/
+            output/consumer/
           retention-days: 30
