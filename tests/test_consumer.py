@@ -13,16 +13,16 @@ class ConsumerIntakeTests(unittest.TestCase):
             path = os.path.join(root, "data", "consumer_inbox.csv")
             data = [
                 ["reddit", "Home", "comment", "A", "https://reddit.com/a", "2026-12-10",
-                 "I hate that the hooks keep falling off. I need a better option.", "", "", ""],
+                 "I hate that the hooks keep falling off. I need a better option.", "removable wall hooks", "", "", ""],
                 ["reddit", "Home", "comment", "A", "https://reddit.com/a", "2026-12-10",
                  "I hate that the hooks keep falling off. I need a better option.", "", "", ""],
                 ["youtube", "Decor", "post", "B", "https://youtube.com/b", "2026-12-09",
-                 "A neutral product review.", "", "", ""],
+                 "A neutral product review.", "", "", "", ""],
             ]
             with open(path, "w", encoding="utf-8", newline="") as fh:
                 writer = csv.writer(fh)
                 writer.writerow(["platform", "category", "content_type", "title", "url",
-                                 "published_at", "raw_text", "views", "likes", "collected_at"])
+                                 "published_at", "raw_text", "candidate_keywords", "views", "likes", "collected_at"])
                 writer.writerows(data)
             rows, status = load_inbox(path)
             self.assertEqual(len(rows), 2)
