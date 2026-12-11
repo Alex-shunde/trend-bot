@@ -140,7 +140,8 @@ def process(root_dir, out_dir):
         "records_with_signal_phrases": sum(bool(r["signal_flags"]) for r in rows),
         "files": ["output/consumer/latest_consumer_content.csv",
                   "output/consumer/latest_consumer_content.json",
-                  "output/consumer/weekly_opportunity_prompt.md",\n                  "output/workbench/latest_consumer_keywords.json"],
+                  "output/consumer/weekly_opportunity_prompt.md",
+                  "output/workbench/latest_consumer_keywords.json"],
     }
     with open(os.path.join(target, "latest_consumer_meta.json"), "w", encoding="utf-8") as fh:
         json.dump(summary, fh, ensure_ascii=False, indent=2)
