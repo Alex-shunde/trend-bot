@@ -1,0 +1,69 @@
+name: consumer-demand-search
+
+# 按工作台提交的关键词执行一次性搜索；不做每日自动抓取。
+on:
+  workflow_dispatch:
+    inputs:
+      keyword:
+        description: "要搜索的原始关键词或短语"
+        required: true
+        type: string
+      platform:
+        description: "搜索平台"
+        required: true
+        type: choice
+        options:
+          - all
+          - reddit
+          - facebook
+          - tiktok
+          - youtube
+      period:
+        description: "时间范围（天）"
+        required: true
+        type: choice
+        options:
+          - "7"
+          - "30"
+          - "90"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: consumer-demand-search-${{ github.run_id }}
+  cancel-in-progress: false
+
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Install dependencies
+        run: pip install requests
+      - name: Search public indexed results
+        env:
+          SEARCH_KEYWORD: ${{ inputs.keyword }}
+          SEARCH_PLATFORM: ${{ inputs.platform }}
+          SEARCH_PERIOD_DAYS: ${{ inputs.period }}
+          SEARCH_TASK_ID: ${{ github.run_id }}
+        run: python search_consumer_task.py
+      - name: Commit task result
+        run: |
+          git config user.name "trend-bot"
+          git config user.email "trend-bot@users.noreply.github.com"
+          git add output/consumer/tasks output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json
+          if git diff --staged --quiet; then echo "No changes"; else git commit -m "consumer search task ${{ github.run_id }}"; git push; fi
+      - name: Purge CDN cache
+        if: always()
+        continue-on-error: true
+        run: |
+          curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/consumer/latest_task.json" -o /dev/null
+          curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_keywords.json" -o /dev/null
