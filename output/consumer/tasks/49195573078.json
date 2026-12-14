@@ -1,0 +1,57 @@
+{
+  "task_id": "49195573078",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-14T02:01:39Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "facebook",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "tiktok",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "youtube",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 20,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    }
+  ],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 50,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Bing RSS public-index results only; platform coverage is incomplete.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates cannot be independently checked against the requested period."
+    ]
+  },
+  "method": "Bing RSS public index; exact platform-host validation; relevance filtering; global URL deduplication; no platform login, direct scraping, or comments harvesting"
+}
