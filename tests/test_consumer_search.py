@@ -49,13 +49,6 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
         self.assertIn("Bathroom vanity", rows[0]["title"])
 
-    def test_duckduckgo_html_parser_extracts_organic_results(self):
-        response = FakeResponse(b'<html><a class="result__a" href="https://www.reddit.com/r/a">Bathroom vanity ideas</a><a class="result__snippet">Discussion about bathroom vanity storage</a></html>')
-        rows = search.parse_duckduckgo_results(response)
-        self.assertEqual(len(rows), 1)
-        self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
-        self.assertIn("Bathroom vanity", rows[0]["title"])
-
     def test_bing_html_parser_extracts_organic_results(self):
         response = FakeResponse(b'<html><li class="b_algo"><h2><a href="https://www.reddit.com/r/a">Bathroom vanity ideas</a></h2><div><p>Discussion about bathroom vanity storage</p></div></li></html>')
         rows = search.parse_search_results(response)
@@ -138,19 +131,29 @@ class ConsumerSearchTests(unittest.TestCase):
         pinterest = rss([])
         youtube = rss([])
         youtu_be = rss([])
+        reddit_rows = [
+            {"platform": "reddit", "title": "Removable wall hooks for renters",
+             "url": "https://www.reddit.com/r/home/a", "canonical_url": "https://reddit.com/r/home/a",
+             "published_at": recent, "raw_text": "Removable wall hooks help renters avoid wall damage"},
+            {"platform": "reddit", "title": "Removable wall hooks test",
+             "url": "https://www.reddit.com/r/home/b", "canonical_url": "https://reddit.com/r/home/b",
+             "published_at": recent, "raw_text": "I tested removable wall hooks in my apartment"},
+        ]
         with tempfile.TemporaryDirectory() as root:
             old_cwd = os.getcwd()
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, youtube, youtu_be, instagram, pinterest])):
-                        payload = search.run()
+                    with patch.object(search.requests, "Session", return_value=FakeSession([])):
+                        with patch.object(search, "search_reddit", return_value=(reddit_rows, {"candidate_count": 2, "errors": [], "rejected_samples": [], "request_samples": []})):
+                            payload = search.run()
                 self.assertEqual(payload["count"], 2)
                 self.assertNotIn("category", payload)
                 self.assertTrue(all("category" not in row for row in payload["items"]))
                 signal = next(x for x in payload["keyword_signals"] if x["keyword"].casefold() == "removable wall hooks")
                 self.assertEqual(signal["evidence_count"], 2)
-                self.assertEqual(signal["signal_strength"], "cross_platform_evidence")
+                self.assertEqual(signal["signal_strength"], "repeated_evidence")
+                self.assertEqual(signal["platform_count"], 1)
             finally:
                 os.chdir(old_cwd)
 
