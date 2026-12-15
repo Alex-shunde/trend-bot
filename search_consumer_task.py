@@ -283,7 +283,7 @@ def parse_google_results(response) -> list[dict]:
     """Extract Google organic links, including /url?q= redirect wrappers."""
     source = getattr(response, "text", "") or getattr(response, "content", b"").decode("utf-8", "replace")
     rows = []
-    pattern = re.compile(r'<a\\b[^>]*href=["\\']([^"\\']+)["\\'][^>]*>\\s*<h3[^>]*>(.*?)</h3>', re.I | re.S)
+    pattern = re.compile(r"""<a\\b[^>]*href=["']([^"']+)["'][^>]*>\\s*<h3[^>]*>(.*?)</h3>""", re.I | re.S)
     for raw_link, title_html in pattern.findall(source):
         link = html.unescape(raw_link)
         parsed = urlparse(link)
