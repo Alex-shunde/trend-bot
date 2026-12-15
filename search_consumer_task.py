@@ -134,6 +134,29 @@ def belongs_to_platform(url: str, domains: list[str]) -> bool:
         return False
 
 
+def is_platform_content_url(platform: str, url: str) -> bool:
+    """Reject storefront/search/category URLs; retain actual posts, pins, videos, and threads."""
+    parsed = urlparse(url)
+    host, path = (parsed.hostname or "").lower(), parsed.path.lower()
+    if platform == "reddit":
+        return "/comments/" in path
+    if platform == "facebook":
+        if "marketplace" in host or "/marketplace/" in path:
+            return False
+        return any(token in path for token in ("/posts/", "/permalink/", "/videos/", "/reel/", "/share/p/", "/photo/"))
+    if platform == "tiktok":
+        if host == "shop.tiktok.com" or host.endswith(".shop.tiktok.com"):
+            return False
+        return "/video/" in path or path.startswith("/t/")
+    if platform == "youtube":
+        return path == "/watch" or path.startswith("/shorts/")
+    if platform == "instagram":
+        return path.startswith("/p/") or path.startswith("/reel/") or path.startswith("/tv/")
+    if platform == "pinterest":
+        return path.startswith("/pin/")
+    return False
+
+
 def parse_published(value: str | None) -> datetime | None:
     if not value:
         return None
@@ -525,7 +548,7 @@ class YouComMCPClient:
         if not self.ready:
             self.initialize()
         if self.sequence:
-            time.sleep(1.5)
+            time.sleep(5)
         self.sequence += 1
         payload = self._post({
             "jsonrpc": "2.0", "id": self.sequence + 2, "method": "tools/call",
@@ -575,7 +598,8 @@ class YouComMCPClient:
         rows, seen = [], set()
         for node in candidates:
             title, link = node["title"], node["link"]
-            if not title or not belongs_to_platform(link, domains):
+            platform_name = domains[0].split(".")[0]
+            if not title or not belongs_to_platform(link, domains) or not is_platform_content_url(platform_name, link):
                 rejected["wrong_platform_domain"] += 1
                 continue
             if not is_relevant(keyword, title, node["description"]):
