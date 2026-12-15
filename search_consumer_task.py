@@ -279,22 +279,18 @@ class DuckDuckGoHtmlResultParser(HTMLParser):
                 self.current = None
 
 
-def parse_duckduckgo_results(response) -> list[dict]:
-    parser = DuckDuckGoHtmlResultParser()
-    parser.feed(getattr(response, "text", "") or getattr(response, "content", b"").decode("utf-8", "replace"))
+def parse_google_results(response) -> list[dict]:
+    """Extract direct organic-result links from Google's public HTML page."""
+    source = getattr(response, "text", "") or getattr(response, "content", b"").decode("utf-8", "replace")
     rows = []
-    for row in parser.items:
-        link = row.get("link", "")
-        try:
-            parsed = urlparse(link)
-            if (parsed.hostname or "").endswith("duckduckgo.com"):
-                params = dict(parse_qsl(parsed.query, keep_blank_values=True))
-                link = params.get("uddg") or params.get("url") or link
-        except ValueError:
-            pass
-        if row.get("title") and link:
-            rows.append({**row, "link": unquote(link), "published": ""})
-    return rows or parse_search_results(response)
+    pattern = re.compile(r'<a[^>]+href="(https?://[^"]+)"[^>]*>\s*<h3[^>]*>(.*?)</h3>', re.I | re.S)
+    for link, title_html in pattern.findall(source):
+        title = clean(title_html)
+        if title and link:
+            rows.append({"title": title, "link": html.unescape(link), "description": "", "published": ""})
+    return rows
+
+
 
 
 def parse_search_results(response) -> list[dict]:
@@ -329,11 +325,11 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
         query = f'site:{domain} "{keyword}" after:{after}'
-        rss_url = "https://html.duckduckgo.com/html/?" + urlencode({"q": query, "kl": "us-en"})
+        rss_url = "https://www.google.com/search?" + urlencode({"q": query, "num": 30})
         try:
             response = session.get(rss_url, timeout=25)
             response.raise_for_status()
-            feed_items = parse_duckduckgo_results(response)
+            feed_items = parse_google_results(response)
             if len(request_samples) < 2:
                 request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [x.get("title", "")[:160] for x in feed_items[:5]]})
             for node in feed_items:
