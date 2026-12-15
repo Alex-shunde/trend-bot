@@ -1,12 +1,12 @@
 {
   "schema_version": "3.2",
-  "task_id": "49454771183",
+  "task_id": "49454904974",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T03:25:00Z",
-  "count": 61,
+  "generated_at": "2026-12-15T03:26:06Z",
+  "count": 62,
   "items": [
     {
       "record_id": "92b5623c5e0227de1ee5",
@@ -28,7 +28,7 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -54,7 +54,7 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -80,33 +80,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "7e62e5905b9d9d3641f0",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -132,33 +106,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "3bb93b4bcbffe2763344",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
-      "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
-      "published_at": "13d ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -184,33 +132,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "4306374391a1f36df1c5",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Moorside Bathroom Vanity – Sweet Maple | 30\" & 36\" | Home Depot",
-      "url": "https://www.youtube.com/watch?v=4oEvU-8uabE",
-      "canonical_url": "https://youtube.com/watch?v=4oEvU-8uabE",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -236,85 +158,7 @@
       "published_at": "4w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "30e8d8a8b38d74e47d62",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "d209a40c261e2b5c19d1",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "4d45dfa5de510fa4fb6a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Craye Deep Blue Bath Vanity Cabinet - Home Depot",
-      "url": "https://www.youtube.com/watch?v=hzjZXwGMAHo",
-      "canonical_url": "https://youtube.com/watch?v=hzjZXwGMAHo",
-      "published_at": "4w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -340,7 +184,163 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "3bb93b4bcbffe2763344",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
+      "published_at": "13d ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "7e62e5905b9d9d3641f0",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "4306374391a1f36df1c5",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Moorside Bathroom Vanity – Sweet Maple | 30\" & 36\" | Home Depot",
+      "url": "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "canonical_url": "https://youtube.com/watch?v=4oEvU-8uabE",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "d209a40c261e2b5c19d1",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
+      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "4d45dfa5de510fa4fb6a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Craye Deep Blue Bath Vanity Cabinet - Home Depot",
+      "url": "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "canonical_url": "https://youtube.com/watch?v=hzjZXwGMAHo",
+      "published_at": "4w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -366,7 +366,7 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -392,7 +392,7 @@
       "published_at": "2d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -418,7 +418,7 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -444,7 +444,33 @@
       "published_at": "4w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:24:59Z",
+      "collected_at": "2026-12-15T03:26:06Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "e039a32d115f6de7b41c",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review",
+      "url": "https://www.youtube.com/watch?v=DlQMugGcvik",
+      "canonical_url": "https://youtube.com/watch?v=DlQMugGcvik",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:26:06Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -477,7 +503,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "21edf6c97162294525f8",
@@ -506,7 +532,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "e260ceeffd9dba14a714",
@@ -535,7 +561,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "22e4f2388d53ef62c2d9",
@@ -564,7 +590,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "f893c04400889e88fbe1",
@@ -593,7 +619,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "474497a0f0d80b6e2b74",
@@ -622,7 +648,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "41500bf2ac59e1ad720e",
@@ -651,7 +677,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "8231b40036f65b58ae34",
@@ -680,7 +706,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "15362905bbb415afa0f6",
@@ -709,7 +735,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "f0ef5a1af9cd0cb7e63d",
@@ -738,7 +764,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "e7ff22103bb0f5bcfe11",
@@ -767,7 +793,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "4dc415d2f45ae36ea0c3",
@@ -796,7 +822,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "8262a07dd4ad0dd019b4",
@@ -825,7 +851,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "10b791a2f6f68b1b1881",
@@ -854,7 +880,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "0a7f06bf0a5d2a478da2",
@@ -883,7 +909,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "bf1c2a7297b162f2b924",
@@ -912,7 +938,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "aacf3635c483aee22732",
@@ -941,7 +967,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "45ff5612ec738454a5d3",
@@ -970,7 +996,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "1bd41920a671a15ae366",
@@ -999,7 +1025,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "51af9182b27021e4f5c7",
@@ -1028,7 +1054,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "9258e65b8b4be2a23d44",
@@ -1057,7 +1083,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "b0eaecb61db8460cc95d",
@@ -1086,7 +1112,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "c9d840b55d8981c214b2",
@@ -1115,7 +1141,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "0247aedb608273665eb9",
@@ -1144,7 +1170,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "83e89173bff89668a6d4",
@@ -1173,7 +1199,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "dc2351ccafacb2498852",
@@ -1202,7 +1228,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "7a2a2271d159d8fbb99c",
@@ -1231,7 +1257,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49453982631"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "a150beef2b364a9042ab",
@@ -1260,7 +1286,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "d042afdd9d2cfac55ce1",
@@ -1289,7 +1315,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "74b7f556262cc4883b18",
@@ -1318,7 +1344,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "a5da56b7cf2dda3e0c12",
@@ -1347,7 +1373,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "7608c3097f41c8498a62",
@@ -1376,7 +1402,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "484f789f0c22a00b55b3",
@@ -1405,7 +1431,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "e4ae24e7ac95f8d65c03",
@@ -1434,7 +1460,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "a01b42a1fb722aed995a",
@@ -1463,7 +1489,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "710b547a8a36e981ae05",
@@ -1492,7 +1518,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "9583a89ee135e3a82451",
@@ -1521,7 +1547,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "f4bab138fa0bb3b62670",
@@ -1550,7 +1576,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "355b4784feaf92d40c4e",
@@ -1579,7 +1605,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "595d2a2bafe76c902b72",
@@ -1608,7 +1634,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "17a768f8d9f01a3d4a2d",
@@ -1637,7 +1663,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "8bdeb8371fb241b4cd1f",
@@ -1666,7 +1692,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "f11e34d8a769dc35f81e",
@@ -1695,7 +1721,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     },
     {
       "record_id": "b3a3f3c2bda7c6b4db92",
@@ -1724,7 +1750,7 @@
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "cache_status": "reused_recent_prior_collection",
-      "cache_origin_task_id": "49454095182"
+      "cache_origin_task_id": "49454771183"
     }
   ],
   "sources": [
@@ -1800,7 +1826,7 @@
           "engine": "you.com_mcp",
           "feed_titles": [],
           "total_domain_results": 0,
-          "raw_preview": ""
+          "raw_preview": "{\"results\":{\"web\":[{\"url\":\"https://essayivy.com/writing-sample/bathroom-vanity-1579164590\",\"title\":\"Bathroom Vanity\",\"snippets\":[\"BATHROOM VANITY...\",\"Bathroom vanity means a combination of bathroom sink or basin and storage around it. It is widely...\",\"...needed storage. The bench top of a bathroom vanity is quite an important area. The tops are widely...\",\"CHOOSING GOOD BATHROOM VANITY...\",\"When choosing the bathroom vanity, you need to put into consideration the bathroom size. It is very...\"]"
         },
         {
           "engine": "duckduckgo_lite",
@@ -1824,11 +1850,11 @@
         }
       ],
       "note": "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。",
-      "cache_source_task_id": "49453982631"
+      "cache_source_task_id": "49454771183"
     },
     {
       "source": "facebook",
-      "status": "搜索失败",
+      "status": "无合格结果",
       "count": 0,
       "candidate_count": 10,
       "rejected_samples": [
@@ -1917,7 +1943,7 @@
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "tiktok",
@@ -2011,13 +2037,13 @@
         }
       ],
       "note": "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。",
-      "cache_source_task_id": "49453982631"
+      "cache_source_task_id": "49454771183"
     },
     {
       "source": "youtube",
-      "status": "部分结果",
-      "count": 17,
-      "candidate_count": 37,
+      "status": "成功",
+      "count": 18,
+      "candidate_count": 38,
       "rejected_samples": [
         {
           "engine": "bing_rss",
@@ -2084,8 +2110,8 @@
             "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
             "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
             "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-            "This Bathroom Vanity Hides a Huge Secret"
+            "This Bathroom Vanity Hides a Huge Secret",
+            "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
           ]
         },
         {
@@ -2135,11 +2161,11 @@
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "instagram",
-      "status": "搜索失败",
+      "status": "无合格结果",
       "count": 0,
       "candidate_count": 10,
       "rejected_samples": [
@@ -2228,7 +2254,7 @@
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "pinterest",
@@ -2322,31 +2348,32 @@
         }
       ],
       "note": "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。",
-      "cache_source_task_id": "49454095182"
+      "cache_source_task_id": "49454771183"
     }
   ],
   "keyword_signals": [
     {
       "keyword": "Bathroom Vanity",
-      "count": 44,
-      "evidence_count": 44,
+      "count": 45,
+      "evidence_count": 45,
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
         "69daa5ef9927fe868ca6",
         "3a6ebcce4287ba8d5b6f",
-        "7e62e5905b9d9d3641f0",
         "f1b42b388801ab3de0df",
-        "3bb93b4bcbffe2763344",
         "2a3ce58064ab4a39365a",
-        "4306374391a1f36df1c5",
         "9cec409b3eb912cee50a",
+        "2ea01a02358ad660cddd",
+        "3bb93b4bcbffe2763344",
+        "7e62e5905b9d9d3641f0",
+        "4306374391a1f36df1c5",
         "30e8d8a8b38d74e47d62",
         "d209a40c261e2b5c19d1",
-        "2ea01a02358ad660cddd",
         "452cbb5f84efb7d14352",
         "443533143324f8557ee2",
         "89bc598a9b23d563f172",
         "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c",
         "814d30ca09945a7e43b5",
         "21edf6c97162294525f8",
         "22e4f2388d53ef62c2d9",
@@ -2380,19 +2407,20 @@
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=qscjLD6stuc",
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
         "https://www.youtube.com/watch?v=lmo0wlw26qs",
-        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-        "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=argEX3zW6I8",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=argEX3zW6I8",
         "https://www.youtube.com/watch?v=gYrlw4REm34",
         "https://www.youtube.com/watch?v=VOI1zzFYBuk",
         "https://www.youtube.com/watch?v=690tTr43aaU",
         "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik",
         "https://www.reddit.com/r/HomeImprovement/comments/5rnuzi/need_a_bathroom_vanity_who_to_see/",
         "https://www.reddit.com/r/bathrooms/comments/1qh7m60/bathroom_vanity_advice_from_people_whove_already/",
         "https://www.reddit.com/r/Remodel/comments/1bbo33a/wheres_everyone_getting_their_bathroom_vanity/",
@@ -2738,17 +2766,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
+        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
-        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -2764,17 +2792,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
+        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
-        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -2790,17 +2818,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
+        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
-        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -4933,6 +4961,24 @@
       "platform_count": 2
     },
     {
+      "keyword": "Bathroom Vanity Light",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Bathroom Vanity Sizes",
       "count": 2,
       "evidence_count": 2,
@@ -6972,6 +7018,24 @@
       ],
       "signal_strength": "cross_platform_evidence",
       "platform_count": 2
+    },
+    {
+      "keyword": "Vanity Light",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
     },
     {
       "keyword": "vanity sink",
@@ -9842,6 +9906,54 @@
       ],
       "platforms": [
         "reddit"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Alabaster in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Alabaster in Linear",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Alabaster in Linear Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -18391,14 +18503,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Bathroom Vanity Light",
+      "keyword": "Bathroom Vanity Light Review",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0dfb14f0af472c597869"
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -23314,6 +23426,54 @@
       ],
       "platforms": [
         "reddit"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -40551,6 +40711,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Brass Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "got water",
       "count": 1,
       "evidence_count": 1,
@@ -46471,6 +46679,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "in Linear",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Linear Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Linear Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "in Love",
       "count": 1,
       "evidence_count": 1,
@@ -50407,6 +50663,22 @@
       "platform_count": 1
     },
     {
+      "keyword": "Light Review",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Light Sconce",
       "count": 1,
       "evidence_count": 1,
@@ -50823,6 +51095,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Linear Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Linear Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Linear Gold Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "lines and",
       "count": 1,
       "evidence_count": 1,
@@ -51154,6 +51474,54 @@
       ],
       "platforms": [
         "reddit"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom Vanity Light",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -51826,6 +52194,54 @@
       ],
       "platforms": [
         "pinterest"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -53167,6 +53583,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=4oEvU-8uabE"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Marble Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Marble Look Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -66834,6 +67298,54 @@
       ],
       "platforms": [
         "tiktok"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -84855,14 +85367,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Vanity Light",
+      "keyword": "Vanity Light Review",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0dfb14f0af472c597869"
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -87346,6 +87858,54 @@
       ],
       "platforms": [
         "tiktok"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Wall Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Wall Sconces Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
@@ -93800,7 +94360,7 @@
     }
   ],
   "quality_summary": {
-    "unique_records": 61,
+    "unique_records": 62,
     "rejected_records": {
       "wrong_platform_domain": 70,
       "irrelevant": 0,
