@@ -2,11 +2,6 @@ name: consumer-demand-search
 
 # 按工作台提交的关键词执行一次性搜索；不做每日自动抓取。
 on:
-  push:
-    branches: [main]
-    paths:
-      - "search_consumer_task.py"
-      - ".github/workflows/consumer-demand.yml"
   workflow_dispatch:
     inputs:
       keyword:
