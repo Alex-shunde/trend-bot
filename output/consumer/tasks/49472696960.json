@@ -1,0 +1,619 @@
+{
+  "schema_version": "3.2",
+  "task_id": "49472696960",
+  "status": "completed",
+  "keyword": "home decor",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-15T05:39:28Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.reddit.com/search.json?q=home+decor&sort=new&t=month&limit=100&raw_json=1",
+          "feed_titles": []
+        },
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": "{\"results\":{\"web\":[{\"url\":\"https://checkinfo.in/home-decor\",\"title\":\"Home Decor\",\"snippets\":[\"Home decor refers to the art of designing and furnishing interior spaces of a home to make it aesthetically pleasing, comfortable, and functional.\",\"It involves using a variety of design elements, such as color schemes, lighting, furniture, artwork, and accessories, to create a cohesive and harmonious living space.\"],\"favicon_url\":\"https://you.com/favicon?domain=checkinfo.in&size=128\"},{\"url\":\"https://m"
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Areddit.com+home+decor+reddit+forum+discussion+experience",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Areddit.com+home+decor+reddit+forum+discussion+experience",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Areddit.com+home+decor+reddit+forum+discussion+experience&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Areddit.com+home+decor+reddit+forum+discussion+experience&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=home+decor&sort=new&t=month&limit=100&raw_json=1"
+    },
+    {
+      "source": "facebook",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Afacebook.com+home+decor+facebook+group+post+discussion",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Afacebook.com+home+decor+facebook+group+post+discussion",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+home+decor+facebook+group+post+discussion&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+home+decor+facebook+group+post+discussion&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
+    },
+    {
+      "source": "tiktok",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Atiktok.com+home+decor+tiktok+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Atiktok.com+home+decor+tiktok+video",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+home+decor+tiktok+video&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+home+decor+tiktok+video&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
+    },
+    {
+      "source": "youtube",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 20,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "youtube_search_page",
+          "request_url": "https://www.youtube.com/results?search_query=home+decor&sp=EgIIBA%3D%3D",
+          "feed_titles": []
+        },
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutube.com+home+decor+youtube+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutube.com+home+decor+youtube+video",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+home+decor+youtube+video&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+home+decor+youtube+video&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutu.be+home+decor+youtube+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutu.be+home+decor+youtube+video",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+home+decor+youtube+video&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+home+decor+youtube+video&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
+    },
+    {
+      "source": "instagram",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ainstagram.com+home+decor+instagram+post+reel",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ainstagram.com+home+decor+instagram+post+reel",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+home+decor+instagram+post+reel&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+home+decor+instagram+post+reel&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
+    },
+    {
+      "source": "pinterest",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing_rss",
+          "title": "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+          "raw_url": "https://www.homes.com/",
+          "resolved_url": "https://www.homes.com/",
+          "resolved_host": "www.homes.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+          "raw_url": "https://www.athome.com/",
+          "resolved_url": "https://www.athome.com/",
+          "resolved_host": "www.athome.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "The Home Depot",
+          "raw_url": "https://www.homedepot.com/",
+          "resolved_url": "https://www.homedepot.com/",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Your Smart Home, Powered by Gemini | Google Home",
+          "raw_url": "https://home.google.com/",
+          "resolved_url": "https://home.google.com/",
+          "resolved_host": "home.google.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Realtor.com® | Homes for Sale, Apartments & Houses for Rent",
+          "raw_url": "https://www.realtor.com/",
+          "resolved_url": "https://www.realtor.com/",
+          "resolved_host": "www.realtor.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Zillow: Real Estate, Apartments, Mortgages & Home Values",
+          "raw_url": "https://www.zillow.com/",
+          "resolved_url": "https://www.zillow.com/",
+          "resolved_host": "www.zillow.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "HOME Definition & Meaning - Merriam-Webster",
+          "raw_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_url": "https://www.merriam-webster.com/dictionary/home",
+          "resolved_host": "www.merriam-webster.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Home - Wikipedia",
+          "raw_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_url": "https://en.wikipedia.org/wiki/Home",
+          "resolved_host": "en.wikipedia.org"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Apinterest.com+home+decor+pinterest+pin+ideas",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Apinterest.com+home+decor+pinterest+pin+ideas",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing_rss",
+          "http_status": 200,
+          "content_type": "text/xml; charset=utf-8",
+          "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+home+decor+pinterest+pin+ideas&format=rss",
+          "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+home+decor+pinterest+pin+ideas&format=rss",
+          "feed_titles": [
+            "Homes.com: Homes for Sale, Homes for Rent, Real Estate",
+            "Christmas Trees, Holiday Decorations & Home Décor | At Home",
+            "The Home Depot"
+          ]
+        }
+      ],
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
+    }
+  ],
+  "keyword_signals": [],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 70,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "You.com keyless MCP search is the primary web index; Bing RSS is a low-volume fallback. Social-platform coverage depends on what each index exposes.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "You.com keyless MCP web search with per-platform site restrictions, Bing RSS fallback, YouTube public search-page results, and Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication."
+}
