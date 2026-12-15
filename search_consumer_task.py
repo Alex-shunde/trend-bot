@@ -478,6 +478,112 @@ class GenericSearchResultParser(HTMLParser):
             self.in_heading = False
 
 
+class YouComMCPClient:
+    """Keyless You.com MCP client; free profile documents 100 searches/day."""
+    ENDPOINT = "https://api.you.com/mcp/free"
+
+    def __init__(self, session):
+        self.session = session
+        self.session_id = None
+        self.sequence = 0
+        self.ready = False
+
+    def _post(self, payload):
+        headers = {"Accept": "application/json, text/event-stream", "Content-Type": "application/json"}
+        if self.session_id:
+            headers["Mcp-Session-Id"] = self.session_id
+        response = self.session.post(self.ENDPOINT, json=payload, headers=headers, timeout=35)
+        sid = response.headers.get("Mcp-Session-Id")
+        if sid:
+            self.session_id = sid
+        response.raise_for_status()
+        if response.status_code == 202 or not response.content:
+            return {}
+        if "text/event-stream" in response.headers.get("Content-Type", ""):
+            for line in reversed(response.text.splitlines()):
+                if line.startswith("data:"):
+                    return json.loads(line[5:].strip())
+            raise ValueError("You.com MCP returned an empty event stream")
+        return response.json()
+
+    def initialize(self):
+        self._post({
+            "jsonrpc": "2.0", "id": 1, "method": "initialize",
+            "params": {
+                "protocolVersion": "2025-03-26",
+                "capabilities": {},
+                "clientInfo": {"name": "trend-bot", "version": "1.0"},
+            },
+        })
+        self._post({"jsonrpc": "2.0", "method": "notifications/initialized", "params": {}})
+        self._post({"jsonrpc": "2.0", "id": 2, "method": "tools/list", "params": {}})
+        self.ready = True
+
+    def search(self, keyword, domains, cutoff, rejected):
+        if not self.ready:
+            self.initialize()
+        self.sequence += 1
+        payload = self._post({
+            "jsonrpc": "2.0", "id": self.sequence + 2, "method": "tools/call",
+            "params": {
+                "name": "you-search",
+                "arguments": {"query": keyword, "count": 20},
+                "_meta": {"com.you.com/search": {"include_domains": domains, "count": 20}},
+            },
+        })
+        result = payload.get("result", {})
+        if payload.get("error"):
+            raise ValueError(str(payload["error"])[:200])
+        candidates = []
+        def walk(value):
+            if isinstance(value, dict):
+                title = value.get("title") or value.get("name")
+                link = value.get("url") or value.get("link")
+                if isinstance(title, str) and isinstance(link, str) and link.startswith(("http://", "https://")):
+                    candidates.append({
+                        "title": clean(title),
+                        "link": link,
+                        "description": clean(str(value.get("description") or value.get("snippet") or value.get("text") or "")),
+                        "published": str(value.get("published_date") or value.get("published_at") or value.get("date") or ""),
+                    })
+                for child in value.values():
+                    walk(child)
+            elif isinstance(value, list):
+                for child in value:
+                    walk(child)
+            elif isinstance(value, str):
+                try:
+                    parsed = json.loads(value)
+                    if isinstance(parsed, (dict, list)):
+                        walk(parsed)
+                except (ValueError, TypeError):
+                    for title, link in re.findall(r"\\[([^\\]]+)\\]\\((https?://[^)]+)\\)", value):
+                        candidates.append({"title": clean(title), "link": link, "description": "", "published": ""})
+        walk(result.get("structuredContent") or result.get("structured_content") or result.get("content") or result)
+        rows, seen = [], set()
+        for node in candidates:
+            title, link = node["title"], node["link"]
+            if not title or not belongs_to_platform(link, domains):
+                rejected["wrong_platform_domain"] += 1
+                continue
+            if not is_relevant(keyword, title, node["description"]):
+                rejected["irrelevant"] += 1
+                continue
+            published_dt = parse_published(node["published"])
+            if published_dt and published_dt < cutoff:
+                rejected["outside_period"] += 1
+                continue
+            canonical = normalize_url(link)
+            if canonical and canonical not in seen:
+                seen.add(canonical)
+                rows.append({"platform": domains[0].split(".")[0], "title": title, "url": link,
+                             "canonical_url": canonical, "published_at": node["published"],
+                             "raw_text": node["description"]})
+        return rows, {"candidate_count": len(candidates), "errors": [],
+                      "rejected_samples": [],
+                      "request_samples": [{"engine": "you.com_mcp", "feed_titles": [x["title"][:160] for x in rows[:5]]}]}
+
+
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows, errors, rejected_samples, request_samples = [], [], [], []
@@ -550,6 +656,12 @@ def run() -> dict:
     selected = DOMAINS if platform == "all" else {platform: DOMAINS[platform]}
     session = requests.Session()
     session.headers.update({"User-Agent": "trend-bot/1.0 (public consumer-demand research)"})
+    you_client = YouComMCPClient(session)
+    try:
+        you_client.initialize()
+        you_init_error = ""
+    except (requests.RequestException, ValueError, TypeError) as exc:
+        you_init_error = str(exc)[:180]
     items = []
     sources = []
     seen_urls = set()
@@ -572,6 +684,16 @@ def run() -> dict:
             stats["candidate_count"] += native_stats.get("candidate_count", 0)
             stats["errors"].extend(native_stats.get("errors", []))
             stats["request_samples"].extend(native_stats.get("request_samples", []))
+        if you_init_error:
+            stats["errors"].append("You.com MCP: " + you_init_error)
+        else:
+            try:
+                you_rows, you_stats = you_client.search(keyword, domains, cutoff, rejected)
+                candidates.extend(you_rows)
+                stats["candidate_count"] += you_stats.get("candidate_count", 0)
+                stats["request_samples"].extend(you_stats.get("request_samples", []))
+            except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+                stats["errors"].append("You.com MCP: " + str(exc)[:180])
         indexed_rows, indexed_stats = search_platform(session, name, domains, keyword, cutoff, rejected)
         candidates.extend(indexed_rows)
         stats["candidate_count"] += indexed_stats.get("candidate_count", 0)
