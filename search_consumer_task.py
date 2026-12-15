@@ -347,6 +347,27 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
     except (requests.RequestException, ValueError, TypeError, KeyError) as json_error:
         errors.append("JSON: " + str(json_error)[:140])
         request_url = ""
+        api_url = "https://api.reddit.com/search.json?" + urlencode(base_query)
+        try:
+            api_response = session.get(api_url, timeout=25)
+            api_response.raise_for_status()
+            api_payload = api_response.json()
+            for child in api_payload.get("data", {}).get("children", []):
+                data = child.get("data", {})
+                subreddit = data.get("subreddit", "")
+                post_id = data.get("id", "")
+                permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
+                published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
+                rows.append({
+                    "title": clean(data.get("title", "")),
+                    "description": clean(data.get("selftext", "")),
+                    "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
+                    "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
+                })
+            if rows:
+                request_url = api_url
+        except (requests.RequestException, ValueError, TypeError, KeyError) as api_error:
+            errors.append("api.reddit.com: " + str(api_error)[:120])
         proxy_url = "https://api.allorigins.win/raw?" + urlencode({"url": json_url})
         try:
             proxy_response = session.get(proxy_url, timeout=35)
@@ -556,7 +577,10 @@ def run() -> dict:
     cutoff = now - timedelta(days=period)
     selected = DOMAINS if platform == "all" else {platform: DOMAINS[platform]}
     session = requests.Session()
-    session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; PersonalResearch/1.0)"})
+    session.headers.update({
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "application/json,text/html,*/*",
+    })
     items = []
     sources = []
     seen_urls = set()
