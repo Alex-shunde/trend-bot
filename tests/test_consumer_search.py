@@ -10,8 +10,9 @@ import search_consumer_task as search
 
 
 class FakeResponse:
-    def __init__(self, content):
+    def __init__(self, content, url=""):
         self.content = content
+        self.url = url
 
     def raise_for_status(self):
         return None
@@ -22,7 +23,7 @@ class FakeSession:
         self.responses = list(responses)
         self.headers = {}
 
-    def get(self, url, timeout=25):
+    def get(self, url, timeout=25, **kwargs):
         if not self.responses:
             raise AssertionError("Unexpected additional HTTP request")
         item = self.responses.pop(0)
@@ -52,6 +53,12 @@ class ConsumerSearchTests(unittest.TestCase):
         token = "a1" + base64.urlsafe_b64encode(target.encode()).decode().rstrip("=")
         wrapped = "https://www.bing.com/ck/a?u=" + token
         self.assertEqual(search.unwrap_search_url(wrapped), target)
+
+    def test_bing_click_redirect_follows_final_platform_url(self):
+        wrapped = "https://www.bing.com/ck/a?u=opaque"
+        target = "https://www.reddit.com/r/bathroomvanity/comments/abc/post"
+        session = FakeSession([FakeResponse(b"", url=target)])
+        self.assertEqual(search.resolve_search_result_url(session, wrapped), target)
 
     def test_instagram_and_pinterest_domains_are_supported(self):
         self.assertTrue(search.belongs_to_platform("https://www.instagram.com/p/abc", search.DOMAINS["instagram"]))
