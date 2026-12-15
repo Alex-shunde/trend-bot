@@ -2,6 +2,11 @@ name: consumer-demand-search
 
 # 按工作台提交的关键词执行一次性搜索；不做每日自动抓取。
 on:
+  push:
+    paths:
+      - "search_consumer_task.py"
+      - ".github/workflows/consumer-demand.yml"
+      - "tests/test_consumer_search.py"
   workflow_dispatch:
     inputs:
       keyword:
@@ -52,9 +57,9 @@ jobs:
         run: pip install requests
       - name: Search public indexed results
         env:
-          SEARCH_KEYWORD: ${{ inputs.keyword || 'bathroom vanity' }}
-          SEARCH_PLATFORM: ${{ inputs.platform || 'all' }}
-          SEARCH_PERIOD_DAYS: ${{ inputs.period || '30' }}
+          SEARCH_KEYWORD: ${{ github.event.inputs.keyword || 'bathroom vanity' }}
+          SEARCH_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
+          SEARCH_PERIOD_DAYS: ${{ github.event.inputs.period || '30' }}
           SEARCH_TASK_ID: ${{ github.run_id }}
         run: python search_consumer_task.py
       - name: Commit task result
