@@ -8,6 +8,15 @@ on:
         description: "要搜索的原始关键词或短语"
         required: true
         type: string
+      category:
+        description: "研究类目"
+        required: true
+        type: choice
+        options:
+          - "Home Decor"
+          - "Home Organization"
+          - "Gift"
+          - "Uncategorized"
       platform:
         description: "搜索平台"
         required: true
@@ -51,6 +60,7 @@ jobs:
       - name: Search public indexed results
         env:
           SEARCH_KEYWORD: ${{ inputs.keyword }}
+          SEARCH_CATEGORY: ${{ inputs.category }}
           SEARCH_PLATFORM: ${{ inputs.platform }}
           SEARCH_PERIOD_DAYS: ${{ inputs.period }}
           SEARCH_TASK_ID: ${{ github.run_id }}
