@@ -38,7 +38,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: repo-main-writes
+  group: consumer-demand-search
   cancel-in-progress: false
 
 jobs:
