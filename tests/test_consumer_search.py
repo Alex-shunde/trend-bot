@@ -42,6 +42,13 @@ def rss(items):
 
 
 class ConsumerSearchTests(unittest.TestCase):
+    def test_google_html_parser_extracts_organic_results(self):
+        response = FakeResponse(b'<html><a href="https://www.reddit.com/r/a"><h3>Bathroom vanity ideas</h3></a></html>')
+        rows = search.parse_google_results(response)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
+        self.assertIn("Bathroom vanity", rows[0]["title"])
+
     def test_duckduckgo_html_parser_extracts_organic_results(self):
         response = FakeResponse(b'<html><a class="result__a" href="https://www.reddit.com/r/a">Bathroom vanity ideas</a><a class="result__snippet">Discussion about bathroom vanity storage</a></html>')
         rows = search.parse_duckduckgo_results(response)
