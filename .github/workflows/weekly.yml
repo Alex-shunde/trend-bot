@@ -113,6 +113,7 @@ jobs:
             echo "本周无变化，跳过提交"
           else
             git commit -m "trend snapshot $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           fi
 
