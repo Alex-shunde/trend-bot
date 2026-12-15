@@ -167,10 +167,12 @@ class ConsumerSearchTests(unittest.TestCase):
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
                     with patch.object(search.requests, "Session", return_value=FakeSession([])):
-                        with patch.object(search, "search_reddit", return_value=(reddit_rows, {"candidate_count": 2, "errors": [], "rejected_samples": [], "request_samples": []})):
-                            with patch.object(search, "search_youtube", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
-                                with patch.object(search, "search_platform", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
-                                    payload = search.run()
+                        with patch.object(search.YouComMCPClient, "initialize", return_value=None):
+                            with patch.object(search.YouComMCPClient, "search", return_value=([], {"candidate_count": 0, "errors": [], "request_samples": []})):
+                                with patch.object(search, "search_reddit", return_value=(reddit_rows, {"candidate_count": 2, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                    with patch.object(search, "search_youtube", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                        with patch.object(search, "search_platform", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                            payload = search.run()
                 self.assertEqual(payload["count"], 2)
                 self.assertNotIn("category", payload)
                 self.assertTrue(all("category" not in row for row in payload["items"]))
@@ -189,7 +191,9 @@ class ConsumerSearchTests(unittest.TestCase):
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
                     with patch.object(search.requests, "Session", return_value=FakeSession([empty] * 40)):
-                        payload = search.run()
+                        with patch.object(search.YouComMCPClient, "initialize", return_value=None):
+                            with patch.object(search.YouComMCPClient, "search", return_value=([], {"candidate_count": 0, "errors": [], "request_samples": []})):
+                                payload = search.run()
                 self.assertEqual(payload["count"], 0)
                 self.assertEqual(payload["task_id"], "12345")
                 self.assertTrue(os.path.isfile("output/consumer/tasks/12345.json"))
