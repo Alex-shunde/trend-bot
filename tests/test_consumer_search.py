@@ -64,7 +64,7 @@ class ConsumerSearchTests(unittest.TestCase):
         payload = {"contents": {"videoRenderer": {
             "videoId": "abc",
             "title": {"runs": [{"text": "Bathroom vanity makeover"}]},
-            "publishedTimeText": {"simpleText": "2 days ago"},
+            "publishedTimeText": {"simpleText": "2d ago"},
             "descriptionSnippet": {"runs": [{"text": "Bathroom vanity storage"}]}
         }}}
         page = ("var ytInitialData = " + json.dumps(payload) + ";").encode()
