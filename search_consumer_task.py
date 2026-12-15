@@ -713,6 +713,9 @@ def load_recent_cached_results(keyword: str, platform: str, now: datetime, seen_
             for item in payload.get("items", []):
                 if item.get("platform") != platform:
                     continue
+                collected = parse_published(item.get("collected_at", ""))
+                if not collected or (now - collected).total_seconds() > max_age_hours * 3600:
+                    continue
                 url = item.get("url", "")
                 canonical = normalize_url(url)
                 if not canonical or canonical in seen_urls or not is_platform_content_url(platform, url):
@@ -724,11 +727,13 @@ def load_recent_cached_results(keyword: str, platform: str, now: datetime, seen_
                 if "cached_result" not in row["quality_flags"]:
                     row["quality_flags"].append("cached_result")
                 row["cache_status"] = "reused_recent_prior_collection"
-                row["cache_origin_task_id"] = payload.get("task_id", "")
+                row["cache_origin_task_id"] = row.get("cache_origin_task_id") or payload.get("task_id", "")
                 row["canonical_url"] = canonical
                 rows.append(row)
-            if rows and (best_time is None or generated > best_time):
-                best_rows, best_task, best_time = rows, payload.get("task_id", ""), generated
+            if rows:
+                latest_collected = max(parse_published(row.get("collected_at", "")) for row in rows)
+                if best_time is None or latest_collected > best_time:
+                    best_rows, best_task, best_time = rows, rows[0].get("cache_origin_task_id", payload.get("task_id", "")), latest_collected
         except (OSError, ValueError, TypeError):
             continue
     return best_rows, best_task
