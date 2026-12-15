@@ -114,7 +114,7 @@ class ConsumerSearchTests(unittest.TestCase):
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, instagram, pinterest, youtube, youtu_be])):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, youtube, youtu_be, instagram, pinterest])):
                         payload = search.run()
                 self.assertEqual(payload["count"], 2)
                 self.assertNotIn("category", payload)
