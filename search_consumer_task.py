@@ -651,7 +651,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                     if not title or not link:
                         rejected["invalid"] += 1
                         continue
-                    if not belongs_to_platform(link, domains):
+                    if not belongs_to_platform(link, domains) or not is_platform_content_url(name, link):
                         rejected["wrong_platform_domain"] += 1
                         if len(rejected_samples) < 8:
                             rejected_samples.append({"engine": engine, "title": title[:140], "raw_url": raw_link[:400], "resolved_url": link[:400], "resolved_host": urlparse(link).hostname or ""})
