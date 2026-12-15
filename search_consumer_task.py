@@ -324,12 +324,12 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     candidates = 0
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
-        query = f'site:{domain} "{keyword}" after:{after}'
-        rss_url = "https://www.google.com/search?" + urlencode({"q": query, "num": 30})
+        query = f'site:{domain} "{keyword}"'
+        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "count": 30})
         try:
             response = session.get(rss_url, timeout=25)
             response.raise_for_status()
-            feed_items = parse_google_results(response)
+            feed_items = parse_search_results(response)
             if len(request_samples) < 2:
                 request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [x.get("title", "")[:160] for x in feed_items[:5]]})
             for node in feed_items:
@@ -448,13 +448,13 @@ def run() -> dict:
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "Bing RSS public-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
+                "Bing public HTML search-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Bing RSS public index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting",
+        "method": "Bing public HTML index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
