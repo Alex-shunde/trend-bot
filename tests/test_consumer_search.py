@@ -18,6 +18,9 @@ class FakeResponse:
     def raise_for_status(self):
         return None
 
+    def json(self):
+        return json.loads(self.content)
+
 
 class FakeSession:
     def __init__(self, responses):
