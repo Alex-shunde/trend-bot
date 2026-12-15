@@ -400,6 +400,21 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             except (requests.RequestException, ValueError, TypeError, KeyError) as pullpush_error:
                 errors.append("PullPush: " + str(pullpush_error)[:120])
         if not rows:
+            bing_url = "https://www.bing.com/search?" + urlencode({"q": '"' + keyword + '" reddit.com', "count": 30})
+            try:
+                response = session.get(bing_url, timeout=25)
+                response.raise_for_status()
+                indexed = parse_search_results(response)
+                rows = [
+                    {"title": row.get("title", ""), "description": row.get("description", ""),
+                     "published": row.get("published", ""), "url": resolve_search_result_url(session, row.get("link", ""))}
+                    for row in indexed
+                    if belongs_to_platform(resolve_search_result_url(session, row.get("link", "")), ["reddit.com"])
+                ]
+                request_url = bing_url
+            except (requests.RequestException, ValueError) as bing_error:
+                errors.append("Bing Reddit index: " + str(bing_error)[:120])
+        if not rows:
             google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
             try:
                 response = session.get(google_url, timeout=25)
