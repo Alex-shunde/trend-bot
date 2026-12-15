@@ -528,7 +528,7 @@ class YouComMCPClient:
             "jsonrpc": "2.0", "id": self.sequence + 2, "method": "tools/call",
             "params": {
                 "name": "you-search",
-                "arguments": {"query": keyword, "count": 20},
+                "arguments": {"query": f"site:{domains[0]} {keyword}", "count": 20},
                 "_meta": {"com.you.com/search": {"include_domains": domains, "count": 20}},
             },
         })
@@ -598,13 +598,10 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     rows, errors, rejected_samples, request_samples = [], [], [], []
     candidates = 0
     seen_platform_urls = set()
-    # Engines returning confirmed blocks (403/429) are temporarily excluded.
-    # Keep both Bing RSS and HTML: RSS is much easier to parse reliably.
+    # Google and DuckDuckGo have returned repeated 429/202 bot challenges.
+    # Bing RSS is retained as a single low-volume fallback; You.com is primary.
     providers = [
-        ("google", "https://www.google.com/search", {"udm": "14", "num": "20"}),
-        ("duckduckgo", "https://html.duckduckgo.com/html/", {}),
         ("bing_rss", "https://www.bing.com/search", {"format": "rss"}),
-        ("bing", "https://www.bing.com/search", {"count": "30"}),
     ]
     for domain in domains:
         query = f"site:{domain} {keyword}"
@@ -767,13 +764,13 @@ def run() -> dict:
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "Public HTML indexes queried independently: Google, DuckDuckGo, Brave Search, Mojeek, and Bing; coverage and freshness depend on each index.",
+                "You.com keyless MCP search is the primary web index; Bing RSS is a low-volume fallback. Social-platform coverage depends on what each index exposes.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Independent public HTML search-index discovery via Google, DuckDuckGo, Brave Search, Mojeek, and Bing across selected platform domains, plus Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "You.com keyless MCP web search with per-platform site restrictions, Bing RSS fallback, YouTube public search-page results, and Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
