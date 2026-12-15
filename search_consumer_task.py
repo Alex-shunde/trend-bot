@@ -369,56 +369,88 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
     }
 
 
+def parse_engine_results(response, engine: str) -> list[dict]:
+    if engine == "google":
+        return parse_google_results(response)
+    if engine == "duckduckgo":
+        parser = DuckDuckGoHtmlResultParser()
+        parser.feed(getattr(response, "text", "") or "")
+        return [row for row in parser.items if row.get("title") and row.get("link")]
+    if engine == "bing":
+        return parse_search_results(response)
+    parser = GenericSearchResultParser()
+    parser.feed(getattr(response, "text", "") or "")
+    return parser.items
+
+
+class GenericSearchResultParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.items, self.anchor, self.in_heading = [], None, False
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = (attrs.get("class") or "").lower()
+        if tag == "a" and any(x in classes for x in ("snippet-title", "result-header", "title")):
+            self.anchor = {"title": "", "link": attrs.get("href", ""), "description": ""}
+        if self.anchor is not None and tag in ("h2", "h3"):
+            self.in_heading = True
+    def handle_data(self, data):
+        if self.anchor is not None and self.in_heading:
+            self.anchor["title"] += data
+    def handle_endtag(self, tag):
+        if tag in ("h2", "h3"):
+            self.in_heading = False
+            if self.anchor and self.anchor["title"].strip() and self.anchor["link"].startswith(("http://", "https://")):
+                self.items.append({"title": clean(self.anchor["title"]), "link": self.anchor["link"], "description": "", "published": ""})
+                self.anchor = None
+
+
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    rows = []
-    errors = []
-    rejected_samples = []
-    request_samples = []
+    rows, errors, rejected_samples, request_samples = [], [], [], []
     candidates = 0
-    after = cutoff.strftime("%Y-%m-%d")
+    providers = [
+        ("google", "https://www.google.com/search?", {"udm": "14", "num": "20"}),
+        ("duckduckgo", "https://html.duckduckgo.com/html/", {}),
+        ("brave", "https://search.brave.com/search", {"source": "web"}),
+        ("mojeek", "https://www.mojeek.com/search", {}),
+        ("bing", "https://www.bing.com/search", {"count": "30"}),
+    ]
     for domain in domains:
         query = f'site:{domain} "{keyword}"'
-        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "count": 30})
-        try:
-            response = session.get(rss_url, timeout=25)
-            response.raise_for_status()
-            feed_items = parse_search_results(response)
-            if len(request_samples) < 2:
-                request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [x.get("title", "")[:160] for x in feed_items[:5]]})
-            for node in feed_items:
-                candidates += 1
-                title = node.get("title", "")
-                raw_link = node.get("link", "")
-                link = resolve_search_result_url(session, raw_link)
-                description = node.get("description", "")
-                published = node.get("published", "")
-                if not title or not link:
-                    rejected["invalid"] += 1
-                    continue
-                if not belongs_to_platform(link, domains):
-                    rejected["wrong_platform_domain"] += 1
-                    if len(rejected_samples) < 5:
-                        rejected_samples.append({"title": title[:160], "raw_url": raw_link[:500], "resolved_url": link[:500], "resolved_host": urlparse(link).hostname or ""})
-                    continue
-                if not is_relevant(keyword, title, description):
-                    rejected["irrelevant"] += 1
-                    continue
-                published_dt = parse_published(published)
-                if published_dt and published_dt < cutoff:
-                    rejected["outside_period"] += 1
-                    continue
-                canonical_url = normalize_url(link)
-                if not canonical_url:
-                    rejected["invalid"] += 1
-                    continue
-                rows.append({
-                    "platform": name, "title": title, "url": link,
-                    "canonical_url": canonical_url, "published_at": published,
-                    "raw_text": description,
-                })
-        except (requests.RequestException, ET.ParseError, ValueError) as exc:
-            errors.append(str(exc)[:180])
+        for engine, endpoint, extra in providers:
+            request_url = endpoint + "?" + urlencode({"q": query, **extra})
+            try:
+                response = session.get(request_url, timeout=18)
+                response.raise_for_status()
+                feed_items = parse_engine_results(response, engine)
+                if len(request_samples) < 15:
+                    request_samples.append({"engine": engine, "request_url": request_url[:700], "response_url": getattr(response, "url", "")[:700], "feed_titles": [x.get("title", "")[:120] for x in feed_items[:3]]})
+                for node in feed_items:
+                    candidates += 1
+                    title, raw_link = node.get("title", ""), node.get("link", "")
+                    link = resolve_search_result_url(session, raw_link)
+                    description, published = node.get("description", ""), node.get("published", "")
+                    if not title or not link:
+                        rejected["invalid"] += 1
+                        continue
+                    if not belongs_to_platform(link, domains):
+                        rejected["wrong_platform_domain"] += 1
+                        if len(rejected_samples) < 8:
+                            rejected_samples.append({"engine": engine, "title": title[:140], "raw_url": raw_link[:400], "resolved_url": link[:400], "resolved_host": urlparse(link).hostname or ""})
+                        continue
+                    if not is_relevant(keyword, title, description):
+                        rejected["irrelevant"] += 1
+                        continue
+                    published_dt = parse_published(published)
+                    if published_dt and published_dt < cutoff:
+                        rejected["outside_period"] += 1
+                        continue
+                    canonical_url = normalize_url(link)
+                    if canonical_url:
+                        rows.append({"platform": name, "title": title, "url": link, "canonical_url": canonical_url, "published_at": published, "raw_text": description})
+            except (requests.RequestException, ET.ParseError, ValueError) as exc:
+                errors.append(f"{engine}: {str(exc)[:150]}")
     return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
 
 
@@ -519,13 +551,13 @@ def run() -> dict:
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "Search-engine public HTML index results (currently Bing); Reddit public JSON is an additional source; coverage and freshness depend on each search engine index.",
+                "Public HTML indexes queried independently: Google, DuckDuckGo, Brave Search, Mojeek, and Bing; coverage and freshness depend on each index.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Bing public HTML search-index discovery across all selected platform domains, plus Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "Independent public HTML search-index discovery via Google, DuckDuckGo, Brave Search, Mojeek, and Bing across selected platform domains, plus Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
