@@ -12,6 +12,7 @@ import re
 import json
 import html
 import hashlib
+import time
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from datetime import datetime, timedelta, timezone
@@ -523,6 +524,8 @@ class YouComMCPClient:
     def search(self, keyword, domains, cutoff, rejected):
         if not self.ready:
             self.initialize()
+        if self.sequence:
+            time.sleep(1.5)
         self.sequence += 1
         payload = self._post({
             "jsonrpc": "2.0", "id": self.sequence + 2, "method": "tools/call",
@@ -562,6 +565,8 @@ class YouComMCPClient:
                         candidates.append({"title": clean(title), "link": link, "description": "", "published": ""})
         raw_content = result.get("content") or []
         raw_preview = " ".join(str(part.get("text", "")) for part in raw_content if isinstance(part, dict))[:1800]
+        if result.get("isError"):
+            raise ValueError(raw_preview or "You.com MCP tool returned an error")
         walk(result.get("structuredContent") or result.get("structured_content") or raw_content or result)
         if not candidates and raw_preview:
             for title, link in re.findall(r"(?m)^(.{5,180})\\s*\\n\\s*(https?://\\S+)", raw_preview):
