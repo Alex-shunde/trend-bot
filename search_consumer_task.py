@@ -598,6 +598,8 @@ class YouComMCPClient:
         rows, seen = [], set()
         for node in candidates:
             title, link = node["title"], node["link"]
+            if title.casefold() == "pinterest" and node["description"]:
+                title = clean(re.split(r"\\s+[·•|]\\s+|(?<=[.!?])\\s+", node["description"], maxsplit=1)[0])[:180] or title
             platform_name = next((name for name, allowed in DOMAINS.items()
                                   if belongs_to_platform(link, allowed)), "")
             if not title or not platform_name or not belongs_to_platform(link, domains) or not is_platform_content_url(platform_name, link):
@@ -633,8 +635,16 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     providers = [
         ("bing_rss", "https://www.bing.com/search", {"format": "rss"}),
     ]
+    platform_terms = {
+        "reddit": "reddit forum discussion experience",
+        "facebook": "facebook group post discussion",
+        "tiktok": "tiktok video",
+        "youtube": "youtube video",
+        "instagram": "instagram post reel",
+        "pinterest": "pinterest pin ideas",
+    }
     for domain in domains:
-        query = f"site:{domain} {keyword}"
+        query = f"site:{domain} {keyword} {platform_terms.get(name, name)}"
         for engine, endpoint, extra in providers:
             separator = "&" if "?" in endpoint else "?"
             request_url = endpoint + separator + urlencode({"q": query, **extra})
