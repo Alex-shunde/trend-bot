@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2",
-  "task_id": "49452852622",
+  "task_id": "49453137869",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T03:11:58Z",
+  "generated_at": "2026-12-15T03:12:56Z",
   "count": 0,
   "items": [],
   "sources": [
@@ -399,8 +399,8 @@
       ],
       "request_samples": [
         {
-          "engine": "youtube_atom",
-          "request_url": "https://www.youtube.com/feeds/videos.xml?search_query=bathroom+vanity",
+          "engine": "youtube_search_page",
+          "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity",
           "feed_titles": []
         },
         {
@@ -484,7 +484,7 @@
           ]
         }
       ],
-      "note": "400 Client Error: Bad Request for url: https://www.youtube.com/feeds/videos.xml?search_query=bathroom+vanity"
+      "note": "YouTube search page did not expose ytInitialData"
     },
     {
       "source": "instagram",
