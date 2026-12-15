@@ -1,40 +1,495 @@
 {
   "schema_version": "3.2",
-  "task_id": "49453137869",
+  "task_id": "49453389892",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T03:12:56Z",
-  "count": 0,
-  "items": [],
+  "generated_at": "2026-12-15T03:14:50Z",
+  "count": 18,
+  "items": [
+    {
+      "record_id": "21a5456214ac6ba90ef8",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Choose the Perfect Bathroom Vanity",
+      "url": "https://www.youtube.com/watch?v=Ux5w81CR5X0",
+      "canonical_url": "https://youtube.com/watch?v=Ux5w81CR5X0",
+      "published_at": "1y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "bd4f9ef32349e6ed6971",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Avoid THESE 5 Bathroom Vanities at ALL COSTS!",
+      "url": "https://www.youtube.com/watch?v=WZilCvNCSbI",
+      "canonical_url": "https://youtube.com/watch?v=WZilCvNCSbI",
+      "published_at": "7mo ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "95a5fb5082e01d719d9e",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Build a Bathroom Vanity | FREE PLANS",
+      "url": "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+      "canonical_url": "https://youtube.com/watch?v=nxvCb_LxU-A",
+      "published_at": "4y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "a32ca4b02aa53007e8ec",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Easiest Bathroom Vanity Install Ever",
+      "url": "https://www.youtube.com/watch?v=R7qnoR2625I",
+      "canonical_url": "https://youtube.com/watch?v=R7qnoR2625I",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "3334c375e82d2a7c08b1",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How To Build a Bathroom Vanity | Easy Build!",
+      "url": "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+      "canonical_url": "https://youtube.com/watch?v=0vgmm8-6R-k",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "46dc1b79191737f9b545",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "7 Bathroom Vanity MISTAKES That Will COST YOU — And What to Buy INSTEAD",
+      "url": "https://www.youtube.com/watch?v=P_u9mlKsW4s",
+      "canonical_url": "https://youtube.com/watch?v=P_u9mlKsW4s",
+      "published_at": "6mo ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "f0351c554a0ea90697bd",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Buy a Bathroom Vanity Online | Modern Bathroom Vanity Designs",
+      "url": "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+      "canonical_url": "https://youtube.com/watch?v=YdZ09sRtc9E",
+      "published_at": "5y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "8fa3a6444867ab053409",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Step by step bathroom vanity build",
+      "url": "https://www.youtube.com/watch?v=jSj2-BJ5p6s",
+      "canonical_url": "https://youtube.com/watch?v=jSj2-BJ5p6s",
+      "published_at": "1y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "d6e038179a66d782ba30",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Build a Small Bathroom Vanity with Drawer",
+      "url": "https://www.youtube.com/watch?v=qmLhqoorGns",
+      "canonical_url": "https://youtube.com/watch?v=qmLhqoorGns",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "d6e277448fdd283a1241",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Building a Custom Bathroom Vanity // DIY Bathroom Vanity Build // Bathroom Remodel",
+      "url": "https://www.youtube.com/watch?v=0pabaRI1i4A",
+      "canonical_url": "https://youtube.com/watch?v=0pabaRI1i4A",
+      "published_at": "5y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "597680075b46a94eb75b",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Build & Install a Custom Bathroom Vanity Cabinet.",
+      "url": "https://www.youtube.com/watch?v=zdKacrsAvmk",
+      "canonical_url": "https://youtube.com/watch?v=zdKacrsAvmk",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "25a4d8d334f2781249a3",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Cabinet Build: Basic Vanity In Less Than 30 Minutes",
+      "url": "https://www.youtube.com/watch?v=b4PInBDeIC8",
+      "canonical_url": "https://youtube.com/watch?v=b4PInBDeIC8",
+      "published_at": "1y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "ed257881a4b602d3f50f",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "10 Bathroom Vanity Upgrades You NEED to Add NOW",
+      "url": "https://www.youtube.com/watch?v=Ban2SoaST-8",
+      "canonical_url": "https://youtube.com/watch?v=Ban2SoaST-8",
+      "published_at": "11mo ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "1529e00c91f3fb8dc379",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How I transformed this old bathroom on a budget (start to finish) // DIY Creators",
+      "url": "https://www.youtube.com/watch?v=Y8kEGe_bjEQ",
+      "canonical_url": "https://youtube.com/watch?v=Y8kEGe_bjEQ",
+      "published_at": "1y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "63619fe2fb4788846702",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Where to Buy a Bathroom Vanity Cabinet (That you won’t regret!)",
+      "url": "https://www.youtube.com/watch?v=4rQL2w8v4sc",
+      "canonical_url": "https://youtube.com/watch?v=4rQL2w8v4sc",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "35b45a1de10d7d239e16",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How to Remove a Bathroom Vanity",
+      "url": "https://www.youtube.com/watch?v=iXYjyjJTjDo",
+      "canonical_url": "https://youtube.com/watch?v=iXYjyjJTjDo",
+      "published_at": "2y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "622c8515358b6383b4c6",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "How To Install a Bathroom Vanity and Sink | Step-by-Step for Beginners",
+      "url": "https://www.youtube.com/watch?v=hMzYWx6-QBg",
+      "canonical_url": "https://youtube.com/watch?v=hMzYWx6-QBg",
+      "published_at": "1y ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "567d37ef8888cb253e2d",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Best Bathroom Vanities You Can Buy in 2026 (Top Picks)",
+      "url": "https://www.youtube.com/watch?v=BIid-BIODkk",
+      "canonical_url": "https://youtube.com/watch?v=BIid-BIODkk",
+      "published_at": "4mo ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:14:49Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    }
+  ],
   "sources": [
     {
       "source": "reddit",
       "status": "搜索失败",
       "count": 0,
-      "candidate_count": 20,
+      "candidate_count": 40,
       "rejected_samples": [
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
         {
           "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -45,10 +500,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -59,6 +521,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -66,15 +535,19 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
         {
           "request_url": "https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1",
+          "feed_titles": []
+        },
+        {
+          "engine": "you.com_mcp",
           "feed_titles": []
         },
         {
@@ -100,9 +573,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -112,9 +585,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
@@ -128,24 +601,10 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
-        {
-          "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -156,10 +615,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -170,6 +636,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -177,13 +650,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": []
+        },
         {
           "engine": "google",
           "http_status": 200,
@@ -207,9 +684,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -219,9 +696,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
@@ -231,28 +708,14 @@
       "source": "tiktok",
       "status": "无合格结果",
       "count": 0,
-      "candidate_count": 20,
+      "candidate_count": 40,
       "rejected_samples": [
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
         {
           "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -263,10 +726,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -277,6 +747,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -284,13 +761,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": []
+        },
         {
           "engine": "google",
           "http_status": 200,
@@ -314,9 +795,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -326,9 +807,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
@@ -336,30 +817,16 @@
     },
     {
       "source": "youtube",
-      "status": "搜索失败",
-      "count": 0,
-      "candidate_count": 40,
+      "status": "成功",
+      "count": 18,
+      "candidate_count": 58,
       "rejected_samples": [
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
         {
           "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -370,10 +837,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -384,6 +858,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -391,16 +872,26 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
         {
           "engine": "youtube_search_page",
           "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity",
+          "feed_titles": [
+            "How to Choose the Perfect Bathroom Vanity",
+            "Avoid THESE 5 Bathroom Vanities at ALL COSTS!",
+            "How to Build a Bathroom Vanity | FREE PLANS",
+            "Easiest Bathroom Vanity Install Ever",
+            "How To Build a Bathroom Vanity | Easy Build!"
+          ]
+        },
+        {
+          "engine": "you.com_mcp",
           "feed_titles": []
         },
         {
@@ -426,9 +917,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -438,9 +929,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         },
         {
@@ -466,9 +957,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -478,13 +969,13 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
-      "note": "YouTube search page did not expose ytInitialData"
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "instagram",
@@ -494,24 +985,10 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
-        {
-          "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -522,10 +999,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -536,6 +1020,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -543,13 +1034,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": []
+        },
         {
           "engine": "google",
           "http_status": 200,
@@ -573,9 +1068,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -585,9 +1080,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
@@ -597,28 +1092,14 @@
       "source": "pinterest",
       "status": "搜索失败",
       "count": 0,
-      "candidate_count": 20,
+      "candidate_count": 40,
       "rejected_samples": [
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
-          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
-          "resolved_host": "www.wayfair.com"
-        },
         {
           "engine": "bing_rss",
           "title": "Bathroom Vanities",
           "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
           "resolved_host": "www.homedepot.com"
-        },
-        {
-          "engine": "bing_rss",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "raw_url": "https://www.costco.com/vanities.html",
-          "resolved_url": "https://www.costco.com/vanities.html",
-          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -629,10 +1110,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "raw_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_url": "https://www.kohler.com/en/products/vanities",
-          "resolved_host": "www.kohler.com"
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing_rss",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.costco.com/vanities.html",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
         },
         {
           "engine": "bing_rss",
@@ -643,6 +1131,13 @@
         },
         {
           "engine": "bing_rss",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_url": "https://www.kohler.com/en/products/vanities",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing_rss",
           "title": "Bathroom Vanities - Floor & Decor",
           "raw_url": "https://www.flooranddecor.com/bathroom-vanities",
           "resolved_url": "https://www.flooranddecor.com/bathroom-vanities",
@@ -650,13 +1145,17 @@
         },
         {
           "engine": "bing_rss",
-          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
-          "raw_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
-          "resolved_host": "www.homedepot.com"
+          "title": "Bathroom Vanities - Wayfair",
+          "raw_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_url": "https://www.wayfair.com/home-improvement/cat/bathroom-vanities-c215780.html",
+          "resolved_host": "www.wayfair.com"
         }
       ],
       "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": []
+        },
         {
           "engine": "duckduckgo",
           "http_status": 202,
@@ -672,9 +1171,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity&format=rss",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab - Wayfair"
           ]
         },
         {
@@ -684,21 +1183,5028 @@
           "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity&count=30",
           "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity&count=30",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities",
-            "Bathroom Vanities - Costco Wholesale"
+            "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab"
           ]
         }
       ],
       "note": "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
     }
   ],
-  "keyword_signals": [],
+  "keyword_signals": [
+    {
+      "keyword": "Bathroom Vanity",
+      "count": 14,
+      "evidence_count": 14,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8",
+        "95a5fb5082e01d719d9e",
+        "a32ca4b02aa53007e8ec",
+        "3334c375e82d2a7c08b1",
+        "46dc1b79191737f9b545",
+        "f0351c554a0ea90697bd",
+        "8fa3a6444867ab053409",
+        "d6e038179a66d782ba30",
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b",
+        "ed257881a4b602d3f50f",
+        "63619fe2fb4788846702",
+        "35b45a1de10d7d239e16",
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0",
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=R7qnoR2625I",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s",
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s",
+        "https://www.youtube.com/watch?v=qmLhqoorGns",
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk",
+        "https://www.youtube.com/watch?v=Ban2SoaST-8",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc",
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo",
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to",
+      "count": 8,
+      "evidence_count": 8,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8",
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "f0351c554a0ea90697bd",
+        "d6e038179a66d782ba30",
+        "597680075b46a94eb75b",
+        "35b45a1de10d7d239e16",
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0",
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=qmLhqoorGns",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk",
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo",
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom",
+      "count": 6,
+      "evidence_count": 6,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702",
+        "35b45a1de10d7d239e16",
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc",
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo",
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity",
+      "count": 6,
+      "evidence_count": 6,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702",
+        "35b45a1de10d7d239e16",
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc",
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo",
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Build",
+      "count": 4,
+      "evidence_count": 4,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "d6e038179a66d782ba30",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=qmLhqoorGns",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build",
+      "count": 4,
+      "evidence_count": 4,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "d6e038179a66d782ba30",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=qmLhqoorGns",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build a",
+      "count": 3,
+      "evidence_count": 3,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Build a",
+      "count": 3,
+      "evidence_count": 3,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build a",
+      "count": 3,
+      "evidence_count": 3,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1",
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k",
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Buy",
+      "count": 3,
+      "evidence_count": 3,
+      "evidence_ids": [
+        "46dc1b79191737f9b545",
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s",
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Custom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Custom Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Custom Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanities",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971",
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI",
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "bathroom vanity build",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "8fa3a6444867ab053409",
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s",
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Cabinet",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "597680075b46a94eb75b",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build a Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build a Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy a",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy a Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy a Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Custom Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Custom Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d6e277448fdd283a1241",
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A",
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install a",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "597680075b46a94eb75b",
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk",
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build a Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e",
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A",
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Buy a",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Buy a Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "vanity build",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "8fa3a6444867ab053409",
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s",
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Cabinet",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "597680075b46a94eb75b",
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk",
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity and",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity Cabinet",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity Easy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity FREE",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Bathroom Vanity Online",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a budget",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a budget start",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a budget start to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Small",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Small Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "a Small Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Add NOW",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "ALL COSTS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "and Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "and Sink Step-by-Step",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "and Sink Step-by-Step for",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "And What to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "And What to Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "at ALL",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "at ALL COSTS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Avoid THESE",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Avoid THESE Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Avoid THESE Bathroom Vanities",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Basic Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Basic Vanity In",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Basic Vanity In Less",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "bathroom on",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "bathroom on a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "bathroom on a budget",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Remodel",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanities at",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanities at ALL",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanities You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanities You Can",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity and",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity and Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Build Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Cabinet That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Designs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity DIY Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Easy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Easy Build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity FREE",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity FREE PLANS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Install Ever",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity MISTAKES",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity MISTAKES That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Online",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Online Modern",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Upgrades",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Upgrades You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity with",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity with Drawer",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Best Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Best Bathroom Vanities",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Best Bathroom Vanities You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "budget start",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "budget start to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "budget start to finish",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build a Small",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build a Small Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Basic",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Basic Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Basic Vanity In",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Bathroom Remodel",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Install a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Build Install a Custom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Building a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Building a Custom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Building a Custom Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy in Top",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy in Top Picks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Buy INSTEAD",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "by step",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "by step bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "by step bathroom vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet Build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet Build Basic",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet Build Basic Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet That you",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinet That you won",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Can Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Can Buy in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Can Buy in Top",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Choose the",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Choose the Perfect",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Choose the Perfect Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "COST YOU",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "COST YOU And",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "COST YOU And What",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Custom Bathroom Vanity Cabinet",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Custom Bathroom Vanity DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DIY Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DIY Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DIY Bathroom Vanity Build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DIY Creators",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Easiest Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Easiest Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Easiest Bathroom Vanity Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Easy Build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "finish DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "finish DIY Creators",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "for Beginners",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "FREE PLANS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How I",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How I transformed",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How I transformed this",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Build Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Buy a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Choose",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Choose the",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How To Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How To Install a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Remove",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "How to Remove a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "I transformed",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "I transformed this",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "I transformed this old",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "In Less",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "In Less Than",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "In Less Than Minutes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Top",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Top Picks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install a Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install a Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install a Custom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install a Custom Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Install Ever",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Less Than",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Less Than Minutes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "MISTAKES That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "MISTAKES That Will",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "MISTAKES That Will COST",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Modern Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Modern Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Modern Bathroom Vanity Designs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "NEED to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "NEED to Add",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "NEED to Add NOW",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "old bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "old bathroom on",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "old bathroom on a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "on a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "on a budget",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "on a budget start",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Online Modern",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Online Modern Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Online Modern Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Perfect Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Perfect Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Remove a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Remove a Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Remove a Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sink Step-by-Step",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sink Step-by-Step for",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sink Step-by-Step for Beginners",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Small Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Small Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Small Bathroom Vanity with",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "start to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "start to finish",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "start to finish DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "step bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "step bathroom vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "step bathroom vanity build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Step by",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Step by step",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Step by step bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "8fa3a6444867ab053409"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=jSj2-BJ5p6s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Step-by-Step for",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Step-by-Step for Beginners",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "t regret",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Than Minutes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "That Will",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "That Will COST",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "That Will COST YOU",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "That you won",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "That you won t",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "the Perfect",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "the Perfect Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "the Perfect Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "THESE Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "THESE Bathroom Vanities",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "THESE Bathroom Vanities at",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "this old",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "this old bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "this old bathroom on",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Add",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Add NOW",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build a Small",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Build Install a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "597680075b46a94eb75b"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=zdKacrsAvmk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Buy INSTEAD",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Choose",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Choose the",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Choose the Perfect",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "21a5456214ac6ba90ef8"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ux5w81CR5X0"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to finish",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to finish DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to finish DIY Creators",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "To Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "To Install a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "To Install a Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Remove",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Remove a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "to Remove a Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "35b45a1de10d7d239e16"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=iXYjyjJTjDo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Top Picks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "transformed this",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "transformed this old",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "transformed this old bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "1529e00c91f3fb8dc379"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Y8kEGe_bjEQ"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Upgrades You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Upgrades You NEED",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Upgrades You NEED to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities at",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities at ALL",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities at ALL COSTS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "bd4f9ef32349e6ed6971"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=WZilCvNCSbI"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities You Can",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanities You Can Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity and",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity and Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity and Sink Step-by-Step",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "622c8515358b6383b4c6"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=hMzYWx6-QBg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Build Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Build Bathroom Remodel",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Cabinet That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Cabinet That you",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Designs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity DIY",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity DIY Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity DIY Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e277448fdd283a1241"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0pabaRI1i4A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Easy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Easy Build",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "3334c375e82d2a7c08b1"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=0vgmm8-6R-k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity FREE",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity FREE PLANS",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "95a5fb5082e01d719d9e"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=nxvCb_LxU-A"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity In",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity In Less",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity In Less Than",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "25a4d8d334f2781249a3"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=b4PInBDeIC8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Install",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Install Ever",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "a32ca4b02aa53007e8ec"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=R7qnoR2625I"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity MISTAKES",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity MISTAKES That",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity MISTAKES That Will",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Online",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Online Modern",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Online Modern Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "f0351c554a0ea90697bd"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=YdZ09sRtc9E"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Upgrades",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Upgrades You",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Upgrades You NEED",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity with",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity with Drawer",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "What to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "What to Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "What to Buy INSTEAD",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Where to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Where to Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Where to Buy a",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Will COST",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Will COST YOU",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Will COST YOU And",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "with Drawer",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "d6e038179a66d782ba30"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=qmLhqoorGns"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "won t",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "won t regret",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "YOU And What to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "46dc1b79191737f9b545"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=P_u9mlKsW4s"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "You Can Buy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "You Can Buy in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "567d37ef8888cb253e2d"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BIid-BIODkk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "You NEED",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "You NEED to",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "You NEED to Add",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "ed257881a4b602d3f50f"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=Ban2SoaST-8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "you won",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "you won t",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "you won t regret",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "63619fe2fb4788846702"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=4rQL2w8v4sc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    }
+  ],
   "quality_summary": {
-    "unique_records": 0,
+    "unique_records": 18,
     "rejected_records": {
-      "wrong_platform_domain": 140,
-      "irrelevant": 0,
+      "wrong_platform_domain": 200,
+      "irrelevant": 2,
       "duplicate": 0,
       "invalid": 0,
       "outside_period": 0
