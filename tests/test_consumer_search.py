@@ -84,6 +84,15 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertFalse(search.belongs_to_platform("https://reddit.com.example.org/r/test", ["reddit.com"]))
         self.assertFalse(search.belongs_to_platform("https://notreddit.com/r/test", ["reddit.com"]))
 
+    def test_social_content_url_filter_rejects_marketplaces_and_storefronts(self):
+        self.assertTrue(search.is_platform_content_url("reddit", "https://reddit.com/r/a/comments/123/post"))
+        self.assertFalse(search.is_platform_content_url("reddit", "https://reddit.com/r/a/"))
+        self.assertTrue(search.is_platform_content_url("facebook", "https://www.facebook.com/groups/123/posts/456"))
+        self.assertFalse(search.is_platform_content_url("facebook", "https://www.facebook.com/marketplace/category/bathroom-vanities/"))
+        self.assertTrue(search.is_platform_content_url("tiktok", "https://www.tiktok.com/@creator/video/123"))
+        self.assertFalse(search.is_platform_content_url("tiktok", "https://shop.tiktok.com/us/k/bathroom-vanity"))
+        self.assertTrue(search.is_platform_content_url("pinterest", "https://www.pinterest.com/pin/123/"))
+
     def test_bing_redirect_url_is_unwrapped_before_domain_check(self):
         import base64
         target = "https://www.reddit.com/r/homedecor/comments/abc/example"
@@ -129,7 +138,7 @@ class ConsumerSearchTests(unittest.TestCase):
         old = (datetime.now(timezone.utc) - timedelta(days=180)).strftime("%a, %d %b %Y %H:%M:%S GMT")
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
         xml = rss([
-            ("Removable wall hooks for renters", "https://www.reddit.com/r/home/a?utm_source=x", "A useful removable wall hooks discussion", recent),
+            ("Removable wall hooks for renters", "https://www.reddit.com/r/home/comments/a/removable-wall-hooks?utm_source=x", "A useful removable wall hooks discussion", recent),
             ("Removable wall hooks", "https://reddit.com.example.org/r/a", "Looks similar but wrong host", recent),
             ("Party art ideas", "https://reddit.com/r/home/b", "Irrelevant to the keyword", recent),
             ("Removable wall hooks old", "https://reddit.com/r/home/c", "Old result", old),
