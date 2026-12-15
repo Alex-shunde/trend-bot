@@ -32,7 +32,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: trend-crawl
+  group: repo-main-writes
   cancel-in-progress: false
 
 env:
