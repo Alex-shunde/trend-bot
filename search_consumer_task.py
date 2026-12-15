@@ -575,7 +575,7 @@ class YouComMCPClient:
                         "title": clean(title),
                         "link": link,
                         "description": clean(str(value.get("description") or value.get("snippet") or value.get("text") or "")),
-                        "published": str(value.get("published_date") or value.get("published_at") or value.get("date") or ""),
+                        "published": str(value.get("published_date") or value.get("published_at") or value.get("page_age") or value.get("date") or value.get("publishedTimeText") or ""),
                     })
                 for child in value.values():
                     walk(child)
