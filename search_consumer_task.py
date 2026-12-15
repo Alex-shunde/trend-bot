@@ -415,6 +415,18 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             except (requests.RequestException, ValueError) as bing_error:
                 errors.append("Bing Reddit index: " + str(bing_error)[:120])
         if not rows:
+            jina_url = "https://r.jina.ai/http://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30})
+            try:
+                response = session.get(jina_url, timeout=35)
+                response.raise_for_status()
+                source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
+                matches = re.findall(r"\\[([^\\]]+)\\]\\((https?://(?:www\\.)?reddit\\.com/[^)]+)\\)", source_text)
+                for title, link in matches:
+                    rows.append({"title": clean(title), "description": "", "published": "", "url": link})
+                request_url = jina_url
+            except (requests.RequestException, ValueError) as jina_error:
+                errors.append("Jina Google index: " + str(jina_error)[:120])
+        if not rows:
             google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
             try:
                 response = session.get(google_url, timeout=25)
