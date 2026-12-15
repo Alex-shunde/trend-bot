@@ -315,6 +315,49 @@ def parse_search_results(response) -> list[dict]:
     return [{**row, "published": ""} for row in parser.items if row.get("title") and row.get("link")]
 
 
+def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
+    """Use Reddit's public JSON search endpoint and preserve native post URLs."""
+    url = "https://www.reddit.com/search.json?" + urlencode({
+        "q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1,
+    })
+    rows = []
+    errors = []
+    try:
+        response = session.get(url, timeout=25)
+        response.raise_for_status()
+        payload = response.json()
+        children = payload.get("data", {}).get("children", [])
+        for child in children:
+            data = child.get("data", {})
+            title = clean(data.get("title", ""))
+            description = clean(data.get("selftext", ""))
+            if not title:
+                rejected["invalid"] += 1
+                continue
+            if not is_relevant(keyword, title, description):
+                rejected["irrelevant"] += 1
+                continue
+            created = data.get("created_utc")
+            published_dt = datetime.fromtimestamp(float(created), timezone.utc) if created else None
+            if published_dt and published_dt < cutoff:
+                rejected["outside_period"] += 1
+                continue
+            permalink = data.get("permalink", "")
+            if not permalink.startswith("/"):
+                rejected["invalid"] += 1
+                continue
+            published = published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else ""
+            rows.append({
+                "platform": "reddit", "title": title,
+                "url": "https://www.reddit.com" + permalink,
+                "canonical_url": normalize_url("https://www.reddit.com" + permalink),
+                "published_at": published, "raw_text": description,
+            })
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+        errors.append(str(exc)[:180])
+    return rows, {"candidate_count": len(rows), "errors": errors, "rejected_samples": [], "request_samples": [{"request_url": url, "feed_titles": [row["title"][:160] for row in rows[:5]]}]}
+
+
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows = []
@@ -391,7 +434,15 @@ def run() -> dict:
     rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
 
     for name, domains in selected.items():
-        candidates, stats = search_platform(session, name, domains, keyword, cutoff, rejected)
+        if name == "reddit":
+            candidates, stats = search_reddit(session, keyword, cutoff, rejected)
+        else:
+            candidates = []
+            stats = {
+                "candidate_count": 0, "errors": [],
+                "rejected_samples": [], "request_samples": [],
+                "unavailable": True,
+            }
         added = 0
         for candidate in candidates:
             canonical = candidate["canonical_url"]
@@ -421,7 +472,9 @@ def run() -> dict:
             })
             added += 1
         errors = stats["errors"]
-        if errors and added:
+        if stats.get("unavailable"):
+            status = "未配置公开检索接口"
+        elif errors and added:
             status = "部分结果"
         elif added:
             status = "成功"
@@ -434,7 +487,7 @@ def run() -> dict:
             "candidate_count": stats["candidate_count"],
             "rejected_samples": stats["rejected_samples"],
             "request_samples": stats["request_samples"],
-            "note": "; ".join(errors) if errors else "仅保留域名校验通过且与关键词相关的结果",
+            "note": ("该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。" if stats.get("unavailable") else ("; ".join(errors) if errors else "仅保留平台原生公开结果并进行关键词与时间校验")),
         })
 
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -454,7 +507,7 @@ def run() -> dict:
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Bing public HTML index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting",
+        "method": "Reddit public JSON search for Reddit; other social platforms explicitly marked unavailable until a stable public/native search source is configured; exact native URLs; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
