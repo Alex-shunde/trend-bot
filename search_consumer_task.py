@@ -294,7 +294,7 @@ def parse_duckduckgo_results(response) -> list[dict]:
             pass
         if row.get("title") and link:
             rows.append({**row, "link": unquote(link), "published": ""})
-    return rows
+    return rows or parse_search_results(response)
 
 
 def parse_search_results(response) -> list[dict]:
