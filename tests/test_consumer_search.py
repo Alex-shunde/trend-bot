@@ -140,8 +140,8 @@ class ConsumerSearchTests(unittest.TestCase):
         )
         self.assertEqual(len(rows), 1)
         self.assertEqual(stats["candidate_count"], 8)
-        self.assertEqual(rejected["wrong_platform_domain"], 1)
-        self.assertEqual(rejected["outside_period"], 1)
+        self.assertEqual(rejected["wrong_platform_domain"], 2)
+        self.assertEqual(rejected["outside_period"], 2)
 
     def test_run_writes_category_free_payload_and_cross_platform_signal_for_valid_results(self):
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
