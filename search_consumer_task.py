@@ -73,6 +73,13 @@ def unwrap_search_url(value: str) -> str:
         for _ in range(3):
             parsed = urlparse(current)
             host = (parsed.hostname or "").lower().removeprefix("www.")
+            if host == "duckduckgo.com":
+                params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+                target = params.get("uddg") or params.get("url") or ""
+                if target.startswith(("http://", "https://")):
+                    current = unquote(target)
+                    continue
+                return current
             if host != "bing.com":
                 return current
             params = dict(parse_qsl(parsed.query, keep_blank_values=True))
@@ -108,7 +115,7 @@ def resolve_search_result_url(session: requests.Session, value: str) -> str:
     try:
         parsed = urlparse(candidate)
         host = (parsed.hostname or "").lower().removeprefix("www.")
-        if host != "bing.com":
+        if host not in ("bing.com", "duckduckgo.com"):
             return candidate
         response = session.get(candidate, timeout=12, allow_redirects=True)
         final_url = getattr(response, "url", "") or ""
@@ -241,6 +248,55 @@ class BingHtmlResultParser(HTMLParser):
             self.current = None
 
 
+class DuckDuckGoHtmlResultParser(HTMLParser):
+    """Extract organic search results from DuckDuckGo's HTML endpoint."""
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.current = None
+        self.capture = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = (attrs.get("class") or "").split()
+        if tag == "a" and "result__a" in classes:
+            self.current = {"title": "", "link": attrs.get("href", ""), "description": ""}
+            self.capture = "title"
+        elif tag in ("a", "td", "div") and any(x in classes for x in ("result__snippet", "result-snippet")) and self.current is not None:
+            self.capture = "description"
+
+    def handle_data(self, data):
+        if self.current is not None and self.capture:
+            self.current[self.capture] += data
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.capture == "title" and self.current is not None:
+            self.capture = None
+        elif self.capture == "description" and tag in ("a", "td", "div"):
+            self.capture = None
+            if self.current is not None:
+                self.items.append({key: clean(value) for key, value in self.current.items()})
+                self.current = None
+
+
+def parse_duckduckgo_results(response) -> list[dict]:
+    parser = DuckDuckGoHtmlResultParser()
+    parser.feed(getattr(response, "text", "") or getattr(response, "content", b"").decode("utf-8", "replace"))
+    rows = []
+    for row in parser.items:
+        link = row.get("link", "")
+        try:
+            parsed = urlparse(link)
+            if (parsed.hostname or "").endswith("duckduckgo.com"):
+                params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+                link = params.get("uddg") or params.get("url") or link
+        except ValueError:
+            pass
+        if row.get("title") and link:
+            rows.append({**row, "link": unquote(link), "published": ""})
+    return rows
+
+
 def parse_search_results(response) -> list[dict]:
     """Support Bing HTML (preferred) and RSS (legacy/test fixture)."""
     content = getattr(response, "content", b"") or b""
@@ -273,11 +329,11 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
         query = f'site:{domain} "{keyword}" after:{after}'
-        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "count": 30})
+        rss_url = "https://html.duckduckgo.com/html/?" + urlencode({"q": query, "kl": "us-en"})
         try:
             response = session.get(rss_url, timeout=25)
             response.raise_for_status()
-            feed_items = parse_search_results(response)
+            feed_items = parse_duckduckgo_results(response)
             if len(request_samples) < 2:
                 request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [x.get("title", "")[:160] for x in feed_items[:5]]})
             for node in feed_items:
