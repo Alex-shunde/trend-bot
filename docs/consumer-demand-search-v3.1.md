@@ -1,40 +1,33 @@
-# Consumer Demand Search — V3.1
+# Consumer Needs & Trend Radar — Simplified V3.2
 
-## Scope
-V3.1 hardens the one-off keyword search and its result contract. It does not change the existing weekly trend workflow and does not add a scheduled consumer search.
+## Product behavior
+The user enters any keyword or phrase. No category is required, inferred, or used to gate the search. The workflow accepts a platform selector (all or one supported platform) and a time window (7, 30, or 90 days).
 
-## Task contract
-A workbench request supplies `keyword`, `category`, `platform`, and `period`. The workflow writes:
+## Supported discovery domains
+- Reddit
+- Facebook
+- TikTok
+- Instagram
+- Pinterest
+- YouTube
 
-- `output/consumer/tasks/<run_id>.json`: immutable per-run result.
-- `output/consumer/latest_task.json`: pointer to the most recently completed task.
-- `output/workbench/latest_consumer_keywords.json`: keyword signals for that same task only.
+These are Bing RSS public-index discovery queries restricted to platform domains, not native platform trending feeds or native APIs. A platform label means the URL host was validated; it does not imply complete platform coverage or proof of popularity. The collector does not log in, bypass access controls, or scrape private content/comments.
 
-The result contains `schema_version`, `task_id`, exact input values, `generated_at`, `items`, per-platform `sources`, `keyword_signals`, and `quality_summary`. The workbench must validate task ID and every input before importing. A zero-result task is a valid completed task and must replace the current-task view with zero rows; historical evidence is retained separately.
+## Output contract
+- output/consumer/tasks/<run_id>.json: immutable result for one run.
+- output/consumer/latest_task.json: latest completed task.
+- output/workbench/latest_consumer_keywords.json: phrase signals from that same task.
 
-## Discovery method and limitations
-The collector currently queries Bing RSS public index pages with `site:` restrictions. It does not call native Reddit, Facebook, TikTok, or YouTube search APIs. It does not log into social platforms, bypass access controls, scrape private content, or harvest comments. A platform-domain match proves only that the result URL belongs to that domain; it does not prove author identity, genuine use, purchase history, or sentiment.
+Schema 3.2 has no category field. It contains the original keyword, selected platform, period, evidence items, per-platform collection status, phrase signals, quality flags, and limitations. Empty results are valid results and must replace the current task view; historical task files remain untouched.
 
-Results are deduplicated globally by canonical URL. Lookalike domains are rejected. Relevance matching uses phrase match or whole-token matching. Publication dates outside the requested period are rejected when parseable; missing/unparseable dates are retained with `publication_date_unverified` because the search-engine `after:` filter is not independent verification. No retailer/manufacturer pages are substituted when social-platform results are unavailable.
+## Evidence quality
+Bing redirect links are unwrapped before platform-host validation. URLs are canonicalized and deduplicated. Relevance uses exact phrase or whole-token matching. Parseable dates outside the requested window are rejected; missing dates are flagged as unverified. Results are public index snippets, not verified consumer experiences, purchase histories, comments, or native trend metrics. Do not label a phrase as rising solely because it occurs more than once. Rising-trend claims require comparable time-series evidence; otherwise report it as a recurring discovery signal.
 
-## Keyword signals
-Phrase counts are based on distinct evidence IDs, not repeated occurrences within a single title/snippet. `signal_strength` values:
+## Product scope
+This radar is intentionally limited to keyword discovery and AI analysis of trends, styles, consumer needs, scenarios, seasonality, and cross-platform recurrence. No product-opportunity library, project linking, category intake form, or automatic project creation is part of this workflow.
 
-- `single_evidence`: one independent record.
-- `repeated_evidence`: at least two independent records.
-- `cross_platform_evidence`: at least two independent records from at least two platforms.
-
-These labels are discovery prioritization only, not proof of demand.
-
-## Workbench behavior
-- The current task view is isolated from the historical evidence archive.
-- A new task replaces the current-task ID set, including when it returns zero records.
-- The history archive is not deleted by a new task.
-- The workbench matches the run created after dispatch, then validates `task_id`, `keyword`, `category`, `platform`, and `period_days` before importing.
-- Analysis is category-aware, deduplicates evidence URLs, and carries source-quality flags into the model prompt.
-
-## Tests
-`tests/test_consumer_search.py` covers platform host validation, URL canonicalization, whole-token relevance, unique-evidence keyword counts, date filtering, and zero-result output behavior. `consumer-demand-ci.yml` runs these checks on relevant pushes and pull requests.
+## CI
+tests/test_consumer_search.py checks platform host validation, Bing redirect unwrapping, URL normalization, relevance, evidence deduplication, time filtering, category-free output, and empty-result behavior.
 
 ## Permissions
-The workflow requires `contents: write` to commit result files. The workbench's GitHub token needs Actions write to dispatch the workflow and Actions/Contents read to read the run and result. Keep the token in the local workbench settings; never commit it to this repository.
+The workflow requires contents: write to commit result files. The workbench token needs Actions write to dispatch and Actions/Contents read to retrieve run metadata and result files. Keep the token local; never commit it.
