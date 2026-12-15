@@ -280,15 +280,22 @@ class DuckDuckGoHtmlResultParser(HTMLParser):
 
 
 def parse_google_results(response) -> list[dict]:
-    """Extract direct organic-result links from Google's public HTML page."""
+    """Extract Google organic links, including /url?q= redirect wrappers."""
     source = getattr(response, "text", "") or getattr(response, "content", b"").decode("utf-8", "replace")
     rows = []
-    pattern = re.compile(r'<a[^>]+href="(https?://[^"]+)"[^>]*>\s*<h3[^>]*>(.*?)</h3>', re.I | re.S)
-    for link, title_html in pattern.findall(source):
+    pattern = re.compile(r'<a\\b[^>]*href=["\\']([^"\\']+)["\\'][^>]*>\\s*<h3[^>]*>(.*?)</h3>', re.I | re.S)
+    for raw_link, title_html in pattern.findall(source):
+        link = html.unescape(raw_link)
+        parsed = urlparse(link)
+        if not parsed.scheme or not parsed.netloc or "google." in (parsed.hostname or ""):
+            params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+            link = params.get("q") or params.get("url") or link
+        link = unquote(link)
         title = clean(title_html)
-        if title and link:
-            rows.append({"title": title, "link": html.unescape(link), "description": "", "published": ""})
+        if title and link.startswith(("http://", "https://")):
+            rows.append({"title": title, "link": link, "description": "", "published": ""})
     return rows
+
 
 
 
@@ -369,6 +376,15 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
                     break
             except (requests.RequestException, ET.ParseError, ValueError) as rss_error:
                 errors.append("RSS " + host + ": " + str(rss_error)[:100])
+        if not rows:
+            google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
+            try:
+                response = session.get(google_url, timeout=25)
+                response.raise_for_status()
+                rows = parse_google_results(response)
+                request_url = google_url
+            except (requests.RequestException, ValueError) as google_error:
+                errors.append("Google index: " + str(google_error)[:120])
     accepted = []
     for row in rows:
         title = row.get("title", "")
