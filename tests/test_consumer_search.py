@@ -140,7 +140,7 @@ class ConsumerSearchTests(unittest.TestCase):
         xml = rss([
             ("Removable wall hooks for renters", "https://www.reddit.com/r/home/comments/a/removable-wall-hooks?utm_source=x", "A useful removable wall hooks discussion", recent),
             ("Removable wall hooks", "https://reddit.com.example.org/r/a", "Looks similar but wrong host", recent),
-            ("Party art ideas", "https://reddit.com/r/home/b", "Irrelevant to the keyword", recent),
+            ("Party art ideas", "https://reddit.com/r/home/comments/c/oldomments/b/irrelevant", "Irrelevant to the keyword", recent),
             ("Removable wall hooks old", "https://reddit.com/r/home/c", "Old result", old),
         ])
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
