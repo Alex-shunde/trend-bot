@@ -59,23 +59,24 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
         self.assertIn("Bathroom vanity", rows[0]["title"])
 
-    def test_youtube_atom_feed_extracts_recent_matching_videos(self):
-        atom = b'''<?xml version="1.0" encoding="UTF-8"?>
-        <feed xmlns="http://www.w3.org/2005/Atom">
-          <entry><id>tag:youtube.com,2008:video:abc</id>
-            <title>Bathroom vanity makeover</title>
-            <published>2026-12-13T12:00:00+00:00</published>
-            <link rel="alternate" href="https://www.youtube.com/watch?v=abc"/>
-          </entry>
-        </feed>'''
+    def test_youtube_search_page_extracts_recent_matching_videos(self):
+        import json
+        payload = {"contents": {"videoRenderer": {
+            "videoId": "abc",
+            "title": {"runs": [{"text": "Bathroom vanity makeover"}]},
+            "publishedTimeText": {"simpleText": "2 days ago"},
+            "descriptionSnippet": {"runs": [{"text": "Bathroom vanity storage"}]}
+        }}}
+        page = ("var ytInitialData = " + json.dumps(payload) + ";").encode()
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
         rows, stats = search.search_youtube(
-            FakeSession([FakeResponse(atom)]), "bathroom vanity",
+            FakeSession([FakeResponse(page)]), "bathroom vanity",
             datetime.now(timezone.utc)-timedelta(days=30), rejected
         )
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["platform"], "youtube")
         self.assertIn("youtube.com/watch", rows[0]["url"])
+
 
     def test_platform_host_validation_rejects_lookalike_domain(self):
         self.assertTrue(search.belongs_to_platform("https://www.reddit.com/r/test", ["reddit.com"]))
