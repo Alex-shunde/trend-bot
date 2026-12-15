@@ -410,6 +410,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows, errors, rejected_samples, request_samples = [], [], [], []
     candidates = 0
+    seen_platform_urls = set()
     # Engines returning confirmed blocks (403/429) are temporarily excluded.
     # Keep both Bing RSS and HTML: RSS is much easier to parse reliably.
     providers = [
@@ -450,8 +451,11 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                         rejected["outside_period"] += 1
                         continue
                     canonical_url = normalize_url(link)
-                    if canonical_url:
+                    if canonical_url and canonical_url not in seen_platform_urls:
+                        seen_platform_urls.add(canonical_url)
                         rows.append({"platform": name, "title": title, "url": link, "canonical_url": canonical_url, "published_at": published, "raw_text": description})
+                    elif canonical_url:
+                        rejected["duplicate"] += 1
             except (requests.RequestException, ET.ParseError, ValueError) as exc:
                 errors.append(f"{engine}: {str(exc)[:150]}")
     return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
