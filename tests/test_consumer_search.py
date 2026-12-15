@@ -192,6 +192,58 @@ class ConsumerSearchTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_reddit_archive_keyword_mode_filters_and_builds_rows(self):
+        import json
+        recent = int((datetime.now(timezone.utc) - timedelta(days=2)).timestamp())
+        payload = {"data": [
+            {"id": "a1", "title": "Home decor ideas for a small entryway", "selftext": "Looking for home decor that fits tight spaces",
+             "created_utc": recent, "score": 12, "num_comments": 4, "subreddit": "HomeDecorating", "author": "u1", "over_18": False},
+            {"id": "a2", "title": "[Removed by Reddit]", "selftext": "", "created_utc": recent, "subreddit": "HomeDecorating"},
+            {"id": "a3", "title": "Home decor sale", "selftext": "Home decor deals, use code SAVE", "created_utc": recent, "subreddit": "HomeDecorating"},
+            {"id": "a4", "title": "Bathroom remodel question", "selftext": "Nothing about the query", "created_utc": recent, "subreddit": "HomeDecorating"},
+            {"id": "a5", "title": "Home decor from last year", "selftext": "home decor", "created_utc": recent - 90 * 86400, "subreddit": "HomeDecorating"},
+        ]}
+        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        with patch.object(search.time, "sleep", return_value=None):
+            rows, stats = search.search_reddit_archive(
+                FakeSession([FakeResponse(json.dumps(payload).encode())]),
+                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["HomeDecorating"])
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["platform"], "reddit")
+        self.assertIn("/r/HomeDecorating/comments/a1/", rows[0]["url"])
+        self.assertEqual(rows[0]["meta"]["source_provider"], "arctic_shift_archive")
+        self.assertEqual(rows[0]["meta"]["likes"], 12)
+        self.assertEqual(stats["per_subreddit"][0]["mode"], "keyword")
+        self.assertGreaterEqual(rejected["promo_or_deal"], 1)
+        self.assertGreaterEqual(rejected["invalid"], 1)
+        self.assertGreaterEqual(rejected["outside_period"], 1)
+
+    def test_reddit_archive_falls_back_to_newest_posts_when_rate_limited(self):
+        import json
+        import requests
+        recent = int((datetime.now(timezone.utc) - timedelta(days=1)).timestamp())
+
+        class RateLimited(FakeResponse):
+            def raise_for_status(self):
+                raise requests.HTTPError("422 Client Error", response=type("R", (), {"status_code": 422})())
+
+        limited = RateLimited(json.dumps({"data": None, "error": "Timeout. Maybe slow down a bit"}).encode())
+        newest = FakeResponse(json.dumps({"data": [
+            {"id": "b1", "title": "Small home budget: how would you spend on decor?", "selftext": "",
+             "created_utc": recent, "score": 3, "num_comments": 1, "subreddit": "DesignMyRoom", "author": "u2", "over_18": False},
+            {"id": "b2", "title": "Unrelated couch colour", "selftext": "just showing my sofa",
+             "created_utc": recent, "score": 1, "num_comments": 0, "subreddit": "DesignMyRoom", "author": "u3", "over_18": False},
+        ]}).encode())
+        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        with patch.object(search.time, "sleep", return_value=None):
+            rows, stats = search.search_reddit_archive(
+                FakeSession([limited, limited, newest]),
+                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["DesignMyRoom"])
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["title"], "Small home budget: how would you spend on decor?")
+        self.assertEqual(stats["per_subreddit"][0]["mode"], "newest_fallback")
+        self.assertEqual(stats["per_subreddit"][0]["rows"], 1)
+
     def test_run_writes_empty_current_task_and_keyword_file(self):
         empty = rss([])
         with tempfile.TemporaryDirectory() as root:
@@ -202,15 +254,105 @@ class ConsumerSearchTests(unittest.TestCase):
                     with patch.object(search.requests, "Session", return_value=FakeSession([empty] * 40)):
                         with patch.object(search.YouComMCPClient, "initialize", return_value=None):
                             with patch.object(search.YouComMCPClient, "search", return_value=([], {"candidate_count": 0, "errors": [], "request_samples": []})):
-                                payload = search.run()
+                                with patch.object(search.suggest_channel, "collect", return_value={"keyword": "home decor", "count": 0, "terms": [], "providers": []}):
+                                    payload = search.run()
                 self.assertEqual(payload["count"], 0)
                 self.assertEqual(payload["task_id"], "12345")
                 self.assertTrue(os.path.isfile("output/consumer/tasks/12345.json"))
                 self.assertTrue(os.path.isfile("output/consumer/latest_task.json"))
+                self.assertTrue(os.path.isfile("output/workbench/latest_search_demand.json"))
                 with open("output/workbench/latest_consumer_keywords.json", encoding="utf-8") as file:
                     self.assertEqual(json.load(file), [])
             finally:
                 os.chdir(old_cwd)
+
+
+AMAZON_BODY = json.dumps({"suggestions": [{"value": "home decor"},
+                                          {"value": "home decor wall art"}]})
+EBAY_BODY = '/**/vjo.darwin.domain.finding.autofill.AutoFill._do(' + json.dumps(
+    {"prefix": "home decor", "res": {"sug": ["home decor wall art", "home decor items."]}}) + ')'
+BING_BODY = json.dumps(["home decor", ["home decor items", "home decor living room"]])
+
+
+class UrlSession:
+    """按 URL 关键字回固定报文，并记录被请求过的 URL。"""
+
+    def __init__(self, routes, headers=None):
+        self.routes = routes
+        self.headers = headers or {}
+        self.calls = []
+
+    def get(self, url, timeout=25, **kwargs):
+        self.calls.append(url)
+        for needle, body in self.routes.items():
+            if needle in url:
+                if isinstance(body, Exception):
+                    raise body
+                return FakeResponse(body.encode() if isinstance(body, str) else body)
+        raise AssertionError("unrouted url: " + url)
+
+
+class SuggestChannelTests(unittest.TestCase):
+    def setUp(self):
+        from trendbot import suggest
+        self.suggest = suggest
+
+    def test_parsers_handle_each_provider_shape(self):
+        s = self.suggest
+        self.assertEqual(s.parse_amazon(AMAZON_BODY), ["home decor", "home decor wall art"])
+        # eBay 的回调包装 + 结尾句点都要被清掉
+        self.assertEqual(s.parse_ebay(EBAY_BODY), ["home decor wall art", "home decor items"])
+        self.assertEqual(s.parse_bing(BING_BODY), ["home decor items", "home decor living room"])
+        self.assertEqual(s.parse_amazon("not json"), [])
+        self.assertEqual(s.parse_ebay(""), [])
+        self.assertEqual(s.parse_bing("[1,2,3]"), [])
+
+    def test_collect_counts_cross_platform_terms_and_drops_seed(self):
+        session = UrlSession({
+            "completion.amazon.com": AMAZON_BODY,
+            "autosug.ebay.com": EBAY_BODY,
+            "api.bing.com": BING_BODY,
+        })
+        with patch("trendbot.suggest.time.sleep", return_value=None):
+            result = self.suggest.collect(session, "home decor", expand=False)
+        terms = {item["term"]: item for item in result["terms"]}
+        self.assertNotIn("home decor", terms)            # 种子词本身不算发现
+        self.assertEqual(terms["home decor wall art"]["provider_count"], 2)
+        self.assertEqual(terms["home decor wall art"]["providers"], ["amazon", "ebay"])
+        self.assertEqual(terms["home decor items"]["provider_count"], 2)
+        self.assertEqual(terms["home decor items"]["term"], "home decor items")  # 句点已清
+        self.assertEqual(result["cross_platform_count"], 2)
+        self.assertTrue(all(p["status"] == "成功" for p in result["providers"]))
+        self.assertEqual(len(session.calls), 3)
+
+    def test_collect_expands_next_word_long_tail_and_letters(self):
+        session = UrlSession({
+            "completion.amazon.com": AMAZON_BODY,
+            "autosug.ebay.com": EBAY_BODY,
+            "api.bing.com": BING_BODY,
+        })
+        with patch("trendbot.suggest.time.sleep", return_value=None):
+            result = self.suggest.collect(session, "home decor", expand=True, letters="s")
+        depths = [p["depth"] for p in result["providers"]]
+        self.assertEqual(depths.count("base"), 3)
+        self.assertEqual(depths.count("next_word"), 1)
+        self.assertEqual(depths.count("long_tail"), 1)   # base 里除种子外只剩 1 个词
+        self.assertEqual(depths.count("letter"), 2)      # eBay + Bing 各 1 次
+        self.assertEqual(len(session.calls), 7)
+        self.assertTrue(any("home+decor+s" in url or "home%20decor+s" in url for url in session.calls))
+
+    def test_collect_reports_provider_failure_without_raising(self):
+        session = UrlSession({
+            "completion.amazon.com": RuntimeError("boom"),
+            "autosug.ebay.com": EBAY_BODY,
+            "api.bing.com": "not-json",
+        })
+        with patch("trendbot.suggest.time.sleep", return_value=None):
+            result = self.suggest.collect(session, "home decor", expand=False)
+        statuses = {p["key"]: p["status"] for p in result["providers"]}
+        self.assertEqual(statuses, {"amazon": "失败", "ebay": "成功", "bing": "失败"})
+        self.assertTrue(any(p["error"] for p in result["providers"] if p["key"] == "amazon"))
+        self.assertTrue(result["terms"])  # 单个通道挂掉不影响其他通道出词
 
 
 if __name__ == "__main__":

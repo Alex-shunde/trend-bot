@@ -7,6 +7,7 @@ on:
       - "search_consumer_task.py"
       - ".github/workflows/consumer-demand.yml"
       - "tests/test_consumer_search.py"
+      - "trendbot/suggest.py"
   workflow_dispatch:
     inputs:
       keyword:
@@ -66,7 +67,7 @@ jobs:
         run: |
           git config user.name "trend-bot"
           git config user.email "trend-bot@users.noreply.github.com"
-          git add output/consumer/tasks output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json
+          git add output/consumer/tasks output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json
           if git diff --staged --quiet; then
             echo "No changes"
           else
@@ -86,3 +87,4 @@ jobs:
         run: |
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/consumer/latest_task.json" -o /dev/null
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_keywords.json" -o /dev/null
+          curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_search_demand.json" -o /dev/null

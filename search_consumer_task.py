@@ -21,6 +21,11 @@ from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, unquote
 
 import requests
 
+try:
+    from trendbot import suggest as suggest_channel
+except Exception:  # 独立运行脚本时 trendbot 不在 sys.path 也不应中断任务
+    suggest_channel = None
+
 DOMAINS = {
     "reddit": ["reddit.com"],
     "facebook": ["facebook.com"],
@@ -29,19 +34,32 @@ DOMAINS = {
     "instagram": ["instagram.com"],
     "pinterest": ["pinterest.com"],
 }
+# Reddit 免登录公开归档接口（Arctic Shift）。Reddit 官方 search.json 在 GitHub Actions
+# 出口会被 403 拦截，所以 Reddit 主通道改为归档接口：按「版块 + 关键词 + 时间窗」检索真实帖文。
+ARCHIVE_API = "https://arctic-shift.photon-reddit.com/api/posts/search"
+ARCHIVE_SUBREDDITS = [
+    "HomeDecorating", "interiordecorating", "InteriorDecorating", "DesignMyRoom",
+    "malelivingspace", "femalelivingspace", "CozyPlaces", "AmateurRoomPorn",
+]
+PROMO_SUBREDDIT_HINTS = ("deals", "dealz", "coupon", "promo", "classified", "forsale", "shoppingdeals")
+ARCHIVE_FIELDS = "id,title,selftext,created_utc,score,num_comments,subreddit,author,over_18,link_flair_text"
 TRACKING_PARAMS = {
     "fbclid", "gclid", "ref", "ref_src", "utm_source", "utm_medium",
     "utm_campaign", "utm_term", "utm_content",
 }
 STOPWORDS = {
-    "about", "after", "again", "also", "and", "are", "because", "been",
-    "before", "being", "best", "between", "but", "can", "could", "decor",
-    "does", "for", "from", "get", "got", "has", "have", "how", "into",
-    "its", "just", "like", "made", "make", "more", "most", "new", "not",
-    "now", "our", "out", "over", "really", "some", "than", "that", "the",
-    "their", "them", "then", "there", "these", "they", "this", "those",
-    "through", "too", "very", "was", "were", "what", "when", "where",
-    "which", "while", "with", "would", "you", "your",
+    "about", "after", "again", "also", "am", "an", "and", "are", "as", "at",
+    "be", "because", "been", "before", "being", "best", "between", "but", "by",
+    "can", "could", "decor", "did", "do", "does", "dont", "for", "from", "get",
+    "d", "don", "doesn", "got", "had", "has", "have", "he", "her", "him", "his",
+    "how", "i", "if", "im", "in", "into", "is", "isn", "it", "its", "ive", "just",
+    "like", "ll", "m", "made", "make", "me", "more", "most", "my", "new", "no",
+    "not", "now", "of", "on", "or", "our", "out", "over", "re", "really", "s",
+    "she", "so", "some", "t", "than", "that",
+    "the", "their", "them", "then", "there", "these", "they", "this", "those",
+    "through", "to", "too", "up", "us", "ve", "very", "was", "wasn", "we",
+    "were", "what", "when", "where", "which", "while", "with", "won", "would",
+    "wouldn", "you", "your",
 }
 
 
@@ -232,7 +250,9 @@ def extract_keyword_signals(items: list[dict]) -> list[dict]:
         if entry["evidence_count"] >= 2 and entry["platform_count"] >= 2:
             entry["signal_strength"] = "cross_platform_evidence"
     results.sort(key=lambda x: (-x["evidence_count"], x["keyword"].casefold()))
-    return results
+    # 只保留至少出现两次的短语（单次短语多为噪声），并限制总条数，避免任务 JSON 膨胀
+    results = [entry for entry in results if entry["evidence_count"] >= 2]
+    return results[:600]
 
 
 class BingHtmlResultParser(HTMLParser):
@@ -419,19 +439,194 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                                        "feed_titles": samples}]}
 
 
+def is_promo_subreddit(name: str) -> bool:
+    """推广/导购版块与个人主页（u_xxx）不算消费者需求证据。"""
+    low = (name or "").lower()
+    return low.startswith("u_") or any(hint in low for hint in PROMO_SUBREDDIT_HINTS)
+
+
+def is_promo_text(title: str, body: str) -> bool:
+    """挡掉明显的推广/引流帖（归档检索按版块抓取时需要本地过滤）。"""
+    text = (title + " " + body).lower()
+    if len(re.findall(r"#\w+", title)) >= 2:
+        return True
+    if re.search(r"up to \d+\s*%\s*off", text):
+        return True
+    return any(token in text for token in ("use code", "promo code", "discount code", "dm me", "link in bio"))
+
+
+def is_strictly_relevant(keyword: str, title: str, body: str) -> bool:
+    """归档兜底（无服务端关键词过滤）时用严格口径：整句命中，或关键词所有实词都在文本里。"""
+    text = (title + " " + body).casefold()
+    phrase = " ".join(keyword.casefold().split())
+    if phrase and re.search(r"(?<![a-z0-9])" + re.escape(phrase) + r"(?![a-z0-9])", text):
+        return True
+    terms = [t for t in re.findall(r"[a-z0-9]+", phrase) if len(t) > 1]
+    return bool(terms) and all(
+        re.search(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])", text) for t in set(terms))
+
+
+def _archive_request(session: requests.Session, params: dict, attempts: int = 2) -> tuple[list | None, str]:
+    """调用一次 Arctic Shift 归档接口；422/429 限流时退避重试一次。返回 (data, error)。"""
+    url = ARCHIVE_API + "?" + urlencode(params)
+    error = ""
+    for attempt in range(attempts):
+        try:
+            response = session.get(url, timeout=40, headers={"Accept": "application/json"})
+            response.raise_for_status()
+            payload = response.json()
+            if isinstance(payload, dict) and isinstance(payload.get("data"), list):
+                return payload["data"], ""
+            error = "unexpected archive payload"
+        except requests.HTTPError as exc:
+            status = getattr(getattr(exc, "response", None), "status_code", None)
+            error = str(exc)[:120]
+            if status in (422, 429) and attempt < attempts - 1:
+                time.sleep(5)
+                continue
+        except (requests.RequestException, ValueError) as exc:
+            error = str(exc)[:140]
+        break
+    return None, error
+
+
+def search_reddit_archive(session: requests.Session, keyword: str, cutoff: datetime,
+                          rejected: dict, subs: list[str] | None = None, page_size: int = 100,
+                          max_pages: int = 3, budget_seconds: int = 180) -> tuple[list[dict], dict]:
+    """Reddit 公开归档检索（Arctic Shift 免登录 API）。
+
+    优先走「版块 + 关键词 + 时间窗」服务端检索（1 次请求覆盖完整窗口）；
+    接口限流/超时（422/429 "Timeout. Maybe slow down a bit"）时，自动降级为抓该版块
+    最新帖（不含关键词，翻页）再本地严格过滤。
+    """
+    if subs is None:
+        env_subs = [s.strip() for s in (os.getenv("SEARCH_SUBREDDITS") or "").split(",") if s.strip()]
+        subs = env_subs or ARCHIVE_SUBREDDITS
+    started = time.time()
+    rows, errors, per_sub, seen_ids = [], [], [], set()
+    candidates = 0
+
+    def accept(row: dict, sub_default: str, strict: bool) -> bool:
+        nonlocal candidates
+        candidate_id = str(row.get("id") or "")
+        if not candidate_id or candidate_id in seen_ids:
+            return False
+        seen_ids.add(candidate_id)
+        candidates += 1
+        title = clean(row.get("title") or "")
+        body = clean(row.get("selftext") or "")
+        sub_name = str(row.get("subreddit") or sub_default)
+        if row.get("over_18"):
+            rejected["over_18"] = rejected.get("over_18", 0) + 1
+            return False
+        if not title or title.strip().lower() in ("[removed by reddit]", "[deleted]"):
+            rejected["invalid"] += 1
+            return False
+        if is_promo_subreddit(sub_name) or is_promo_text(title, body):
+            rejected["promo_or_deal"] = rejected.get("promo_or_deal", 0) + 1
+            return False
+        relevant = is_strictly_relevant(keyword, title, body) if strict else is_relevant(keyword, title, body)
+        if not relevant:
+            rejected["irrelevant"] += 1
+            return False
+        try:
+            published_dt = datetime.fromtimestamp(float(row.get("created_utc")), timezone.utc)
+        except (TypeError, ValueError, OverflowError, OSError):
+            rejected["invalid"] += 1
+            return False
+        if published_dt < cutoff:
+            rejected["outside_period"] += 1
+            return False
+        link = "https://www.reddit.com/r/%s/comments/%s/" % (sub_name, candidate_id)
+        canonical = normalize_url(link)
+        if not canonical or not is_platform_content_url("reddit", link):
+            rejected["invalid"] += 1
+            return False
+        rows.append({
+            "platform": "reddit", "title": title, "url": link,
+            "canonical_url": canonical,
+            "published_at": published_dt.isoformat(timespec="seconds").replace("+00:00", "Z"),
+            "raw_text": body[:1200] if body else title,
+            "meta": {
+                "content_type": "post",
+                "evidence_type": "archived_reddit_post",
+                "evidence_strength": "public_archive_post_text",
+                "quality_flags": ["platform_domain_verified", "public_archive_post_text", "author_not_contacted"],
+                "rights_basis": "public_post_archive_api",
+                "likes": row.get("score") if row.get("score") is not None else "",
+                "comments": row.get("num_comments") if row.get("num_comments") is not None else "",
+                "subreddit": sub_name,
+                "author": str(row.get("author") or ""),
+                "source_provider": "arctic_shift_archive",
+                "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+            },
+        })
+        return True
+
+    for sub in subs:
+        if time.time() - started > budget_seconds:
+            errors.append("归档检索超出 %ds 时间预算，剩余版块已跳过" % budget_seconds)
+            break
+        got, pages, error, mode = 0, 0, "", "keyword"
+        # 1) 服务端关键词检索
+        batch, query_error = _archive_request(session, {
+            "subreddit": sub, "query": keyword, "limit": page_size, "sort": "desc",
+            "sort_type": "created_utc", "after": int(cutoff.timestamp()), "fields": ARCHIVE_FIELDS,
+        })
+        if batch is not None:
+            pages += 1
+            for row in batch:
+                if accept(row, sub, strict=False):
+                    got += 1
+        else:
+            error = query_error
+            # 2) 限流/超时兜底：抓最新帖翻页 + 本地严格过滤
+            mode = "newest_fallback"
+            cursor = None
+            for _ in range(max_pages):
+                params = {"subreddit": sub, "limit": page_size, "sort": "desc",
+                          "sort_type": "created_utc", "after": int(cutoff.timestamp()),
+                          "fields": ARCHIVE_FIELDS}
+                if cursor:
+                    params["before"] = cursor
+                batch, page_error = _archive_request(session, params)
+                if batch is None:
+                    error = page_error or error
+                    break
+                pages += 1
+                if not batch:
+                    break
+                for row in batch:
+                    if accept(row, sub, strict=True):
+                        got += 1
+                oldest = min(float(r.get("created_utc") or 0) for r in batch)
+                cursor = int(oldest)
+                if len(batch) < page_size or oldest <= cutoff.timestamp():
+                    break
+                if time.time() - started > budget_seconds:
+                    break
+        per_sub.append({"subreddit": sub, "rows": got, "pages": pages, "mode": mode,
+                        "error": error[:120] if (not got and error) else ""})
+        if not got and error:
+            errors.append("%s: %s" % (sub, error[:100]))
+        time.sleep(1.0)  # 版块之间留间隔，避免触发归档接口限流
+    return rows, {"candidate_count": candidates, "errors": errors, "per_subreddit": per_sub}
+
+
 def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    """Use Reddit's public JSON search endpoint; report access failures honestly."""
+    """Reddit 通道：公开归档接口为主（免登录、实时可查），官方 search.json 仅作补充尝试。"""
+    rows, errors, request_samples = [], [], []
     url = "https://www.reddit.com/search.json?" + urlencode({
         "q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1,
     })
-    rows = []
-    errors = []
+    native_candidates = 0
+    native_errors = []
     try:
-        response = session.get(url, timeout=25)
+        response = session.get(url, timeout=15)
         response.raise_for_status()
         payload = response.json()
-        children = payload.get("data", {}).get("children", [])
-        for child in children:
+        for child in payload.get("data", {}).get("children", []):
+            native_candidates += 1
             data = child.get("data", {})
             title = clean(data.get("title", ""))
             description = clean(data.get("selftext", ""))
@@ -458,11 +653,27 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
                 "raw_text": description,
             })
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-        errors.append(str(exc)[:180])
+        native_errors.append(str(exc)[:160])
+    request_samples.append({"engine": "reddit_search_json", "request_url": url,
+                            "feed_titles": [row["title"][:160] for row in rows[:3]]})
+    archive_rows, archive_stats = search_reddit_archive(session, keyword, cutoff, rejected)
+    rows.extend(archive_rows)
+    if archive_rows:
+        # 归档已拿到结果时不把官方接口的 403 当作失败；只保留个别版块的错误
+        errors.extend(archive_stats.get("errors", []))
+    else:
+        errors.extend(native_errors)
+        errors.extend(archive_stats.get("errors", []))
+    request_samples.append({
+        "engine": "arctic_shift_archive",
+        "feed_titles": [row["title"][:160] for row in archive_rows[:5]],
+        "subreddits": archive_stats.get("per_subreddit", []),
+    })
     return rows, {
-        "candidate_count": len(rows), "errors": errors,
+        "candidate_count": native_candidates + archive_stats.get("candidate_count", 0),
+        "errors": errors,
         "rejected_samples": [],
-        "request_samples": [{"request_url": url, "feed_titles": [row["title"][:160] for row in rows[:5]]}],
+        "request_samples": request_samples,
     }
 
 
@@ -774,7 +985,8 @@ def run() -> dict:
     items = []
     sources = []
     seen_urls = set()
-    rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+    rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0,
+                "outside_period": 0, "over_18": 0, "promo_or_deal": 0}
 
     for name, domains in selected.items():
         # Search-engine discovery is the common no-key fallback for every platform.
@@ -817,24 +1029,32 @@ def run() -> dict:
             seen_urls.add(canonical)
             record_id = hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:20]
             pub_dt = parse_published(candidate["published_at"])
-            quality_flags = ["platform_domain_verified", "public_index_snippet_only", "author_and_context_not_verified"]
+            meta = candidate.get("meta") or {}
+            quality_flags = list(meta.get("quality_flags") or [
+                "platform_domain_verified", "public_index_snippet_only", "author_and_context_not_verified"])
             if pub_dt is None:
                 quality_flags.append("publication_date_unverified")
-            items.append({
+            record = {
                 "record_id": record_id, "platform": name,
                 "source_domain": urlparse(canonical).hostname,
                 "is_platform_verified": True,
-                "content_type": "search_result",
-                "evidence_type": "public_platform_index_result",
-                "evidence_strength": "unverified_search_snippet",
+                "content_type": meta.get("content_type", "search_result"),
+                "evidence_type": meta.get("evidence_type", "public_platform_index_result"),
+                "evidence_strength": meta.get("evidence_strength", "unverified_search_snippet"),
                 "quality_flags": quality_flags,
                 "title": candidate["title"], "url": candidate["url"],
                 "canonical_url": canonical, "published_at": candidate["published_at"],
                 "raw_text": candidate["raw_text"], "search_keyword": keyword,
                 "collected_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
-                "views": "", "likes": "", "rights_basis": "public_search_index_snippet",
-                "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-            })
+                "views": meta.get("views", ""), "likes": meta.get("likes", ""),
+                "comments": meta.get("comments", ""),
+                "rights_basis": meta.get("rights_basis", "public_search_index_snippet"),
+                "note": meta.get("note", "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"),
+            }
+            for extra_key in ("subreddit", "author", "source_provider"):
+                if meta.get(extra_key):
+                    record[extra_key] = meta[extra_key]
+            items.append(record)
             added += 1
         errors = stats["errors"]
         if stats.get("unavailable"):
@@ -877,24 +1097,35 @@ def run() -> dict:
             source["cache_source_task_id"] = cached_task_id
             source["note"] = "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。"
 
+    # 搜索下拉词（Amazon / eBay / Bing 的搜索框建议）：用户主动敲进搜索框的词，
+    # 是最靠前的需求表达。只在 all 模式下采，失败只记录不拖垮主任务。
+    search_demand = None
+    if platform == "all" and suggest_channel is not None:
+        try:
+            search_demand = suggest_channel.collect(session, keyword)
+        except Exception as exc:
+            search_demand = {"keyword": keyword, "count": 0, "terms": [], "providers": [],
+                             "error": (type(exc).__name__ + ": " + str(exc))[:180]}
+
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     payload = {
-        "schema_version": "3.2", "task_id": task_id, "status": "completed",
+        "schema_version": "3.3", "task_id": task_id, "status": "completed",
         "keyword": keyword, "platform": platform,
         "period_days": period, "generated_at": generated_at,
         "count": len(items), "items": items, "sources": sources,
         "keyword_signals": extract_keyword_signals(items),
+        "search_demand": search_demand,
         "quality_summary": {
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "You.com keyless MCP search is the primary web index; Bing RSS is a low-volume fallback. Social-platform coverage depends on what each index exposes.",
+                "Reddit results come from the public Arctic Shift archive API (real post text). Other platforms depend on what public indexes expose; You.com MCP and Bing RSS are low-volume fallbacks.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "You.com keyless MCP web search with per-platform site restrictions, Bing RSS fallback, YouTube public search-page results, and Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "Reddit public archive API (Arctic Shift, subreddit+keyword+time window) as primary Reddit channel; You.com keyless MCP web search with per-platform site restrictions; Bing RSS fallback; YouTube public search-page results; Reddit search.json as supplementary attempt; Amazon/eBay/Bing search-box autocomplete as a separate demand-intent layer (payload.search_demand); strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
@@ -905,9 +1136,13 @@ def run() -> dict:
         json.dump(payload, file, ensure_ascii=False, indent=2)
     with open("output/workbench/latest_consumer_keywords.json", "w", encoding="utf-8") as file:
         json.dump(payload["keyword_signals"], file, ensure_ascii=False, indent=2)
+    if search_demand is not None:
+        with open("output/workbench/latest_search_demand.json", "w", encoding="utf-8") as file:
+            json.dump(search_demand, file, ensure_ascii=False, indent=2)
     print(json.dumps({
         "task_id": task_id, "keyword": keyword,
         "count": len(items), "sources": sources, "rejected_records": rejected,
+        "search_demand_terms": (search_demand or {}).get("count", 0),
     }, ensure_ascii=False))
     return payload
 
