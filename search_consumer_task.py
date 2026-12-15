@@ -420,7 +420,7 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
                 response = session.get(jina_url, timeout=35)
                 response.raise_for_status()
                 source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
-                matches = re.findall(r"\\[([^\\]]+)\\]\\((https?://(?:www\\.)?reddit\\.com/[^)]+)\\)", source_text)
+                matches = re.findall(r"\[([^\]]+)\]\((https?://(?:www\.)?reddit\.com/[^)]+)\)", source_text)
                 for title, link in matches:
                     rows.append({"title": clean(title), "description": "", "published": "", "url": link})
                 request_url = jina_url
