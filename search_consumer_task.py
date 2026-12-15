@@ -13,6 +13,7 @@ import json
 import html
 import hashlib
 import xml.etree.ElementTree as ET
+from html.parser import HTMLParser
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, unquote
@@ -197,6 +198,71 @@ def extract_keyword_signals(items: list[dict]) -> list[dict]:
     return results
 
 
+class BingHtmlResultParser(HTMLParser):
+    """Extract organic results from Bing's standard HTML result page."""
+    def __init__(self):
+        super().__init__()
+        self.items = []
+        self.current = None
+        self.in_h2 = False
+        self.in_p = False
+        self.in_link = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = (attrs.get("class") or "").split()
+        if tag == "li" and "b_algo" in classes:
+            self.current = {"title": "", "link": "", "description": ""}
+        elif self.current is not None:
+            if tag == "h2":
+                self.in_h2 = True
+            elif tag == "a" and self.in_h2 and not self.current["link"]:
+                self.current["link"] = attrs.get("href", "")
+                self.in_link = True
+            elif tag == "p" and not self.current["description"]:
+                self.in_p = True
+
+    def handle_data(self, data):
+        if self.current is None:
+            return
+        if self.in_h2:
+            self.current["title"] += data
+        elif self.in_p:
+            self.current["description"] += data
+
+    def handle_endtag(self, tag):
+        if tag == "h2":
+            self.in_h2 = False
+            self.in_link = False
+        elif tag == "p":
+            self.in_p = False
+        elif tag == "li" and self.current is not None:
+            self.items.append({key: clean(value) for key, value in self.current.items()})
+            self.current = None
+
+
+def parse_search_results(response) -> list[dict]:
+    """Support Bing HTML (preferred) and RSS (legacy/test fixture)."""
+    content = getattr(response, "content", b"") or b""
+    try:
+        root = ET.fromstring(content)
+        if root.tag.lower().endswith("rss") or root.find(".//item") is not None:
+            rows = []
+            for node in root.findall(".//item"):
+                rows.append({
+                    "title": clean(node.findtext("title")),
+                    "link": clean(node.findtext("link")),
+                    "description": clean(node.findtext("description")),
+                    "published": clean(node.findtext("pubDate")),
+                })
+            return rows
+    except ET.ParseError:
+        pass
+    parser = BingHtmlResultParser()
+    parser.feed(getattr(response, "text", "") or content.decode("utf-8", "replace"))
+    return [{**row, "published": ""} for row in parser.items if row.get("title") and row.get("link")]
+
+
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows = []
@@ -207,21 +273,20 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
         query = f'site:{domain} "{keyword}" after:{after}'
-        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "format": "rss", "count": 30})
+        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "count": 30})
         try:
             response = session.get(rss_url, timeout=25)
             response.raise_for_status()
-            root = ET.fromstring(response.content)
-            feed_items = root.findall(".//item")
+            feed_items = parse_search_results(response)
             if len(request_samples) < 2:
-                request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [clean(x.findtext("title"))[:160] for x in feed_items[:5]]})
+                request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [x.get("title", "")[:160] for x in feed_items[:5]]})
             for node in feed_items:
                 candidates += 1
-                title = clean(node.findtext("title"))
-                raw_link = clean(node.findtext("link"))
+                title = node.get("title", "")
+                raw_link = node.get("link", "")
                 link = resolve_search_result_url(session, raw_link)
-                description = clean(node.findtext("description"))
-                published = clean(node.findtext("pubDate"))
+                description = node.get("description", "")
+                published = node.get("published", "")
                 if not title or not link:
                     rejected["invalid"] += 1
                     continue
