@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "keyword": "bathroom vanity",
-  "generated_at": "2026-12-15T10:11:43Z",
-  "count": 51,
-  "cross_platform_count": 8,
+  "keyword": "home decor",
+  "generated_at": "2026-12-15T10:14:49Z",
+  "count": 64,
+  "cross_platform_count": 3,
   "providers": [
     {
       "key": "amazon",
@@ -11,7 +11,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity",
+      "prefix": "home decor",
       "depth": "base"
     },
     {
@@ -20,7 +20,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity ",
+      "prefix": "home decor ",
       "depth": "next_word"
     },
     {
@@ -29,7 +29,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity with sink ",
+      "prefix": "home decor living room ",
       "depth": "long_tail"
     },
     {
@@ -38,7 +38,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity light ",
+      "prefix": "christmas home decor ",
       "depth": "long_tail"
     },
     {
@@ -47,7 +47,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity",
+      "prefix": "home decor",
       "depth": "base"
     },
     {
@@ -56,7 +56,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity s",
+      "prefix": "home decor s",
       "depth": "letter"
     },
     {
@@ -65,7 +65,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity w",
+      "prefix": "home decor w",
       "depth": "letter"
     },
     {
@@ -74,7 +74,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity d",
+      "prefix": "home decor d",
       "depth": "letter"
     },
     {
@@ -83,82 +83,30 @@
       "status": "失败",
       "count": 0,
       "error": "HTTP 204",
-      "prefix": "bathroom vanity",
+      "prefix": "home decor",
       "depth": "base"
     }
   ],
   "terms": [
     {
-      "term": "bathroom vanity with sink",
-      "keyword": "bathroom vanity with sink",
+      "term": "home decor living room",
+      "keyword": "home decor living room",
       "providers": [
         "amazon",
         "ebay"
       ],
       "provider_count": 2,
       "best_rank": 1,
-      "depths": [
-        "base",
-        "next_word",
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 1
-    },
-    {
-      "term": "bathroom vanity with sink 30 inch",
-      "keyword": "bathroom vanity with sink 30 inch",
-      "providers": [
-        "amazon",
-        "ebay"
-      ],
-      "provider_count": 2,
-      "best_rank": 1,
-      "depths": [
-        "base",
-        "next_word",
-        "long_tail",
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 2
-    },
-    {
-      "term": "bathroom vanity light",
-      "keyword": "bathroom vanity light",
-      "providers": [
-        "amazon",
-        "ebay"
-      ],
-      "provider_count": 2,
-      "best_rank": 2,
       "depths": [
         "base",
         "next_word"
       ],
       "contains_keyword": true,
-      "rank": 3
+      "rank": 1
     },
     {
-      "term": "bathroom vanity with sink 36",
-      "keyword": "bathroom vanity with sink 36",
-      "providers": [
-        "amazon",
-        "ebay"
-      ],
-      "provider_count": 2,
-      "best_rank": 2,
-      "depths": [
-        "long_tail",
-        "base",
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 4
-    },
-    {
-      "term": "bathroom vanity mirror",
-      "keyword": "bathroom vanity mirror",
+      "term": "anthropologie home decor",
+      "keyword": "anthropologie home decor",
       "providers": [
         "amazon",
         "ebay"
@@ -167,78 +115,61 @@
       "best_rank": 3,
       "depths": [
         "base",
-        "next_word"
+        "letter"
       ],
       "contains_keyword": true,
-      "rank": 5
+      "rank": 2
     },
     {
-      "term": "bathroom vanity with sink 24",
-      "keyword": "bathroom vanity with sink 24",
+      "term": "home decor wall",
+      "keyword": "home decor wall",
       "providers": [
         "amazon",
         "ebay"
       ],
       "provider_count": 2,
-      "best_rank": 5,
+      "best_rank": 4,
       "depths": [
-        "long_tail",
         "base",
+        "next_word",
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 6
+      "rank": 3
     },
     {
-      "term": "bathroom vanity with sink 60",
-      "keyword": "bathroom vanity with sink 60",
+      "term": "christmas home decor indoor",
+      "keyword": "christmas home decor indoor",
       "providers": [
-        "amazon",
-        "ebay"
+        "amazon"
       ],
-      "provider_count": 2,
-      "best_rank": 6,
+      "provider_count": 1,
+      "best_rank": 1,
       "depths": [
-        "long_tail",
-        "base",
-        "letter"
+        "next_word",
+        "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 7
+      "rank": 4
     },
     {
-      "term": "bathroom vanity with sink and faucet",
-      "keyword": "bathroom vanity with sink and faucet",
-      "providers": [
-        "amazon",
-        "ebay"
-      ],
-      "provider_count": 2,
-      "best_rank": 7,
-      "depths": [
-        "long_tail",
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 8
-    },
-    {
-      "term": "72 inch double sink bathroom vanity",
-      "keyword": "72 inch double sink bathroom vanity",
+      "term": "home decor items",
+      "keyword": "home decor items",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
       "best_rank": 1,
       "depths": [
+        "base",
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 9
+      "rank": 5
     },
     {
-      "term": "bathroom vanity light bulbs",
-      "keyword": "bathroom vanity light bulbs",
+      "term": "home decor living room wall",
+      "keyword": "home decor living room wall",
       "providers": [
         "amazon"
       ],
@@ -248,11 +179,11 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 10
+      "rank": 6
     },
     {
-      "term": "bathroom vanity sink cabinet sets",
-      "keyword": "bathroom vanity sink cabinet sets",
+      "term": "home decor seasonal holiday decor",
+      "keyword": "home decor seasonal holiday decor",
       "providers": [
         "ebay"
       ],
@@ -262,11 +193,69 @@
         "letter"
       ],
       "contains_keyword": true,
+      "rank": 7
+    },
+    {
+      "term": "home decor wall art",
+      "keyword": "home decor wall art",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 1,
+      "depths": [
+        "base",
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 8
+    },
+    {
+      "term": "christmas home decor outdoor",
+      "keyword": "christmas home decor outdoor",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 9
+    },
+    {
+      "term": "home decor clearance",
+      "keyword": "home decor clearance",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "base",
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 10
+    },
+    {
+      "term": "home decor living room wall art",
+      "keyword": "home decor living room wall art",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
       "rank": 11
     },
     {
-      "term": "60 inch double sink bathroom vanity",
-      "keyword": "60 inch double sink bathroom vanity",
+      "term": "home decor sewing patterns",
+      "keyword": "home decor sewing patterns",
       "providers": [
         "ebay"
       ],
@@ -279,50 +268,64 @@
       "rank": 12
     },
     {
-      "term": "bathroom vanity light fixtures",
-      "keyword": "bathroom vanity light fixtures",
+      "term": "home decor wpoumv",
+      "keyword": "home decor wpoumv",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
       "best_rank": 2,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 13
     },
     {
-      "term": "bathroom vanity solid wood",
-      "keyword": "bathroom vanity solid wood",
+      "term": "home decoration accessories",
+      "keyword": "home decoration accessories",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
       "best_rank": 2,
       "depths": [
-        "letter"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 14
     },
     {
-      "term": "bathroom vanity with sink 36 inch",
-      "keyword": "bathroom vanity with sink 36 inch",
+      "term": "vintage home decor",
+      "keyword": "vintage home decor",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
       "best_rank": 2,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 15
     },
     {
-      "term": "bathroom vanity light black",
-      "keyword": "bathroom vanity light black",
+      "term": "christmas home decor",
+      "keyword": "christmas home decor",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 3,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 16
+    },
+    {
+      "term": "christmas home decor indoor modern",
+      "keyword": "christmas home decor indoor modern",
       "providers": [
         "amazon"
       ],
@@ -332,25 +335,11 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 16
-    },
-    {
-      "term": "bathroom vanity sink",
-      "keyword": "bathroom vanity sink",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 3,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
       "rank": 17
     },
     {
-      "term": "bathroom vanity with sink 24 inch",
-      "keyword": "bathroom vanity with sink 24 inch",
+      "term": "home decor living room clearance",
+      "keyword": "home decor living room clearance",
       "providers": [
         "amazon"
       ],
@@ -363,23 +352,36 @@
       "rank": 18
     },
     {
-      "term": "bathroom vanity with sink 30",
-      "keyword": "bathroom vanity with sink 30",
+      "term": "home decor school supplies halloween decor",
+      "keyword": "home decor school supplies halloween decor",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
       "best_rank": 3,
       "depths": [
-        "base",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 19
     },
     {
-      "term": "double sink bathroom vanity",
-      "keyword": "double sink bathroom vanity",
+      "term": "home decor vintage",
+      "keyword": "home decor vintage",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 3,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 20
+    },
+    {
+      "term": "home decor wall art framed",
+      "keyword": "home decor wall art framed",
       "providers": [
         "ebay"
       ],
@@ -389,11 +391,11 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 20
+      "rank": 21
     },
     {
-      "term": "bathroom vanity light bar",
-      "keyword": "bathroom vanity light bar",
+      "term": "christmas home decor gifts for women",
+      "keyword": "christmas home decor gifts for women",
       "providers": [
         "amazon"
       ],
@@ -403,11 +405,11 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 21
+      "rank": 22
     },
     {
-      "term": "bathroom vanity organizer",
-      "keyword": "bathroom vanity organizer",
+      "term": "home decor gifts for women",
+      "keyword": "home decor gifts for women",
       "providers": [
         "amazon"
       ],
@@ -418,26 +420,11 @@
         "next_word"
       ],
       "contains_keyword": true,
-      "rank": 22
-    },
-    {
-      "term": "bathroom vanity with sink 48",
-      "keyword": "bathroom vanity with sink 48",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "base",
-        "letter"
-      ],
-      "contains_keyword": true,
       "rank": 23
     },
     {
-      "term": "bathroom vanity with sink 48 inch",
-      "keyword": "bathroom vanity with sink 48 inch",
+      "term": "home decor living room rustic",
+      "keyword": "home decor living room rustic",
       "providers": [
         "amazon"
       ],
@@ -450,8 +437,8 @@
       "rank": 24
     },
     {
-      "term": "double sink bathroom vanity 72",
-      "keyword": "double sink bathroom vanity 72",
+      "term": "home decor seasonal holiday decor wanweq",
+      "keyword": "home decor seasonal holiday decor wanweq",
       "providers": [
         "ebay"
       ],
@@ -464,13 +451,13 @@
       "rank": 25
     },
     {
-      "term": "60 bathroom vanity double sink",
-      "keyword": "60 bathroom vanity double sink",
+      "term": "ralph lauren home decor",
+      "keyword": "ralph lauren home decor",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 5,
+      "best_rank": 4,
       "depths": [
         "letter"
       ],
@@ -478,8 +465,8 @@
       "rank": 26
     },
     {
-      "term": "bathroom vanity light gold",
-      "keyword": "bathroom vanity light gold",
+      "term": "christmas home decor kitchen",
+      "keyword": "christmas home decor kitchen",
       "providers": [
         "amazon"
       ],
@@ -492,23 +479,8 @@
       "rank": 27
     },
     {
-      "term": "bathroom vanity lights over mirror",
-      "keyword": "bathroom vanity lights over mirror",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "base",
-        "next_word"
-      ],
-      "contains_keyword": true,
-      "rank": 28
-    },
-    {
-      "term": "bathroom vanity with sink 42 inch",
-      "keyword": "bathroom vanity with sink 42 inch",
+      "term": "home decor living room furniture",
+      "keyword": "home decor living room furniture",
       "providers": [
         "amazon"
       ],
@@ -518,16 +490,30 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 29
+      "rank": 28
     },
     {
-      "term": "48 inch bathroom vanity with double sink",
-      "keyword": "48 inch bathroom vanity with double sink",
+      "term": "home decor wall mirror for living room",
+      "keyword": "home decor wall mirror for living room",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 29
+    },
+    {
+      "term": "home decors",
+      "keyword": "home decors",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
       "depths": [
         "letter"
       ],
@@ -535,56 +521,55 @@
       "rank": 30
     },
     {
-      "term": "bathroom vanity tray",
-      "keyword": "bathroom vanity tray",
+      "term": "home interiors decor",
+      "keyword": "home interiors decor",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 5,
       "depths": [
-        "base",
-        "next_word"
+        "letter"
       ],
-      "contains_keyword": true,
+      "contains_keyword": false,
       "rank": 31
     },
     {
-      "term": "izorro bathroom vanity light fixture",
-      "keyword": "izorro bathroom vanity light fixture",
+      "term": "timeless home decor",
+      "keyword": "timeless home decor",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 5,
       "depths": [
-        "long_tail"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 32
     },
     {
-      "term": "3 light bathroom vanity light",
-      "keyword": "3 light bathroom vanity light",
+      "term": "70s home decor",
+      "keyword": "70s home decor",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 7,
+      "best_rank": 6,
       "depths": [
-        "next_word"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 33
     },
     {
-      "term": "bathroom vanity light cover",
-      "keyword": "bathroom vanity light cover",
+      "term": "amazon home decor living room ideas",
+      "keyword": "amazon home decor living room ideas",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 7,
+      "best_rank": 6,
       "depths": [
         "long_tail"
       ],
@@ -592,8 +577,78 @@
       "rank": 34
     },
     {
-      "term": "double sink bathroom vanity 60",
-      "keyword": "double sink bathroom vanity 60",
+      "term": "christmas home decor living room",
+      "keyword": "christmas home decor living room",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 35
+    },
+    {
+      "term": "home decor gifts",
+      "keyword": "home decor gifts",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 36
+    },
+    {
+      "term": "wall stickers for home decor",
+      "keyword": "wall stickers for home decor",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 37
+    },
+    {
+      "term": "welcome home decorations",
+      "keyword": "welcome home decorations",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 38
+    },
+    {
+      "term": "christmas home decor clearance",
+      "keyword": "christmas home decor clearance",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 39
+    },
+    {
+      "term": "gothic home decor",
+      "keyword": "gothic home decor",
       "providers": [
         "ebay"
       ],
@@ -603,143 +658,72 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 35
-    },
-    {
-      "term": "36 inch bathroom vanity with sink",
-      "keyword": "36 inch bathroom vanity with sink",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 36
-    },
-    {
-      "term": "72 in. double sink bathroom vanity",
-      "keyword": "72 in. double sink bathroom vanity",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 37
-    },
-    {
-      "term": "bathroom vanity light fixture",
-      "keyword": "bathroom vanity light fixture",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 38
-    },
-    {
-      "term": "bathroom vanity with sink traditional",
-      "keyword": "bathroom vanity with sink traditional",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 39
-    },
-    {
-      "term": "floating bathroom vanity",
-      "keyword": "floating bathroom vanity",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
       "rank": 40
     },
     {
-      "term": "led bathroom vanity light fixtures",
-      "keyword": "led bathroom vanity light fixtures",
+      "term": "home decor fabric",
+      "keyword": "home decor fabric",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 8,
+      "best_rank": 7,
       "depths": [
-        "long_tail"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 41
     },
     {
-      "term": "small bathroom vanity with sink",
-      "keyword": "small bathroom vanity with sink",
+      "term": "home decor for men",
+      "keyword": "home decor for men",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 8,
+      "best_rank": 7,
       "depths": [
-        "base",
         "next_word"
       ],
       "contains_keyword": true,
       "rank": 42
     },
     {
-      "term": "48 inch bathroom vanity with sink",
-      "keyword": "48 inch bathroom vanity with sink",
+      "term": "home decor living room table",
+      "keyword": "home decor living room table",
       "providers": [
-        "ebay"
+        "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 9,
+      "best_rank": 7,
       "depths": [
-        "letter"
+        "long_tail"
       ],
       "contains_keyword": true,
       "rank": 43
     },
     {
-      "term": "60 double sink bathroom vanity",
-      "keyword": "60 double sink bathroom vanity",
+      "term": "home interiors wall decor",
+      "keyword": "home interiors wall decor",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 9,
+      "best_rank": 7,
       "depths": [
         "letter"
       ],
-      "contains_keyword": true,
+      "contains_keyword": false,
       "rank": 44
     },
     {
-      "term": "bathroom vanity light led",
-      "keyword": "bathroom vanity light led",
+      "term": "christmas home decor set",
+      "keyword": "christmas home decor set",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 9,
+      "best_rank": 8,
       "depths": [
         "long_tail"
       ],
@@ -747,8 +731,78 @@
       "rank": 45
     },
     {
-      "term": "bathroom vanity with sink 42 inches wide",
-      "keyword": "bathroom vanity with sink 42 inches wide",
+      "term": "home decor living room aesthetic",
+      "keyword": "home decor living room aesthetic",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 46
+    },
+    {
+      "term": "home decorators collection christmas tree",
+      "keyword": "home decorators collection christmas tree",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 47
+    },
+    {
+      "term": "metal wall art home decor",
+      "keyword": "metal wall art home decor",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 48
+    },
+    {
+      "term": "silk flowers for home decor indoor",
+      "keyword": "silk flowers for home decor indoor",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 49
+    },
+    {
+      "term": "southern living at home decor",
+      "keyword": "southern living at home decor",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 50
+    },
+    {
+      "term": "90s home decor",
+      "keyword": "90s home decor",
       "providers": [
         "ebay"
       ],
@@ -758,11 +812,95 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 46
+      "rank": 51
     },
     {
-      "term": "30 inch bathroom vanity with sink",
-      "keyword": "30 inch bathroom vanity with sink",
+      "term": "christmas home decor gifts",
+      "keyword": "christmas home decor gifts",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 52
+    },
+    {
+      "term": "homco home interiors wall decor",
+      "keyword": "homco home interiors wall decor",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": false,
+      "rank": 53
+    },
+    {
+      "term": "home decor aesthetic",
+      "keyword": "home decor aesthetic",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 54
+    },
+    {
+      "term": "home decor living room christmas",
+      "keyword": "home decor living room christmas",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 55
+    },
+    {
+      "term": "home decorators collection",
+      "keyword": "home decorators collection",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 56
+    },
+    {
+      "term": "pier 1 imports home decor",
+      "keyword": "pier 1 imports home decor",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 57
+    },
+    {
+      "term": "1970s home decor",
+      "keyword": "1970s home decor",
       "providers": [
         "ebay"
       ],
@@ -772,11 +910,11 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 47
+      "rank": 58
     },
     {
-      "term": "bathroom vanity light chrome",
-      "keyword": "bathroom vanity light chrome",
+      "term": "christmas home decor bundle",
+      "keyword": "christmas home decor bundle",
       "providers": [
         "amazon"
       ],
@@ -786,11 +924,25 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 48
+      "rank": 59
     },
     {
-      "term": "bathroom vanity mirrors for over sink",
-      "keyword": "bathroom vanity mirrors for over sink",
+      "term": "home decor fabric by the yard",
+      "keyword": "home decor fabric by the yard",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 60
+    },
+    {
+      "term": "home decor for shelves",
+      "keyword": "home decor for shelves",
       "providers": [
         "amazon"
       ],
@@ -800,11 +952,39 @@
         "next_word"
       ],
       "contains_keyword": true,
-      "rank": 49
+      "rank": 61
     },
     {
-      "term": "bathroom vanity without sink",
-      "keyword": "bathroom vanity without sink",
+      "term": "home decor living room farmhouse",
+      "keyword": "home decor living room farmhouse",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 62
+    },
+    {
+      "term": "home decorations",
+      "keyword": "home decorations",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 63
+    },
+    {
+      "term": "wall decals stickers mural home decor",
+      "keyword": "wall decals stickers mural home decor",
       "providers": [
         "ebay"
       ],
@@ -814,23 +994,9 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 50
-    },
-    {
-      "term": "double sink bathroom vanity 72 in",
-      "keyword": "double sink bathroom vanity 72 in",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 10,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 51
+      "rank": 64
     }
   ],
-  "seconds": 3.3,
+  "seconds": 3.4,
   "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
 }
