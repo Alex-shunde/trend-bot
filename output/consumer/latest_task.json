@@ -1,12 +1,12 @@
 {
   "schema_version": "3.2",
-  "task_id": "49454464565",
+  "task_id": "49454600535",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T03:22:45Z",
-  "count": 17,
+  "generated_at": "2026-12-15T03:23:56Z",
+  "count": 19,
   "items": [
     {
       "record_id": "92b5623c5e0227de1ee5",
@@ -28,7 +28,7 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -54,7 +54,7 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -80,85 +80,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "30e8d8a8b38d74e47d62",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "7e62e5905b9d9d3641f0",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "9cec409b3eb912cee50a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
-      "published_at": "3w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -184,14 +106,14 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
     },
     {
-      "record_id": "f1b42b388801ab3de0df",
+      "record_id": "7e62e5905b9d9d3641f0",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -204,13 +126,13 @@
         "author_and_context_not_verified",
         "publication_date_unverified"
       ],
-      "title": "This Bathroom Vanity Hides a Huge Secret",
-      "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
-      "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
-      "published_at": "3w ago",
+      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
+      "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -236,7 +158,59 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "9cec409b3eb912cee50a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
+      "published_at": "4w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "494f2dc3434fc5ec8c48",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made",
+      "url": "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+      "canonical_url": "https://youtube.com/watch?v=BXRmffsRt9Y",
+      "published_at": "13d ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -262,7 +236,33 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -288,33 +288,7 @@
       "published_at": "4w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "2a3ce58064ab4a39365a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
-      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
-      "published_at": "3w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -340,7 +314,59 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "f1b42b388801ab3de0df",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "This Bathroom Vanity Hides a Huge Secret",
+      "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "2a3ce58064ab4a39365a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
+      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -366,33 +392,7 @@
       "published_at": "2d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "0089cfd26b95c93edd63",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "OVE Decors Athea 60\" Bathroom Vanity Review | Solid Wood or Particle Board?",
-      "url": "https://www.youtube.com/watch?v=JRGkatJHRtk",
-      "canonical_url": "https://youtube.com/watch?v=JRGkatJHRtk",
-      "published_at": "10d ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -418,7 +418,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -444,7 +444,59 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:22:44Z",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "0dfb14f0af472c597869",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
+      "url": "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "canonical_url": "https://youtube.com/watch?v=umWCBvQBHVo",
+      "published_at": "4w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "e039a32d115f6de7b41c",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review",
+      "url": "https://www.youtube.com/watch?v=DlQMugGcvik",
+      "canonical_url": "https://youtube.com/watch?v=DlQMugGcvik",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:23:55Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -460,59 +512,59 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -527,15 +579,23 @@
           "raw_preview": "{\"results\":{\"web\":[{\"url\":\"https://essayivy.com/writing-sample/bathroom-vanity-1579164590\",\"title\":\"Bathroom Vanity\",\"snippets\":[\"BATHROOM VANITY...\",\"Bathroom vanity means a combination of bathroom sink or basin and storage around it. It is widely...\",\"...needed storage. The bench top of a bathroom vanity is quite an important area. The tops are widely...\",\"CHOOSING GOOD BATHROOM VANITY...\",\"When choosing the bathroom vanity, you need to put into consideration the bathroom size. It is very...\"]"
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Areddit.com+bathroom+vanity+reddit+forum+discussion+experience",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Areddit.com+bathroom+vanity+reddit+forum+discussion+experience",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity+reddit+forum+discussion+experience&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Areddit.com+bathroom+vanity+reddit+forum+discussion+experience&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -549,59 +609,59 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -612,15 +672,23 @@
           "raw_preview": ""
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Afacebook.com+bathroom+vanity+facebook+group+post+discussion",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Afacebook.com+bathroom+vanity+facebook+group+post+discussion",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity+facebook+group+post+discussion&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+bathroom+vanity+facebook+group+post+discussion&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -634,59 +702,59 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -697,15 +765,23 @@
           "raw_preview": ""
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Atiktok.com+bathroom+vanity+tiktok+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Atiktok.com+bathroom+vanity+tiktok+video",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity+tiktok+video&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+bathroom+vanity+tiktok+video&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -714,64 +790,64 @@
     {
       "source": "youtube",
       "status": "成功",
-      "count": 17,
-      "candidate_count": 37,
+      "count": 19,
+      "candidate_count": 39,
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -782,7 +858,7 @@
             "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
             "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
             "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
             "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
           ]
         },
@@ -793,16 +869,32 @@
           "raw_preview": ""
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutube.com+bathroom+vanity+youtube+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutube.com+bathroom+vanity+youtube+video",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity+youtube+video&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+bathroom+vanity+youtube+video&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
+        },
+        {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutu.be+bathroom+vanity+youtube+video",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ayoutu.be+bathroom+vanity+youtube+video",
+          "feed_titles": []
         },
         {
           "engine": "bing_rss",
@@ -811,9 +903,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity+youtube+video&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+bathroom+vanity+youtube+video&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -827,59 +919,59 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -890,15 +982,23 @@
           "raw_preview": ""
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Ainstagram.com+bathroom+vanity+instagram+post+reel",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Ainstagram.com+bathroom+vanity+instagram+post+reel",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity+instagram+post+reel&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+bathroom+vanity+instagram+post+reel&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -912,59 +1012,59 @@
       "rejected_samples": [
         {
           "engine": "bing_rss",
-          "title": "test - jenny - Live Broadcast by Binance / X",
-          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
-          "resolved_host": "x.com"
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
-          "resolved_host": "x.com"
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
         },
         {
           "engine": "bing_rss",
-          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
-          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
-          "resolved_host": "x.com"
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
         },
         {
           "engine": "bing_rss",
-          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
-          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
-          "resolved_host": "x.com"
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
-          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
-          "resolved_host": "x.com"
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "Brazil 2027: Haiti vs Mexique - Live Broadcast by TOTALMIX / X",
-          "raw_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_url": "https://x.com/i/broadcasts/2LPzrkZeLdRLyp",
-          "resolved_host": "x.com"
+          "title": "Urban Bathroom Van Nuys CA Showroom",
+          "raw_url": "https://www.urbanbathroom.com/",
+          "resolved_url": "https://www.urbanbathroom.com/",
+          "resolved_host": "www.urbanbathroom.com"
         },
         {
           "engine": "bing_rss",
-          "title": "hallo / X - Periscope",
-          "raw_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_url": "https://x.com/i/broadcasts/1YqxoWABmRZxv",
-          "resolved_host": "x.com"
+          "title": "99 Stylish Bathroom Ideas for Every Style | HGTV",
+          "raw_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_url": "https://www.hgtv.com/decorating/bathrooms/99-stylish-bathroom-design-ideas-youll-love-pictures",
+          "resolved_host": "www.hgtv.com"
         },
         {
           "engine": "bing_rss",
-          "title": "我在X直播bsc打狗 意外获得大佬赏识 竟给我钱包转账20000bnb",
-          "raw_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_url": "https://x.com/i/broadcasts/2LPQXeoYZnjeqv",
-          "resolved_host": "x.com"
+          "title": "Bathroom Tile & Flooring (Everyday Low Prices) | Floor & Decor",
+          "raw_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_url": "https://www.flooranddecor.com/explore-bathrooms",
+          "resolved_host": "www.flooranddecor.com"
         }
       ],
       "request_samples": [
@@ -975,15 +1075,23 @@
           "raw_preview": ""
         },
         {
+          "engine": "duckduckgo_lite",
+          "http_status": 202,
+          "content_type": "text/html; charset=UTF-8",
+          "request_url": "https://lite.duckduckgo.com/lite/?q=site%3Apinterest.com+bathroom+vanity+pinterest+pin+ideas",
+          "response_url": "https://lite.duckduckgo.com/lite/?q=site%3Apinterest.com+bathroom+vanity+pinterest+pin+ideas",
+          "feed_titles": []
+        },
+        {
           "engine": "bing_rss",
           "http_status": 200,
           "content_type": "text/xml; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity+pinterest+pin+ideas&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+bathroom+vanity+pinterest+pin+ideas&format=rss",
           "feed_titles": [
-            "test - jenny - Live Broadcast by Binance / X",
-            "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
-            "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X"
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot"
           ]
         }
       ],
@@ -993,43 +1101,47 @@
   "keyword_signals": [
     {
       "keyword": "Bathroom Vanity",
-      "count": 16,
-      "evidence_count": 16,
+      "count": 18,
+      "evidence_count": 18,
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
         "69daa5ef9927fe868ca6",
         "3a6ebcce4287ba8d5b6f",
-        "30e8d8a8b38d74e47d62",
-        "7e62e5905b9d9d3641f0",
-        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
-        "f1b42b388801ab3de0df",
+        "7e62e5905b9d9d3641f0",
         "4306374391a1f36df1c5",
+        "9cec409b3eb912cee50a",
+        "494f2dc3434fc5ec8c48",
         "d209a40c261e2b5c19d1",
-        "2a3ce58064ab4a39365a",
+        "30e8d8a8b38d74e47d62",
         "452cbb5f84efb7d14352",
+        "f1b42b388801ab3de0df",
+        "2a3ce58064ab4a39365a",
         "443533143324f8557ee2",
-        "0089cfd26b95c93edd63",
         "2ea01a02358ad660cddd",
-        "89bc598a9b23d563f172"
+        "89bc598a9b23d563f172",
+        "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=qscjLD6stuc",
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
-        "https://www.youtube.com/watch?v=lmo0wlw26qs",
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=gYrlw4REm34",
+        "https://www.youtube.com/watch?v=lmo0wlw26qs",
+        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
         "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-        "https://www.youtube.com/watch?v=JRGkatJHRtk",
         "https://www.youtube.com/watch?v=argEX3zW6I8",
-        "https://www.youtube.com/watch?v=690tTr43aaU"
+        "https://www.youtube.com/watch?v=690tTr43aaU",
+        "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -1043,20 +1155,20 @@
       "evidence_count": 8,
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
-        "30e8d8a8b38d74e47d62",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
         "d209a40c261e2b5c19d1",
+        "30e8d8a8b38d74e47d62",
         "4d45dfa5de510fa4fb6a",
         "452cbb5f84efb7d14352",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=gYrlw4REm34",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1072,17 +1184,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
-        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
+        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1098,17 +1210,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
-        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
+        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1124,17 +1236,17 @@
       "count": 6,
       "evidence_count": 6,
       "evidence_ids": [
-        "9cec409b3eb912cee50a",
         "3bb93b4bcbffe2763344",
         "4306374391a1f36df1c5",
+        "9cec409b3eb912cee50a",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1166,16 +1278,34 @@
       "platform_count": 1
     },
     {
+      "keyword": "Bathroom Vanity Light",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Bathroom Vanity Sizes",
       "count": 2,
       "evidence_count": 2,
       "evidence_ids": [
-        "30e8d8a8b38d74e47d62",
-        "7e62e5905b9d9d3641f0"
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
       ],
       "platforms": [
         "youtube"
@@ -1202,6 +1332,96 @@
       "platform_count": 1
     },
     {
+      "keyword": "Our s",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3a6ebcce4287ba8d5b6f",
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Our s Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3a6ebcce4287ba8d5b6f",
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Our s Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3a6ebcce4287ba8d5b6f",
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "s Bathroom",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3a6ebcce4287ba8d5b6f",
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "s Bathroom Vanity",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3a6ebcce4287ba8d5b6f",
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Style Selections",
       "count": 2,
       "evidence_count": 2,
@@ -1220,16 +1440,34 @@
       "platform_count": 1
     },
     {
+      "keyword": "Vanity Light",
+      "count": 2,
+      "evidence_count": 2,
+      "evidence_ids": [
+        "0dfb14f0af472c597869",
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "repeated_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Vanity Sizes",
       "count": 2,
       "evidence_count": 2,
       "evidence_ids": [
-        "30e8d8a8b38d74e47d62",
-        "7e62e5905b9d9d3641f0"
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
       ],
       "platforms": [
         "youtube"
@@ -1286,14 +1524,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Athea Bathroom",
+      "keyword": "Alabaster in",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -1302,14 +1540,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Athea Bathroom Vanity",
+      "keyword": "Alabaster in Linear",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -1318,14 +1556,62 @@
       "platform_count": 1
     },
     {
-      "keyword": "Athea Bathroom Vanity Review",
+      "keyword": "Alabaster in Linear Gold",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "allen roth",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "allen roth Rexburg",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "allen roth Rexburg Light",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -1654,6 +1940,38 @@
       "platform_count": 1
     },
     {
+      "keyword": "Bathroom Vanity Light Review",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Light Sconce",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Bathroom Vanity Lighting",
       "count": 1,
       "evidence_count": 1,
@@ -1798,38 +2116,6 @@
       "platform_count": 1
     },
     {
-      "keyword": "Bathroom Vanity Review",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Bathroom Vanity Review Solid",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
       "keyword": "Bathroom Vanity Single",
       "count": 1,
       "evidence_count": 1,
@@ -1854,6 +2140,38 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=690tTr43aaU"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Vanity Sink Mistakes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -2174,6 +2492,102 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brass Wall Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brushed Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brushed Gold Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Brushed Gold Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -2982,54 +3396,6 @@
       "platform_count": 1
     },
     {
-      "keyword": "Decors Athea",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Decors Athea Bathroom",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Decors Athea Bathroom Vanity",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
       "keyword": "Deep Blue",
       "count": 1,
       "evidence_count": 1,
@@ -3310,6 +3676,102 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=690tTr43aaU"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DWIL Epoxy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DWIL Epoxy On",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "DWIL Epoxy On Our",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Epoxy On",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Epoxy On Our",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Epoxy On Our s",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -3622,6 +4084,102 @@
       "platform_count": 1
     },
     {
+      "keyword": "Gold Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Bathroom Vanity Light",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Gold Brass Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "GOTEFULL inch",
       "count": 1,
       "evidence_count": 1,
@@ -3894,6 +4452,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "in Linear",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Linear Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Linear Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "inch LED",
       "count": 1,
       "evidence_count": 1,
@@ -4038,6 +4644,86 @@
       "platform_count": 1
     },
     {
+      "keyword": "Light Brushed",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Light Brushed Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Light Brushed Gold Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Light Review",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Light Sconce",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Lighting Fixtures",
       "count": 1,
       "evidence_count": 1,
@@ -4086,6 +4772,102 @@
       "platform_count": 1
     },
     {
+      "keyword": "Linear Gold",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Linear Gold Brass",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Linear Gold Brass Wall",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Look Bathroom Vanity Light",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Look EXPENSIVE",
       "count": 1,
       "evidence_count": 1,
@@ -4126,6 +4908,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Luxury Marble Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -4294,6 +5124,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Marble Look Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Marble Look Bathroom Vanity",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Marble Top",
       "count": 1,
       "evidence_count": 1,
@@ -4382,6 +5260,38 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=argEX3zW6I8"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Mistakes Were",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Mistakes Were Made",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -4662,14 +5572,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "or Particle",
+      "keyword": "On Our",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "494f2dc3434fc5ec8c48"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -4678,14 +5588,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "or Particle Board",
+      "keyword": "On Our s",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "494f2dc3434fc5ec8c48"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -4694,94 +5604,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Our s",
+      "keyword": "On Our s Bathroom",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f"
+        "494f2dc3434fc5ec8c48"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Our s Bathroom",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Our s Bathroom Vanity",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "OVE Decors",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "OVE Decors Athea",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "OVE Decors Athea Bathroom",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -4934,22 +5764,6 @@
       "platform_count": 1
     },
     {
-      "keyword": "Particle Board",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
       "keyword": "Pulsar Top",
       "count": 1,
       "evidence_count": 1,
@@ -4998,14 +5812,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Review Solid",
+      "keyword": "Rexburg Light",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "0dfb14f0af472c597869"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -5014,14 +5828,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Review Solid Wood",
+      "keyword": "Rexburg Light Brushed",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "0dfb14f0af472c597869"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -5030,14 +5844,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "Review Solid Wood or",
+      "keyword": "Rexburg Light Brushed Gold",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "0089cfd26b95c93edd63"
+        "0dfb14f0af472c597869"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -5094,14 +5908,14 @@
       "platform_count": 1
     },
     {
-      "keyword": "s Bathroom",
+      "keyword": "roth Rexburg",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f"
+        "0dfb14f0af472c597869"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -5110,14 +5924,30 @@
       "platform_count": 1
     },
     {
-      "keyword": "s Bathroom Vanity",
+      "keyword": "roth Rexburg Light",
       "count": 1,
       "evidence_count": 1,
       "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f"
+        "0dfb14f0af472c597869"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "roth Rexburg Light Brushed",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
       ],
       "platforms": [
         "youtube"
@@ -5134,6 +5964,70 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "s Bathroom Vanity Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sconces Luxury Marble Look",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
         "youtube"
@@ -5334,6 +6228,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Sink Mistakes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sink Mistakes Were",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sink Mistakes Were Made",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Sizes Available",
       "count": 1,
       "evidence_count": 1,
@@ -5422,54 +6364,6 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=KgdWFgrkrs4"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Solid Wood",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Solid Wood or",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Solid Wood or Particle",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
       ],
       "platforms": [
         "youtube"
@@ -5726,6 +6620,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Tried DWIL",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Tried DWIL Epoxy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Tried DWIL Epoxy On",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -6006,6 +6948,38 @@
       "platform_count": 1
     },
     {
+      "keyword": "Vanity Light Review",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Light Sconce",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Vanity Lighting",
       "count": 1,
       "evidence_count": 1,
@@ -6214,54 +7188,6 @@
       "platform_count": 1
     },
     {
-      "keyword": "Vanity Review",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Vanity Review Solid",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Vanity Review Solid Wood",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
       "keyword": "Vanity Single",
       "count": 1,
       "evidence_count": 1,
@@ -6302,6 +7228,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=690tTr43aaU"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Sink",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Sink Mistakes",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Vanity Sink Mistakes Were",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -6518,6 +7492,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Wall Sconces",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Wall Sconces Luxury",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Wall Sconces Luxury Marble",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "e039a32d115f6de7b41c"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=DlQMugGcvik"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "We Made",
       "count": 1,
       "evidence_count": 1,
@@ -6558,6 +7580,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "We Tried",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "We Tried DWIL",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "We Tried DWIL Epoxy",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "494f2dc3434fc5ec8c48"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
       ],
       "platforms": [
         "youtube"
@@ -6852,58 +7922,10 @@
       ],
       "signal_strength": "single_evidence",
       "platform_count": 1
-    },
-    {
-      "keyword": "Wood or",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Wood or Particle",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
-    },
-    {
-      "keyword": "Wood or Particle Board",
-      "count": 1,
-      "evidence_count": 1,
-      "evidence_ids": [
-        "0089cfd26b95c93edd63"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=JRGkatJHRtk"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "signal_strength": "single_evidence",
-      "platform_count": 1
     }
   ],
   "quality_summary": {
-    "unique_records": 17,
+    "unique_records": 19,
     "rejected_records": {
       "wrong_platform_domain": 70,
       "irrelevant": 0,

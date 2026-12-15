@@ -1,43 +1,47 @@
 [
   {
     "keyword": "Bathroom Vanity",
-    "count": 16,
-    "evidence_count": 16,
+    "count": 18,
+    "evidence_count": 18,
     "evidence_ids": [
       "92b5623c5e0227de1ee5",
       "69daa5ef9927fe868ca6",
       "3a6ebcce4287ba8d5b6f",
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0",
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
-      "f1b42b388801ab3de0df",
+      "7e62e5905b9d9d3641f0",
       "4306374391a1f36df1c5",
+      "9cec409b3eb912cee50a",
+      "494f2dc3434fc5ec8c48",
       "d209a40c261e2b5c19d1",
-      "2a3ce58064ab4a39365a",
+      "30e8d8a8b38d74e47d62",
       "452cbb5f84efb7d14352",
+      "f1b42b388801ab3de0df",
+      "2a3ce58064ab4a39365a",
       "443533143324f8557ee2",
-      "0089cfd26b95c93edd63",
       "2ea01a02358ad660cddd",
-      "89bc598a9b23d563f172"
+      "89bc598a9b23d563f172",
+      "0dfb14f0af472c597869",
+      "e039a32d115f6de7b41c"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=qscjLD6stuc",
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=gYrlw4REm34",
+      "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
       "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-      "https://www.youtube.com/watch?v=JRGkatJHRtk",
       "https://www.youtube.com/watch?v=argEX3zW6I8",
-      "https://www.youtube.com/watch?v=690tTr43aaU"
+      "https://www.youtube.com/watch?v=690tTr43aaU",
+      "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
       "youtube"
@@ -51,20 +55,20 @@
     "evidence_count": 8,
     "evidence_ids": [
       "92b5623c5e0227de1ee5",
-      "30e8d8a8b38d74e47d62",
       "3bb93b4bcbffe2763344",
       "4306374391a1f36df1c5",
       "d209a40c261e2b5c19d1",
+      "30e8d8a8b38d74e47d62",
       "4d45dfa5de510fa4fb6a",
       "452cbb5f84efb7d14352",
       "89bc598a9b23d563f172"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=gYrlw4REm34",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -80,17 +84,17 @@
     "count": 6,
     "evidence_count": 6,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
       "4306374391a1f36df1c5",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -106,17 +110,17 @@
     "count": 6,
     "evidence_count": 6,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
       "4306374391a1f36df1c5",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -132,17 +136,17 @@
     "count": 6,
     "evidence_count": 6,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
       "4306374391a1f36df1c5",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -174,16 +178,34 @@
     "platform_count": 1
   },
   {
+    "keyword": "Bathroom Vanity Light",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "0dfb14f0af472c597869",
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Bathroom Vanity Sizes",
     "count": 2,
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
@@ -210,6 +232,96 @@
     "platform_count": 1
   },
   {
+    "keyword": "Our s",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Our s Bathroom",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Our s Bathroom Vanity",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "s Bathroom",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "s Bathroom Vanity",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Style Selections",
     "count": 2,
     "evidence_count": 2,
@@ -228,16 +340,34 @@
     "platform_count": 1
   },
   {
+    "keyword": "Vanity Light",
+    "count": 2,
+    "evidence_count": 2,
+    "evidence_ids": [
+      "0dfb14f0af472c597869",
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "repeated_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Vanity Sizes",
     "count": 2,
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
@@ -294,14 +424,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Athea Bathroom",
+    "keyword": "Alabaster in",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "e039a32d115f6de7b41c"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
       "youtube"
@@ -310,14 +440,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Athea Bathroom Vanity",
+    "keyword": "Alabaster in Linear",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "e039a32d115f6de7b41c"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
       "youtube"
@@ -326,14 +456,62 @@
     "platform_count": 1
   },
   {
-    "keyword": "Athea Bathroom Vanity Review",
+    "keyword": "Alabaster in Linear Gold",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "e039a32d115f6de7b41c"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "allen roth",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "allen roth Rexburg",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "allen roth Rexburg Light",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -662,6 +840,38 @@
     "platform_count": 1
   },
   {
+    "keyword": "Bathroom Vanity Light Review",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Vanity Light Sconce",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Bathroom Vanity Lighting",
     "count": 1,
     "evidence_count": 1,
@@ -806,38 +1016,6 @@
     "platform_count": 1
   },
   {
-    "keyword": "Bathroom Vanity Review",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Bathroom Vanity Review Solid",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
     "keyword": "Bathroom Vanity Single",
     "count": 1,
     "evidence_count": 1,
@@ -862,6 +1040,38 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=690tTr43aaU"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Vanity Sink",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Vanity Sink Mistakes",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -1182,6 +1392,102 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brass Wall",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brass Wall Sconces",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brass Wall Sconces Luxury",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brushed Gold",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brushed Gold Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Brushed Gold Bathroom Vanity",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -1990,54 +2296,6 @@
     "platform_count": 1
   },
   {
-    "keyword": "Decors Athea",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Decors Athea Bathroom",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Decors Athea Bathroom Vanity",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
     "keyword": "Deep Blue",
     "count": 1,
     "evidence_count": 1,
@@ -2318,6 +2576,102 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=690tTr43aaU"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "DWIL Epoxy",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "DWIL Epoxy On",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "DWIL Epoxy On Our",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Epoxy On",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Epoxy On Our",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Epoxy On Our s",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -2630,6 +2984,102 @@
     "platform_count": 1
   },
   {
+    "keyword": "Gold Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Gold Bathroom Vanity",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Gold Bathroom Vanity Light",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Gold Brass",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Gold Brass Wall",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Gold Brass Wall Sconces",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "GOTEFULL inch",
     "count": 1,
     "evidence_count": 1,
@@ -2902,6 +3352,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "in Linear",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "in Linear Gold",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "in Linear Gold Brass",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "inch LED",
     "count": 1,
     "evidence_count": 1,
@@ -3046,6 +3544,86 @@
     "platform_count": 1
   },
   {
+    "keyword": "Light Brushed",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Light Brushed Gold",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Light Brushed Gold Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Light Review",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Light Sconce",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Lighting Fixtures",
     "count": 1,
     "evidence_count": 1,
@@ -3094,6 +3672,102 @@
     "platform_count": 1
   },
   {
+    "keyword": "Linear Gold",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Linear Gold Brass",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Linear Gold Brass Wall",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Look Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Look Bathroom Vanity",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Look Bathroom Vanity Light",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Look EXPENSIVE",
     "count": 1,
     "evidence_count": 1,
@@ -3134,6 +3808,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Luxury Marble",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Luxury Marble Look",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Luxury Marble Look Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
       "youtube"
@@ -3302,6 +4024,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "Marble Look",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Marble Look Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Marble Look Bathroom Vanity",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Marble Top",
     "count": 1,
     "evidence_count": 1,
@@ -3390,6 +4160,38 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=argEX3zW6I8"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Mistakes Were",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Mistakes Were Made",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -3670,14 +4472,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "or Particle",
+    "keyword": "On Our",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "494f2dc3434fc5ec8c48"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -3686,14 +4488,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "or Particle Board",
+    "keyword": "On Our s",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "494f2dc3434fc5ec8c48"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -3702,94 +4504,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Our s",
+    "keyword": "On Our s Bathroom",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "3a6ebcce4287ba8d5b6f"
+      "494f2dc3434fc5ec8c48"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Our s Bathroom",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "3a6ebcce4287ba8d5b6f"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Our s Bathroom Vanity",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "3a6ebcce4287ba8d5b6f"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "OVE Decors",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "OVE Decors Athea",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "OVE Decors Athea Bathroom",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -3942,22 +4664,6 @@
     "platform_count": 1
   },
   {
-    "keyword": "Particle Board",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
     "keyword": "Pulsar Top",
     "count": 1,
     "evidence_count": 1,
@@ -4006,14 +4712,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Review Solid",
+    "keyword": "Rexburg Light",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "0dfb14f0af472c597869"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -4022,14 +4728,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Review Solid Wood",
+    "keyword": "Rexburg Light Brushed",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "0dfb14f0af472c597869"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -4038,14 +4744,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "Review Solid Wood or",
+    "keyword": "Rexburg Light Brushed Gold",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "0089cfd26b95c93edd63"
+      "0dfb14f0af472c597869"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -4102,14 +4808,14 @@
     "platform_count": 1
   },
   {
-    "keyword": "s Bathroom",
+    "keyword": "roth Rexburg",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "3a6ebcce4287ba8d5b6f"
+      "0dfb14f0af472c597869"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -4118,14 +4824,30 @@
     "platform_count": 1
   },
   {
-    "keyword": "s Bathroom Vanity",
+    "keyword": "roth Rexburg Light",
     "count": 1,
     "evidence_count": 1,
     "evidence_ids": [
-      "3a6ebcce4287ba8d5b6f"
+      "0dfb14f0af472c597869"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "roth Rexburg Light Brushed",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "youtube"
@@ -4142,6 +4864,70 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "s Bathroom Vanity Sink",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sconces Luxury",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sconces Luxury Marble",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sconces Luxury Marble Look",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
       "youtube"
@@ -4342,6 +5128,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "Sink Mistakes",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sink Mistakes Were",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sink Mistakes Were Made",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Sizes Available",
     "count": 1,
     "evidence_count": 1,
@@ -4430,54 +5264,6 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=KgdWFgrkrs4"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Solid Wood",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Solid Wood or",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Solid Wood or Particle",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
     ],
     "platforms": [
       "youtube"
@@ -4734,6 +5520,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=HGmnwvbuJ8k"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Tried DWIL",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Tried DWIL Epoxy",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Tried DWIL Epoxy On",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -5014,6 +5848,38 @@
     "platform_count": 1
   },
   {
+    "keyword": "Vanity Light Review",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Vanity Light Sconce",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "0dfb14f0af472c597869"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Vanity Lighting",
     "count": 1,
     "evidence_count": 1,
@@ -5222,54 +6088,6 @@
     "platform_count": 1
   },
   {
-    "keyword": "Vanity Review",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Vanity Review Solid",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Vanity Review Solid Wood",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
     "keyword": "Vanity Single",
     "count": 1,
     "evidence_count": 1,
@@ -5310,6 +6128,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=690tTr43aaU"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Vanity Sink",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Vanity Sink Mistakes",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Vanity Sink Mistakes Were",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -5526,6 +6392,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "Wall Sconces",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Wall Sconces Luxury",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Wall Sconces Luxury Marble",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "e039a32d115f6de7b41c"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=DlQMugGcvik"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "We Made",
     "count": 1,
     "evidence_count": 1,
@@ -5566,6 +6480,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "We Tried",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "We Tried DWIL",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "We Tried DWIL Epoxy",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
     ],
     "platforms": [
       "youtube"
@@ -5854,54 +6816,6 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=HGmnwvbuJ8k"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Wood or",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Wood or Particle",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "signal_strength": "single_evidence",
-    "platform_count": 1
-  },
-  {
-    "keyword": "Wood or Particle Board",
-    "count": 1,
-    "evidence_count": 1,
-    "evidence_ids": [
-      "0089cfd26b95c93edd63"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=JRGkatJHRtk"
     ],
     "platforms": [
       "youtube"
