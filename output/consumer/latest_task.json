@@ -1,39 +1,13 @@
 {
   "schema_version": "3.2",
-  "task_id": "49454600535",
+  "task_id": "49454687750",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T03:23:56Z",
-  "count": 19,
+  "generated_at": "2026-12-15T03:24:22Z",
+  "count": 20,
   "items": [
-    {
-      "record_id": "92b5623c5e0227de1ee5",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-      "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
-      "published_at": "13d ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
     {
       "record_id": "69daa5ef9927fe868ca6",
       "platform": "youtube",
@@ -54,7 +28,33 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "92b5623c5e0227de1ee5",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+      "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+      "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
+      "published_at": "13d ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -80,7 +80,7 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -106,7 +106,7 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -132,137 +132,7 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "4306374391a1f36df1c5",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Moorside Bathroom Vanity – Sweet Maple | 30\" & 36\" | Home Depot",
-      "url": "https://www.youtube.com/watch?v=4oEvU-8uabE",
-      "canonical_url": "https://youtube.com/watch?v=4oEvU-8uabE",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "9cec409b3eb912cee50a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
-      "published_at": "4w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "494f2dc3434fc5ec8c48",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made",
-      "url": "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-      "canonical_url": "https://youtube.com/watch?v=BXRmffsRt9Y",
-      "published_at": "13d ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "d209a40c261e2b5c19d1",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "30e8d8a8b38d74e47d62",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
-      "published_at": "2w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -288,7 +158,137 @@
       "published_at": "4w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "d209a40c261e2b5c19d1",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
+      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "494f2dc3434fc5ec8c48",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made",
+      "url": "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+      "canonical_url": "https://youtube.com/watch?v=BXRmffsRt9Y",
+      "published_at": "13d ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "4306374391a1f36df1c5",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Moorside Bathroom Vanity – Sweet Maple | 30\" & 36\" | Home Depot",
+      "url": "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "canonical_url": "https://youtube.com/watch?v=4oEvU-8uabE",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "9cec409b3eb912cee50a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
+      "published_at": "4w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -314,59 +314,7 @@
       "published_at": "2w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "f1b42b388801ab3de0df",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "This Bathroom Vanity Hides a Huge Secret",
-      "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
-      "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
-      "published_at": "3w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
-      "views": "",
-      "likes": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "2a3ce58064ab4a39365a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified",
-        "publication_date_unverified"
-      ],
-      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
-      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
-      "published_at": "3w ago",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -392,14 +340,14 @@
       "published_at": "2d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
     },
     {
-      "record_id": "2ea01a02358ad660cddd",
+      "record_id": "f1b42b388801ab3de0df",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -412,13 +360,13 @@
         "author_and_context_not_verified",
         "publication_date_unverified"
       ],
-      "title": "GOTEFULL 36 inch LED Modern Bathroom Vanity Lighting Fixtures Over Mirror, Brushed Nickel Review",
-      "url": "https://www.youtube.com/watch?v=argEX3zW6I8",
-      "canonical_url": "https://youtube.com/watch?v=argEX3zW6I8",
+      "title": "This Bathroom Vanity Hides a Huge Secret",
+      "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -444,7 +392,33 @@
       "published_at": "13d ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "2a3ce58064ab4a39365a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
+      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -470,7 +444,33 @@
       "published_at": "4w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "2ea01a02358ad660cddd",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "GOTEFULL 36 inch LED Modern Bathroom Vanity Lighting Fixtures Over Mirror, Brushed Nickel Review",
+      "url": "https://www.youtube.com/watch?v=argEX3zW6I8",
+      "canonical_url": "https://youtube.com/watch?v=argEX3zW6I8",
+      "published_at": "3w ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -496,7 +496,33 @@
       "published_at": "3w ago",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-15T03:23:55Z",
+      "collected_at": "2026-12-15T03:24:21Z",
+      "views": "",
+      "likes": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+    },
+    {
+      "record_id": "7edd1eee4381a15ee097",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified",
+        "publication_date_unverified"
+      ],
+      "title": "Prices of Bathroom Cabinets, Sinks, Bathtubs & More in Ghana 🇬🇭 | Esi Rhule",
+      "url": "https://www.youtube.com/watch?v=MoMjl6dqpxg",
+      "canonical_url": "https://youtube.com/watch?v=MoMjl6dqpxg",
+      "published_at": "1d ago",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-15T03:24:21Z",
       "views": "",
       "likes": "",
       "rights_basis": "public_search_index_snippet",
@@ -790,8 +816,8 @@
     {
       "source": "youtube",
       "status": "成功",
-      "count": 19,
-      "candidate_count": 39,
+      "count": 20,
+      "candidate_count": 40,
       "rejected_samples": [
         {
           "engine": "bing_rss",
@@ -855,8 +881,8 @@
           "engine": "youtube_search_page",
           "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity&sp=EgIIBA%3D%3D",
           "feed_titles": [
-            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
             "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
             "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
             "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
             "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
@@ -1104,43 +1130,43 @@
       "count": 18,
       "evidence_count": 18,
       "evidence_ids": [
-        "92b5623c5e0227de1ee5",
         "69daa5ef9927fe868ca6",
+        "92b5623c5e0227de1ee5",
         "3a6ebcce4287ba8d5b6f",
         "3bb93b4bcbffe2763344",
         "7e62e5905b9d9d3641f0",
-        "4306374391a1f36df1c5",
-        "9cec409b3eb912cee50a",
-        "494f2dc3434fc5ec8c48",
         "d209a40c261e2b5c19d1",
+        "494f2dc3434fc5ec8c48",
+        "4306374391a1f36df1c5",
         "30e8d8a8b38d74e47d62",
+        "9cec409b3eb912cee50a",
         "452cbb5f84efb7d14352",
-        "f1b42b388801ab3de0df",
-        "2a3ce58064ab4a39365a",
         "443533143324f8557ee2",
-        "2ea01a02358ad660cddd",
+        "f1b42b388801ab3de0df",
         "89bc598a9b23d563f172",
+        "2a3ce58064ab4a39365a",
         "0dfb14f0af472c597869",
+        "2ea01a02358ad660cddd",
         "e039a32d115f6de7b41c"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-        "https://www.youtube.com/watch?v=4oEvU-8uabE",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-        "https://www.youtube.com/watch?v=BXRmffsRt9Y",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+        "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
         "https://www.youtube.com/watch?v=gYrlw4REm34",
-        "https://www.youtube.com/watch?v=lmo0wlw26qs",
-        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
         "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-        "https://www.youtube.com/watch?v=argEX3zW6I8",
+        "https://www.youtube.com/watch?v=lmo0wlw26qs",
         "https://www.youtube.com/watch?v=690tTr43aaU",
+        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
         "https://www.youtube.com/watch?v=umWCBvQBHVo",
+        "https://www.youtube.com/watch?v=argEX3zW6I8",
         "https://www.youtube.com/watch?v=DlQMugGcvik"
       ],
       "platforms": [
@@ -1156,20 +1182,20 @@
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
         "3bb93b4bcbffe2763344",
-        "4306374391a1f36df1c5",
-        "d209a40c261e2b5c19d1",
-        "30e8d8a8b38d74e47d62",
         "4d45dfa5de510fa4fb6a",
+        "d209a40c261e2b5c19d1",
+        "4306374391a1f36df1c5",
+        "30e8d8a8b38d74e47d62",
         "452cbb5f84efb7d14352",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
-        "https://www.youtube.com/watch?v=4oEvU-8uabE",
-        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=4oEvU-8uabE",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=gYrlw4REm34",
         "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
@@ -1185,18 +1211,18 @@
       "evidence_count": 6,
       "evidence_ids": [
         "3bb93b4bcbffe2763344",
+        "4d45dfa5de510fa4fb6a",
+        "d209a40c261e2b5c19d1",
         "4306374391a1f36df1c5",
         "9cec409b3eb912cee50a",
-        "d209a40c261e2b5c19d1",
-        "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
       "platforms": [
@@ -1211,18 +1237,18 @@
       "evidence_count": 6,
       "evidence_ids": [
         "3bb93b4bcbffe2763344",
+        "4d45dfa5de510fa4fb6a",
+        "d209a40c261e2b5c19d1",
         "4306374391a1f36df1c5",
         "9cec409b3eb912cee50a",
-        "d209a40c261e2b5c19d1",
-        "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
       "platforms": [
@@ -1237,18 +1263,18 @@
       "evidence_count": 6,
       "evidence_ids": [
         "3bb93b4bcbffe2763344",
+        "4d45dfa5de510fa4fb6a",
+        "d209a40c261e2b5c19d1",
         "4306374391a1f36df1c5",
         "9cec409b3eb912cee50a",
-        "d209a40c261e2b5c19d1",
-        "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=4oEvU-8uabE",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
       "platforms": [
@@ -1756,6 +1782,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Cabinets",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Cabinets Sinks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathroom Cabinets Sinks Bathtubs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -2308,6 +2382,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "Bathtubs More",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathtubs More in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Bathtubs More in Ghana",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Bay Bannon",
       "count": 1,
       "evidence_count": 1,
@@ -2652,6 +2774,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinets Sinks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinets Sinks Bathtubs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Cabinets Sinks Bathtubs More",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -3780,6 +3950,22 @@
       "platform_count": 1
     },
     {
+      "keyword": "Esi Rhule",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "Everdean Bathroom",
       "count": 1,
       "evidence_count": 1,
@@ -3980,6 +4166,38 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=VOI1zzFYBuk"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Ghana Esi",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Ghana Esi Rhule",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -4444,6 +4662,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=lmo0wlw26qs"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Ghana",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Ghana Esi",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "in Ghana Esi Rhule",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -5396,6 +5662,54 @@
       "platform_count": 1
     },
     {
+      "keyword": "More in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "More in Ghana",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "More in Ghana Esi",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
       "keyword": "My New",
       "count": 1,
       "evidence_count": 1,
@@ -5532,6 +5846,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "of Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "of Bathroom Cabinets",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "of Bathroom Cabinets Sinks",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -5756,6 +6118,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=A3-t88-Ps6U"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Prices of",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Prices of Bathroom",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Prices of Bathroom Cabinets",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -6268,6 +6678,54 @@
       ],
       "urls": [
         "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sinks Bathtubs",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sinks Bathtubs More",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "signal_strength": "single_evidence",
+      "platform_count": 1
+    },
+    {
+      "keyword": "Sinks Bathtubs More in",
+      "count": 1,
+      "evidence_count": 1,
+      "evidence_ids": [
+        "7edd1eee4381a15ee097"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=MoMjl6dqpxg"
       ],
       "platforms": [
         "youtube"
@@ -7925,7 +8383,7 @@
     }
   ],
   "quality_summary": {
-    "unique_records": 19,
+    "unique_records": 20,
     "rejected_records": {
       "wrong_platform_domain": 70,
       "irrelevant": 0,

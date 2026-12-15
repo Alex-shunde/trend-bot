@@ -4,43 +4,43 @@
     "count": 18,
     "evidence_count": 18,
     "evidence_ids": [
-      "92b5623c5e0227de1ee5",
       "69daa5ef9927fe868ca6",
+      "92b5623c5e0227de1ee5",
       "3a6ebcce4287ba8d5b6f",
       "3bb93b4bcbffe2763344",
       "7e62e5905b9d9d3641f0",
-      "4306374391a1f36df1c5",
-      "9cec409b3eb912cee50a",
-      "494f2dc3434fc5ec8c48",
       "d209a40c261e2b5c19d1",
+      "494f2dc3434fc5ec8c48",
+      "4306374391a1f36df1c5",
       "30e8d8a8b38d74e47d62",
+      "9cec409b3eb912cee50a",
       "452cbb5f84efb7d14352",
-      "f1b42b388801ab3de0df",
-      "2a3ce58064ab4a39365a",
       "443533143324f8557ee2",
-      "2ea01a02358ad660cddd",
+      "f1b42b388801ab3de0df",
       "89bc598a9b23d563f172",
+      "2a3ce58064ab4a39365a",
       "0dfb14f0af472c597869",
+      "2ea01a02358ad660cddd",
       "e039a32d115f6de7b41c"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=qscjLD6stuc",
+      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=4oEvU-8uabE",
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+      "https://www.youtube.com/watch?v=4oEvU-8uabE",
       "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=gYrlw4REm34",
-      "https://www.youtube.com/watch?v=lmo0wlw26qs",
-      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
       "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-      "https://www.youtube.com/watch?v=argEX3zW6I8",
+      "https://www.youtube.com/watch?v=lmo0wlw26qs",
       "https://www.youtube.com/watch?v=690tTr43aaU",
+      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
       "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "https://www.youtube.com/watch?v=argEX3zW6I8",
       "https://www.youtube.com/watch?v=DlQMugGcvik"
     ],
     "platforms": [
@@ -56,20 +56,20 @@
     "evidence_ids": [
       "92b5623c5e0227de1ee5",
       "3bb93b4bcbffe2763344",
-      "4306374391a1f36df1c5",
-      "d209a40c261e2b5c19d1",
-      "30e8d8a8b38d74e47d62",
       "4d45dfa5de510fa4fb6a",
+      "d209a40c261e2b5c19d1",
+      "4306374391a1f36df1c5",
+      "30e8d8a8b38d74e47d62",
       "452cbb5f84efb7d14352",
       "89bc598a9b23d563f172"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=4oEvU-8uabE",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "https://www.youtube.com/watch?v=4oEvU-8uabE",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=gYrlw4REm34",
       "https://www.youtube.com/watch?v=690tTr43aaU"
     ],
@@ -85,18 +85,18 @@
     "evidence_count": 6,
     "evidence_ids": [
       "3bb93b4bcbffe2763344",
+      "4d45dfa5de510fa4fb6a",
+      "d209a40c261e2b5c19d1",
       "4306374391a1f36df1c5",
       "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
       "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
     ],
     "platforms": [
@@ -111,18 +111,18 @@
     "evidence_count": 6,
     "evidence_ids": [
       "3bb93b4bcbffe2763344",
+      "4d45dfa5de510fa4fb6a",
+      "d209a40c261e2b5c19d1",
       "4306374391a1f36df1c5",
       "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
       "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
     ],
     "platforms": [
@@ -137,18 +137,18 @@
     "evidence_count": 6,
     "evidence_ids": [
       "3bb93b4bcbffe2763344",
+      "4d45dfa5de510fa4fb6a",
+      "d209a40c261e2b5c19d1",
       "4306374391a1f36df1c5",
       "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=4oEvU-8uabE",
       "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
     ],
     "platforms": [
@@ -656,6 +656,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Cabinets",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Cabinets Sinks",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathroom Cabinets Sinks Bathtubs",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -1208,6 +1256,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "Bathtubs More",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathtubs More in",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Bathtubs More in Ghana",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Bay Bannon",
     "count": 1,
     "evidence_count": 1,
@@ -1552,6 +1648,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Cabinets Sinks",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Cabinets Sinks Bathtubs",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Cabinets Sinks Bathtubs More",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -2680,6 +2824,22 @@
     "platform_count": 1
   },
   {
+    "keyword": "Esi Rhule",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "Everdean Bathroom",
     "count": 1,
     "evidence_count": 1,
@@ -2880,6 +3040,38 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=VOI1zzFYBuk"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Ghana Esi",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Ghana Esi Rhule",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -3344,6 +3536,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=lmo0wlw26qs"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "in Ghana",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "in Ghana Esi",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "in Ghana Esi Rhule",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -4296,6 +4536,54 @@
     "platform_count": 1
   },
   {
+    "keyword": "More in",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "More in Ghana",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "More in Ghana Esi",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
     "keyword": "My New",
     "count": 1,
     "evidence_count": 1,
@@ -4432,6 +4720,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "of Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "of Bathroom Cabinets",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "of Bathroom Cabinets Sinks",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -4656,6 +4992,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=A3-t88-Ps6U"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Prices of",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Prices of Bathroom",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Prices of Bathroom Cabinets",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
@@ -5168,6 +5552,54 @@
     ],
     "urls": [
       "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sinks Bathtubs",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sinks Bathtubs More",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "signal_strength": "single_evidence",
+    "platform_count": 1
+  },
+  {
+    "keyword": "Sinks Bathtubs More in",
+    "count": 1,
+    "evidence_count": 1,
+    "evidence_ids": [
+      "7edd1eee4381a15ee097"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=MoMjl6dqpxg"
     ],
     "platforms": [
       "youtube"
