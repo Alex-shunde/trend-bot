@@ -1,0 +1,91 @@
+{
+  "schema_version": "3.2",
+  "task_id": "49447035212",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-15T02:28:43Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "request_url": "https://www.google.com/search?q=site%3Areddit.com+%22bathroom+vanity%22&num=30&gbv=1",
+          "feed_titles": []
+        }
+      ],
+      "note": "JSON: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; RSS www.reddit.com: 404 Client Error: Not Found for url: https://www.reddit.com/search.rss?q=bathroom+vanity&sort=new&t=; RSS old.reddit.com: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold.; Jina Google index: 403 Client Error: Forbidden for url: https://r.jina.ai/http://www.google.com/search?q=site%3Areddit.com+%22bathroom+vani"
+    },
+    {
+      "source": "facebook",
+      "status": "未配置公开检索接口",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [],
+      "note": "该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。"
+    },
+    {
+      "source": "tiktok",
+      "status": "未配置公开检索接口",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [],
+      "note": "该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。"
+    },
+    {
+      "source": "youtube",
+      "status": "未配置公开检索接口",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [],
+      "note": "该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。"
+    },
+    {
+      "source": "instagram",
+      "status": "未配置公开检索接口",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [],
+      "note": "该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。"
+    },
+    {
+      "source": "pinterest",
+      "status": "未配置公开检索接口",
+      "count": 0,
+      "candidate_count": 0,
+      "rejected_samples": [],
+      "request_samples": [],
+      "note": "该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。"
+    }
+  ],
+  "keyword_signals": [],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 0,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Bing public HTML search-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "Reddit public JSON search for Reddit; other social platforms explicitly marked unavailable until a stable public/native search source is configured; exact native URLs; conservative keyword relevance; global canonical URL deduplication."
+}

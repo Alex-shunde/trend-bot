@@ -1,11 +1,11 @@
 {
   "schema_version": "3.2",
-  "task_id": "49446952344",
+  "task_id": "49447035212",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-15T02:28:05Z",
+  "generated_at": "2026-12-15T02:28:43Z",
   "count": 0,
   "items": [],
   "sources": [
@@ -21,7 +21,7 @@
           "feed_titles": []
         }
       ],
-      "note": "JSON: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; RSS www.reddit.com: 404 Client Error: Not Found for url: https://www.reddit.com/search.rss?q=bathroom+vanity&sort=new&t=; RSS old.reddit.com: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold."
+      "note": "JSON: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; RSS www.reddit.com: 404 Client Error: Not Found for url: https://www.reddit.com/search.rss?q=bathroom+vanity&sort=new&t=; RSS old.reddit.com: 403 Client Error: Blocked for url: https://old.reddit.com/login/?reason=lor2&dest=https%3A%2F%2Fold.; Jina Google index: 403 Client Error: Forbidden for url: https://r.jina.ai/http://www.google.com/search?q=site%3Areddit.com+%22bathroom+vani"
     },
     {
       "source": "facebook",
