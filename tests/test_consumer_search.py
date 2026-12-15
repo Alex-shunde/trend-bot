@@ -274,8 +274,18 @@ EBAY_BODY = '/**/vjo.darwin.domain.finding.autofill.AutoFill._do(' + json.dumps(
 BING_BODY = json.dumps(["home decor", ["home decor items", "home decor living room"]])
 
 
+class StatusResponse(FakeResponse):
+    def __init__(self, content, status=200):
+        super().__init__(content)
+        self.status_code = status
+
+
 class UrlSession:
-    """按 URL 关键字回固定报文，并记录被请求过的 URL。"""
+    """按 URL 关键字回固定报文，并记录被请求过的 URL。
+
+    routes 的值可以是：字符串/bytes（固定报文）、Exception（抛出）、
+    或者 list（按顺序逐次返回，用来模拟先 204 后 200 这种重试场景）。
+    """
 
     def __init__(self, routes, headers=None):
         self.routes = routes
@@ -286,8 +296,12 @@ class UrlSession:
         self.calls.append(url)
         for needle, body in self.routes.items():
             if needle in url:
+                if isinstance(body, list):
+                    body = body.pop(0) if len(body) > 1 else body[0]
                 if isinstance(body, Exception):
                     raise body
+                if isinstance(body, StatusResponse):
+                    return body
                 return FakeResponse(body.encode() if isinstance(body, str) else body)
         raise AssertionError("unrouted url: " + url)
 
@@ -353,6 +367,33 @@ class SuggestChannelTests(unittest.TestCase):
         self.assertEqual(statuses, {"amazon": "失败", "ebay": "成功", "bing": "失败"})
         self.assertTrue(any(p["error"] for p in result["providers"] if p["key"] == "amazon"))
         self.assertTrue(result["terms"])  # 单个通道挂掉不影响其他通道出词
+
+    def test_collect_retries_bing_on_204_empty_response(self):
+        # GitHub Actions 的 Azure 出口上 Bing 偶发 204 空体，代码要再试一次
+        session = UrlSession({
+            "completion.amazon.com": AMAZON_BODY,
+            "autosug.ebay.com": EBAY_BODY,
+            "api.bing.com": [StatusResponse(b"", status=204), BING_BODY],
+        })
+        with patch("trendbot.suggest.time.sleep", return_value=None):
+            result = self.suggest.collect(session, "home decor", expand=False)
+        bing = [p for p in result["providers"] if p["key"] == "bing"]
+        self.assertEqual(len(bing), 1)
+        self.assertEqual(bing[0]["status"], "成功")
+        self.assertEqual(bing[0]["count"], 2)
+        self.assertEqual(sum(1 for url in session.calls if "api.bing.com" in url), 2)
+        terms = {item["term"]: item for item in result["terms"]}
+        self.assertEqual(terms["home decor living room"]["providers"], ["bing"])
+
+    def test_collect_does_not_retry_on_404(self):
+        session = UrlSession({
+            "completion.amazon.com": AMAZON_BODY,
+            "autosug.ebay.com": EBAY_BODY,
+            "api.bing.com": StatusResponse(b"", status=404),
+        })
+        with patch("trendbot.suggest.time.sleep", return_value=None):
+            self.suggest.collect(session, "home decor", expand=False)
+        self.assertEqual(sum(1 for url in session.calls if "api.bing.com" in url), 1)
 
 
 if __name__ == "__main__":

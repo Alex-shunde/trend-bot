@@ -91,24 +91,42 @@ def _url_for(provider_key, prefix):
 PARSERS = {"amazon": parse_amazon, "ebay": parse_ebay, "bing": parse_bing}
 
 
-def _fetch_terms(session, provider_key, prefix, timeout=10):
-    """返回 (terms, error)。失败不抛异常，交给上层统计。"""
+def _fetch_terms(session, provider_key, prefix, timeout=10, attempts=2):
+    """返回 (terms, error)。失败不抛异常，交给上层统计。
+
+    Bing 从 GitHub Actions 的 Azure 出口偶尔回 HTTP 204（空体，不是错误码），
+    单次请求就报废太亏，所以 204/5xx/解析失败时再试一次，200 且解析出词直接返回。
+    """
     url = _url_for(provider_key, prefix)
-    try:
-        response = session.get(url, timeout=timeout,
-                               headers={"accept": "application/json,text/javascript,*/*"})
-    except Exception as exc:  # requests 的各层异常统一折算成文本
-        return [], "{}: {}".format(type(exc).__name__, str(exc)[:120])
-    if getattr(response, "status_code", 200) != 200:
-        return [], "HTTP {}".format(response.status_code)
-    try:
-        body = response.text
-    except Exception as exc:
-        return [], "读取响应失败: {}".format(exc)
-    terms = PARSERS[provider_key](body)
-    if not terms:
-        return [], "返回体无法解析（{} 字节）".format(len(body or ""))
-    return terms, ""
+    last = "未请求"
+    for attempt in range(max(1, attempts)):
+        try:
+            response = session.get(url, timeout=timeout,
+                                   headers={"accept": "application/json,text/javascript,*/*"})
+        except Exception as exc:  # requests 的各层异常统一折算成文本
+            last = "{}: {}".format(type(exc).__name__, str(exc)[:120])
+            time.sleep(0.8)
+            continue
+        status = getattr(response, "status_code", 200)
+        if status == 200:
+            try:
+                body = response.text
+            except Exception as exc:
+                last = "读取响应失败: {}".format(exc)
+                body = ""
+            if body:
+                terms = PARSERS[provider_key](body)
+                if terms:
+                    return terms, ""
+                last = "返回体无法解析（{} 字节）".format(len(body))
+            else:
+                last = "HTTP 200 但响应为空"
+        else:
+            last = "HTTP {}".format(status)
+        if status not in (200, 204, 429, 500, 502, 503):
+            break  # 4xx 明确不可重试，直接返回
+        time.sleep(1.2)
+    return [], last
 
 
 def collect(session, keyword, expand=True, timeout=10, max_sub_expansions=2,
