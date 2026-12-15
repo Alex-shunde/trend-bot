@@ -376,7 +376,7 @@ def parse_engine_results(response, engine: str) -> list[dict]:
         parser = DuckDuckGoHtmlResultParser()
         parser.feed(getattr(response, "text", "") or "")
         return [row for row in parser.items if row.get("title") and row.get("link")]
-    if engine == "bing":
+    if engine in ("bing", "bing_rss"):
         return parse_search_results(response)
     parser = GenericSearchResultParser()
     parser.feed(getattr(response, "text", "") or "")
@@ -392,40 +392,43 @@ class GenericSearchResultParser(HTMLParser):
         classes = (attrs.get("class") or "").lower()
         if tag == "a" and any(x in classes for x in ("snippet-title", "result-header", "title")):
             self.anchor = {"title": "", "link": attrs.get("href", ""), "description": ""}
-        if self.anchor is not None and tag in ("h2", "h3"):
             self.in_heading = True
     def handle_data(self, data):
         if self.anchor is not None and self.in_heading:
             self.anchor["title"] += data
     def handle_endtag(self, tag):
-        if tag in ("h2", "h3"):
+        if tag == "a" and self.anchor is not None:
+            title = clean(self.anchor["title"])
+            link = self.anchor["link"]
+            if title and link.startswith(("http://", "https://")):
+                self.items.append({"title": title, "link": link, "description": "", "published": ""})
+            self.anchor = None
             self.in_heading = False
-            if self.anchor and self.anchor["title"].strip() and self.anchor["link"].startswith(("http://", "https://")):
-                self.items.append({"title": clean(self.anchor["title"]), "link": self.anchor["link"], "description": "", "published": ""})
-                self.anchor = None
 
 
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows, errors, rejected_samples, request_samples = [], [], [], []
     candidates = 0
+    # Engines returning confirmed blocks (403/429) are temporarily excluded.
+    # Keep both Bing RSS and HTML: RSS is much easier to parse reliably.
     providers = [
-        ("google", "https://www.google.com/search?", {"udm": "14", "num": "20"}),
+        ("google", "https://www.google.com/search", {"udm": "14", "num": "20"}),
         ("duckduckgo", "https://html.duckduckgo.com/html/", {}),
-        ("brave", "https://search.brave.com/search", {"source": "web"}),
-        ("mojeek", "https://www.mojeek.com/search", {}),
+        ("bing_rss", "https://www.bing.com/search", {"format": "rss"}),
         ("bing", "https://www.bing.com/search", {"count": "30"}),
     ]
     for domain in domains:
-        query = f'site:{domain} "{keyword}"'
+        query = f"site:{domain} {keyword}"
         for engine, endpoint, extra in providers:
-            request_url = endpoint + "?" + urlencode({"q": query, **extra})
+            separator = "&" if "?" in endpoint else "?"
+            request_url = endpoint + separator + urlencode({"q": query, **extra})
             try:
                 response = session.get(request_url, timeout=18)
                 response.raise_for_status()
                 feed_items = parse_engine_results(response, engine)
                 if len(request_samples) < 15:
-                    request_samples.append({"engine": engine, "request_url": request_url[:700], "response_url": getattr(response, "url", "")[:700], "feed_titles": [x.get("title", "")[:120] for x in feed_items[:3]]})
+                    request_samples.append({"engine": engine, "http_status": getattr(response, "status_code", None), "content_type": getattr(response, "headers", {}).get("Content-Type", ""), "request_url": request_url[:700], "response_url": getattr(response, "url", "")[:700], "feed_titles": [x.get("title", "")[:120] for x in feed_items[:3]]})
                 for node in feed_items:
                     candidates += 1
                     title, raw_link = node.get("title", ""), node.get("link", "")
