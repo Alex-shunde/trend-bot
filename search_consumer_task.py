@@ -473,6 +473,10 @@ def parse_engine_results(response, engine: str) -> list[dict]:
         parser = DuckDuckGoHtmlResultParser()
         parser.feed(getattr(response, "text", "") or "")
         return [row for row in parser.items if row.get("title") and row.get("link")]
+    if engine == "duckduckgo_lite":
+        parser = GenericSearchResultParser()
+        parser.feed(getattr(response, "text", "") or "")
+        return [row for row in parser.items if row.get("title") and row.get("link")]
     if engine in ("bing", "bing_rss"):
         return parse_search_results(response)
     parser = GenericSearchResultParser()
@@ -487,7 +491,7 @@ class GenericSearchResultParser(HTMLParser):
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         classes = (attrs.get("class") or "").lower()
-        if tag == "a" and any(x in classes for x in ("snippet-title", "result-header", "title")):
+        if tag == "a" and any(x in classes for x in ("snippet-title", "result-header", "title", "result-link")):
             self.anchor = {"title": "", "link": attrs.get("href", ""), "description": ""}
             self.in_heading = True
     def handle_data(self, data):
@@ -633,6 +637,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     # Google and DuckDuckGo have returned repeated 429/202 bot challenges.
     # Bing RSS is retained as a single low-volume fallback; You.com is primary.
     providers = [
+        ("duckduckgo_lite", "https://lite.duckduckgo.com/lite/", {}),
         ("bing_rss", "https://www.bing.com/search", {"format": "rss"}),
     ]
     platform_terms = {
