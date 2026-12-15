@@ -168,7 +168,7 @@ class ConsumerSearchTests(unittest.TestCase):
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty, empty, empty])):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty, empty, empty, empty])):
                         payload = search.run()
                 self.assertEqual(payload["count"], 0)
                 self.assertEqual(payload["task_id"], "12345")
