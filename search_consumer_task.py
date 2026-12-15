@@ -469,6 +469,21 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             except (requests.RequestException, ValueError) as jina_error:
                 errors.append("Jina Google index: " + str(jina_error)[:120])
         if not rows:
+            yahoo_url = "https://search.yahoo.com/search?" + urlencode({"p": 'site:reddit.com "' + keyword + '"'})
+            try:
+                response = session.get(yahoo_url, timeout=25)
+                response.raise_for_status()
+                source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
+                pattern = re.compile(r"""<a\\b[^>]*href=["']([^"']*reddit\\.com[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
+                for link, title_html in pattern.findall(source_text):
+                    link = html.unescape(link)
+                    title = clean(title_html)
+                    if title and belongs_to_platform(link, ["reddit.com"]):
+                        rows.append({"title": title, "description": "", "published": "", "url": link})
+                request_url = yahoo_url
+            except (requests.RequestException, ValueError) as yahoo_error:
+                errors.append("Yahoo index: " + str(yahoo_error)[:120])
+        if not rows:
             google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
             try:
                 response = session.get(google_url, timeout=25)
