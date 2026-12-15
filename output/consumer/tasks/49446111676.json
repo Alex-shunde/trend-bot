@@ -1,0 +1,355 @@
+{
+  "schema_version": "3.2",
+  "task_id": "49446111676",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-15T02:22:13Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Areddit.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Areddit.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "facebook",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "tiktok",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "youtube",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 20,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        },
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "instagram",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "pinterest",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+          "raw_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_url": "https://www.lowes.com/c/Bathroom",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "title": "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+          "raw_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_url": "https://www.thespruce.com/bathroom-design-ideas-and-inspiration-4101873",
+          "resolved_host": "www.thespruce.com"
+        },
+        {
+          "title": "Explore Bathroom Styles for Your Home - The Home Depot",
+          "raw_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_url": "https://www.homedepot.com/room/bathroom",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "title": "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+          "raw_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_url": "https://www.houzz.com/photos/bathroom-ideas-phbr0-bp~t_712",
+          "resolved_host": "www.houzz.com"
+        },
+        {
+          "title": "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More",
+          "raw_url": "https://www.modernbathroom.com/",
+          "resolved_url": "https://www.modernbathroom.com/",
+          "resolved_host": "www.modernbathroom.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22+after%3A2026-11-15&format=rss&count=30",
+          "feed_titles": [
+            "Bathroom: Vanities, Toilets, Showers & Faucets | Lowe’s",
+            "102 Best Bathroom Design Ideas You’ll Want to Try - The Spruce",
+            "Explore Bathroom Styles for Your Home - The Home Depot",
+            "75 Bathroom Ideas You'll Love - December, 2026 | Houzz",
+            "Modern Bathroom | Shop Vanities, Bathtubs, Mirrors, Toilets & More"
+          ]
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    }
+  ],
+  "keyword_signals": [],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 70,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Bing RSS public-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "Bing RSS public index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting"
+}
