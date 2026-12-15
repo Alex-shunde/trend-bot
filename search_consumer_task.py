@@ -15,7 +15,7 @@ import hashlib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl
+from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, unquote
 
 import requests
 
@@ -66,25 +66,56 @@ def normalize_url(value: str) -> str:
 
 
 def unwrap_search_url(value: str) -> str:
-    """Resolve common Bing RSS redirect wrappers before platform validation."""
+    """Extract the destination from Bing's common click-tracking URL formats."""
     try:
-        parsed = urlparse((value or "").strip())
-        if (parsed.hostname or "").lower().removeprefix("www.") != "bing.com":
-            return value
-        params = dict(parse_qsl(parsed.query, keep_blank_values=True))
-        target = params.get("url") or params.get("u") or ""
-        if target.startswith("a1"):
-            import base64
-            token = target[2:]
-            token += "=" * (-len(token) % 4)
-            decoded = base64.urlsafe_b64decode(token.encode("ascii")).decode("utf-8", "ignore")
-            if decoded.startswith(("http://", "https://")):
-                return decoded
-        if target.startswith(("http://", "https://")):
-            return target
-    except (ValueError, UnicodeError):
+        current = (value or "").strip()
+        for _ in range(3):
+            parsed = urlparse(current)
+            host = (parsed.hostname or "").lower().removeprefix("www.")
+            if host != "bing.com":
+                return current
+            params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+            target = params.get("url") or params.get("u") or params.get("r") or ""
+            target = target.strip()
+            for _ in range(3):
+                decoded = unquote(target)
+                if decoded == target:
+                    break
+                target = decoded
+            if target.startswith("a1"):
+                import base64
+                token = target[2:]
+                token += "=" * (-len(token) % 4)
+                try:
+                    decoded = base64.urlsafe_b64decode(token.encode("ascii")).decode("utf-8", "ignore").strip()
+                    if decoded.startswith(("http://", "https://")):
+                        target = decoded
+                except (ValueError, UnicodeError):
+                    pass
+            if target.startswith(("http://", "https://")):
+                current = target
+                continue
+            return current
+        return current
+    except (TypeError, ValueError):
+        return value
+
+
+def resolve_search_result_url(session: requests.Session, value: str) -> str:
+    """Resolve Bing click redirects, but never follow arbitrary third-party URLs."""
+    candidate = unwrap_search_url(value)
+    try:
+        parsed = urlparse(candidate)
+        host = (parsed.hostname or "").lower().removeprefix("www.")
+        if host != "bing.com":
+            return candidate
+        response = session.get(candidate, timeout=12, allow_redirects=True)
+        final_url = getattr(response, "url", "") or ""
+        if final_url:
+            return unwrap_search_url(final_url)
+    except (requests.RequestException, TypeError, ValueError):
         pass
-    return value
+    return candidate
 
 def belongs_to_platform(url: str, domains: list[str]) -> bool:
     try:
@@ -170,6 +201,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     rows = []
     errors = []
+    rejected_samples = []
     candidates = 0
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
@@ -182,7 +214,8 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
             for node in root.findall(".//item"):
                 candidates += 1
                 title = clean(node.findtext("title"))
-                link = unwrap_search_url(clean(node.findtext("link")))
+                raw_link = clean(node.findtext("link"))
+                link = resolve_search_result_url(session, raw_link)
                 description = clean(node.findtext("description"))
                 published = clean(node.findtext("pubDate"))
                 if not title or not link:
@@ -190,6 +223,8 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                     continue
                 if not belongs_to_platform(link, domains):
                     rejected["wrong_platform_domain"] += 1
+                    if len(rejected_samples) < 5:
+                        rejected_samples.append({"title": title[:160], "raw_url": raw_link[:500], "resolved_url": link[:500], "resolved_host": urlparse(link).hostname or ""})
                     continue
                 if not is_relevant(keyword, title, description):
                     rejected["irrelevant"] += 1
@@ -209,7 +244,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                 })
         except (requests.RequestException, ET.ParseError, ValueError) as exc:
             errors.append(str(exc)[:180])
-    return rows, {"candidate_count": candidates, "errors": errors}
+    return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples}
 
 
 def run() -> dict:
@@ -276,6 +311,7 @@ def run() -> dict:
         sources.append({
             "source": name, "status": status, "count": added,
             "candidate_count": stats["candidate_count"],
+            "rejected_samples": stats["rejected_samples"],
             "note": "; ".join(errors) if errors else "仅保留域名校验通过且与关键词相关的结果",
         })
 
