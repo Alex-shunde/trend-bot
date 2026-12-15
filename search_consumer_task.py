@@ -330,7 +330,7 @@ def parse_search_results(response) -> list[dict]:
 
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
-    url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword})
+    url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
     rows, errors, samples = [], [], []
     try:
         response = session.get(url, timeout=30, headers={
@@ -373,9 +373,10 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                 continue
             published_dt = parse_published(age)
             if published_dt is None:
-                match = re.search(r"(\d+)\s+(second|minute|hour|day|week|month|year)s?\s+ago", age, re.I)
+                match = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\s+ago", age, re.I)
                 if match:
                     amount, unit = int(match.group(1)), match.group(2).lower()
+                    unit = {"s": "second", "m": "minute", "h": "hour", "d": "day", "w": "week", "mo": "month", "y": "year"}.get(unit, unit.rstrip("s"))
                     days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
                     published_dt = now - timedelta(days=days)
             if published_dt and published_dt < cutoff:
@@ -559,7 +560,13 @@ class YouComMCPClient:
                 except (ValueError, TypeError):
                     for title, link in re.findall(r"\[([^\]]+)\]\((https?://[^)]+)\)", value):
                         candidates.append({"title": clean(title), "link": link, "description": "", "published": ""})
-        walk(result.get("structuredContent") or result.get("structured_content") or result.get("content") or result)
+        raw_content = result.get("content") or []
+        raw_preview = " ".join(str(part.get("text", "")) for part in raw_content if isinstance(part, dict))[:1800]
+        walk(result.get("structuredContent") or result.get("structured_content") or raw_content or result)
+        if not candidates and raw_preview:
+            for title, link in re.findall(r"(?m)^(.{5,180})\\s*\\n\\s*(https?://\\S+)", raw_preview):
+                candidates.append({"title": clean(title), "link": link.rstrip(").,"),
+                                   "description": "", "published": ""})
         rows, seen = [], set()
         for node in candidates:
             title, link = node["title"], node["link"]
@@ -581,7 +588,9 @@ class YouComMCPClient:
                              "raw_text": node["description"]})
         return rows, {"candidate_count": len(candidates), "errors": [],
                       "rejected_samples": [],
-                      "request_samples": [{"engine": "you.com_mcp", "feed_titles": [x["title"][:160] for x in rows[:5]]}]}
+                      "request_samples": [{"engine": "you.com_mcp", "result_keys": list(result.keys()),
+                                           "raw_preview": raw_preview,
+                                           "feed_titles": [x["title"][:160] for x in rows[:5]]}]}
 
 
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
