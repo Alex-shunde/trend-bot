@@ -149,7 +149,8 @@ class ConsumerSearchTests(unittest.TestCase):
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
                     with patch.object(search.requests, "Session", return_value=FakeSession([])):
                         with patch.object(search, "search_reddit", return_value=(reddit_rows, {"candidate_count": 2, "errors": [], "rejected_samples": [], "request_samples": []})):
-                            payload = search.run()
+                            with patch.object(search, "search_platform", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                payload = search.run()
                 self.assertEqual(payload["count"], 2)
                 self.assertNotIn("category", payload)
                 self.assertTrue(all("category" not in row for row in payload["items"]))
