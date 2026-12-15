@@ -202,6 +202,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     rows = []
     errors = []
     rejected_samples = []
+    request_samples = []
     candidates = 0
     after = cutoff.strftime("%Y-%m-%d")
     for domain in domains:
@@ -211,7 +212,10 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
             response = session.get(rss_url, timeout=25)
             response.raise_for_status()
             root = ET.fromstring(response.content)
-            for node in root.findall(".//item"):
+            feed_items = root.findall(".//item")
+            if len(request_samples) < 2:
+                request_samples.append({"request_url": rss_url[:1000], "response_url": getattr(response, "url", "")[:1000], "feed_titles": [clean(x.findtext("title"))[:160] for x in feed_items[:5]]})
+            for node in feed_items:
                 candidates += 1
                 title = clean(node.findtext("title"))
                 raw_link = clean(node.findtext("link"))
@@ -244,7 +248,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                 })
         except (requests.RequestException, ET.ParseError, ValueError) as exc:
             errors.append(str(exc)[:180])
-    return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples}
+    return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
 
 
 def run() -> dict:
@@ -312,6 +316,7 @@ def run() -> dict:
             "source": name, "status": status, "count": added,
             "candidate_count": stats["candidate_count"],
             "rejected_samples": stats["rejected_samples"],
+            "request_samples": stats["request_samples"],
             "note": "; ".join(errors) if errors else "仅保留域名校验通过且与关键词相关的结果",
         })
 
