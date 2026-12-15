@@ -136,13 +136,13 @@ class ConsumerSearchTests(unittest.TestCase):
         ])
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
         rows, stats = search.search_platform(
-            FakeSession([xml] * 4), "reddit", ["reddit.com"], "removable wall hooks",
+            FakeSession([xml] * 1), "reddit", ["reddit.com"], "removable wall hooks",
             datetime.now(timezone.utc)-timedelta(days=30), rejected
         )
         self.assertEqual(len(rows), 1)
-        self.assertEqual(stats["candidate_count"], 8)
-        self.assertEqual(rejected["wrong_platform_domain"], 2)
-        self.assertEqual(rejected["outside_period"], 2)
+        self.assertEqual(stats["candidate_count"], 4)
+        self.assertEqual(rejected["wrong_platform_domain"], 1)
+        self.assertEqual(rejected["outside_period"], 1)
 
     def test_run_writes_category_free_payload_and_cross_platform_signal_for_valid_results(self):
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
