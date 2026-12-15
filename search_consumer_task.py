@@ -474,7 +474,7 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
                 response = session.get(yahoo_url, timeout=25)
                 response.raise_for_status()
                 source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
-                pattern = re.compile(r"""<a\\b[^>]*href=["']([^"']*reddit\\.com[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
+                pattern = re.compile(r"""<a\b[^>]*href=["']([^"']*reddit\.com[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
                 for link, title_html in pattern.findall(source_text):
                     link = html.unescape(link)
                     title = clean(title_html)
