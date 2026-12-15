@@ -24,6 +24,8 @@ DOMAINS = {
     "facebook": ["facebook.com"],
     "tiktok": ["tiktok.com"],
     "youtube": ["youtube.com", "youtu.be"],
+    "instagram": ["instagram.com"],
+    "pinterest": ["pinterest.com"],
 }
 TRACKING_PARAMS = {
     "fbclid", "gclid", "ref", "ref_src", "utm_source", "utm_medium",
@@ -62,6 +64,27 @@ def normalize_url(value: str) -> str:
     except (TypeError, ValueError):
         return ""
 
+
+def unwrap_search_url(value: str) -> str:
+    """Resolve common Bing RSS redirect wrappers before platform validation."""
+    try:
+        parsed = urlparse((value or "").strip())
+        if (parsed.hostname or "").lower().removeprefix("www.") != "bing.com":
+            return value
+        params = dict(parse_qsl(parsed.query, keep_blank_values=True))
+        target = params.get("url") or params.get("u") or ""
+        if target.startswith("a1"):
+            import base64
+            token = target[2:]
+            token += "=" * (-len(token) % 4)
+            decoded = base64.urlsafe_b64decode(token.encode("ascii")).decode("utf-8", "ignore")
+            if decoded.startswith(("http://", "https://")):
+                return decoded
+        if target.startswith(("http://", "https://")):
+            return target
+    except (ValueError, UnicodeError):
+        pass
+    return value
 
 def belongs_to_platform(url: str, domains: list[str]) -> bool:
     try:
@@ -159,7 +182,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
             for node in root.findall(".//item"):
                 candidates += 1
                 title = clean(node.findtext("title"))
-                link = clean(node.findtext("link"))
+                link = unwrap_search_url(clean(node.findtext("link")))
                 description = clean(node.findtext("description"))
                 published = clean(node.findtext("pubDate"))
                 if not title or not link:
@@ -193,7 +216,6 @@ def run() -> dict:
     keyword = (os.getenv("SEARCH_KEYWORD") or "").strip()
     platform = (os.getenv("SEARCH_PLATFORM") or "all").strip().lower()
     period = int(os.getenv("SEARCH_PERIOD_DAYS") or "30")
-    category = (os.getenv("SEARCH_CATEGORY") or "Home Decor").strip()
     task_id = str(os.getenv("SEARCH_TASK_ID") or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"))
     if not keyword:
         raise SystemExit("SEARCH_KEYWORD is required")
@@ -201,8 +223,6 @@ def run() -> dict:
         raise SystemExit("Unsupported platform")
     if period not in (7, 30, 90):
         raise SystemExit("Unsupported period")
-    if category not in ("Home Decor", "Home Organization", "Gift", "Uncategorized"):
-        raise SystemExit("Unsupported category")
 
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=period)
@@ -231,7 +251,7 @@ def run() -> dict:
             items.append({
                 "record_id": record_id, "platform": name,
                 "source_domain": urlparse(canonical).hostname,
-                "is_platform_verified": True, "category": category,
+                "is_platform_verified": True,
                 "content_type": "search_result",
                 "evidence_type": "public_platform_index_result",
                 "evidence_strength": "unverified_search_snippet",
@@ -261,8 +281,8 @@ def run() -> dict:
 
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     payload = {
-        "schema_version": "3.1", "task_id": task_id, "status": "completed",
-        "keyword": keyword, "category": category, "platform": platform,
+        "schema_version": "3.2", "task_id": task_id, "status": "completed",
+        "keyword": keyword, "platform": platform,
         "period_days": period, "generated_at": generated_at,
         "count": len(items), "items": items, "sources": sources,
         "keyword_signals": extract_keyword_signals(items),
@@ -270,7 +290,7 @@ def run() -> dict:
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "Bing RSS public-index results only; platform coverage is incomplete.",
+                "Bing RSS public-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
@@ -288,7 +308,7 @@ def run() -> dict:
     with open("output/workbench/latest_consumer_keywords.json", "w", encoding="utf-8") as file:
         json.dump(payload["keyword_signals"], file, ensure_ascii=False, indent=2)
     print(json.dumps({
-        "task_id": task_id, "keyword": keyword, "category": category,
+        "task_id": task_id, "keyword": keyword,
         "count": len(items), "sources": sources, "rejected_records": rejected,
     }, ensure_ascii=False))
     return payload
