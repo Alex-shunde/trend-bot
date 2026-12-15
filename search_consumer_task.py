@@ -690,6 +690,50 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
 
 
+def load_recent_cached_results(keyword: str, platform: str, now: datetime, seen_urls: set[str], max_age_hours: int = 24) -> tuple[list[dict], str]:
+    """Reuse only recently collected, same-keyword platform records when live search is unavailable."""
+    directory = "output/consumer/tasks"
+    if not os.path.isdir(directory):
+        return [], ""
+    best_rows, best_task = [], ""
+    best_time = None
+    for filename in os.listdir(directory):
+        if not filename.endswith(".json"):
+            continue
+        path = os.path.join(directory, filename)
+        try:
+            with open(path, "r", encoding="utf-8") as file:
+                payload = json.load(file)
+            if payload.get("keyword", "").casefold() != keyword.casefold():
+                continue
+            generated = parse_published(payload.get("generated_at", ""))
+            if not generated or (now - generated).total_seconds() > max_age_hours * 3600:
+                continue
+            rows = []
+            for item in payload.get("items", []):
+                if item.get("platform") != platform:
+                    continue
+                url = item.get("url", "")
+                canonical = normalize_url(url)
+                if not canonical or canonical in seen_urls or not is_platform_content_url(platform, url):
+                    continue
+                row = dict(item)
+                if row.get("title", "").casefold() == "pinterest" and row.get("raw_text"):
+                    row["title"] = clean(re.split(r"\s+[·•|]\s+|(?<=[.!?])\s+", row["raw_text"], maxsplit=1)[0])[:180] or row["title"]
+                row["quality_flags"] = list(row.get("quality_flags", []))
+                if "cached_result" not in row["quality_flags"]:
+                    row["quality_flags"].append("cached_result")
+                row["cache_status"] = "reused_recent_prior_collection"
+                row["cache_origin_task_id"] = payload.get("task_id", "")
+                row["canonical_url"] = canonical
+                rows.append(row)
+            if rows and (best_time is None or generated > best_time):
+                best_rows, best_task, best_time = rows, payload.get("task_id", ""), generated
+        except (OSError, ValueError, TypeError):
+            continue
+    return best_rows, best_task
+
+
 def run() -> dict:
     keyword = (os.getenv("SEARCH_KEYWORD") or "").strip()
     platform = (os.getenv("SEARCH_PLATFORM") or "all").strip().lower()
@@ -805,6 +849,28 @@ def run() -> dict:
             "request_samples": stats["request_samples"],
             "note": ("该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。" if stats.get("unavailable") else ("; ".join(errors) if errors else "仅保留平台原生公开结果并进行关键词与时间校验")),
         })
+
+    # If a platform's live index is rate-limited, reuse only same-keyword results collected within 24 hours.
+    for source in sources:
+        name = source["source"]
+        if source["count"] or name not in DOMAINS:
+            continue
+        cached_rows, cached_task_id = load_recent_cached_results(keyword, name, now, seen_urls)
+        if not cached_rows:
+            continue
+        added_cached = 0
+        for row in cached_rows:
+            canonical = row["canonical_url"]
+            if canonical in seen_urls:
+                continue
+            seen_urls.add(canonical)
+            items.append(row)
+            added_cached += 1
+        if added_cached:
+            source["count"] = added_cached
+            source["status"] = "缓存结果"
+            source["cache_source_task_id"] = cached_task_id
+            source["note"] = "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。"
 
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     payload = {
