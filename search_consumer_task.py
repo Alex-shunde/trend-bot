@@ -316,14 +316,13 @@ def parse_search_results(response) -> list[dict]:
 
 
 def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    """Use Reddit's public JSON search endpoint and preserve native post URLs."""
-    url = "https://www.reddit.com/search.json?" + urlencode({
-        "q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1,
-    })
+    """Use Reddit public JSON first, then its public RSS search feed."""
     rows = []
     errors = []
+    base_query = {"q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1}
+    json_url = "https://www.reddit.com/search.json?" + urlencode(base_query)
     try:
-        response = session.get(url, timeout=25)
+        response = session.get(json_url, timeout=25)
         response.raise_for_status()
         payload = response.json()
         children = payload.get("data", {}).get("children", [])
@@ -331,31 +330,74 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             data = child.get("data", {})
             title = clean(data.get("title", ""))
             description = clean(data.get("selftext", ""))
-            if not title:
-                rejected["invalid"] += 1
-                continue
-            if not is_relevant(keyword, title, description):
-                rejected["irrelevant"] += 1
-                continue
             created = data.get("created_utc")
             published_dt = datetime.fromtimestamp(float(created), timezone.utc) if created else None
-            if published_dt and published_dt < cutoff:
-                rejected["outside_period"] += 1
-                continue
             permalink = data.get("permalink", "")
-            if not permalink.startswith("/"):
-                rejected["invalid"] += 1
-                continue
             published = published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else ""
-            rows.append({
-                "platform": "reddit", "title": title,
-                "url": "https://www.reddit.com" + permalink,
-                "canonical_url": normalize_url("https://www.reddit.com" + permalink),
-                "published_at": published, "raw_text": description,
-            })
-    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-        errors.append(str(exc)[:180])
-    return rows, {"candidate_count": len(rows), "errors": errors, "rejected_samples": [], "request_samples": [{"request_url": url, "feed_titles": [row["title"][:160] for row in rows[:5]]}]}
+            url = "https://www.reddit.com" + permalink if permalink.startswith("/") else ""
+            rows.append({"title": title, "description": description, "published": published, "url": url})
+        request_url = json_url
+    except (requests.RequestException, ValueError, TypeError, KeyError) as json_error:
+        errors.append("JSON: " + str(json_error)[:140])
+        request_url = ""
+        for host in ("www.reddit.com", "old.reddit.com"):
+            rss_url = "https://" + host + "/search.rss?" + urlencode({"q": keyword, "sort": "new", "t": "month"})
+            try:
+                response = session.get(rss_url, timeout=25)
+                response.raise_for_status()
+                root = ET.fromstring(response.content)
+                ns = {"a": "http://www.w3.org/2005/Atom"}
+                entries = root.findall(".//a:entry", ns)
+                if not entries:
+                    entries = root.findall(".//item")
+                    for entry in entries:
+                        title = clean(entry.findtext("title"))
+                        description = clean(entry.findtext("description"))
+                        link = clean(entry.findtext("link"))
+                        published = clean(entry.findtext("pubDate"))
+                        rows.append({"title": title, "description": description, "published": published, "url": link})
+                else:
+                    for entry in entries:
+                        title = clean(entry.findtext("a:title", namespaces=ns))
+                        description = clean(entry.findtext("a:content", namespaces=ns) or entry.findtext("a:summary", namespaces=ns))
+                        published = clean(entry.findtext("a:published", namespaces=ns))
+                        link_node = entry.find("a:link", ns)
+                        link = (link_node.attrib.get("href", "") if link_node is not None else "")
+                        rows.append({"title": title, "description": description, "published": published, "url": link})
+                request_url = rss_url
+                if rows:
+                    break
+            except (requests.RequestException, ET.ParseError, ValueError) as rss_error:
+                errors.append("RSS " + host + ": " + str(rss_error)[:100])
+    accepted = []
+    for row in rows:
+        title = row.get("title", "")
+        description = row.get("description", "")
+        link = row.get("url", "")
+        if not title or not belongs_to_platform(link, ["reddit.com"]):
+            rejected["invalid"] += 1
+            continue
+        if not is_relevant(keyword, title, description):
+            rejected["irrelevant"] += 1
+            continue
+        published_dt = parse_published(row.get("published", ""))
+        if published_dt and published_dt < cutoff:
+            rejected["outside_period"] += 1
+            continue
+        canonical = normalize_url(link)
+        if not canonical:
+            rejected["invalid"] += 1
+            continue
+        accepted.append({
+            "platform": "reddit", "title": title, "url": link,
+            "canonical_url": canonical, "published_at": row.get("published", ""),
+            "raw_text": description,
+        })
+    return accepted, {
+        "candidate_count": len(rows), "errors": errors,
+        "rejected_samples": [],
+        "request_samples": [{"request_url": request_url or json_url, "feed_titles": [row["title"][:160] for row in accepted[:5]]}],
+    }
 
 
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
