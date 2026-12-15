@@ -1,0 +1,135 @@
+# -*- coding: utf-8 -*-
+import json
+import os
+import tempfile
+import unittest
+from datetime import datetime, timezone, timedelta
+from unittest.mock import patch
+
+import search_consumer_task as search
+
+
+class FakeResponse:
+    def __init__(self, content):
+        self.content = content
+
+    def raise_for_status(self):
+        return None
+
+
+class FakeSession:
+    def __init__(self, responses):
+        self.responses = list(responses)
+        self.headers = {}
+
+    def get(self, url, timeout=25):
+        if not self.responses:
+            raise AssertionError("Unexpected additional HTTP request")
+        item = self.responses.pop(0)
+        if isinstance(item, Exception):
+            raise item
+        return FakeResponse(item)
+
+
+def rss(items):
+    body = "".join(
+        "<item><title>{}</title><link>{}</link><description>{}</description><pubDate>{}</pubDate></item>".format(*row)
+        for row in items
+    )
+    return ("<?xml version='1.0'?><rss><channel>" + body + "</channel></rss>").encode()
+
+
+class ConsumerSearchTests(unittest.TestCase):
+    def test_platform_host_validation_rejects_lookalike_domain(self):
+        self.assertTrue(search.belongs_to_platform("https://www.reddit.com/r/test", ["reddit.com"]))
+        self.assertTrue(search.belongs_to_platform("https://old.reddit.com/r/test", ["reddit.com"]))
+        self.assertFalse(search.belongs_to_platform("https://reddit.com.example.org/r/test", ["reddit.com"]))
+        self.assertFalse(search.belongs_to_platform("https://notreddit.com/r/test", ["reddit.com"]))
+
+    def test_url_normalization_removes_tracking_and_fragments(self):
+        self.assertEqual(
+            search.normalize_url("http://www.reddit.com/r/a/?utm_source=x&b=2#top"),
+            "https://reddit.com/r/a?b=2",
+        )
+
+    def test_relevance_uses_word_boundaries(self):
+        self.assertTrue(search.is_relevant("wall hooks", "Best wall hooks", "for small spaces"))
+        self.assertFalse(search.is_relevant("art", "party decoration ideas", ""))
+
+    def test_keyword_signals_count_unique_evidence_not_repeated_mentions(self):
+        rows = [
+            {"record_id": "a", "platform": "reddit", "url": "https://reddit.com/a",
+             "title": "Removable wall hooks", "raw_text": "Removable wall hooks are useful."},
+            {"record_id": "b", "platform": "youtube", "url": "https://youtube.com/b",
+             "title": "Removable wall hooks", "raw_text": "I use removable wall hooks."},
+        ]
+        signals = search.extract_keyword_signals(rows)
+        target = next(x for x in signals if x["keyword"].casefold() == "removable wall hooks")
+        self.assertEqual(target["evidence_count"], 2)
+        self.assertEqual(target["count"], 2)
+        self.assertEqual(target["platform_count"], 2)
+        self.assertEqual(target["signal_strength"], "cross_platform_evidence")
+
+    def test_search_platform_filters_domain_relevance_and_date(self):
+        old = (datetime.now(timezone.utc) - timedelta(days=180)).strftime("%a, %d %b %Y %H:%M:%S GMT")
+        recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
+        xml = rss([
+            ("Removable wall hooks for renters", "https://www.reddit.com/r/home/a?utm_source=x", "A useful removable wall hooks discussion", recent),
+            ("Removable wall hooks", "https://reddit.com.example.org/r/a", "Looks similar but wrong host", recent),
+            ("Party art ideas", "https://reddit.com/r/home/b", "Irrelevant to the keyword", recent),
+            ("Removable wall hooks old", "https://reddit.com/r/home/c", "Old result", old),
+        ])
+        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        rows, stats = search.search_platform(
+            FakeSession([xml]), "reddit", ["reddit.com"], "removable wall hooks",
+            datetime.now(timezone.utc)-timedelta(days=30), rejected
+        )
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(stats["candidate_count"], 4)
+        self.assertEqual(rejected["wrong_platform_domain"], 1)
+        self.assertEqual(rejected["outside_period"], 1)
+
+    def test_run_writes_category_and_cross_platform_signal_for_valid_results(self):
+        recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
+        reddit = rss([("Removable wall hooks for renters", "https://reddit.com/r/home/a", "Removable wall hooks help renters avoid wall damage", recent)])
+        facebook = rss([])
+        tiktok = rss([("Removable wall hooks test", "https://www.tiktok.com/@creator/video/1", "I tested removable wall hooks in my apartment", recent)])
+        youtube = rss([])
+        youtu_be = rss([])
+        with tempfile.TemporaryDirectory() as root:
+            old_cwd = os.getcwd()
+            try:
+                os.chdir(root)
+                with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_CATEGORY": "Home Organization", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, youtube, youtu_be])):
+                        payload = search.run()
+                self.assertEqual(payload["count"], 2)
+                self.assertEqual(payload["category"], "Home Organization")
+                self.assertTrue(all(row["category"] == "Home Organization" for row in payload["items"]))
+                signal = next(x for x in payload["keyword_signals"] if x["keyword"].casefold() == "removable wall hooks")
+                self.assertEqual(signal["evidence_count"], 2)
+                self.assertEqual(signal["signal_strength"], "cross_platform_evidence")
+            finally:
+                os.chdir(old_cwd)
+
+    def test_run_writes_empty_current_task_and_keyword_file(self):
+        empty = rss([])
+        with tempfile.TemporaryDirectory() as root:
+            old_cwd = os.getcwd()
+            try:
+                os.chdir(root)
+                with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty])):
+                        payload = search.run()
+                self.assertEqual(payload["count"], 0)
+                self.assertEqual(payload["task_id"], "12345")
+                self.assertTrue(os.path.isfile("output/consumer/tasks/12345.json"))
+                self.assertTrue(os.path.isfile("output/consumer/latest_task.json"))
+                with open("output/workbench/latest_consumer_keywords.json", encoding="utf-8") as file:
+                    self.assertEqual(json.load(file), [])
+            finally:
+                os.chdir(old_cwd)
+
+
+if __name__ == "__main__":
+    unittest.main()
