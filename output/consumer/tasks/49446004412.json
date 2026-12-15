@@ -1,0 +1,266 @@
+{
+  "schema_version": "3.2",
+  "task_id": "49446004412",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-15T02:21:17Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "facebook",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "tiktok",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "youtube",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 20,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "instagram",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "pinterest",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "title": "test - jenny - Live Broadcast by Binance / X",
+          "raw_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_url": "https://x.com/i/broadcasts/2NgVXmNzRBXKab",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Corn Bath + Press Conference - Live Broadcast by Ohio’s Tate / X",
+          "raw_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_url": "https://x.com/i/broadcasts/2brBblyoyVAJWB",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "フォロワー5000人いったら脱ぎます笑 - Live Broadcast by 𝐘𝐔𝐍𝐎 / X",
+          "raw_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_url": "https://x.com/i/broadcasts/2vyaAdYAWrbgZa",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "torpe torpe torpe - Live Broadcast by ˙ᵕ˙ / X",
+          "raw_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_url": "https://x.com/i/broadcasts/2kEKMqrgWWBQdJ",
+          "resolved_host": "x.com"
+        },
+        {
+          "title": "Kumpadres, Kulto, KamagAnak Tambayan | Extra | Dec. 6, 2026",
+          "raw_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_url": "https://x.com/i/broadcasts/2WXpymYQMVVJqr",
+          "resolved_host": "x.com"
+        }
+      ],
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    }
+  ],
+  "keyword_signals": [],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 70,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Bing RSS public-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "Bing RSS public index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting"
+}
