@@ -142,7 +142,13 @@ def parse_published(value: str | None) -> datetime | None:
             parsed = parsed.replace(tzinfo=timezone.utc)
         return parsed.astimezone(timezone.utc)
     except (TypeError, ValueError, OverflowError):
-        return None
+        try:
+            parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+            if parsed.tzinfo is None:
+                parsed = parsed.replace(tzinfo=timezone.utc)
+            return parsed.astimezone(timezone.utc)
+        except (TypeError, ValueError, OverflowError):
+            return None
 
 
 def is_relevant(keyword: str, title: str, description: str) -> bool:
@@ -322,6 +328,41 @@ def parse_search_results(response) -> list[dict]:
     return [{**row, "published": ""} for row in parser.items if row.get("title") and row.get("link")]
 
 
+def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
+    """Use YouTube's public Atom search feed instead of relying on third-party indexes."""
+    url = "https://www.youtube.com/feeds/videos.xml?" + urlencode({"search_query": keyword})
+    rows, errors = [], []
+    try:
+        response = session.get(url, timeout=25)
+        response.raise_for_status()
+        root = ET.fromstring(response.content)
+        ns = {"atom": "http://www.w3.org/2005/Atom"}
+        for entry in root.findall("atom:entry", ns):
+            title = clean(entry.findtext("atom:title", default="", namespaces=ns))
+            published = clean(entry.findtext("atom:published", default="", namespaces=ns))
+            link_node = entry.find("atom:link", ns)
+            link = link_node.attrib.get("href", "") if link_node is not None else ""
+            if not title or not link or not belongs_to_platform(link, DOMAINS["youtube"]):
+                rejected["invalid"] += 1
+                continue
+            if not is_relevant(keyword, title, ""):
+                rejected["irrelevant"] += 1
+                continue
+            published_dt = parse_published(published)
+            if published_dt and published_dt < cutoff:
+                rejected["outside_period"] += 1
+                continue
+            canonical = normalize_url(link)
+            if canonical:
+                rows.append({"platform": "youtube", "title": title, "url": link,
+                             "canonical_url": canonical, "published_at": published, "raw_text": ""})
+    except (requests.RequestException, ET.ParseError, ValueError, TypeError) as exc:
+        errors.append(str(exc)[:180])
+    return rows, {"candidate_count": len(rows), "errors": errors, "rejected_samples": [],
+                  "request_samples": [{"engine": "youtube_atom", "request_url": url,
+                                       "feed_titles": [row["title"][:160] for row in rows[:5]]}]}
+
+
 def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Use Reddit's public JSON search endpoint; report access failures honestly."""
     url = "https://www.reddit.com/search.json?" + urlencode({
@@ -490,6 +531,12 @@ def run() -> dict:
         stats = {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []}
         if name == "reddit":
             native_rows, native_stats = search_reddit(session, keyword, cutoff, rejected)
+            candidates.extend(native_rows)
+            stats["candidate_count"] += native_stats.get("candidate_count", 0)
+            stats["errors"].extend(native_stats.get("errors", []))
+            stats["request_samples"].extend(native_stats.get("request_samples", []))
+        elif name == "youtube":
+            native_rows, native_stats = search_youtube(session, keyword, cutoff, rejected)
             candidates.extend(native_rows)
             stats["candidate_count"] += native_stats.get("candidate_count", 0)
             stats["errors"].extend(native_stats.get("errors", []))
