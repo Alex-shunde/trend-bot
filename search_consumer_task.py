@@ -1,18 +1,21 @@
 # -*- coding: utf-8 -*-
-"""Keyword search over publicly indexed social-platform pages (Bing RSS).
+"""One-off keyword discovery over publicly indexed social-platform pages.
 
-Only URLs whose final RSS link host belongs to the requested platform are kept.
-This is public-index discovery, not platform scraping or a complete sample of users.
+This is a search-engine index adapter, not native platform search or scraping.
+Only platform-host-verified URLs are emitted; each result remains an
+unverified discovery lead until a researcher opens and checks the source.
 """
+from __future__ import annotations
+
 import os
 import re
 import json
-import hashlib
 import html
+import hashlib
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
-from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, urlencode as encode_qs
+from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl
 
 import requests
 
@@ -26,75 +29,171 @@ TRACKING_PARAMS = {
     "fbclid", "gclid", "ref", "ref_src", "utm_source", "utm_medium",
     "utm_campaign", "utm_term", "utm_content",
 }
+STOPWORDS = {
+    "about", "after", "again", "also", "and", "are", "because", "been",
+    "before", "being", "best", "between", "but", "can", "could", "decor",
+    "does", "for", "from", "get", "got", "has", "have", "how", "into",
+    "its", "just", "like", "made", "make", "more", "most", "new", "not",
+    "now", "our", "out", "over", "really", "some", "than", "that", "the",
+    "their", "them", "then", "there", "these", "they", "this", "those",
+    "through", "too", "very", "was", "were", "what", "when", "where",
+    "which", "while", "with", "would", "you", "your",
+}
 
 
-def clean(value):
+def clean(value: str | None) -> str:
     value = html.unescape(re.sub(r"<[^>]+>", " ", value or ""))
     return re.sub(r"\s+", " ", value).strip()
 
 
-def normalize_url(value):
-    """Return a stable URL for deduplication, or an empty string if invalid."""
+def normalize_url(value: str) -> str:
+    """Normalize a URL for cross-platform deduplication."""
     try:
         parsed = urlparse((value or "").strip())
         if parsed.scheme not in ("http", "https") or not parsed.hostname:
             return ""
-        host = parsed.hostname.lower().removeprefix("www.")
+        host = parsed.hostname.lower().rstrip(".").removeprefix("www.")
         path = parsed.path.rstrip("/") or "/"
-        query = [
+        query = sorted(
             (key, val) for key, val in parse_qsl(parsed.query, keep_blank_values=True)
             if key.lower() not in TRACKING_PARAMS
-        ]
-        query.sort()
-        return urlunparse(("https", host, path, "", encode_qs(query), ""))
-    except Exception:
+        )
+        return urlunparse(("https", host, path, "", urlencode(query), ""))
+    except (TypeError, ValueError):
         return ""
 
 
-def belongs_to_platform(url, domains):
+def belongs_to_platform(url: str, domains: list[str]) -> bool:
     try:
         host = (urlparse(url).hostname or "").lower().rstrip(".")
         return any(host == domain or host.endswith("." + domain) for domain in domains)
-    except Exception:
+    except ValueError:
         return False
 
 
-def parse_published(value):
+def parse_published(value: str | None) -> datetime | None:
     if not value:
         return None
     try:
-        dt = parsedate_to_datetime(value)
-        if dt.tzinfo is None:
-            dt = dt.replace(tzinfo=timezone.utc)
-        return dt.astimezone(timezone.utc)
-    except Exception:
+        parsed = parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except (TypeError, ValueError, OverflowError):
         return None
 
 
-def is_relevant(keyword, title, description):
+def is_relevant(keyword: str, title: str, description: str) -> bool:
+    """Conservative match: exact phrase or >= half of distinct query tokens."""
     text = (title + " " + description).casefold()
     phrase = " ".join(keyword.casefold().split())
-    if phrase and phrase in text:
+    if phrase and re.search(r"(?<![a-z0-9])" + re.escape(phrase) + r"(?![a-z0-9])", text):
         return True
-    terms = [x for x in re.findall(r"[a-z0-9]+", phrase) if len(x) > 1]
+    terms = set(re.findall(r"[a-z0-9]+", phrase))
     if not terms:
         return False
-    matched = sum(1 for term in set(terms) if term in text)
-    return matched / len(set(terms)) >= 0.5
+    matched = sum(bool(re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", text)) for term in terms)
+    return matched / len(terms) >= 0.5
 
 
-def classify_evidence(platform):
-    # Domain validation confirms the hosting platform, not the author's identity
-    # or whether the snippet expresses a genuine purchase/use experience.
-    if platform in ("reddit", "facebook"):
-        return "social_post_or_discussion"
-    return "social_video_or_post"
+def extract_keyword_signals(items: list[dict]) -> list[dict]:
+    """Extract conservative 2-4 word phrases, counting each evidence once."""
+    signals: dict[str, dict] = {}
+    token_pattern = re.compile(r"[A-Za-z][A-Za-z'&-]*")
+    for row in items:
+        evidence_id = str(row.get("record_id") or "")
+        if not evidence_id:
+            continue
+        text = clean(str(row.get("title", "")) + " " + str(row.get("raw_text", "")))
+        tokens = token_pattern.findall(text)
+        seen_in_record = set()
+        for size in (2, 3, 4):
+            for start in range(max(0, len(tokens) - size + 1)):
+                phrase_tokens = tokens[start:start + size]
+                normalized_tokens = [token.casefold().strip("-'&") for token in phrase_tokens]
+                if len(normalized_tokens) != size or any(not token for token in normalized_tokens):
+                    continue
+                if all(token in STOPWORDS for token in normalized_tokens):
+                    continue
+                key = " ".join(normalized_tokens)
+                if key in seen_in_record:
+                    continue
+                seen_in_record.add(key)
+                entry = signals.setdefault(key, {
+                    "keyword": " ".join(phrase_tokens), "count": 0,
+                    "evidence_count": 0, "evidence_ids": [], "urls": [],
+                    "platforms": [], "signal_strength": "single_evidence",
+                })
+                if evidence_id not in entry["evidence_ids"]:
+                    entry["count"] += 1
+                    entry["evidence_count"] += 1
+                    entry["evidence_ids"].append(evidence_id)
+                    if row.get("url"):
+                        entry["urls"].append(row["url"])
+                    if row.get("platform") and row["platform"] not in entry["platforms"]:
+                        entry["platforms"].append(row["platform"])
+    results = list(signals.values())
+    for entry in results:
+        entry["platform_count"] = len(entry["platforms"])
+        if entry["evidence_count"] >= 2:
+            entry["signal_strength"] = "repeated_evidence"
+        if entry["evidence_count"] >= 2 and entry["platform_count"] >= 2:
+            entry["signal_strength"] = "cross_platform_evidence"
+    results.sort(key=lambda x: (-x["evidence_count"], x["keyword"].casefold()))
+    return results
 
 
-def run():
+def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
+                    cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
+    rows = []
+    errors = []
+    candidates = 0
+    after = cutoff.strftime("%Y-%m-%d")
+    for domain in domains:
+        query = f'site:{domain} "{keyword}" after:{after}'
+        rss_url = "https://www.bing.com/search?" + urlencode({"q": query, "format": "rss", "count": 30})
+        try:
+            response = session.get(rss_url, timeout=25)
+            response.raise_for_status()
+            root = ET.fromstring(response.content)
+            for node in root.findall(".//item"):
+                candidates += 1
+                title = clean(node.findtext("title"))
+                link = clean(node.findtext("link"))
+                description = clean(node.findtext("description"))
+                published = clean(node.findtext("pubDate"))
+                if not title or not link:
+                    rejected["invalid"] += 1
+                    continue
+                if not belongs_to_platform(link, domains):
+                    rejected["wrong_platform_domain"] += 1
+                    continue
+                if not is_relevant(keyword, title, description):
+                    rejected["irrelevant"] += 1
+                    continue
+                published_dt = parse_published(published)
+                if published_dt and published_dt < cutoff:
+                    rejected["outside_period"] += 1
+                    continue
+                canonical_url = normalize_url(link)
+                if not canonical_url:
+                    rejected["invalid"] += 1
+                    continue
+                rows.append({
+                    "platform": name, "title": title, "url": link,
+                    "canonical_url": canonical_url, "published_at": published,
+                    "raw_text": description,
+                })
+        except (requests.RequestException, ET.ParseError, ValueError) as exc:
+            errors.append(str(exc)[:180])
+    return rows, {"candidate_count": candidates, "errors": errors}
+
+
+def run() -> dict:
     keyword = (os.getenv("SEARCH_KEYWORD") or "").strip()
     platform = (os.getenv("SEARCH_PLATFORM") or "all").strip().lower()
     period = int(os.getenv("SEARCH_PERIOD_DAYS") or "30")
+    category = (os.getenv("SEARCH_CATEGORY") or "Home Decor").strip()
     task_id = str(os.getenv("SEARCH_TASK_ID") or datetime.now(timezone.utc).strftime("%Y%m%d%H%M%S"))
     if not keyword:
         raise SystemExit("SEARCH_KEYWORD is required")
@@ -102,94 +201,50 @@ def run():
         raise SystemExit("Unsupported platform")
     if period not in (7, 30, 90):
         raise SystemExit("Unsupported period")
+    if category not in ("Home Decor", "Home Organization", "Gift", "Uncategorized"):
+        raise SystemExit("Unsupported category")
 
-    selected = DOMAINS if platform == "all" else {platform: DOMAINS[platform]}
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=period)
-    after = cutoff.strftime("%Y-%m-%d")
+    selected = DOMAINS if platform == "all" else {platform: DOMAINS[platform]}
     session = requests.Session()
     session.headers.update({"User-Agent": "Mozilla/5.0 (compatible; PersonalResearch/1.0)"})
-
     items = []
     sources = []
     seen_urls = set()
     rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
 
     for name, domains in selected.items():
-        before = len(items)
-        errors = []
-        candidates = 0
-        for domain in domains:
-            query = f'site:{domain} "{keyword}" after:{after}'
-            rss_url = "https://www.bing.com/search?" + urlencode({
-                "q": query, "format": "rss", "count": 30
+        candidates, stats = search_platform(session, name, domains, keyword, cutoff, rejected)
+        added = 0
+        for candidate in candidates:
+            canonical = candidate["canonical_url"]
+            if canonical in seen_urls:
+                rejected["duplicate"] += 1
+                continue
+            seen_urls.add(canonical)
+            record_id = hashlib.sha256(canonical.encode("utf-8")).hexdigest()[:20]
+            pub_dt = parse_published(candidate["published_at"])
+            quality_flags = ["platform_domain_verified", "public_index_snippet_only", "author_and_context_not_verified"]
+            if pub_dt is None:
+                quality_flags.append("publication_date_unverified")
+            items.append({
+                "record_id": record_id, "platform": name,
+                "source_domain": urlparse(canonical).hostname,
+                "is_platform_verified": True, "category": category,
+                "content_type": "search_result",
+                "evidence_type": "public_platform_index_result",
+                "evidence_strength": "unverified_search_snippet",
+                "quality_flags": quality_flags,
+                "title": candidate["title"], "url": candidate["url"],
+                "canonical_url": canonical, "published_at": candidate["published_at"],
+                "raw_text": candidate["raw_text"], "search_keyword": keyword,
+                "collected_at": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"),
+                "views": "", "likes": "", "rights_basis": "public_search_index_snippet",
+                "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
             })
-            try:
-                response = session.get(rss_url, timeout=25)
-                response.raise_for_status()
-                root = ET.fromstring(response.content)
-                for node in root.findall(".//item"):
-                    candidates += 1
-                    title = clean(node.findtext("title"))
-                    link = clean(node.findtext("link"))
-                    description = clean(node.findtext("description"))
-                    published = clean(node.findtext("pubDate"))
-                    if not title or not link:
-                        rejected["invalid"] += 1
-                        continue
-                    if not belongs_to_platform(link, domains):
-                        rejected["wrong_platform_domain"] += 1
-                        continue
-                    if not is_relevant(keyword, title, description):
-                        rejected["irrelevant"] += 1
-                        continue
-
-                    published_dt = parse_published(published)
-                    if published_dt and published_dt < cutoff:
-                        rejected["outside_period"] += 1
-                        continue
-
-                    canonical_url = normalize_url(link)
-                    if not canonical_url:
-                        rejected["invalid"] += 1
-                        continue
-                    if canonical_url in seen_urls:
-                        rejected["duplicate"] += 1
-                        continue
-                    seen_urls.add(canonical_url)
-
-                    record_id = hashlib.sha256(canonical_url.encode("utf-8")).hexdigest()[:20]
-                    collected_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
-                    items.append({
-                        "record_id": record_id,
-                        "platform": name,
-                        "source_domain": urlparse(canonical_url).hostname,
-                        "is_platform_verified": True,
-                        "category": "Home Decor",
-                        "content_type": "search_result",
-                        "evidence_type": classify_evidence(name),
-                        "evidence_strength": "unverified_search_snippet",
-                        "quality_flags": [
-                            "platform_domain_verified",
-                            "public_index_snippet_only",
-                            "author_and_context_not_verified"
-                        ],
-                        "title": title,
-                        "url": link,
-                        "canonical_url": canonical_url,
-                        "published_at": published,
-                        "raw_text": description,
-                        "search_keyword": keyword,
-                        "collected_at": collected_at,
-                        "views": "",
-                        "likes": "",
-                        "rights_basis": "public_search_index_snippet",
-                        "note": "已校验链接域名属于对应平台；仅为搜索引擎公开索引标题/摘要，未核验作者身份、完整上下文或真实使用经历。"
-                    })
-            except Exception as exc:
-                errors.append(str(exc)[:180])
-
-        added = len(items) - before
+            added += 1
+        errors = stats["errors"]
         if errors and added:
             status = "部分结果"
         elif added:
@@ -199,71 +254,44 @@ def run():
         else:
             status = "无合格结果"
         sources.append({
-            "source": name,
-            "status": status,
-            "count": added,
-            "candidate_count": candidates,
-            "note": "; ".join(errors) if errors else "仅保留域名校验通过且与关键词相关的结果"
+            "source": name, "status": status, "count": added,
+            "candidate_count": stats["candidate_count"],
+            "note": "; ".join(errors) if errors else "仅保留域名校验通过且与关键词相关的结果",
         })
 
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     payload = {
-        "task_id": task_id,
-        "status": "completed",
-        "keyword": keyword,
-        "platform": platform,
-        "period_days": period,
-        "generated_at": generated_at,
-        "count": len(items),
-        "items": items,
-        "sources": sources,
+        "schema_version": "3.1", "task_id": task_id, "status": "completed",
+        "keyword": keyword, "category": category, "platform": platform,
+        "period_days": period, "generated_at": generated_at,
+        "count": len(items), "items": items, "sources": sources,
+        "keyword_signals": extract_keyword_signals(items),
         "quality_summary": {
-            "unique_records": len(items),
-            "rejected_records": rejected,
+            "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
                 "Bing RSS public-index results only; platform coverage is incomplete.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
-                "Missing publication dates cannot be independently checked against the requested period."
-            ]
+                "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+                "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
+            ],
         },
-        "method": "Bing RSS public index; exact platform-host validation; relevance filtering; global URL deduplication; no platform login, direct scraping, or comments harvesting"
+        "method": "Bing RSS public index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting",
     }
 
-    output_dir = os.path.join("output", "consumer")
-    task_dir = os.path.join(output_dir, "tasks")
-    os.makedirs(task_dir, exist_ok=True)
-    with open(os.path.join(task_dir, task_id + ".json"), "w", encoding="utf-8") as file:
+    os.makedirs("output/consumer/tasks", exist_ok=True)
+    os.makedirs("output/workbench", exist_ok=True)
+    with open(f"output/consumer/tasks/{task_id}.json", "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
-    with open(os.path.join(output_dir, "latest_task.json"), "w", encoding="utf-8") as file:
+    with open("output/consumer/latest_task.json", "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
-
-    # Keep the legacy keyword output, but count only verified, deduplicated records.
-    phrases = {}
-    for row in items:
-        text = clean(row.get("title", "") + " " + row.get("raw_text", ""))
-        for match in re.finditer(r"[A-Za-z][A-Za-z'&-]*(?:\s+[A-Za-z][A-Za-z'&-]*){1,3}", text):
-            phrase = match.group(0).strip(" -'&")
-            if keyword.casefold() in phrase.casefold():
-                key = phrase.casefold()
-                phrases.setdefault(key, {
-                    "keyword": phrase, "count": 0, "evidence_ids": [],
-                    "urls": [], "platforms": []
-                })
-                entry = phrases[key]
-                entry["count"] += 1
-                entry["evidence_ids"].append(row["record_id"])
-                entry["urls"].append(row["url"])
-                entry["platforms"].append(row["platform"])
-
-    os.makedirs(os.path.join("output", "workbench"), exist_ok=True)
-    with open(os.path.join("output", "workbench", "latest_consumer_keywords.json"), "w", encoding="utf-8") as file:
-        json.dump(list(phrases.values()), file, ensure_ascii=False, indent=2)
-
+    with open("output/workbench/latest_consumer_keywords.json", "w", encoding="utf-8") as file:
+        json.dump(payload["keyword_signals"], file, ensure_ascii=False, indent=2)
     print(json.dumps({
-        "task_id": task_id, "keyword": keyword, "count": len(items),
-        "sources": sources, "rejected_records": rejected
+        "task_id": task_id, "keyword": keyword, "category": category,
+        "count": len(items), "sources": sources, "rejected_records": rejected,
     }, ensure_ascii=False))
+    return payload
 
 
 if __name__ == "__main__":
