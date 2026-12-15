@@ -1,0 +1,616 @@
+{
+  "schema_version": "3.2",
+  "task_id": "49452064347",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-15T03:05:06Z",
+  "count": 0,
+  "items": [],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "request_url": "https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1",
+          "feed_titles": []
+        },
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Areddit.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Areddit.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Areddit.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "brave",
+          "request_url": "https://search.brave.com/search?q=site%3Areddit.com+%22bathroom+vanity%22&source=web",
+          "response_url": "https://search.brave.com/search?q=site%3Areddit.com+%22bathroom+vanity%22&source=web",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Areddit.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Areddit.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Areddit.com+%22bathroom+vanity%22"
+    },
+    {
+      "source": "facebook",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Afacebook.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Afacebook.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Afacebook.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "brave",
+          "request_url": "https://search.brave.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22&source=web",
+          "response_url": "https://search.brave.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22&source=web",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Afacebook.com+%22bathroom+vanity%22"
+    },
+    {
+      "source": "tiktok",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Atiktok.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Atiktok.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Atiktok.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "brave",
+          "request_url": "https://search.brave.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22&source=web",
+          "response_url": "https://search.brave.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22&source=web",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Atiktok.com+%22bathroom+vanity%22"
+    },
+    {
+      "source": "youtube",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 20,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Ayoutube.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Ayoutube.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Ayoutube.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "brave",
+          "request_url": "https://search.brave.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22&source=web",
+          "response_url": "https://search.brave.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22&source=web",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        },
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Ayoutu.be+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Ayoutu.be+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Ayoutu.be+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Ayoutube.com+%22bathroom+vanity%22; brave: 429 Client Error: Too Many Requests for url: https://search.brave.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22&source=web; mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Ayoutu.be+%22bathroom+vanity%22"
+    },
+    {
+      "source": "instagram",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Ainstagram.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Ainstagram.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "brave: 429 Client Error: Too Many Requests for url: https://search.brave.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22&source=web; mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Ainstagram.com+%22bathroom+vanity%22"
+    },
+    {
+      "source": "pinterest",
+      "status": "搜索失败",
+      "count": 0,
+      "candidate_count": 10,
+      "rejected_samples": [
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=358dc5deb874cb9fefc6d8ccc8658e0bfe35be3b846142499eb9cfba4f053e27JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MzQ3YjYwODc5NTk5NjJjODM3ZmI3OGI3OTQxYjYzZjU&ntb=1",
+          "resolved_url": "https://www.wayfair.com/home-improvement/sb0/bathroom-vanities-c527058.html?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.wayfair.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0387ecbcb4e6291f1a56f0aa5c34da8de064324b75ed9e257a8595b540cae3cJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/N-5yc1vZcfv3",
+          "resolved_host": "www.homedepot.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=9b11b44b987727162cb5a8fbd5d07e7735afe78e6681d4e69dd232ddb668c186JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1",
+          "resolved_url": "https://www.costco.com/vanities.html",
+          "resolved_host": "www.costco.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=f0c05af1437d57b5f603f15d907ca3acba564a0b87ba57182148d43d57d8cd22JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.lowes.com/pl/bathroom-vanities-vanity-tops/bathroom-vanities/4294684461?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.lowes.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=03f20449bc90c774934062ac911aa7ca3480394ede2de70d0a5b745e2487e38bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTM0N2I2MDg3OTU5OTYyYzgzN2ZiNzhiNzk0MWI2M2Y1&ntb=1",
+          "resolved_url": "https://www.kohler.com/en/products/vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.kohler.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=ff5b27fc76645bafd0f2c6fc7944ce53920ac77a9dfe516ee7c26d0d17469b7bJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1",
+          "resolved_url": "https://www.amazon.com/Bathroom-Vanities/b?node=6810202011",
+          "resolved_host": "www.amazon.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=bd48aa3ee9ab5e7bfee179f47df327bc97b6a5b82e103ebf89669abeaf2f681dJmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0zNDdiNjA4Nzk1OTk2MmM4MzdmYjc4Yjc5NDFiNjNmNQ&ntb=1",
+          "resolved_url": "https://www.flooranddecor.com/bathroom-vanities?msockid=347b6087959962c837fb78b7941b63f5",
+          "resolved_host": "www.flooranddecor.com"
+        },
+        {
+          "engine": "bing",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=b38a31d8cdc133422533b9c13bf8bef1b55bddacbf949ad6f827e53ccc5395f2JmltdHM9MTc5NzIwNjQwMA&ptn=3&ver=2&hsh=4&fclid=347b6087-9599-62c8-37fb-78b7941b63f5&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1",
+          "resolved_url": "https://www.homedepot.com/b/Bath-Bathroom-Vanities/Vanity-Cabinet/N-5yc1vZcfv3Z1z18smm",
+          "resolved_host": "www.homedepot.com"
+        }
+      ],
+      "request_samples": [
+        {
+          "engine": "google",
+          "request_url": "https://www.google.com/search??q=site%3Apinterest.com+%22bathroom+vanity%22&udm=14&num=20",
+          "response_url": "https://www.google.com/webhp?num=20",
+          "feed_titles": []
+        },
+        {
+          "engine": "duckduckgo",
+          "request_url": "https://html.duckduckgo.com/html/?q=site%3Apinterest.com+%22bathroom+vanity%22",
+          "response_url": "https://html.duckduckgo.com/html/?q=site%3Apinterest.com+%22bathroom+vanity%22",
+          "feed_titles": []
+        },
+        {
+          "engine": "bing",
+          "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22&count=30",
+          "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22&count=30",
+          "feed_titles": [
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+            "Bathroom Vanities",
+            "Bathroom Vanities - Costco Wholesale"
+          ]
+        }
+      ],
+      "note": "brave: 429 Client Error: Too Many Requests for url: https://search.brave.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22&source=web; mojeek: 403 Client Error: Forbidden for url: https://www.mojeek.com/search?q=site%3Apinterest.com+%22bathroom+vanity%22"
+    }
+  ],
+  "keyword_signals": [],
+  "quality_summary": {
+    "unique_records": 0,
+    "rejected_records": {
+      "wrong_platform_domain": 70,
+      "irrelevant": 0,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Public HTML indexes queried independently: Google, DuckDuckGo, Brave Search, Mojeek, and Bing; coverage and freshness depend on each index.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "Independent public HTML search-index discovery via Google, DuckDuckGo, Brave Search, Mojeek, and Bing across selected platform domains, plus Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication."
+}
