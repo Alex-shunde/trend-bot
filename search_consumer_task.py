@@ -554,8 +554,8 @@ class YouComMCPClient:
             "jsonrpc": "2.0", "id": self.sequence + 2, "method": "tools/call",
             "params": {
                 "name": "you-search",
-                "arguments": {"query": f"site:{domains[0]} {keyword}", "count": 20},
-                "_meta": {"com.you.com/search": {"include_domains": domains, "count": 20}},
+                "arguments": {"query": keyword, "count": 50},
+                "_meta": {"com.you.com/search": {"include_domains": domains, "count": 50}},
             },
         })
         result = payload.get("result", {})
@@ -598,8 +598,9 @@ class YouComMCPClient:
         rows, seen = [], set()
         for node in candidates:
             title, link = node["title"], node["link"]
-            platform_name = domains[0].split(".")[0]
-            if not title or not belongs_to_platform(link, domains) or not is_platform_content_url(platform_name, link):
+            platform_name = next((name for name, allowed in DOMAINS.items()
+                                  if belongs_to_platform(link, allowed)), "")
+            if not title or not platform_name or not belongs_to_platform(link, domains) or not is_platform_content_url(platform_name, link):
                 rejected["wrong_platform_domain"] += 1
                 continue
             if not is_relevant(keyword, title, node["description"]):
@@ -612,7 +613,7 @@ class YouComMCPClient:
             canonical = normalize_url(link)
             if canonical and canonical not in seen:
                 seen.add(canonical)
-                rows.append({"platform": domains[0].split(".")[0], "title": title, "url": link,
+                rows.append({"platform": platform_name, "title": title, "url": link,
                              "canonical_url": canonical, "published_at": node["published"],
                              "raw_text": node["description"]})
         return rows, {"candidate_count": len(candidates), "errors": [],
@@ -692,11 +693,20 @@ def run() -> dict:
     session = requests.Session()
     session.headers.update({"User-Agent": "trend-bot/1.0 (public consumer-demand research)"})
     you_client = YouComMCPClient(session)
+    you_rows_by_platform = {name: [] for name in DOMAINS}
+    you_request_sample = {}
     try:
         you_client.initialize()
         you_init_error = ""
-    except (requests.RequestException, ValueError, TypeError) as exc:
+        all_domains = list(dict.fromkeys(domain for values in DOMAINS.values() for domain in values))
+        you_all_rows, you_global_stats = you_client.search(keyword, all_domains, cutoff, {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0})
+        for row in you_all_rows:
+            you_rows_by_platform[row["platform"]].append(row)
+        you_request_sample = (you_global_stats.get("request_samples") or [{}])[0]
+        you_search_error = ""
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
         you_init_error = str(exc)[:180]
+        you_search_error = you_init_error
     items = []
     sources = []
     seen_urls = set()
@@ -719,16 +729,15 @@ def run() -> dict:
             stats["candidate_count"] += native_stats.get("candidate_count", 0)
             stats["errors"].extend(native_stats.get("errors", []))
             stats["request_samples"].extend(native_stats.get("request_samples", []))
-        if you_init_error:
-            stats["errors"].append("You.com MCP: " + you_init_error)
-        else:
-            try:
-                you_rows, you_stats = you_client.search(keyword, domains, cutoff, rejected)
-                candidates.extend(you_rows)
-                stats["candidate_count"] += you_stats.get("candidate_count", 0)
-                stats["request_samples"].extend(you_stats.get("request_samples", []))
-            except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-                stats["errors"].append("You.com MCP: " + str(exc)[:180])
+        candidates.extend(you_rows_by_platform[name])
+        stats["candidate_count"] += len(you_rows_by_platform[name])
+        if you_search_error:
+            stats["errors"].append("You.com MCP: " + you_search_error)
+        stats["request_samples"].append({
+            "engine": "you.com_mcp", "feed_titles": [row["title"][:160] for row in you_rows_by_platform[name][:5]],
+            "total_domain_results": len(you_rows_by_platform[name]),
+            "raw_preview": you_request_sample.get("raw_preview", "")[:500] if name == "reddit" else "",
+        })
         indexed_rows, indexed_stats = search_platform(session, name, domains, keyword, cutoff, rejected)
         candidates.extend(indexed_rows)
         stats["candidate_count"] += indexed_stats.get("candidate_count", 0)
