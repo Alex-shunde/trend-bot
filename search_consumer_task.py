@@ -347,6 +347,27 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
     except (requests.RequestException, ValueError, TypeError, KeyError) as json_error:
         errors.append("JSON: " + str(json_error)[:140])
         request_url = ""
+        proxy_url = "https://api.allorigins.win/raw?" + urlencode({"url": json_url})
+        try:
+            proxy_response = session.get(proxy_url, timeout=35)
+            proxy_response.raise_for_status()
+            proxy_payload = proxy_response.json()
+            for child in proxy_payload.get("data", {}).get("children", []):
+                data = child.get("data", {})
+                subreddit = data.get("subreddit", "")
+                post_id = data.get("id", "")
+                permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
+                published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
+                rows.append({
+                    "title": clean(data.get("title", "")),
+                    "description": clean(data.get("selftext", "")),
+                    "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
+                    "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
+                })
+            if rows:
+                request_url = proxy_url
+        except (requests.RequestException, ValueError, TypeError, KeyError) as proxy_error:
+            errors.append("AllOrigins proxy: " + str(proxy_error)[:120])
         for host in ("www.reddit.com", "old.reddit.com"):
             rss_url = "https://" + host + "/search.rss?" + urlencode({"q": keyword, "sort": "new", "t": "month"})
             try:
