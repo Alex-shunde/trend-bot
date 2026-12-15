@@ -29,7 +29,7 @@ class FakeSession:
         item = self.responses.pop(0)
         if isinstance(item, Exception):
             raise item
-        return FakeResponse(item)
+        return item if isinstance(item, FakeResponse) else FakeResponse(item)
 
 
 def rss(items):
