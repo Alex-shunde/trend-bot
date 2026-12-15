@@ -323,13 +323,14 @@ def parse_search_results(response) -> list[dict]:
 
 
 def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    """Use Reddit public JSON first, then its public RSS search feed."""
+    """Use Reddit's public JSON search endpoint; report access failures honestly."""
+    url = "https://www.reddit.com/search.json?" + urlencode({
+        "q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1,
+    })
     rows = []
     errors = []
-    base_query = {"q": keyword, "sort": "new", "t": "month", "limit": 100, "raw_json": 1}
-    json_url = "https://www.reddit.com/search.json?" + urlencode(base_query)
     try:
-        response = session.get(json_url, timeout=25)
+        response = session.get(url, timeout=25)
         response.raise_for_status()
         payload = response.json()
         children = payload.get("data", {}).get("children", [])
@@ -337,189 +338,34 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             data = child.get("data", {})
             title = clean(data.get("title", ""))
             description = clean(data.get("selftext", ""))
+            if not title:
+                rejected["invalid"] += 1
+                continue
+            if not is_relevant(keyword, title, description):
+                rejected["irrelevant"] += 1
+                continue
             created = data.get("created_utc")
             published_dt = datetime.fromtimestamp(float(created), timezone.utc) if created else None
+            if published_dt and published_dt < cutoff:
+                rejected["outside_period"] += 1
+                continue
             permalink = data.get("permalink", "")
+            if not permalink.startswith("/"):
+                rejected["invalid"] += 1
+                continue
+            link = "https://www.reddit.com" + permalink
             published = published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else ""
-            url = "https://www.reddit.com" + permalink if permalink.startswith("/") else ""
-            rows.append({"title": title, "description": description, "published": published, "url": url})
-        request_url = json_url
-    except (requests.RequestException, ValueError, TypeError, KeyError) as json_error:
-        errors.append("JSON: " + str(json_error)[:140])
-        request_url = ""
-        api_url = "https://api.reddit.com/search.json?" + urlencode(base_query)
-        try:
-            api_response = session.get(api_url, timeout=25)
-            api_response.raise_for_status()
-            api_payload = api_response.json()
-            for child in api_payload.get("data", {}).get("children", []):
-                data = child.get("data", {})
-                subreddit = data.get("subreddit", "")
-                post_id = data.get("id", "")
-                permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
-                published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
-                rows.append({
-                    "title": clean(data.get("title", "")),
-                    "description": clean(data.get("selftext", "")),
-                    "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
-                    "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
-                })
-            if rows:
-                request_url = api_url
-        except (requests.RequestException, ValueError, TypeError, KeyError) as api_error:
-            errors.append("api.reddit.com: " + str(api_error)[:120])
-        proxy_url = "https://api.allorigins.win/raw?" + urlencode({"url": json_url})
-        try:
-            proxy_response = session.get(proxy_url, timeout=35)
-            proxy_response.raise_for_status()
-            proxy_payload = proxy_response.json()
-            for child in proxy_payload.get("data", {}).get("children", []):
-                data = child.get("data", {})
-                subreddit = data.get("subreddit", "")
-                post_id = data.get("id", "")
-                permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
-                published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
-                rows.append({
-                    "title": clean(data.get("title", "")),
-                    "description": clean(data.get("selftext", "")),
-                    "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
-                    "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
-                })
-            if rows:
-                request_url = proxy_url
-        except (requests.RequestException, ValueError, TypeError, KeyError) as proxy_error:
-            errors.append("AllOrigins proxy: " + str(proxy_error)[:120])
-        for host in ("www.reddit.com", "old.reddit.com"):
-            rss_url = "https://" + host + "/search.rss?" + urlencode({"q": keyword, "sort": "new", "t": "month"})
-            try:
-                response = session.get(rss_url, timeout=25)
-                response.raise_for_status()
-                root = ET.fromstring(response.content)
-                ns = {"a": "http://www.w3.org/2005/Atom"}
-                entries = root.findall(".//a:entry", ns)
-                if not entries:
-                    entries = root.findall(".//item")
-                    for entry in entries:
-                        title = clean(entry.findtext("title"))
-                        description = clean(entry.findtext("description"))
-                        link = clean(entry.findtext("link"))
-                        published = clean(entry.findtext("pubDate"))
-                        rows.append({"title": title, "description": description, "published": published, "url": link})
-                else:
-                    for entry in entries:
-                        title = clean(entry.findtext("a:title", namespaces=ns))
-                        description = clean(entry.findtext("a:content", namespaces=ns) or entry.findtext("a:summary", namespaces=ns))
-                        published = clean(entry.findtext("a:published", namespaces=ns))
-                        link_node = entry.find("a:link", ns)
-                        link = (link_node.attrib.get("href", "") if link_node is not None else "")
-                        rows.append({"title": title, "description": description, "published": published, "url": link})
-                request_url = rss_url
-                if rows:
-                    break
-            except (requests.RequestException, ET.ParseError, ValueError) as rss_error:
-                errors.append("RSS " + host + ": " + str(rss_error)[:100])
-        if not rows:
-            pullpush_url = "https://api.pullpush.io/reddit/search/submission/?" + urlencode({
-                "q": keyword, "size": 100, "sort": "desc", "sort_type": "created_utc",
-                "after": int(cutoff.timestamp()),
+            rows.append({
+                "platform": "reddit", "title": title, "url": link,
+                "canonical_url": normalize_url(link), "published_at": published,
+                "raw_text": description,
             })
-            try:
-                response = session.get(pullpush_url, timeout=25)
-                response.raise_for_status()
-                payload = response.json()
-                for data in payload.get("data", []):
-                    subreddit = data.get("subreddit", "")
-                    post_id = data.get("id", "")
-                    permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
-                    published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
-                    rows.append({
-                        "title": clean(data.get("title", "")),
-                        "description": clean(data.get("selftext", "")),
-                        "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
-                        "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
-                    })
-                request_url = pullpush_url
-            except (requests.RequestException, ValueError, TypeError, KeyError) as pullpush_error:
-                errors.append("PullPush: " + str(pullpush_error)[:120])
-        if not rows:
-            bing_url = "https://www.bing.com/search?" + urlencode({"q": '"' + keyword + '" reddit.com', "count": 30})
-            try:
-                response = session.get(bing_url, timeout=25)
-                response.raise_for_status()
-                indexed = parse_search_results(response)
-                rows = [
-                    {"title": row.get("title", ""), "description": row.get("description", ""),
-                     "published": row.get("published", ""), "url": resolve_search_result_url(session, row.get("link", ""))}
-                    for row in indexed
-                    if belongs_to_platform(resolve_search_result_url(session, row.get("link", "")), ["reddit.com"])
-                ]
-                request_url = bing_url
-            except (requests.RequestException, ValueError) as bing_error:
-                errors.append("Bing Reddit index: " + str(bing_error)[:120])
-        if not rows:
-            jina_url = "https://r.jina.ai/http://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30})
-            try:
-                response = session.get(jina_url, timeout=35)
-                response.raise_for_status()
-                source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
-                matches = re.findall(r"\[([^\]]+)\]\((https?://(?:www\.)?reddit\.com/[^)]+)\)", source_text)
-                for title, link in matches:
-                    rows.append({"title": clean(title), "description": "", "published": "", "url": link})
-                request_url = jina_url
-            except (requests.RequestException, ValueError) as jina_error:
-                errors.append("Jina Google index: " + str(jina_error)[:120])
-        if not rows:
-            yahoo_url = "https://search.yahoo.com/search?" + urlencode({"p": 'site:reddit.com "' + keyword + '"'})
-            try:
-                response = session.get(yahoo_url, timeout=25)
-                response.raise_for_status()
-                source_text = getattr(response, "text", "") or response.content.decode("utf-8", "replace")
-                pattern = re.compile(r"""<a\b[^>]*href=["']([^"']*reddit\.com[^"']*)["'][^>]*>(.*?)</a>""", re.I | re.S)
-                for link, title_html in pattern.findall(source_text):
-                    link = html.unescape(link)
-                    title = clean(title_html)
-                    if title and belongs_to_platform(link, ["reddit.com"]):
-                        rows.append({"title": title, "description": "", "published": "", "url": link})
-                request_url = yahoo_url
-            except (requests.RequestException, ValueError) as yahoo_error:
-                errors.append("Yahoo index: " + str(yahoo_error)[:120])
-        if not rows:
-            google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
-            try:
-                response = session.get(google_url, timeout=25)
-                response.raise_for_status()
-                rows = parse_google_results(response)
-                request_url = google_url
-            except (requests.RequestException, ValueError) as google_error:
-                errors.append("Google index: " + str(google_error)[:120])
-    accepted = []
-    for row in rows:
-        title = row.get("title", "")
-        description = row.get("description", "")
-        link = row.get("url", "")
-        if not title or not belongs_to_platform(link, ["reddit.com"]):
-            rejected["invalid"] += 1
-            continue
-        if not is_relevant(keyword, title, description):
-            rejected["irrelevant"] += 1
-            continue
-        published_dt = parse_published(row.get("published", ""))
-        if published_dt and published_dt < cutoff:
-            rejected["outside_period"] += 1
-            continue
-        canonical = normalize_url(link)
-        if not canonical:
-            rejected["invalid"] += 1
-            continue
-        accepted.append({
-            "platform": "reddit", "title": title, "url": link,
-            "canonical_url": canonical, "published_at": row.get("published", ""),
-            "raw_text": description,
-        })
-    return accepted, {
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+        errors.append(str(exc)[:180])
+    return rows, {
         "candidate_count": len(rows), "errors": errors,
         "rejected_samples": [],
-        "request_samples": [{"request_url": request_url or json_url, "feed_titles": [row["title"][:160] for row in accepted[:5]]}],
+        "request_samples": [{"request_url": url, "feed_titles": [row["title"][:160] for row in rows[:5]]}],
     }
 
 
@@ -592,10 +438,7 @@ def run() -> dict:
     cutoff = now - timedelta(days=period)
     selected = DOMAINS if platform == "all" else {platform: DOMAINS[platform]}
     session = requests.Session()
-    session.headers.update({
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-        "Accept": "application/json,text/html,*/*",
-    })
+    session.headers.update({"User-Agent": "trend-bot/1.0 (public consumer-demand research)"})
     items = []
     sources = []
     seen_urls = set()
@@ -675,7 +518,7 @@ def run() -> dict:
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Reddit public JSON search for Reddit; other social platforms explicitly marked unavailable until a stable public/native search source is configured; exact native URLs; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "Reddit public JSON search; other social platforms explicitly marked unavailable until stable public/native search sources or authorized APIs are configured; exact native URLs; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
