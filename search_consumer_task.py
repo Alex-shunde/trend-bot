@@ -329,38 +329,69 @@ def parse_search_results(response) -> list[dict]:
 
 
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    """Use YouTube's public Atom search feed instead of relying on third-party indexes."""
-    url = "https://www.youtube.com/feeds/videos.xml?" + urlencode({"search_query": keyword})
-    rows, errors = [], []
+    """Read public YouTube search-page video cards; no API key or login is used."""
+    url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword})
+    rows, errors, samples = [], [], []
     try:
-        response = session.get(url, timeout=25)
+        response = session.get(url, timeout=30, headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+            "Accept-Language": "en-US,en;q=0.9",
+        })
         response.raise_for_status()
-        root = ET.fromstring(response.content)
-        ns = {"atom": "http://www.w3.org/2005/Atom"}
-        for entry in root.findall("atom:entry", ns):
-            title = clean(entry.findtext("atom:title", default="", namespaces=ns))
-            published = clean(entry.findtext("atom:published", default="", namespaces=ns))
-            link_node = entry.find("atom:link", ns)
-            link = link_node.attrib.get("href", "") if link_node is not None else ""
-            if not title or not link or not belongs_to_platform(link, DOMAINS["youtube"]):
-                rejected["invalid"] += 1
+        page = response.text or ""
+        marker = re.search(r"ytInitialData\\s*=\\s*", page)
+        if not marker:
+            raise ValueError("YouTube search page did not expose ytInitialData")
+        brace = page.find("{", marker.end())
+        payload, _ = json.JSONDecoder().raw_decode(page[brace:])
+        def walk(value):
+            if isinstance(value, dict):
+                renderer = value.get("videoRenderer")
+                if isinstance(renderer, dict):
+                    yield renderer
+                for child in value.values():
+                    yield from walk(child)
+            elif isinstance(value, list):
+                for child in value:
+                    yield from walk(child)
+        def text_value(value):
+            if isinstance(value, dict):
+                if value.get("simpleText"):
+                    return value["simpleText"]
+                return " ".join(x.get("text", "") for x in value.get("runs", []) if isinstance(x, dict))
+            return str(value or "")
+        now = datetime.now(timezone.utc)
+        for video in walk(payload):
+            video_id = video.get("videoId", "")
+            title = clean(text_value(video.get("title")))
+            description = clean(text_value(video.get("descriptionSnippet")))
+            age = clean(text_value(video.get("publishedTimeText")))
+            if not video_id or not title:
                 continue
-            if not is_relevant(keyword, title, ""):
+            if not is_relevant(keyword, title, description):
                 rejected["irrelevant"] += 1
                 continue
-            published_dt = parse_published(published)
+            published_dt = parse_published(age)
+            if published_dt is None:
+                match = re.search(r"(\\d+)\\s+(second|minute|hour|day|week|month|year)s?\\s+ago", age, re.I)
+                if match:
+                    amount, unit = int(match.group(1)), match.group(2).lower()
+                    days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
+                    published_dt = now - timedelta(days=days)
             if published_dt and published_dt < cutoff:
                 rejected["outside_period"] += 1
                 continue
+            link = "https://www.youtube.com/watch?v=" + video_id
             canonical = normalize_url(link)
             if canonical:
                 rows.append({"platform": "youtube", "title": title, "url": link,
-                             "canonical_url": canonical, "published_at": published, "raw_text": ""})
-    except (requests.RequestException, ET.ParseError, ValueError, TypeError) as exc:
+                             "canonical_url": canonical, "published_at": age, "raw_text": description})
+        samples = [row["title"][:160] for row in rows[:5]]
+    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
         errors.append(str(exc)[:180])
     return rows, {"candidate_count": len(rows), "errors": errors, "rejected_samples": [],
-                  "request_samples": [{"engine": "youtube_atom", "request_url": url,
-                                       "feed_titles": [row["title"][:160] for row in rows[:5]]}]}
+                  "request_samples": [{"engine": "youtube_search_page", "request_url": url,
+                                       "feed_titles": samples}]}
 
 
 def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
