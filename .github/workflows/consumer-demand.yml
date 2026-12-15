@@ -38,7 +38,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: consumer-demand-search-${{ github.run_id }}
+  group: repo-main-writes
   cancel-in-progress: false
 
 jobs:
