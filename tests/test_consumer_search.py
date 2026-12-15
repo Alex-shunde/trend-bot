@@ -12,6 +12,7 @@ import search_consumer_task as search
 class FakeResponse:
     def __init__(self, content, url=""):
         self.content = content
+        self.text = content.decode("utf-8", "replace") if isinstance(content, bytes) else str(content)
         self.url = url
 
     def raise_for_status(self):
@@ -41,6 +42,13 @@ def rss(items):
 
 
 class ConsumerSearchTests(unittest.TestCase):
+    def test_bing_html_parser_extracts_organic_results(self):
+        response = FakeResponse(b'<html><li class="b_algo"><h2><a href="https://www.reddit.com/r/a">Bathroom vanity ideas</a></h2><div><p>Discussion about bathroom vanity storage</p></div></li></html>')
+        rows = search.parse_search_results(response)
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
+        self.assertIn("Bathroom vanity", rows[0]["title"])
+
     def test_platform_host_validation_rejects_lookalike_domain(self):
         self.assertTrue(search.belongs_to_platform("https://www.reddit.com/r/test", ["reddit.com"]))
         self.assertTrue(search.belongs_to_platform("https://old.reddit.com/r/test", ["reddit.com"]))
