@@ -377,6 +377,29 @@ def search_reddit(session: requests.Session, keyword: str, cutoff: datetime, rej
             except (requests.RequestException, ET.ParseError, ValueError) as rss_error:
                 errors.append("RSS " + host + ": " + str(rss_error)[:100])
         if not rows:
+            pullpush_url = "https://api.pullpush.io/reddit/search/submission/?" + urlencode({
+                "q": keyword, "size": 100, "sort": "desc", "sort_type": "created_utc",
+                "after": int(cutoff.timestamp()),
+            })
+            try:
+                response = session.get(pullpush_url, timeout=25)
+                response.raise_for_status()
+                payload = response.json()
+                for data in payload.get("data", []):
+                    subreddit = data.get("subreddit", "")
+                    post_id = data.get("id", "")
+                    permalink = data.get("permalink") or (f"/r/{subreddit}/comments/{post_id}/" if subreddit and post_id else "")
+                    published_dt = datetime.fromtimestamp(float(data["created_utc"]), timezone.utc) if data.get("created_utc") else None
+                    rows.append({
+                        "title": clean(data.get("title", "")),
+                        "description": clean(data.get("selftext", "")),
+                        "published": published_dt.strftime("%a, %d %b %Y %H:%M:%S GMT") if published_dt else "",
+                        "url": "https://www.reddit.com" + permalink if permalink.startswith("/") else permalink,
+                    })
+                request_url = pullpush_url
+            except (requests.RequestException, ValueError, TypeError, KeyError) as pullpush_error:
+                errors.append("PullPush: " + str(pullpush_error)[:120])
+        if not rows:
             google_url = "https://www.google.com/search?" + urlencode({"q": 'site:reddit.com "' + keyword + '"', "num": 30, "gbv": 1})
             try:
                 response = session.get(google_url, timeout=25)
