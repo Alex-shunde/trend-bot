@@ -145,7 +145,7 @@ class ConsumerSearchTests(unittest.TestCase):
         ])
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
         rows, stats = search.search_platform(
-            FakeSession([xml] * 1), "reddit", ["reddit.com"], "removable wall hooks",
+            FakeSession([xml] * 2), "reddit", ["reddit.com"], "removable wall hooks",
             datetime.now(timezone.utc)-timedelta(days=30), rejected
         )
         self.assertEqual(len(rows), 1)
