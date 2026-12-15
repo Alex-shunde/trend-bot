@@ -5,7 +5,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "社区讨论 · 知识产权 · 2 个回复 · 905 次浏览",
+      "summary": "社区讨论 · 知识产权 · 2 个回复 · 989 次浏览",
       "link": "https://www.wearesellers.com/question/127408",
       "importance": "重要",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -22,7 +22,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "社区讨论 · Amazon · 4 个回复 · 1576 次浏览",
+      "summary": "社区讨论 · Amazon · 4 个回复 · 1611 次浏览",
       "link": "https://www.wearesellers.com/question/127402",
       "importance": "重要",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -37,7 +37,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 5 个回复 · 2448 次浏览",
+      "summary": "社区讨论 · Amazon · 5 个回复 · 2490 次浏览",
       "link": "https://www.wearesellers.com/question/127363",
       "importance": "重要",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -170,6 +170,24 @@
       "relevant": true
     },
     {
+      "title": "亚马逊要求卖家12月22日前提交四大品牌供应链文件",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "平台政策",
+      "summary": "亚马逊于12月9日通知卖家，须在12月22日前补充大疆、微软、联想、牧田四个品牌的供应链文件，逾期未提交或审核未通过的商品链接将被停用，且无法重新创建。卖家须提供过去180天内由供应商开具的增值税发票，单品数量不得少于100件，并确保发票上的供货方、采购方、产品型号与店铺主体及前台Listing保持一致。平台或将联系供应商对文件真实性进行核验，提交伪造文件者将面临永久封号处理；未销售上述相关品牌的卖家若收到该通知，可予以忽略。",
+      "link": "https://www.amz123.com/kx/Chd5LFnm",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 19分钟前",
+      "fit_score": 10,
+      "fit_tags": [
+        "亚马逊",
+        "供应链",
+        "卖家",
+        "品牌"
+      ],
+      "relevant": true
+    },
+    {
       "title": "Pacvue：2026年黑五亚马逊SB广告ROAS达6.03，高于SP的4.64",
       "source": "AMZ123",
       "date": "2026-12-14",
@@ -177,7 +195,7 @@
       "summary": "Pacvue汇总了数千家广告主在美国亚马逊、沃尔玛及Target平台的2026年黑五及网络星期一投放数据。黑五当天，亚马逊SB广告的ROAS为6.03，高于SP广告的4.64；但在6个主要品类中，SP广告预算占比仍维持在79%至86%之间。在亚马逊12个品类中，11个品类的CPC同比下降，10个品类的CVR出现下滑；其中，花费有所收缩的玩具与游戏、家居与厨房、庭院与园艺三个品类的ROAS则呈同比上涨态势。",
       "link": "https://www.amz123.com/kx/KKrl35DM",
       "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 6分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 40分钟前",
       "fit_score": 6,
       "fit_tags": [
         "亚马逊",
@@ -193,75 +211,11 @@
       "summary": "亚马逊北美站进一步收紧便携式电源的合规要求，相关检测文件须提交至平台指定的TIC机构进行审核。已有实验室报告亦需确认报告资质、出具时间及适用标准是否符合新流程要求。核查内容主要包括以下几点：产品须明确归类为移动电源或便携式储能电源组；报告须由具备ISO/IEC 17025资质的实验室在有效期内出具，并对应UL、IEC、CSA、UN38.3及BTS等适用标准；实物、包装及详情页上的型号、品牌和警告信息须保持一致。文件提交须通过账户状况中的商品合规请求渠道进行，不得经由非标准渠道操作。",
       "link": "https://www.amz123.com/kx/44qve00L",
       "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 17分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 50分钟前",
       "fit_score": 7,
       "fit_tags": [
         "北美",
         "亚马逊"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "LJC提起310亿美元关税退款拟议集体诉讼",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "物流关税",
-      "summary": "美国非营利法律机构Liberty Justice Center（LJC）代表进口商向美国国际贸易法院提起拟议集体诉讼，要求退还今年2月24日至7月24日期间依据《1974年贸易法》第122条征收的10%全球进口附加费及相关利息，原告估算潜在退款规模达310亿美元。此次诉讼的核心诉求在于将退款救济范围扩展至符合条件的登记进口商，并暂停相关进口条目的海关清算程序。LJC为推动此次关税挑战已投入约350万美元，并因此流失了逾30%的捐赠方。",
-      "link": "https://www.amz123.com/kx/cZggmrTj",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 17分钟前",
-      "fit_score": 4,
-      "fit_tags": [
-        "关税"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "亚洲美线11月货量181万TEU，同比增长9%",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "2026年11月亚洲至美国航线总货量为181万TEU，环比下降12%，同比增长9%。其中，中国货量环比回落18%，同比增长12%，增幅高于东南亚的7%。同期亚洲美线货代排名TOP20中，仅德迅实现环比正增长，增幅为8%；上海环世以44%的环比增幅跻身前20名，以星物流CN环比增长62%，排名跃升66位。",
-      "link": "https://www.amz123.com/kx/OnxkHtkq",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 57分钟前",
-      "fit_score": 9,
-      "fit_tags": [
-        "美国",
-        "物流",
-        "中国"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "苏美达能源税则号列申报不实被罚74.3万元",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "金陵海关对江苏苏美达能源控股有限公司出口货物税则号列申报不实一事作出行政处罚，合计罚款743000元。2024年1月至2025年4月，该公司分29票申报出口互联条、汇流带，统一申报税则号列为8311300000，海关认定上述货物应分别归入74081900、74091190。其中，2024年12月6日至2025年4月11日的12票货物涉及货值12162023.33元，可能多退税款1484056.66元，企业已领取相应退税款并主动退缴1484056.43元。海关就影响出口退税管理的行为处以罚款740000元，就影响海关",
-      "link": "https://www.amz123.com/kx/EKlE0ewy",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 57分钟前",
-      "fit_score": 6,
-      "fit_tags": [
-        "海关",
-        "出口"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "美国对两家中国显示企业发布10年排除令",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "当地时间12月14日，美国国际贸易委员会（USITC）发布液晶显示器玻璃基板337调查终裁公告，认定彩虹显示器件股份有限公司及咸阳彩虹光电科技有限公司侵犯康宁公司商业秘密，并对涉案玻璃基板及含有相关材料的下游产品发布为期10年的有限排除令。审查期间，受排除令覆盖的相关进口商品须缴纳相当于申报价值9.8%的保证金。此次排除期限超出此前行政法官建议的5至6年。排除令适用范围涵盖两家涉案企业的关联公司、子公司及代理商等主体，涉及使用相关商业秘密生产的特定玻璃基板及含有此类基板的产品，符合相关条件的下游制成品亦可能遭美国海",
-      "link": "https://www.amz123.com/kx/LqCcFmRp",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 57分钟前",
-      "fit_score": 6,
-      "fit_tags": [
-        "美国",
-        "中国"
       ],
       "relevant": true
     },
@@ -321,7 +275,7 @@
       "source": "知无不言",
       "date": "2026-12-01",
       "category": "平台政策",
-      "summary": "社区讨论 · 服务&资源信息 · 0 个回复 · 3778 次浏览",
+      "summary": "社区讨论 · 服务&资源信息 · 0 个回复 · 3785 次浏览",
       "link": "https://www.wearesellers.com/question/127032",
       "importance": "重要",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
@@ -386,7 +340,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 1 个回复 · 2875 次浏览",
+      "summary": "社区讨论 · Amazon · 1 个回复 · 2892 次浏览",
       "link": "https://www.wearesellers.com/question/127198",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -401,7 +355,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · 职业生涯发展 · 3 个回复 · 480 次浏览",
+      "summary": "社区讨论 · 职业生涯发展 · 3 个回复 · 558 次浏览",
       "link": "https://www.wearesellers.com/question/127416",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -414,7 +368,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 5 个回复 · 1678 次浏览",
+      "summary": "社区讨论 · Amazon · 5 个回复 · 1793 次浏览",
       "link": "https://www.wearesellers.com/question/127389",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -429,7 +383,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 3 个回复 · 633 次浏览",
+      "summary": "社区讨论 · Amazon · 3 个回复 · 691 次浏览",
       "link": "https://www.wearesellers.com/question/127405",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -444,7 +398,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · AI应用与场景 · 11 个回复 · 2617 次浏览",
+      "summary": "社区讨论 · AI应用与场景 · 11 个回复 · 2650 次浏览",
       "link": "https://www.wearesellers.com/question/127311",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -459,7 +413,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "社区讨论 · AI发展与生态 · 210 个回复 · 33559 次浏览",
+      "summary": "社区讨论 · AI发展与生态 · 210 个回复 · 33580 次浏览",
       "link": "https://www.wearesellers.com/question/124794",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -474,7 +428,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "社区讨论 · Walmart · 8 个回复 · 1608 次浏览",
+      "summary": "社区讨论 · Walmart · 8 个回复 · 1626 次浏览",
       "link": "https://www.wearesellers.com/question/127347",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -487,7 +441,7 @@
       "source": "知无不言",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "社区讨论 · 活动信息 · 1 个回复 · 699 次浏览",
+      "summary": "社区讨论 · 活动信息 · 1 个回复 · 708 次浏览",
       "link": "https://www.wearesellers.com/question/127376",
       "importance": "一般",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
@@ -811,6 +765,92 @@
       "relevant": false
     },
     {
+      "title": "ONE重组日本至东南亚三条航线，SITC退出清水大阪覆盖",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "行业趋势",
+      "summary": "海洋网联船务（ONE）发布客户通告，将日本至东南亚航线网络中的三条原有航线JID、JTI、JSM重组为三条新的周班航线JSS、JTV、JIM，计划于12月中旬起陆续投入运营。原有航线末航安排如下：JID最后挂靠盖梅的日期为17日，JTI最后挂靠林查班的日期为1月1日，JSM最后挂靠新加坡的日期为12月21日。海丰国际（SITC）将舱位由即将停运的JTI转移至新航线JTV，经该航线将不再覆盖清水和大阪港口。JTV港序虽包含釜山和马尼拉，但上述两港不在SITC的舱位协议范围之内，SITC不对这两个港口提供舱位销售。",
+      "link": "https://www.amz123.com/kx/FCDcqbfa",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 19分钟前",
+      "fit_score": 0,
+      "fit_tags": [
+        "港口"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "日本11月企业破产892家，同比增14.6%创14年同期新高",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "行业趋势",
+      "summary": "日本11月共有892家企业宣告破产，同比增加14.6%，创2012年以来同期最高纪录。此轮破产压力主要源于运营成本攀升、薪资上涨及劳动力短缺，中小微企业所受冲击尤为突出。今年1至11月，日本累计破产企业数量达9861家，同比增加5.2%，全年破产总数预计将再度突破1万家，若此预测成真，这将是日本连续第三年出现万家以上企业破产。11月破产企业遗留债务总额约为1006.96亿日元，同比增加22.1%；其中负债不足1亿日元的小微型企业破产698家，同比增加14.8%，占当月破产总数的78.2%。",
+      "link": "https://www.amz123.com/kx/5Uva7eaJ",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 20分钟前",
+      "fit_score": -1,
+      "fit_tags": [
+        "成本"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "菲律宾央行将比索实时结算系统运营时间延长至每日22小时并覆盖周末",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "行业趋势",
+      "summary": "菲律宾央行已将比索实时全额结算系统的运营时间延长至每天22小时、全年无休，覆盖0时至22时，包含周末，银行及相关金融机构可在传统营业时间之外完成资金结算。调整后，工作日正常结算时段为9时至17时45分，其余时段及周末全天为非营业时段结算，22时01分至23时59分为系统维护清账时段。新规要求参与机构在全部运营时段保持接收交易的能力，并须建立备份设施、远程恢复站点等业务连续性预案，每年至少开展一次演练；若机构因自身系统或连接故障导致异常，须在发现问题后1小时内提交事件通知。",
+      "link": "https://www.amz123.com/kx/xgrcEgFz",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 20分钟前",
+      "fit_score": -3,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "亚马逊计划2027年上线葡萄牙站",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "平台政策",
+      "summary": "亚马逊宣布计划于2027年正式开通葡萄牙专属站点Amazon.pt，目前已开放预注册及商品上架通道，本土商家与跨境卖家均可提前进行市场布局。此前，葡萄牙消费者主要通过亚马逊西班牙站完成购物，2025年经由该站点产生的跨境交易额约为11亿欧元。物流基础设施方面，亚马逊已在葡萄牙部署逾180个自提柜，并与葡萄牙邮政CTT合作新增超3000个包裹自提点。新站点的费率结构及平台规则等具体细节有待后续公布。",
+      "link": "https://www.amz123.com/kx/1IPrxFGQ",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 30分钟前",
+      "fit_score": 3,
+      "fit_tags": [
+        "亚马逊"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "科威特禁止电商平台现金支付，金银珠宝、汽车等八类业务同步受限",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "行业趋势",
+      "summary": "科威特工商部于12月14日发布公告，禁止消费者通过电商平台以现金方式完成购物支付，禁令范围涵盖商品货款及附加费用。除电商平台外，以下八类商业活动同样被纳入禁止现金交易范畴：家庭佣工招聘机构、参加官方展会的企业、新旧汽车批发与零售、金银珠宝销售、智能手机及电子设备销售与维修、汽车维修与配件、商场及合作社内售货亭。与此同时，工商部对部分行业设定了现金支付上限：药店及医院、诊所、居家医疗等健康机构的现金支付上限为10第纳尔；合作社与超市上限为200第纳尔；通过法院进行的租金、合同、维修及旅游出行支付上限为100第纳尔；大",
+      "link": "https://www.amz123.com/kx/TJwqwffh",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 30分钟前",
+      "fit_score": 2,
+      "fit_tags": [
+        "费用"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "OpenAI推出Skydive，支持语音操作Mac电脑",
+      "source": "AMZ123",
+      "date": "2026-12-14",
+      "category": "行业趋势",
+      "summary": "OpenAI于12月14日正式发布电脑操作工具Skydive，率先接入ChatGPT的Mac桌面应用。用户可通过语音或文字指令，使AI识别屏幕内容、执行点击输入并跨应用完成任务，同时支持随时调整需求或手动接管操作。该工具还可在屏幕上圈选控件并添加标注，辅助用户制作图表、编辑图片及撰写邮件。官方测试数据显示，在默认模式下，Skydive识别屏幕信息并执行点击的响应速度，达到此前同一模型电脑操作功能的17倍。首批开放对象为欧洲经济区、英国和瑞士以外地区的Pro用户，以及全球Business Premium用户，Wind",
+      "link": "https://www.amz123.com/kx/vsaN93Sb",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 30分钟前",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
       "title": "埃及航空货运开通乌鲁木齐至开罗全货机航线，每周两班",
       "source": "AMZ123",
       "date": "2026-12-14",
@@ -818,7 +858,7 @@
       "summary": "埃及航空货运正式开通乌鲁木齐往返开罗的定期全货运航线，首航于12月11日23时许起飞。首航由空客A330-200F全货机执行，共装载服装、灯具、布料等百货54.8吨，货值530万元，计划每周运营两班。这是埃及航空货运在中国开通的首条定期全货运航线，同时也是其在中国内陆布局的首个商业全货机航点。去程航班主要承运生活用品、服装及设备零部件等货物，乌鲁木齐与开罗之间由此实现全货机直航连通。",
       "link": "https://www.amz123.com/kx/h8GvJTBh",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 6分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 40分钟前",
       "fit_score": 2,
       "fit_tags": [
         "中国"
@@ -833,7 +873,7 @@
       "summary": "日本房地产开发企业东京建物已在千叶县野田市正式启动物流设施建设。该设施整合普通仓储、冷藏及冷冻空间，主要服务于大东京地区的配送需求。目前项目仍处于建设阶段，具体竣工时间及租赁条件尚未对外公布。",
       "link": "https://www.amz123.com/kx/llXpHY5t",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 6分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 40分钟前",
       "fit_score": 3,
       "fit_tags": [
         "物流"
@@ -848,55 +888,10 @@
       "summary": "GXO正式宣布与电商履约平台Bigblue在意大利展开合作，项目选址于米兰以南的斯特拉代拉。该项目涵盖订单履约、退货处理及增值服务，并引入自动化分拣设备。相关公告于12月14日发布，项目预计于2026年7月正式投入运营。",
       "link": "https://www.amz123.com/kx/7ExAAvk5",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 6分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 40分钟前",
       "fit_score": 0,
       "fit_tags": [
         "退货"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "中国－东盟自贸区3.0版升级议定书正式生效",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "12月1日，中国－东盟自贸区3.0版升级议定书正式生效实施，双方经贸合作模式由要素流动转向规则协同。此次议定书涵盖数字、绿色、标准、产供链等新兴领域。",
-      "link": "https://www.amz123.com/kx/RHq6PP6b",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 17分钟前",
-      "fit_score": 2,
-      "fit_tags": [
-        "中国"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "中联航运拟拆分红海地中海联营线 保留四个中国港",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "物流关税",
-      "summary": "中联航运正对红海与地中海航线网络进行重组，计划终止与Global Feeder Shipping、X-Press Feeders共同运营的AM1/FMS/CEX联营线，将原有远东至地中海环线拆分为远东—红海、红海—地中海两段独立运行。调整完成后，AM1保留原代码并转为独立运营，服务范围收窄至远东—红海航段，计划以每周一班的频率运营，投入2400—4300TEU船舶，挂靠青岛、上海、宁波、南沙、巴生港、索赫纳及吉达，四个中国装货港予以保留。同时新增ME3航线连接红海与地中海，投入1艘1100TEU船舶，单次循环周期为",
-      "link": "https://www.amz123.com/kx/YlD6VeZg",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 57分钟前",
-      "fit_score": 2,
-      "fit_tags": [
-        "中国"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "12月15日美元欧元兑人民币汇率",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "2026年12月15日汇率显示，1美元≈6.6955人民币，1欧元≈7.1916人民币。",
-      "link": "https://www.amz123.com/kx/Q1dcgGIV",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 57分钟前",
-      "fit_score": -1,
-      "fit_tags": [
-        "汇率"
       ],
       "relevant": false
     },

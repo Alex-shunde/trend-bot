@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15 09:35",
-  "generated_at": "2026-12-15T09:35:09+0800",
+  "updated": "2026-12-15 10:08",
+  "generated_at": "2026-12-15T10:08:40+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:07",
       "items": [
         {
           "rank": 1,
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:07",
       "items": [
         {
           "rank": 1,
@@ -472,15 +472,6 @@
         },
         {
           "rank": 21,
-          "title": "Bedsure Wearable Cordless Heated Blanket Hoodie, Grey Portable Heated Shawl | Good Housekeeping Seal, 20000mAh Battery Operated, 4 Heat/Timers, Auto Shut-Off, Electric Blanket as G",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "139",
-          "asin": "B0GY8M5VRQ",
-          "url": "https://www.amazon.com/dp/B0GY8M5VRQ"
-        },
-        {
-          "rank": 22,
           "title": "Personalized Christmas Stockings with Letters A, Monogram Knitted Stockings | 8.2&quot; Xmas Red Knitted with White Cuff Embroidered Christmas Party Fireplace Family Decor Hanging ",
           "price": "",
           "rating": "3.7",
@@ -489,7 +480,7 @@
           "url": "https://www.amazon.com/dp/B0H6FMF8BH"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "title": "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heated Throw Warms Fast; 5 Levels for Bed, Office or Sofa. ETL Certified &amp; Machine Wa",
           "price": "",
           "rating": "4.4",
@@ -498,7 +489,7 @@
           "url": "https://www.amazon.com/dp/B0HN1SY6V8"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "title": "Bird Feeder Camera No Subscription - Free AI Forever for 11,000+ Species | 2K HD Auto-Capture Bird Video, Solar-Powered Wireless Outdoor Design, Birdhouse with Built-in Two-Way Mic",
           "price": "",
           "rating": "4.9",
@@ -507,7 +498,7 @@
           "url": "https://www.amazon.com/dp/B0HF7NPDJ7"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "title": "6ft Prelit Classic Fir Artificial Christmas Tree with Dual Color Lights | PE PVC Branches,RGB Lighting,Indoor Holiday Decor,Living Room Office Party Display",
           "price": "",
           "rating": "4.2",
@@ -516,7 +507,7 @@
           "url": "https://www.amazon.com/dp/B0HSX4JB1W"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "title": "Cordless Snow Blower for Cars, Portable Handheld Turbo Jet Blower | 5-Speed Rechargeable Snow Remover with LED Display for Cleaning Light Snow, Dust and Dry Leaves on Cars and Outd",
           "price": "",
           "rating": "5.0",
@@ -525,7 +516,7 @@
           "url": "https://www.amazon.com/dp/B0HV7HDFB8"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "title": "DUMOS 64&quot;x21&quot; Arched Full Length Mirror with Stand, Full Body Floor Mirror | Shatterproof Tempered Glass, Modern Aluminum Alloy Frame, Free Standing or Leaning for Home D",
           "price": "",
           "rating": "4.7",
@@ -534,7 +525,7 @@
           "url": "https://www.amazon.com/dp/B0HLDTP82H"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "title": "Bedsure Fluffy Fuzzy Faux Fur Cream Throw Blanket for Couch, Furry Christmas Cozy Gifts for Women, Ultra Plush Thick Warm Winter Blanket, Soft Comfort Bed Throw Holiday Minky Fleec",
           "price": "",
           "rating": "4.8",
@@ -543,7 +534,7 @@
           "url": "https://www.amazon.com/dp/B0H1CH13ZX"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
           "price": "",
           "rating": "4.5",
@@ -552,13 +543,22 @@
           "url": "https://www.amazon.com/dp/B0HKMQBFWY"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "title": "Christmas Ornament 2026, Dumpling Christmas Ornament for Kid,Boy,Girl,Teen | Dumplings Squishy, Squishy Ornament, Acylic Christmas Dumpling Squishy Gifts for Women, Teen, Kids, Chr",
           "price": "",
           "rating": "3.9",
           "reviews": "93",
           "asin": "B0HMP24LPQ",
           "url": "https://www.amazon.com/dp/B0HMP24LPQ"
+        },
+        {
+          "rank": 30,
+          "title": "STANLEY Reserve Wine Tumbler with Lid, 11 oz, Shadow Green Night Sky | Insulated Stainless Steel Travel Cup | Stackable Design | Press Fit Slider LId | Silicone Non-Slip Bottom | B",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "542",
+          "asin": "B0HJ9WCQWT",
+          "url": "https://www.amazon.com/dp/B0HJ9WCQWT"
         }
       ]
     },
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -1128,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -1249,6 +1249,15 @@
         },
         {
           "rank": 14,
+          "title": "Thymes Frasier Fir Pine Needle Candle – Holiday Candles for Home Scented with Notes of Crisp Siberian Fir, Cedarwood &amp; Sandalwood – Christmas Decor (6.5 oz)",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "9,272",
+          "asin": "B00YPP2LBM",
+          "url": "https://www.amazon.com/dp/B00YPP2LBM"
+        },
+        {
+          "rank": 15,
           "title": "Utopia Bedding 18x18 Pillow Inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for Bed, Sofa &amp; Couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
@@ -1257,22 +1266,13 @@
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
         {
-          "rank": 15,
+          "rank": 16,
           "title": "Candle Warmer Lamp with Timer &amp; Dimmer, Birthday Gifts for Women Home Decor | Stepless Dimmable Candle Warmer for Jar Candles, Height Adjustable Wax Melts Warmer, House Warming",
           "price": "",
           "rating": "4.7",
           "reviews": "3,143",
           "asin": "B0CFLRBTYN",
           "url": "https://www.amazon.com/dp/B0CFLRBTYN"
-        },
-        {
-          "rank": 16,
-          "title": "Thymes Frasier Fir Pine Needle Candle – Holiday Candles for Home Scented with Notes of Crisp Siberian Fir, Cedarwood &amp; Sandalwood – Christmas Decor (6.5 oz)",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "9,272",
-          "asin": "B00YPP2LBM",
-          "url": "https://www.amazon.com/dp/B00YPP2LBM"
         },
         {
           "rank": 17,
@@ -1408,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -1538,15 +1538,6 @@
         },
         {
           "rank": 15,
-          "title": "Candle Warmer Lamp with Timer,Birthday Gifts for Women Mom Home Decor | Adjustable Height Dimmable,Office Bedroom Living Room Christmas Decorations,House Warming Gifts,Wax Melt War",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "357",
-          "asin": "B0HFJJKB5Z",
-          "url": "https://www.amazon.com/dp/B0HFJJKB5Z"
-        },
-        {
-          "rank": 16,
           "title": "Rabenda Extra Large Rug Tape Gripper for Hardwood Floors ,4Pack Carpet Tape | Double Sided Rug Stickers, Non-Slip Rug Pads for Area Rugs, Keeps Corners Flat on Tile &amp; Vinyl, Re",
           "price": "",
           "rating": "4.7",
@@ -1555,7 +1546,7 @@
           "url": "https://www.amazon.com/dp/B0HJH3WZCX"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "ZylYve Under Pillow Speaker for Sleeping, Bluetooth Sleep Speaker with White Noise Machine and Timer, Headphone-Free Mini Sound Speaker for Side Sleepers-Fabric (Dusty Blue)",
           "price": "",
           "rating": "4.4",
@@ -1564,7 +1555,7 @@
           "url": "https://www.amazon.com/dp/B0HMNHQ8J5"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "Beeswax Taper Candles 8 Inch, Non Toxic Candle Sticks 4 Pack, 100% Natural | 8 H long clean burnning devotional candles,candlesticks ,pure bee wax tapered candle for dinner table, ",
           "price": "",
           "rating": "4.6",
@@ -1573,7 +1564,7 @@
           "url": "https://www.amazon.com/dp/B0HCJMKWN8"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "title": "Tea Lights Candles 100 Pack, 6-7 Hours Long Burning Unscented Candle Set | Natural Palm Wax Tealight, Clean Burn Long Lasting Emergency Candle, for Home Decor, Christmas Dinner Tab",
           "price": "",
           "rating": "4.8",
@@ -1582,7 +1573,7 @@
           "url": "https://www.amazon.com/dp/B0H93B7G6K"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "Personalized Pet Photo Christmas Ornaments, Custom Crystal Dog Ornament | Dog Memorial Gifts for Loss of Dog, Customized Pet Memorial Ornament with Picture, Christmas Keepsake Gift",
           "price": "",
           "rating": "4.2",
@@ -1591,7 +1582,7 @@
           "url": "https://www.amazon.com/dp/B0HQ41F4FS"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "title": "SUPHELPU Custom Cardinal Ornament with Picture Inside, Photo Ornaments for Christmas Tree, Personalized Christmas Projection Ornament, Customized Memorial Pendant for Xmas Family",
           "price": "",
           "rating": "4.7",
@@ -1600,7 +1591,7 @@
           "url": "https://www.amazon.com/dp/B0HSNV3VND"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
           "price": "",
           "rating": "4.5",
@@ -1609,7 +1600,7 @@
           "url": "https://www.amazon.com/dp/B0HLDZDFB5"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "title": "Baseball Ornament 2026, Baseball Gifts for Boy, Men, Kids, Teen | Baseball Glove Ornament, Baseball Ornaments for Christmas Tree Decorations 2026, Base Ball Gifts",
           "price": "",
           "rating": "4.4",
@@ -1618,7 +1609,7 @@
           "url": "https://www.amazon.com/dp/B0HKWQNXJP"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "title": "Personalized First Christmas Married Crystal Glass Ornament 2026 | Made in USA, Couple Photo First Christmas Ornament, Custom Mr and Mrs Photo Ornament, Wedding Keepsake Gifts with",
           "price": "",
           "rating": "4.7",
@@ -1627,7 +1618,7 @@
           "url": "https://www.amazon.com/dp/B0HK7QB38L"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "title": "Personalized Cat Ornaments for Christmas Tree 2026, Custom Photo Ornaments | Custom Pet Christmas Ornament with Name, Customized Dog Christmas Keepsake Gifts for Pet Lover, Persona",
           "price": "",
           "rating": "4.4",
@@ -1636,7 +1627,7 @@
           "url": "https://www.amazon.com/dp/B0HLD3Z97C"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "title": "6Pcs K Pop Demon Hunters Collectible Action Figures Set, PVC Mini Figurines for Fans, Anime Kpop Lovers Birthday Party Gifts Little Jesus Figures",
           "price": "",
           "rating": "4.2",
@@ -1645,7 +1636,7 @@
           "url": "https://www.amazon.com/dp/B0HSJ2WTWY"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "title": "Personalized Mom Grandma Heart Wooden Plaque, Custom Grandma Sign Up to 15 Names, Custom Christmas Day Birthday Gifts for Mom, Wife, Mama, Nana, Gigi",
           "price": "",
           "rating": "1.0",
@@ -1654,7 +1645,7 @@
           "url": "https://www.amazon.com/dp/B0HRTTG6GD"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "title": "2026 Christmas Squishies Advent Calendar， 24 Day Countdown (Multicolor-D) | 24 Days Cute Squishies Included, 2026 Christmas Countdown Gifts, Festive Table Decorations",
           "price": "",
           "rating": "5.0",
@@ -1663,7 +1654,7 @@
           "url": "https://www.amazon.com/dp/B0HTTGXFT8"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "title": "Hallmark Keepsake Mattel Christmas Ornament (Holiday Barbie) | 2026 Christmas Tree Ornament, Approx. Size in Inches: 3.25 x 4.5 x 2.75, Giftable Box, Gifts for Barbie Fans",
           "price": "",
           "rating": "4.8",
@@ -1672,13 +1663,22 @@
           "url": "https://www.amazon.com/dp/B0GK2ZWJBH"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "title": "Dinosaur Ornament 2026, Kids Ornaments for Christmas Tree, Funny Ornament | Dinosaur Christmas Ornament, Funny Dinosaur Gifts for Kid, Boy - Dino Wood Ornament 2026",
           "price": "",
           "rating": "4.1",
           "reviews": "29",
           "asin": "B0HL27HR43",
           "url": "https://www.amazon.com/dp/B0HL27HR43"
+        },
+        {
+          "rank": 30,
+          "title": "Hummingbird Gifts for Women Mom Grandma Nana Wife, Christmas Tree Ornament | Hummingbird Gifts for Mom Grandma Nana Wife Sister in Law, Mothers Day Gifts, Garden Bird Gifts, Christ",
+          "price": "",
+          "rating": "4.0",
+          "reviews": "243",
+          "asin": "B0HKRLW4BY",
+          "url": "https://www.amazon.com/dp/B0HKRLW4BY"
         }
       ]
     },
@@ -1688,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -1968,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -2017,15 +2017,6 @@
         },
         {
           "rank": 6,
-          "title": "Bedsure Wearable Cordless Heated Blanket Hoodie, Grey Portable Heated Shawl | Good Housekeeping Seal, 20000mAh Battery Operated, 4 Heat/Timers, Auto Shut-Off, Electric Blanket as G",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "139",
-          "asin": "B0GY8M5VRQ",
-          "url": "https://www.amazon.com/dp/B0GY8M5VRQ"
-        },
-        {
-          "rank": 7,
           "title": "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heated Throw Warms Fast; 5 Levels for Bed, Office or Sofa. ETL Certified &amp; Machine Wa",
           "price": "",
           "rating": "4.4",
@@ -2034,7 +2025,7 @@
           "url": "https://www.amazon.com/dp/B0HN1SY6V8"
         },
         {
-          "rank": 8,
+          "rank": 7,
           "title": "Varymo 16 Inch Giant Dumpling Plush Pillow, Funny Gifts for Women and Men | Soft Steamed Bun Cushion, Birthday Gifts for Friends and Coworkers, Weekie Wonders 7-Day Moods, Party Mo",
           "price": "",
           "rating": "4.7",
@@ -2043,7 +2034,7 @@
           "url": "https://www.amazon.com/dp/B0HMBSY5FN"
         },
         {
-          "rank": 9,
+          "rank": 8,
           "title": "Bedsure Fluffy Fuzzy Faux Fur Cream Throw Blanket for Couch, Furry Christmas Cozy Gifts for Women, Ultra Plush Thick Warm Winter Blanket, Soft Comfort Bed Throw Holiday Minky Fleec",
           "price": "",
           "rating": "4.8",
@@ -2052,7 +2043,7 @@
           "url": "https://www.amazon.com/dp/B0H1CH13ZX"
         },
         {
-          "rank": 10,
+          "rank": 9,
           "title": "Heated Shawl Wraps for Women Men Zip Up Portable Cozy USB Wearable Blanket | Soft Fleece Portable Warm Cape USB Heated Shawl Poncho with 3 Heat Settings &amp; Fast Heating, Winter ",
           "price": "",
           "rating": "5.0",
@@ -2061,7 +2052,7 @@
           "url": "https://www.amazon.com/dp/B0HNVYT8HM"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "title": "Weighted Blanket for Adults, 20 lbs, 60&quot; x 80&quot;, Gray, with 3D Sleep Mask | Queen Size with Cooling Cotton &amp; Minky Dots, Even Glass Bead Fill, Reversible for Year-Roun",
           "price": "",
           "rating": "4.6",
@@ -2070,7 +2061,7 @@
           "url": "https://www.amazon.com/dp/B0HQZK3RN4"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "title": "Ships Next Day, Personalized Blanket for Teen Girls - Printed in USA, Custom Name Flannel Blanket Ultra-Soft &amp; Cozy Blankets Customized Gifts for Girl Kids Adult",
           "price": "",
           "rating": "4.5",
@@ -2079,7 +2070,7 @@
           "url": "https://www.amazon.com/dp/B0HP5C2G3J"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "title": "Smart Queen Weighted Blanket for Adults 20 lbs, Queen 60&quot;x80&quot;, Grey | Glass Beads, 5&quot;x5&quot; Quilted Pockets, Machine Washable, Breathable Cotton, for Couples and S",
           "price": "",
           "rating": "4.6",
@@ -2088,7 +2079,7 @@
           "url": "https://www.amazon.com/dp/B0HLDKP57L"
         },
         {
-          "rank": 14,
+          "rank": 13,
           "title": "Heated Shawl Wrap, USB Wearable Heated Blanket Poncho，Beige | USB Powered, Wearable Design, Poncho Style, Shawl Wrap",
           "price": "",
           "rating": "5.0",
@@ -2097,7 +2088,7 @@
           "url": "https://www.amazon.com/dp/B0HS7S7MD2"
         },
         {
-          "rank": 15,
+          "rank": 14,
           "title": "Super Soft Fleece Blanket Twin Size - Fleece Throw Blanket - 60x80, Purple | Soft, Warm, Striped Blanket for Bed, Sofa, Couch &amp; Chair, Cozy, Anti-Static, All Season, Home Decor",
           "price": "",
           "rating": "4.5",
@@ -2106,7 +2097,7 @@
           "url": "https://www.amazon.com/dp/B0H4JLBJL7"
         },
         {
-          "rank": 16,
+          "rank": 15,
           "title": "HAMYODO 22&quot; XL Reading Pillow Sitting in Bed,Back Support &amp; Armrests (Blue&amp;Ash Grey)",
           "price": "",
           "rating": "4.3",
@@ -2115,7 +2106,7 @@
           "url": "https://www.amazon.com/dp/B0HD5Q7QRG"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "title": "Wellfeel Heated Electric Blanket Twin-62&quot;x84&quot; Heating Throw Blanket | Fast Heating with 10 Heating Levels Over-Heated Protection 8 Hours Auto Off Soft Flannel Warm Winter",
           "price": "",
           "rating": "5.0",
@@ -2124,7 +2115,7 @@
           "url": "https://www.amazon.com/dp/B0HN5DLXMZ"
         },
         {
-          "rank": 18,
+          "rank": 17,
           "title": "Heated Blanket Throw 50&quot;x60&quot; Soft Warming Electric Blanket Flannel Grey | 10 Heating Levels &amp; 9 Timer Function Fast Heating Overheat Protection Flannel Machine Washab",
           "price": "",
           "rating": "4.5",
@@ -2133,7 +2124,7 @@
           "url": "https://www.amazon.com/dp/B0HD78G1Y3"
         },
         {
-          "rank": 19,
+          "rank": 18,
           "title": "Weighted Blanket for Adults,60”x 80”with Box 15lbs,3D Sleep Mask,Raised Dot | Enjoy cozy comfort with a plush raised-dot weighted blanket and matching sleep mask for your everyday ",
           "price": "",
           "rating": "4.6",
@@ -2142,7 +2133,7 @@
           "url": "https://www.amazon.com/dp/B0HMQ6PBGN"
         },
         {
-          "rank": 20,
+          "rank": 19,
           "title": "3-in-1 Travel Sleep Set, Travel Pillow, Airplane Travel Essentials (M Size) | Flight Sleep Support System, Included 360° Support Eye Mask Head Holder &amp; Wrap-Around Blanket &amp",
           "price": "",
           "rating": "4.2",
@@ -2151,7 +2142,7 @@
           "url": "https://www.amazon.com/dp/B0HLKS9JNX"
         },
         {
-          "rank": 21,
+          "rank": 20,
           "title": "Heated Shawl Wraps for Women, USB Wearable Loose Draped Poncho Blanket | USB Heated Shawl for Women with A Loose Draped Fit for Layering While Reading, Working At A Desk Or Relaxin",
           "price": "",
           "rating": "",
@@ -2160,7 +2151,7 @@
           "url": "https://www.amazon.com/dp/B0HP1WNQ1M"
         },
         {
-          "rank": 22,
+          "rank": 21,
           "title": "Everlasting Comfort Memory Foam Knee Pillow for Side Sleepers – Sciatica Pain Relief Pillow, Removable Strap Support – Leg Pillows for Sleeping Alignment, Knees, Back &amp; Hip Cus",
           "price": "",
           "rating": "4.3",
@@ -2169,7 +2160,7 @@
           "url": "https://www.amazon.com/dp/B0H2WZXHPC"
         },
         {
-          "rank": 23,
+          "rank": 22,
           "title": "DOWNCOOL Wearable Heated Blanket Robe with Hood &amp; Foot Pockets | 200gsm Flannel &amp; Sherpa Lining, 10 Heat Settings, 1-12H Timer, 50&quot;×70&quot;, Machine Washable, Hood &a",
           "price": "",
           "rating": "4.4",
@@ -2178,7 +2169,7 @@
           "url": "https://www.amazon.com/dp/B0HRTWP236"
         },
         {
-          "rank": 24,
+          "rank": 23,
           "title": "DUMOS Heated Mattress Pad Queen Size with 10 Heat Settings Machine Washable | Auto Shut Off 1-9 Hours,Fit Up to 21&quot; Deep Pocket, Overheating Protection,Winter Bed Warmer, 60 x",
           "price": "",
           "rating": "4.5",
@@ -2187,7 +2178,7 @@
           "url": "https://www.amazon.com/dp/B0HN26F27N"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "title": "Heated Blanket Electric Throw, 50&quot;x60&quot; Soft Flannel Heating Blanket with 8 Hours Auto Off 10 Fast Heating Levels Machine Washable Sherpa Heated Throw Blanket with Overhea",
           "price": "",
           "rating": "4.3",
@@ -2196,7 +2187,7 @@
           "url": "https://www.amazon.com/dp/B0HV89485D"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "title": "Cervical Pillow for Neck Pain Relief, Ergonomic Neck Pillow for Sleeping, Contour Memory Foam Pillows for Neck Support, Orthopedic Pillow Dual Height Bed Pillow for Back Sleepers (",
           "price": "",
           "rating": "5.0",
@@ -2205,7 +2196,7 @@
           "url": "https://www.amazon.com/dp/B0HTJ5H5FH"
         },
         {
-          "rank": 27,
+          "rank": 26,
           "title": "FEITH&amp;FELLY 2027 New Portable Heated Shawl, Heated Shawl Wraps for Women | Portable USB Heated Blanket Shawl, Cordless Ceated Blanket Soft Zipper Heated Shawl Wraps with 3 Heat",
           "price": "",
           "rating": "5.0",
@@ -2214,7 +2205,7 @@
           "url": "https://www.amazon.com/dp/B0HTCJDGKY"
         },
         {
-          "rank": 28,
+          "rank": 27,
           "title": "Smart Queen Weighted Blanket for Adults, 60&quot; × 80&quot;, 20 lbs, with 3D Sleep Mask, Breathable &amp; Comfortable Weighted Blanket, Machine Washable, with Tight Stitching &amp",
           "price": "",
           "rating": "4.5",
@@ -2223,7 +2214,7 @@
           "url": "https://www.amazon.com/dp/B0HN1H37S5"
         },
         {
-          "rank": 29,
+          "rank": 28,
           "title": "Duskstory Electric Heated Blanket Full Size-72&quot;x84&quot; (Grey) | Heating Blanket with 8H Auto-Off Overheat Protection, Fast Heating Soft Sherpa with ETL Certification for Cou",
           "price": "",
           "rating": "5.0",
@@ -2232,13 +2223,22 @@
           "url": "https://www.amazon.com/dp/B0HMRL2V8T"
         },
         {
-          "rank": 30,
+          "rank": 29,
           "title": "Blissful Diary Reading Pillow with Adjustable Support &amp; Armrest, White, 19“ | Back Pillow with Adjustable Neck&amp;Lumbar Support for Bed Sitting Up/Watching TV/Gaming/Relaxing",
           "price": "",
           "rating": "4.5",
           "reviews": "115",
           "asin": "B0HK73T2QF",
           "url": "https://www.amazon.com/dp/B0HK73T2QF"
+        },
+        {
+          "rank": 30,
+          "title": "Duskstory Heated Blanket Full - Fast Heating Electric Blanket 72&quot;x84&quot;(Grey) | Ultra-Soft Flannel Brings Cozy Warm Touch, ETL Certified with Overheat Protection for Safe O",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "26",
+          "asin": "B0HMRKM5YW",
+          "url": "https://www.amazon.com/dp/B0HMRKM5YW"
         }
       ]
     },
@@ -2248,7 +2248,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -2528,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -2808,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
@@ -3088,7 +3088,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-15 09:34",
+      "fetchedAt": "2026-12-15 10:08",
       "items": [
         {
           "rank": 1,
