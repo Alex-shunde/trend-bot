@@ -117,7 +117,7 @@ class ConsumerSearchTests(unittest.TestCase):
         ])
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
         rows, stats = search.search_platform(
-            FakeSession([xml]), "reddit", ["reddit.com"], "removable wall hooks",
+            FakeSession([xml] * 5), "reddit", ["reddit.com"], "removable wall hooks",
             datetime.now(timezone.utc)-timedelta(days=30), rejected
         )
         self.assertEqual(len(rows), 1)
@@ -168,7 +168,7 @@ class ConsumerSearchTests(unittest.TestCase):
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty, empty, empty, empty])):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([empty] * 40)):
                         payload = search.run()
                 self.assertEqual(payload["count"], 0)
                 self.assertEqual(payload["task_id"], "12345")
