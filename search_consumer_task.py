@@ -339,7 +339,7 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
         })
         response.raise_for_status()
         page = response.text or ""
-        marker = re.search(r"ytInitialData\\s*=\\s*", page)
+        marker = re.search(r"ytInitialData\s*=\s*", page)
         if not marker:
             raise ValueError("YouTube search page did not expose ytInitialData")
         brace = page.find("{", marker.end())
@@ -373,7 +373,7 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                 continue
             published_dt = parse_published(age)
             if published_dt is None:
-                match = re.search(r"(\\d+)\\s+(second|minute|hour|day|week|month|year)s?\\s+ago", age, re.I)
+                match = re.search(r"(\d+)\s+(second|minute|hour|day|week|month|year)s?\s+ago", age, re.I)
                 if match:
                     amount, unit = int(match.group(1)), match.group(2).lower()
                     days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
@@ -557,7 +557,7 @@ class YouComMCPClient:
                     if isinstance(parsed, (dict, list)):
                         walk(parsed)
                 except (ValueError, TypeError):
-                    for title, link in re.findall(r"\\[([^\\]]+)\\]\\((https?://[^)]+)\\)", value):
+                    for title, link in re.findall(r"\[([^\]]+)\]\((https?://[^)]+)\)", value):
                         candidates.append({"title": clean(title), "link": link, "description": "", "published": ""})
         walk(result.get("structuredContent") or result.get("structured_content") or result.get("content") or result)
         rows, seen = [], set()
