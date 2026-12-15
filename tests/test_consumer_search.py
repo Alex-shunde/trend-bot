@@ -59,6 +59,24 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(rows[0]["link"], "https://www.reddit.com/r/a")
         self.assertIn("Bathroom vanity", rows[0]["title"])
 
+    def test_youtube_atom_feed_extracts_recent_matching_videos(self):
+        atom = b'''<?xml version="1.0" encoding="UTF-8"?>
+        <feed xmlns="http://www.w3.org/2005/Atom">
+          <entry><id>tag:youtube.com,2008:video:abc</id>
+            <title>Bathroom vanity makeover</title>
+            <published>2026-12-13T12:00:00+00:00</published>
+            <link rel="alternate" href="https://www.youtube.com/watch?v=abc"/>
+          </entry>
+        </feed>'''
+        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        rows, stats = search.search_youtube(
+            FakeSession([FakeResponse(atom)]), "bathroom vanity",
+            datetime.now(timezone.utc)-timedelta(days=30), rejected
+        )
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["platform"], "youtube")
+        self.assertIn("youtube.com/watch", rows[0]["url"])
+
     def test_platform_host_validation_rejects_lookalike_domain(self):
         self.assertTrue(search.belongs_to_platform("https://www.reddit.com/r/test", ["reddit.com"]))
         self.assertTrue(search.belongs_to_platform("https://old.reddit.com/r/test", ["reddit.com"]))
@@ -121,7 +139,7 @@ class ConsumerSearchTests(unittest.TestCase):
             datetime.now(timezone.utc)-timedelta(days=30), rejected
         )
         self.assertEqual(len(rows), 1)
-        self.assertEqual(stats["candidate_count"], 16)
+        self.assertEqual(stats["candidate_count"], 8)
         self.assertEqual(rejected["wrong_platform_domain"], 1)
         self.assertEqual(rejected["outside_period"], 1)
 
@@ -149,8 +167,9 @@ class ConsumerSearchTests(unittest.TestCase):
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
                     with patch.object(search.requests, "Session", return_value=FakeSession([])):
                         with patch.object(search, "search_reddit", return_value=(reddit_rows, {"candidate_count": 2, "errors": [], "rejected_samples": [], "request_samples": []})):
-                            with patch.object(search, "search_platform", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
-                                payload = search.run()
+                            with patch.object(search, "search_youtube", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                with patch.object(search, "search_platform", return_value=([], {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []})):
+                                    payload = search.run()
                 self.assertEqual(payload["count"], 2)
                 self.assertNotIn("category", payload)
                 self.assertTrue(all("category" not in row for row in payload["items"]))
