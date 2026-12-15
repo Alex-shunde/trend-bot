@@ -599,7 +599,7 @@ class YouComMCPClient:
         for node in candidates:
             title, link = node["title"], node["link"]
             if title.casefold() == "pinterest" and node["description"]:
-                title = clean(re.split(r"\\s+[·•|]\\s+|(?<=[.!?])\\s+", node["description"], maxsplit=1)[0])[:180] or title
+                title = clean(re.split(r"\s+[·•|]\s+|(?<=[.!?])\s+", node["description"], maxsplit=1)[0])[:180] or title
             platform_name = next((name for name, allowed in DOMAINS.items()
                                   if belongs_to_platform(link, allowed)), "")
             if not title or not platform_name or not belongs_to_platform(link, domains) or not is_platform_content_url(platform_name, link):
