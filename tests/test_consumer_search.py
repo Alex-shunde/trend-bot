@@ -46,6 +46,17 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertFalse(search.belongs_to_platform("https://reddit.com.example.org/r/test", ["reddit.com"]))
         self.assertFalse(search.belongs_to_platform("https://notreddit.com/r/test", ["reddit.com"]))
 
+    def test_bing_redirect_url_is_unwrapped_before_domain_check(self):
+        import base64
+        target = "https://www.reddit.com/r/homedecor/comments/abc/example"
+        token = "a1" + base64.urlsafe_b64encode(target.encode()).decode().rstrip("=")
+        wrapped = "https://www.bing.com/ck/a?u=" + token
+        self.assertEqual(search.unwrap_search_url(wrapped), target)
+
+    def test_instagram_and_pinterest_domains_are_supported(self):
+        self.assertTrue(search.belongs_to_platform("https://www.instagram.com/p/abc", search.DOMAINS["instagram"]))
+        self.assertTrue(search.belongs_to_platform("https://www.pinterest.com/pin/123", search.DOMAINS["pinterest"]))
+
     def test_url_normalization_removes_tracking_and_fragments(self):
         self.assertEqual(
             search.normalize_url("http://www.reddit.com/r/a/?utm_source=x&b=2#top"),
@@ -89,23 +100,25 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(rejected["wrong_platform_domain"], 1)
         self.assertEqual(rejected["outside_period"], 1)
 
-    def test_run_writes_category_and_cross_platform_signal_for_valid_results(self):
+    def test_run_writes_category_free_payload_and_cross_platform_signal_for_valid_results(self):
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
         reddit = rss([("Removable wall hooks for renters", "https://reddit.com/r/home/a", "Removable wall hooks help renters avoid wall damage", recent)])
         facebook = rss([])
         tiktok = rss([("Removable wall hooks test", "https://www.tiktok.com/@creator/video/1", "I tested removable wall hooks in my apartment", recent)])
+        instagram = rss([])
+        pinterest = rss([])
         youtube = rss([])
         youtu_be = rss([])
         with tempfile.TemporaryDirectory() as root:
             old_cwd = os.getcwd()
             try:
                 os.chdir(root)
-                with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_CATEGORY": "Home Organization", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, youtube, youtu_be])):
+                with patch.dict(os.environ, {"SEARCH_KEYWORD": "removable wall hooks", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "67890"}, clear=False):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([reddit, facebook, tiktok, instagram, pinterest, youtube, youtu_be])):
                         payload = search.run()
                 self.assertEqual(payload["count"], 2)
-                self.assertEqual(payload["category"], "Home Organization")
-                self.assertTrue(all(row["category"] == "Home Organization" for row in payload["items"]))
+                self.assertNotIn("category", payload)
+                self.assertTrue(all("category" not in row for row in payload["items"]))
                 signal = next(x for x in payload["keyword_signals"] if x["keyword"].casefold() == "removable wall hooks")
                 self.assertEqual(signal["evidence_count"], 2)
                 self.assertEqual(signal["signal_strength"], "cross_platform_evidence")
@@ -119,7 +132,7 @@ class ConsumerSearchTests(unittest.TestCase):
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty])):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([empty, empty, empty, empty, empty, empty, empty])):
                         payload = search.run()
                 self.assertEqual(payload["count"], 0)
                 self.assertEqual(payload["task_id"], "12345")
