@@ -1,10 +1,11 @@
 {
-  "task_id": "49197246378",
+  "schema_version": "3.2",
+  "task_id": "49445012486",
   "status": "completed",
-  "keyword": "home decor",
+  "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-14T02:16:27Z",
+  "generated_at": "2026-12-15T02:14:13Z",
   "count": 0,
   "items": [],
   "sources": [
@@ -35,12 +36,27 @@
       "count": 0,
       "candidate_count": 20,
       "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "instagram",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
+    },
+    {
+      "source": "pinterest",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 10,
+      "note": "仅保留域名校验通过且与关键词相关的结果"
     }
   ],
+  "keyword_signals": [],
   "quality_summary": {
     "unique_records": 0,
     "rejected_records": {
-      "wrong_platform_domain": 50,
+      "wrong_platform_domain": 70,
       "irrelevant": 0,
       "duplicate": 0,
       "invalid": 0,
@@ -48,10 +64,11 @@
     },
     "platform_domain_verified": true,
     "limitations": [
-      "Bing RSS public-index results only; platform coverage is incomplete.",
+      "Bing RSS public-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
       "Search snippets do not establish author identity, purchase history, or genuine product experience.",
-      "Missing publication dates cannot be independently checked against the requested period."
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
     ]
   },
-  "method": "Bing RSS public index; exact platform-host validation; relevance filtering; global URL deduplication; no platform login, direct scraping, or comments harvesting"
+  "method": "Bing RSS public index; exact platform-host validation; conservative keyword relevance; global canonical URL deduplication; no platform login, direct scraping, or comments harvesting"
 }
