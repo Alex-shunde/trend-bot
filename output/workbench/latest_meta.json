@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T19:31:25+0800",
-  "date": "2026-12-14",
+  "generated_at": "2026-12-15T09:35:09+0800",
+  "date": "2026-12-15",
   "counts": {
-    "keywords": 195,
-    "news": 57,
+    "keywords": 196,
+    "news": 60,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
@@ -11,14 +11,14 @@
   },
   "keywords_by_source": {
     "Etsy": 20,
-    "Exploding Topics": 34,
+    "Exploding Topics": 35,
     "Pinterest Predicts 2026": 141
   },
   "news_by_source": {
+    "知无不言": 12,
     "雨果网": 12,
     "亿邦动力": 12,
-    "知无不言": 12,
-    "AMZ123 早报": 7,
+    "AMZ123 早报": 10,
     "AMZ123": 12,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
@@ -55,8 +55,8 @@
     {
       "name": "Exploding Topics",
       "status": "成功",
-      "count": 34,
-      "note": "起量词 34 个（类目 home，已剔除非商品词）"
+      "count": 35,
+      "note": "起量词 35 个（类目 home，已剔除非商品词）"
     },
     {
       "name": "NRF 假日调查",
@@ -91,8 +91,8 @@
     {
       "name": "AMZ123",
       "status": "成功",
-      "count": 19,
-      "note": "跨境快讯 19 条"
+      "count": 26,
+      "note": "跨境快讯 26 条"
     },
     {
       "name": "知无不言",

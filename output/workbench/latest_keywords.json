@@ -216,20 +216,6 @@
     "monthly_volume": 33100
   },
   {
-    "keyword": "Picopresso",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 12100,
-    "note": "12 个月 +35% · 近 6 个月 +33% · 月搜 12,100 · 更新 2026-11-16",
-    "link": "https://explodingtopics.com/topic/picopresso-crifCbz2",
-    "description": "This is a portable, manual espresso maker designed by Wacaco, recognized for its compact size and capability to produce high-quality espresso shots without the ",
-    "growth_12m": 35,
-    "recent_6m": 33,
-    "monthly_volume": 12100
-  },
-  {
     "keyword": "Heated towel rack",
     "source": "Exploding Topics",
     "site": "US",
@@ -538,6 +524,20 @@
     "monthly_volume": 301000
   },
   {
+    "keyword": "3D bookmark",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 1600,
+    "note": "12 个月 -13% · 近 6 个月 -2% · 月搜 1,600 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/3d-bookmark",
+    "description": "A 3D bookmark is a reading accessory that incorporates three-dimensional designs or effects, creating an illusion of depth and enhancing the visual appeal of th",
+    "growth_12m": -13,
+    "recent_6m": -2,
+    "monthly_volume": 1600
+  },
+  {
     "keyword": "Gourmand scent",
     "source": "Exploding Topics",
     "site": "US",
@@ -592,6 +592,20 @@
     "growth_12m": -19,
     "recent_6m": -6,
     "monthly_volume": 18100
+  },
+  {
+    "keyword": "Tekla bedding",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 9900,
+    "note": "12 个月 -24% · 近 6 个月 -6% · 月搜 9,900 · 更新 2026-11-16",
+    "link": "https://explodingtopics.com/topic/tekla-bedding-8i4yGwFp",
+    "description": "Tekla bedding is crafted from 100% organic cotton, providing options such as percale sheets known for their crispness and sateen bedding noted for its softness ",
+    "growth_12m": -24,
+    "recent_6m": -6,
+    "monthly_volume": 9900
   },
   {
     "keyword": "Tv backlight",
