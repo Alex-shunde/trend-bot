@@ -445,15 +445,22 @@ def run() -> dict:
     rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
 
     for name, domains in selected.items():
+        # Search-engine discovery is the common no-key fallback for every platform.
+        # Reddit's public JSON endpoint is attempted as an additional source, not a dependency.
+        candidates = []
+        stats = {"candidate_count": 0, "errors": [], "rejected_samples": [], "request_samples": []}
         if name == "reddit":
-            candidates, stats = search_reddit(session, keyword, cutoff, rejected)
-        else:
-            candidates = []
-            stats = {
-                "candidate_count": 0, "errors": [],
-                "rejected_samples": [], "request_samples": [],
-                "unavailable": True,
-            }
+            native_rows, native_stats = search_reddit(session, keyword, cutoff, rejected)
+            candidates.extend(native_rows)
+            stats["candidate_count"] += native_stats.get("candidate_count", 0)
+            stats["errors"].extend(native_stats.get("errors", []))
+            stats["request_samples"].extend(native_stats.get("request_samples", []))
+        indexed_rows, indexed_stats = search_platform(session, name, domains, keyword, cutoff, rejected)
+        candidates.extend(indexed_rows)
+        stats["candidate_count"] += indexed_stats.get("candidate_count", 0)
+        stats["errors"].extend(indexed_stats.get("errors", []))
+        stats["rejected_samples"].extend(indexed_stats.get("rejected_samples", []))
+        stats["request_samples"].extend(indexed_stats.get("request_samples", []))
         added = 0
         for candidate in candidates:
             canonical = candidate["canonical_url"]
@@ -512,13 +519,13 @@ def run() -> dict:
             "unique_records": len(items), "rejected_records": rejected,
             "platform_domain_verified": True,
             "limitations": [
-                "Bing public HTML search-index results only; supported domains are Reddit, Facebook, TikTok, Instagram, Pinterest, and YouTube; platform coverage is incomplete.",
+                "Search-engine public HTML index results (currently Bing); Reddit public JSON is an additional source; coverage and freshness depend on each search engine index.",
                 "Search snippets do not establish author identity, purchase history, or genuine product experience.",
                 "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Reddit public JSON search; other social platforms explicitly marked unavailable until stable public/native search sources or authorized APIs are configured; exact native URLs; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "Bing public HTML search-index discovery across all selected platform domains, plus Reddit public JSON where accessible; strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
