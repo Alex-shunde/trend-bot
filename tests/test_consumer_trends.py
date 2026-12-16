@@ -9,6 +9,8 @@ class ConsumerTrendTests(unittest.TestCase):
              "raw_text":"The Home Depot and Lowe's brands appear in this review."},
             {"record_id":"2","platform":"reddit","title":"Bathroom vanity storage ideas",
              "raw_text":"Need help finding narrow bathroom vanity storage with brass fixtures."},
+            {"record_id":"3","platform":"reddit","title":"Bathroom vanity storage ideas for small bathrooms",
+             "raw_text":"Narrow bathroom vanity storage helps keep the small bathroom organized."},
         ]
         terms={x["keyword"] for x in clean_keyword_signals(rows,"bathroom vanity")}
         self.assertNotIn("home depot",terms)
