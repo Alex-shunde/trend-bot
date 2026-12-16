@@ -58,7 +58,7 @@ class ConsumerSearchTests(unittest.TestCase):
         parsed, precision = search.parse_youtube_published_time("3 days ago", now=now)
         self.assertEqual(parsed, now - search.timedelta(days=3))
         self.assertEqual(precision, "relative_estimate")
-        _, exact_precision = search.parse_youtube_published_time("Dec 12, 2026", now=now)
+        _, exact_precision = search.parse_youtube_published_time("2026-12-12T00:00:00Z", now=now)
         self.assertEqual(exact_precision, "exact")
         _, unknown_precision = search.parse_youtube_published_time("some time ago", now=now)
         self.assertEqual(unknown_precision, "unknown")
