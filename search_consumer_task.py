@@ -21,6 +21,8 @@ from urllib.parse import urlencode, urlparse, urlunparse, parse_qsl, unquote
 
 import requests
 
+from trendbot.consumer_trends import clean_keyword_signals, persist_trend_payload, slugify
+
 try:
     from trendbot import suggest as suggest_channel
 except Exception:  # 独立运行脚本时 trendbot 不在 sys.path 也不应中断任务
@@ -206,53 +208,9 @@ def is_relevant(keyword: str, title: str, description: str) -> bool:
     return matched / len(terms) >= 0.5
 
 
-def extract_keyword_signals(items: list[dict]) -> list[dict]:
-    """Extract conservative 2-4 word phrases, counting each evidence once."""
-    signals: dict[str, dict] = {}
-    token_pattern = re.compile(r"[A-Za-z][A-Za-z'&-]*")
-    for row in items:
-        evidence_id = str(row.get("record_id") or "")
-        if not evidence_id:
-            continue
-        text = clean(str(row.get("title", "")) + " " + str(row.get("raw_text", "")))
-        tokens = token_pattern.findall(text)
-        seen_in_record = set()
-        for size in (2, 3, 4):
-            for start in range(max(0, len(tokens) - size + 1)):
-                phrase_tokens = tokens[start:start + size]
-                normalized_tokens = [token.casefold().strip("-'&") for token in phrase_tokens]
-                if len(normalized_tokens) != size or any(not token for token in normalized_tokens):
-                    continue
-                if all(token in STOPWORDS for token in normalized_tokens):
-                    continue
-                key = " ".join(normalized_tokens)
-                if key in seen_in_record:
-                    continue
-                seen_in_record.add(key)
-                entry = signals.setdefault(key, {
-                    "keyword": " ".join(phrase_tokens), "count": 0,
-                    "evidence_count": 0, "evidence_ids": [], "urls": [],
-                    "platforms": [], "signal_strength": "single_evidence",
-                })
-                if evidence_id not in entry["evidence_ids"]:
-                    entry["count"] += 1
-                    entry["evidence_count"] += 1
-                    entry["evidence_ids"].append(evidence_id)
-                    if row.get("url"):
-                        entry["urls"].append(row["url"])
-                    if row.get("platform") and row["platform"] not in entry["platforms"]:
-                        entry["platforms"].append(row["platform"])
-    results = list(signals.values())
-    for entry in results:
-        entry["platform_count"] = len(entry["platforms"])
-        if entry["evidence_count"] >= 2:
-            entry["signal_strength"] = "repeated_evidence"
-        if entry["evidence_count"] >= 2 and entry["platform_count"] >= 2:
-            entry["signal_strength"] = "cross_platform_evidence"
-    results.sort(key=lambda x: (-x["evidence_count"], x["keyword"].casefold()))
-    # 只保留至少出现两次的短语（单次短语多为噪声），并限制总条数，避免任务 JSON 膨胀
-    results = [entry for entry in results if entry["evidence_count"] >= 2]
-    return results[:600]
+def extract_keyword_signals(items: list[dict], seed_keyword: str = "") -> list[dict]:
+    """Extract de-noised product/need phrases from unique evidence records."""
+    return clean_keyword_signals(items, seed_keyword=seed_keyword, limit=160)
 
 
 class BingHtmlResultParser(HTMLParser):
@@ -372,6 +330,30 @@ def parse_search_results(response) -> list[dict]:
     return [{**row, "published": ""} for row in parser.items if row.get("title") and row.get("link")]
 
 
+def parse_relative_youtube_age(value: str, now: datetime | None = None) -> datetime | None:
+    """Return an explicitly approximate timestamp for labels such as '2 weeks ago'."""
+    match = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\s+ago", str(value or ""), re.I)
+    if not match:
+        return None
+    amount, unit = int(match.group(1)), match.group(2).lower()
+    unit = {"s":"second","m":"minute","h":"hour","d":"day","w":"week","mo":"month","y":"year"}.get(unit, unit.rstrip("s"))
+    seconds = {"second":1,"minute":60,"hour":3600,"day":86400,"week":604800,"month":2592000,"year":31536000}.get(unit)
+    if seconds is None:
+        return None
+    return (now or datetime.now(timezone.utc)) - timedelta(seconds=amount*seconds)
+
+
+def parse_youtube_published_time(value: str, now: datetime | None = None) -> tuple[datetime | None, str]:
+    """Return timestamp and precision; relative labels always remain estimates."""
+    relative = parse_relative_youtube_age(value, now=now)
+    if relative is not None:
+        return relative, "relative_estimate"
+    absolute = parse_published(value)
+    if absolute is not None:
+        return absolute, "exact"
+    return None, "unknown"
+
+
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
     url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
@@ -415,22 +397,20 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
             if not is_relevant(keyword, title, description):
                 rejected["irrelevant"] += 1
                 continue
-            published_dt = parse_published(age)
-            if published_dt is None:
-                match = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\s+ago", age, re.I)
-                if match:
-                    amount, unit = int(match.group(1)), match.group(2).lower()
-                    unit = {"s": "second", "m": "minute", "h": "hour", "d": "day", "w": "week", "mo": "month", "y": "year"}.get(unit, unit.rstrip("s"))
-                    days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
-                    published_dt = now - timedelta(days=days)
+            published_dt, published_precision = parse_youtube_published_time(age, now=now)
             if published_dt and published_dt < cutoff:
                 rejected["outside_period"] += 1
                 continue
+            # Convert recognized relative age labels to ISO UTC for trend windows.
+            published_value = published_dt.isoformat(timespec="seconds").replace("+00:00", "Z") if published_dt else ""
             link = "https://www.youtube.com/watch?v=" + video_id
             canonical = normalize_url(link)
             if canonical:
                 rows.append({"platform": "youtube", "title": title, "url": link,
-                             "canonical_url": canonical, "published_at": age, "raw_text": description})
+                             "canonical_url": canonical, "published_at": published_value,
+                             "published_label": age,
+                             "published_date_precision": published_precision,
+                             "raw_text": description})
         samples = [row["title"][:160] for row in rows[:5]]
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
         errors.append(str(exc)[:180])
@@ -845,27 +825,21 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     rows, errors, rejected_samples, request_samples = [], [], [], []
     candidates = 0
     seen_platform_urls = set()
-    # Google and DuckDuckGo have returned repeated 429/202 bot challenges.
-    # Bing RSS is retained as a single low-volume fallback; You.com is primary.
-    providers = [
-        ("duckduckgo_lite", "https://lite.duckduckgo.com/lite/", {}),
-        ("bing_rss", "https://www.bing.com/search", {"format": "rss"}),
-    ]
-    platform_terms = {
-        "reddit": "reddit forum discussion experience",
-        "facebook": "facebook group post discussion",
-        "tiktok": "tiktok video",
-        "youtube": "youtube video",
-        "instagram": "instagram post reel",
-        "pinterest": "pinterest pin ideas",
-    }
+    # Search-index adapters are discovery fallbacks, not native platform APIs.
+    providers = [("google","https://www.google.com/search",{"num":"20","filter":"0"}),
+                 ("bing","https://www.bing.com/search",{}),
+                 ("duckduckgo_lite","https://lite.duckduckgo.com/lite/",{}),
+                 ("bing_rss","https://www.bing.com/search",{"format":"rss"})]
+    platform_terms = {"reddit":"reddit forum discussion experience","facebook":"facebook group post discussion","tiktok":"tiktok video creator","youtube":"youtube video","instagram":"instagram post reel","pinterest":"pinterest pin ideas"}
+    path_terms={"facebook":"(inurl:posts OR inurl:permalink OR inurl:videos OR inurl:reel)","tiktok":"inurl:video","instagram":"(inurl:p OR inurl:reel)","pinterest":"inurl:pin","reddit":"inurl:comments","youtube":"(inurl:watch OR inurl:shorts)"}
     for domain in domains:
-        query = f"site:{domain} {keyword} {platform_terms.get(name, name)}"
+        query = f"site:{domain} {path_terms.get(name, '')} {keyword} {platform_terms.get(name, name)}".strip()
         for engine, endpoint, extra in providers:
             separator = "&" if "?" in endpoint else "?"
             request_url = endpoint + separator + urlencode({"q": query, **extra})
             try:
-                response = session.get(request_url, timeout=18)
+                rows_before_engine = len(rows)
+                response = session.get(request_url, timeout=18, headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept-Language":"en-US,en;q=0.9"})
                 response.raise_for_status()
                 feed_items = parse_engine_results(response, engine)
                 if len(request_samples) < 15:
@@ -898,6 +872,7 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
                         rejected["duplicate"] += 1
             except (requests.RequestException, ET.ParseError, ValueError) as exc:
                 errors.append(f"{engine}: {str(exc)[:150]}")
+            if len(rows)>rows_before_engine: break
     return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
 
 
@@ -1075,11 +1050,11 @@ def run() -> dict:
             "note": ("该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。" if stats.get("unavailable") else ("; ".join(errors) if errors else "仅保留平台原生公开结果并进行关键词与时间校验")),
         })
 
-    # If a platform's live index is rate-limited, reuse only same-keyword results collected within 24 hours.
+    # Cache reuse is opt-in only; default tasks never represent old rows as live.
+    allow_cache = os.getenv("SEARCH_ALLOW_CACHE", "false").strip().lower() in ("1","true","yes")
     for source in sources:
         name = source["source"]
-        if source["count"] or name not in DOMAINS:
-            continue
+        if not allow_cache or source["count"] or name not in DOMAINS: continue
         cached_rows, cached_task_id = load_recent_cached_results(keyword, name, now, seen_urls)
         if not cached_rows:
             continue
@@ -1109,11 +1084,11 @@ def run() -> dict:
 
     generated_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
     payload = {
-        "schema_version": "3.3", "task_id": task_id, "status": "completed",
+        "schema_version": "3.4", "task_id": task_id, "status": "completed",
         "keyword": keyword, "platform": platform,
         "period_days": period, "generated_at": generated_at,
         "count": len(items), "items": items, "sources": sources,
-        "keyword_signals": extract_keyword_signals(items),
+        "keyword_signals": extract_keyword_signals(items, seed_keyword=keyword),
         "search_demand": search_demand,
         "quality_summary": {
             "unique_records": len(items), "rejected_records": rejected,
@@ -1125,20 +1100,22 @@ def run() -> dict:
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Reddit public archive API (Arctic Shift, subreddit+keyword+time window) as primary Reddit channel; You.com keyless MCP web search with per-platform site restrictions; Bing RSS fallback; YouTube public search-page results; Reddit search.json as supplementary attempt; Amazon/eBay/Bing search-box autocomplete as a separate demand-intent layer (payload.search_demand); strict native-domain validation; conservative keyword relevance; global canonical URL deduplication.",
+        "method": "Reddit public archive API and YouTube public search page as native public sources; Google HTML, Bing HTML/RSS and DuckDuckGo Lite as public search-index fallbacks; strict platform-native URL/path validation; ISO dates only when parseable; cache disabled by default; global URL deduplication; autocomplete is a separate search-intent layer.",
+        "freshness_policy": {"generated_at":generated_at,"cache_enabled":allow_cache,"undated_excluded_from_time_windows":True,"published_at_format":"ISO-8601 UTC or empty string"},
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)
     os.makedirs("output/workbench", exist_ok=True)
+    trend_payload = persist_trend_payload(payload, root_dir=".")
+    payload["trend_summary"]={"file":"output/workbench/latest_consumer_trends.json","history_file":"output/consumer/trend_history/"+slugify(keyword)+".json","lifecycle":trend_payload.get("lifecycle",{}),"seasonality":trend_payload.get("seasonality",{})}
     with open(f"output/consumer/tasks/{task_id}.json", "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
     with open("output/consumer/latest_task.json", "w", encoding="utf-8") as file:
         json.dump(payload, file, ensure_ascii=False, indent=2)
     with open("output/workbench/latest_consumer_keywords.json", "w", encoding="utf-8") as file:
         json.dump(payload["keyword_signals"], file, ensure_ascii=False, indent=2)
-    if search_demand is not None:
-        with open("output/workbench/latest_search_demand.json", "w", encoding="utf-8") as file:
-            json.dump(search_demand, file, ensure_ascii=False, indent=2)
+    latest_search_demand=search_demand or {"schema_version":"1.0","keyword":keyword,"generated_at":generated_at,"count":0,"terms":[],"providers":[],"not_collected":True,"note":"本次任务未采集搜索下拉词，避免沿用旧任务结果。"}
+    with open("output/workbench/latest_search_demand.json","w",encoding="utf-8") as file: json.dump(latest_search_demand,file,ensure_ascii=False,indent=2)
     print(json.dumps({
         "task_id": task_id, "keyword": keyword,
         "count": len(items), "sources": sources, "rejected_records": rejected,

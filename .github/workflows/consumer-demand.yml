@@ -8,6 +8,8 @@ on:
       - ".github/workflows/consumer-demand.yml"
       - "tests/test_consumer_search.py"
       - "trendbot/suggest.py"
+      - "trendbot/consumer_trends.py"
+      - "tests/test_consumer_trends.py"
   workflow_dispatch:
     inputs:
       keyword:
@@ -62,36 +64,38 @@ jobs:
           SEARCH_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
           SEARCH_PERIOD_DAYS: ${{ github.event.inputs.period || '30' }}
           SEARCH_TASK_ID: ${{ github.run_id }}
+          SEARCH_ALLOW_CACHE: "false"
         run: python search_consumer_task.py
       - name: Commit task result
         run: |
           git config user.name "trend-bot"
           git config user.email "trend-bot@users.noreply.github.com"
-          git add output/consumer/tasks output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json
+          git add output/consumer/tasks output/consumer/trend_history output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json
           if git diff --staged --quiet; then
             echo "No changes"
           else
             git commit -m "consumer search task ${{ github.run_id }}"
-            for attempt in 1 2 3; do
-              git fetch origin main
-              if git rebase origin/main; then
-                if git push; then exit 0; fi
-              else
-                # 上一次运行刚改过同一批 output 文件：冲突时以本次运行结果为准
-                for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json; do
-                  if git checkout --theirs -- "$f" 2>/dev/null; then
-                    git add "$f"
-                    echo "Resolved conflict with this run's result: $f"
-                  fi
-                done
-                if ! GIT_EDITOR=true git rebase --continue; then
-                  git rebase --abort || true
+            # A feature-branch run must push only to its own branch. Rebasing a
+            # shallow feature checkout onto main can manufacture add/add conflicts.
+            if [ "${GITHUB_REF_NAME}" != "main" ]; then
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            else
+              for attempt in 1 2 3; do
+                git fetch --unshallow origin main 2>/dev/null || git fetch origin main
+                if git rebase FETCH_HEAD; then
+                  if git push origin HEAD:main; then exit 0; fi
+                else
+                  # Keep this run's complete outputs when concurrent main runs collide.
+                  for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json; do
+                    if git checkout --theirs -- "$f" 2>/dev/null; then git add "$f"; fi
+                  done
+                  if ! GIT_EDITOR=true git rebase --continue; then git rebase --abort || true; fi
                 fi
-              fi
-              echo "Push race on attempt $attempt; retrying"
-              sleep 3
-            done
-            exit 1
+                echo "Push race on attempt $attempt; retrying"
+                sleep 3
+              done
+              exit 1
+            fi
           fi
       - name: Purge CDN cache
         if: always()
@@ -100,3 +104,4 @@ jobs:
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/consumer/latest_task.json" -o /dev/null
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_keywords.json" -o /dev/null
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_search_demand.json" -o /dev/null
+          curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_trends.json" -o /dev/null
