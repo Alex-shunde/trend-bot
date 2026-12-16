@@ -617,8 +617,9 @@ def search_reddit_archive(session: requests.Session, keyword: str, cutoff: datet
             cursor = None
             for _ in range(max_pages):
                 params = {"subreddit": sub, "limit": page_size, "sort": "desc",
-                          "after": cutoff.strftime("%Y-%m-%dT%H:%M:%SZ"),
                           "fields": ARCHIVE_FIELDS}
+                # Avoid timeout on active subreddits: fetch newest rows, then enforce
+                # the cutoff locally while paging backward with the before cursor.
                 if cursor:
                     params["before"] = datetime.fromtimestamp(cursor, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 batch, page_error = _archive_request(session, params)
@@ -935,6 +936,8 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
     # Keep Google as no-key fallback. Bing/RSS and DuckDuckGo Lite are disabled:
     # recent real runs returned unrelated redirects/spam pages and empty 202 responses.
     for domain in domains:
+        if rows:
+            break
         query = f"site:{domain} {keyword}"
         request_url = "https://www.google.com/search?" + urlencode({"q":query,"num":"20","filter":"0"})
         try:

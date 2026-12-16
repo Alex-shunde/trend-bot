@@ -267,10 +267,14 @@ class ConsumerSearchTests(unittest.TestCase):
              "created_utc": recent, "score": 1, "num_comments": 0, "subreddit": "DesignMyRoom", "author": "u3", "over_18": False},
         ]}).encode())
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        session = FakeSession([limited, limited, newest])
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
         with patch.object(search.time, "sleep", return_value=None):
-            rows, stats = search.search_reddit_archive(
-                FakeSession([limited, limited, newest]),
-                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["DesignMyRoom"])
+            rows, stats = search.search_reddit_archive(session, "home decor", cutoff, rejected, subs=["DesignMyRoom"])
+        from urllib.parse import parse_qs, urlparse
+        fallback_params = parse_qs(urlparse(session.calls[2]).query)
+        self.assertNotIn("after", fallback_params)
+        self.assertNotIn("sort_type", fallback_params)
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["title"], "Small home budget: how would you spend on decor?")
         self.assertEqual(stats["per_subreddit"][0]["mode"], "newest_fallback")
