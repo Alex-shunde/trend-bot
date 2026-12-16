@@ -75,26 +75,27 @@ jobs:
             echo "No changes"
           else
             git commit -m "consumer search task ${{ github.run_id }}"
-            for attempt in 1 2 3; do
-              git fetch origin main
-              if git rebase origin/main; then
-                if git push; then exit 0; fi
-              else
-                # 上一次运行刚改过同一批 output 文件：冲突时以本次运行结果为准
-                for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json; do
-                  if git checkout --theirs -- "$f" 2>/dev/null; then
-                    git add "$f"
-                    echo "Resolved conflict with this run's result: $f"
-                  fi
-                done
-                if ! GIT_EDITOR=true git rebase --continue; then
-                  git rebase --abort || true
+            # A feature-branch run must push only to its own branch. Rebasing a
+            # shallow feature checkout onto main can manufacture add/add conflicts.
+            if [ "${GITHUB_REF_NAME}" != "main" ]; then
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            else
+              for attempt in 1 2 3; do
+                git fetch --unshallow origin main 2>/dev/null || git fetch origin main
+                if git rebase FETCH_HEAD; then
+                  if git push origin HEAD:main; then exit 0; fi
+                else
+                  # Keep this run's complete outputs when concurrent main runs collide.
+                  for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json; do
+                    if git checkout --theirs -- "$f" 2>/dev/null; then git add "$f"; fi
+                  done
+                  if ! GIT_EDITOR=true git rebase --continue; then git rebase --abort || true; fi
                 fi
-              fi
-              echo "Push race on attempt $attempt; retrying"
-              sleep 3
-            done
-            exit 1
+                echo "Push race on attempt $attempt; retrying"
+                sleep 3
+              done
+              exit 1
+            fi
           fi
       - name: Purge CDN cache
         if: always()
