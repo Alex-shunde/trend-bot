@@ -362,6 +362,50 @@ def preserve_publication_precision(candidate: dict, record: dict) -> dict:
     return record
 
 
+def search_youtube_api(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
+    """Optional YouTube Data API v3 adapter; publishedAt is returned by the platform."""
+    api_key = os.getenv("YOUTUBE_API_KEY", "").strip()
+    if not api_key:
+        return [], {"candidate_count": 0, "errors": [], "request_samples": []}
+    params = {"part":"snippet","type":"video","order":"date","maxResults":50,
+              "q":keyword,"publishedAfter":cutoff.strftime("%Y-%m-%dT%H:%M:%SZ"),"key":api_key}
+    url = "https://www.googleapis.com/youtube/v3/search?" + urlencode(params)
+    rows = []
+    try:
+        response = session.get(url, timeout=30, headers={"Accept":"application/json"})
+        response.raise_for_status()
+        nodes = response.json().get("items", [])
+        for item in nodes:
+            snippet = item.get("snippet") or {}
+            video_id = (item.get("id") or {}).get("videoId")
+            title = clean(snippet.get("title") or "")
+            description = clean(snippet.get("description") or "")
+            published = snippet.get("publishedAt") or ""
+            published_dt = parse_published(published)
+            if not video_id or not title or not published_dt:
+                rejected["invalid"] += 1
+                continue
+            if published_dt < cutoff:
+                rejected["outside_period"] += 1
+                continue
+            if not is_relevant(keyword, title, description):
+                rejected["irrelevant"] += 1
+                continue
+            link = "https://www.youtube.com/watch?v=" + video_id
+            rows.append({"platform":"youtube","title":title,"url":link,
+                         "canonical_url":normalize_url(link),"published_at":published,
+                         "published_date_precision":"exact","published_label":published,
+                         "source_provider":"youtube_data_api_v3","collection_mode":"native_api",
+                         "raw_text":description})
+        return rows, {"candidate_count":len(nodes),"errors":[],
+                      "request_samples":[{"engine":"youtube_data_api_v3",
+                                          "http_status":getattr(response,"status_code",200),
+                                          "feed_titles":[x["title"][:120] for x in rows[:5]]}]}
+    except (requests.RequestException, ValueError, TypeError) as exc:
+        return [], {"candidate_count":0,"errors":["youtube_data_api_v3: "+str(exc)[:180]],
+                    "request_samples":[]}
+
+
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
     url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
@@ -418,6 +462,8 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                              "canonical_url": canonical, "published_at": published_value,
                              "published_label": age,
                              "published_date_precision": published_precision,
+                             "source_provider": "youtube_public_search_page",
+                             "collection_mode": "native_public_page",
                              "raw_text": description})
         samples = [row["title"][:160] for row in rows[:5]]
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
@@ -559,7 +605,7 @@ def search_reddit_archive(session: requests.Session, keyword: str, cutoff: datet
         # 1) 服务端关键词检索
         batch, query_error = _archive_request(session, {
             "subreddit": sub, "query": keyword, "limit": page_size, "sort": "desc",
-            "sort_type": "created_utc", "after": int(cutoff.timestamp()), "fields": ARCHIVE_FIELDS,
+            "after": cutoff.strftime("%Y-%m-%dT%H:%M:%SZ"), "fields": ARCHIVE_FIELDS,
         })
         if batch is not None:
             pages += 1
@@ -573,10 +619,11 @@ def search_reddit_archive(session: requests.Session, keyword: str, cutoff: datet
             cursor = None
             for _ in range(max_pages):
                 params = {"subreddit": sub, "limit": page_size, "sort": "desc",
-                          "sort_type": "created_utc", "after": int(cutoff.timestamp()),
                           "fields": ARCHIVE_FIELDS}
+                # Avoid timeout on active subreddits: fetch newest rows, then enforce
+                # the cutoff locally while paging backward with the before cursor.
                 if cursor:
-                    params["before"] = cursor
+                    params["before"] = datetime.fromtimestamp(cursor, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
                 batch, page_error = _archive_request(session, params)
                 if batch is None:
                     error = page_error or error
@@ -588,7 +635,7 @@ def search_reddit_archive(session: requests.Session, keyword: str, cutoff: datet
                     if accept(row, sub, strict=True):
                         got += 1
                 oldest = min(float(r.get("created_utc") or 0) for r in batch)
-                cursor = int(oldest)
+                cursor = oldest
                 if len(batch) < page_size or oldest <= cutoff.timestamp():
                     break
                 if time.time() - started > budget_seconds:
@@ -830,58 +877,101 @@ class YouComMCPClient:
 
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    rows, errors, rejected_samples, request_samples = [], [], [], []
-    candidates = 0
-    seen_platform_urls = set()
-    # Search-index adapters are discovery fallbacks, not native platform APIs.
-    providers = [("google","https://www.google.com/search",{"num":"20","filter":"0"}),
-                 ("bing","https://www.bing.com/search",{}),
-                 ("duckduckgo_lite","https://lite.duckduckgo.com/lite/",{}),
-                 ("bing_rss","https://www.bing.com/search",{"format":"rss"})]
-    platform_terms = {"reddit":"reddit forum discussion experience","facebook":"facebook group post discussion","tiktok":"tiktok video creator","youtube":"youtube video","instagram":"instagram post reel","pinterest":"pinterest pin ideas"}
-    path_terms={"facebook":"(inurl:posts OR inurl:permalink OR inurl:videos OR inurl:reel)","tiktok":"inurl:video","instagram":"(inurl:p OR inurl:reel)","pinterest":"inurl:pin","reddit":"inurl:comments","youtube":"(inurl:watch OR inurl:shorts)"}
+    """Public search-index adapter; final URLs must pass platform-specific path validation."""
+    rows, errors, rejected_samples, request_samples, provider_outcomes = [], [], [], [], []
+    candidate_count, seen = 0, set()
+
+    def accept(node, provider):
+        nonlocal candidate_count
+        candidate_count += 1
+        title = clean(node.get("title") or "")
+        link = node.get("url") or node.get("link") or ""
+        desc = clean(node.get("content") or node.get("description") or node.get("snippet") or "")
+        if not title or not link:
+            rejected["invalid"] += 1
+            return
+        if not belongs_to_platform(link, domains) or not is_platform_content_url(name, link):
+            rejected["wrong_platform_domain"] += 1
+            if len(rejected_samples) < 8:
+                rejected_samples.append({"engine":provider,"title":title[:140],"resolved_url":link[:400]})
+            return
+        if not is_relevant(keyword, title, desc):
+            rejected["irrelevant"] += 1
+            return
+        published = node.get("published_date") or node.get("published_at") or node.get("published") or ""
+        published_dt = parse_published(published)
+        if published_dt and published_dt < cutoff:
+            rejected["outside_period"] += 1
+            return
+        canonical = normalize_url(link)
+        if canonical and canonical not in seen:
+            seen.add(canonical)
+            rows.append({"platform":name,"title":title,"url":link,"canonical_url":canonical,
+                         "published_at":published,
+                         "published_date_precision":"search_index_estimate" if published_dt else "unknown",
+                         "source_provider":provider,"collection_mode":"public_search_index","raw_text":desc})
+
+    # Optional domain-restricted search index adapter, not native Meta/TikTok/Pinterest API access.
+    tavily_key = os.getenv("TAVILY_API_KEY", "").strip()
+    if tavily_key:
+        try:
+            response = session.post("https://api.tavily.com/search",
+                json={"query":keyword,"search_depth":"advanced","max_results":20,
+                      "include_domains":domains,"include_domains_mode":"restrict",
+                      "start_date":cutoff.strftime("%Y-%m-%d")},
+                headers={"Authorization":"Bearer "+tavily_key,"Content-Type":"application/json"},
+                timeout=35)
+            response.raise_for_status()
+            nodes = response.json().get("results", [])
+            before = len(rows)
+            for node in nodes: accept(node,"tavily_public_index")
+            provider_outcomes.append({"provider":"tavily","status":"success" if len(rows)>before else "no_qualified_results",
+                                      "candidate_count":len(nodes),"count":len(rows)-before})
+            request_samples.append({"engine":"tavily","http_status":getattr(response,"status_code",200),
+                                    "feed_titles":[x["title"][:120] for x in rows[before:before+5]]})
+        except (requests.RequestException,ValueError,TypeError) as exc:
+            errors.append("tavily: "+str(exc)[:160])
+            provider_outcomes.append({"provider":"tavily","status":"blocked_or_failed","error":str(exc)[:160]})
+    else:
+        provider_outcomes.append({"provider":"tavily","status":"not_configured"})
+
+    # Keep Google as no-key fallback. Bing/RSS and DuckDuckGo Lite are disabled:
+    # recent real runs returned unrelated redirects/spam pages and empty 202 responses.
     for domain in domains:
-        query = f"site:{domain} {path_terms.get(name, '')} {keyword} {platform_terms.get(name, name)}".strip()
-        for engine, endpoint, extra in providers:
-            separator = "&" if "?" in endpoint else "?"
-            request_url = endpoint + separator + urlencode({"q": query, **extra})
-            try:
-                rows_before_engine = len(rows)
-                response = session.get(request_url, timeout=18, headers={"User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36","Accept-Language":"en-US,en;q=0.9"})
-                response.raise_for_status()
-                feed_items = parse_engine_results(response, engine)
-                if len(request_samples) < 15:
-                    request_samples.append({"engine": engine, "http_status": getattr(response, "status_code", None), "content_type": getattr(response, "headers", {}).get("Content-Type", ""), "request_url": request_url[:700], "response_url": getattr(response, "url", "")[:700], "feed_titles": [x.get("title", "")[:120] for x in feed_items[:3]]})
-                for node in feed_items:
-                    candidates += 1
-                    title, raw_link = node.get("title", ""), node.get("link", "")
-                    link = resolve_search_result_url(session, raw_link)
-                    description, published = node.get("description", ""), node.get("published", "")
-                    if not title or not link:
-                        rejected["invalid"] += 1
-                        continue
-                    if not belongs_to_platform(link, domains) or not is_platform_content_url(name, link):
-                        rejected["wrong_platform_domain"] += 1
-                        if len(rejected_samples) < 8:
-                            rejected_samples.append({"engine": engine, "title": title[:140], "raw_url": raw_link[:400], "resolved_url": link[:400], "resolved_host": urlparse(link).hostname or ""})
-                        continue
-                    if not is_relevant(keyword, title, description):
-                        rejected["irrelevant"] += 1
-                        continue
-                    published_dt = parse_published(published)
-                    if published_dt and published_dt < cutoff:
-                        rejected["outside_period"] += 1
-                        continue
-                    canonical_url = normalize_url(link)
-                    if canonical_url and canonical_url not in seen_platform_urls:
-                        seen_platform_urls.add(canonical_url)
-                        rows.append({"platform": name, "title": title, "url": link, "canonical_url": canonical_url, "published_at": published, "raw_text": description})
-                    elif canonical_url:
-                        rejected["duplicate"] += 1
-            except (requests.RequestException, ET.ParseError, ValueError) as exc:
-                errors.append(f"{engine}: {str(exc)[:150]}")
-            if len(rows)>rows_before_engine: break
-    return rows, {"candidate_count": candidates, "errors": errors, "rejected_samples": rejected_samples, "request_samples": request_samples}
+        if rows:
+            break
+        query = f"site:{domain} {keyword}"
+        request_url = "https://www.google.com/search?" + urlencode({"q":query,"num":"20","filter":"0"})
+        try:
+            response = session.get(request_url,timeout=20,headers={
+                "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
+                "Accept-Language":"en-US,en;q=0.9"})
+            response.raise_for_status()
+            body = getattr(response,"text","") or ""
+            lower = body.casefold()
+            if not body or any(flag in lower for flag in ("unusual traffic","our systems have detected","captcha")):
+                provider_outcomes.append({"provider":"google","status":"blocked",
+                                          "http_status":getattr(response,"status_code",200)})
+                errors.append("google: challenge/empty response")
+                continue
+            nodes = parse_google_results(response)
+            before = len(rows)
+            for node in nodes: accept(node,"google_public_index")
+            provider_outcomes.append({"provider":"google",
+                "status":"success" if len(rows)>before else "no_qualified_results",
+                "http_status":getattr(response,"status_code",200),
+                "candidate_count":len(nodes),"count":len(rows)-before})
+            request_samples.append({"engine":"google","http_status":getattr(response,"status_code",200),
+                                    "request_url":request_url[:500],
+                                    "feed_titles":[x.get("title","")[:120] for x in nodes[:5]]})
+            if rows: break
+        except (requests.RequestException,ValueError) as exc:
+            errors.append("google: "+str(exc)[:160])
+            provider_outcomes.append({"provider":"google","status":"blocked_or_failed","error":str(exc)[:160]})
+    usable = any(x.get("status") in ("success","no_qualified_results") for x in provider_outcomes)
+    return rows, {"candidate_count":candidate_count,"errors":errors,"rejected_samples":rejected_samples,
+                  "request_samples":request_samples,"providers":provider_outcomes,
+                  "usable_provider":usable,"collection_mode":"public_search_index"}
 
 
 def load_recent_cached_results(keyword: str, platform: str, now: datetime, seen_urls: set[str], max_age_hours: int = 24) -> tuple[list[dict], str]:
@@ -953,18 +1043,22 @@ def run() -> dict:
     you_client = YouComMCPClient(session)
     you_rows_by_platform = {name: [] for name in DOMAINS}
     you_request_sample = {}
-    try:
-        you_client.initialize()
-        you_init_error = ""
-        all_domains = list(dict.fromkeys(domain for values in DOMAINS.values() for domain in values))
-        you_all_rows, you_global_stats = you_client.search(keyword, all_domains, cutoff, {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0})
-        for row in you_all_rows:
-            you_rows_by_platform[row["platform"]].append(row)
-        you_request_sample = (you_global_stats.get("request_samples") or [{}])[0]
+    if os.getenv("ENABLE_YOU_MCP", "false").strip().lower() in ("1","true","yes"):
+        try:
+            you_client.initialize()
+            all_domains = list(dict.fromkeys(domain for values in DOMAINS.values() for domain in values))
+            you_all_rows, you_global_stats = you_client.search(keyword, all_domains, cutoff, {"wrong_platform_domain":0,"irrelevant":0,"duplicate":0,"invalid":0,"outside_period":0})
+            for row in you_all_rows:
+                row["source_provider"] = row.get("source_provider") or "you_com_public_index"
+                row["collection_mode"] = "public_search_index"
+                you_rows_by_platform[row["platform"]].append(row)
+            you_request_sample = (you_global_stats.get("request_samples") or [{}])[0]
+            you_search_error = ""
+        except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
+            you_search_error = str(exc)[:180]
+    else:
         you_search_error = ""
-    except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
-        you_init_error = str(exc)[:180]
-        you_search_error = you_init_error
+        you_request_sample = {"engine":"you.com_mcp","status":"disabled_by_default"}
     items = []
     sources = []
     seen_urls = set()
@@ -983,7 +1077,10 @@ def run() -> dict:
             stats["errors"].extend(native_stats.get("errors", []))
             stats["request_samples"].extend(native_stats.get("request_samples", []))
         elif name == "youtube":
-            native_rows, native_stats = search_youtube(session, keyword, cutoff, rejected)
+            if os.getenv("YOUTUBE_API_KEY", "").strip():
+                native_rows, native_stats = search_youtube_api(session, keyword, cutoff, rejected)
+            else:
+                native_rows, native_stats = search_youtube(session, keyword, cutoff, rejected)
             candidates.extend(native_rows)
             stats["candidate_count"] += native_stats.get("candidate_count", 0)
             stats["errors"].extend(native_stats.get("errors", []))
@@ -1035,28 +1132,77 @@ def run() -> dict:
                 "note": meta.get("note", "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"),
             }
             preserve_publication_precision(candidate, record)
-            for extra_key in ("subreddit", "author", "source_provider"):
+            record["source_provider"] = (candidate.get("source_provider") or meta.get("source_provider")
+                                         or ("arctic_shift_archive" if name == "reddit" else "unknown_public_source"))
+            record["collection_mode"] = (candidate.get("collection_mode") or
+                                         ("native_public_archive" if name == "reddit" else
+                                          ("native_public_page" if name == "youtube" else "public_search_index")))
+            for extra_key in ("subreddit", "author"):
                 if meta.get(extra_key):
                     record[extra_key] = meta[extra_key]
             items.append(record)
             added += 1
         errors = stats["errors"]
+        providers = list(stats.get("providers") or indexed_stats.get("providers") or [])
         if stats.get("unavailable"):
             status = "未配置公开检索接口"
-        elif errors and added:
+        elif added and errors:
             status = "部分结果"
         elif added:
             status = "成功"
+        elif providers and not any(x.get("status") in ("success","no_qualified_results") for x in providers):
+            status = "搜索源受限"
+        elif errors and not stats.get("usable_provider"):
+            status = "搜索源受限"
         elif errors:
             status = "搜索失败"
         else:
             status = "无合格结果"
+        platform_rows = [x for x in items if x.get("platform") == name]
+        exact_count = sum(1 for x in platform_rows if x.get("published_at") and
+                          x.get("published_date_precision","exact") not in
+                          ("relative_estimate","estimated","approximate","search_index_estimate","unknown"))
+        estimated_count = sum(1 for x in platform_rows if x.get("published_at") and
+                              x.get("published_date_precision") in
+                              ("relative_estimate","estimated","approximate","search_index_estimate"))
+        undated_count = sum(1 for x in platform_rows if not x.get("published_at"))
+        native_rows = [x for x in platform_rows if str(x.get("collection_mode","")).startswith("native")]
+        native_count = len(native_rows)
+        native_provider_counts = {}
+        for row in native_rows:
+            provider_name = row.get("source_provider") or "unknown_native_source"
+            native_provider_counts[provider_name] = native_provider_counts.get(provider_name, 0) + 1
+        known_provider_names = {x.get("provider") for x in providers}
+        for provider_name, provider_count in native_provider_counts.items():
+            if provider_name not in known_provider_names:
+                providers.append({"provider":provider_name,"status":"success","count":provider_count,
+                                  "collection_mode":next((x.get("collection_mode") for x in native_rows
+                                                          if x.get("source_provider") == provider_name),"native")})
+        source_modes = {str(x.get("collection_mode") or "") for x in platform_rows}
+        if native_count and added > native_count:
+            collection_mode = "mixed"
+        elif source_modes == {"native_public_archive"}:
+            collection_mode = "public_archive"
+        elif source_modes == {"native_public_page"}:
+            collection_mode = "public_page"
+        elif source_modes == {"native_api"}:
+            collection_mode = "native_api"
+        elif source_modes and all(x.startswith("native") for x in source_modes):
+            collection_mode = "native_multi"
+        elif source_modes:
+            collection_mode = "public_search_index"
+        else:
+            collection_mode = "public_search_index"
         sources.append({
-            "source": name, "status": status, "count": added,
-            "candidate_count": stats["candidate_count"],
-            "rejected_samples": stats["rejected_samples"],
-            "request_samples": stats["request_samples"],
-            "note": ("该平台暂无稳定、免登录的公开检索接口；未用其他网站结果冒充平台内容。" if stats.get("unavailable") else ("; ".join(errors) if errors else "仅保留平台原生公开结果并进行关键词与时间校验")),
+            "source":name,"status":status,"count":added,"candidate_count":stats["candidate_count"],
+            "collection_mode":collection_mode,
+            "native_count":native_count,"search_index_count":max(0,added-native_count),
+            "exact_date_count":exact_count,"estimated_date_count":estimated_count,"undated_count":undated_count,
+            "providers":providers,"rejected_samples":stats["rejected_samples"],
+            "request_samples":stats["request_samples"],
+            "note":("; ".join(errors) if errors else
+                    ("本平台没有取得合格公开内容；这不代表市场没有需求。" if not added else
+                     "结果通过平台域名与内容路径校验；搜索索引发现不等于平台原生 API。")),
         })
 
     # Cache reuse is opt-in only; default tasks never represent old rows as live.
@@ -1109,8 +1255,14 @@ def run() -> dict:
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Reddit public archive API and YouTube public search page as native public sources; Google HTML, Bing HTML/RSS and DuckDuckGo Lite as public search-index fallbacks; strict platform-native URL/path validation; ISO dates only when parseable; cache disabled by default; global URL deduplication; autocomplete is a separate search-intent layer.",
-        "freshness_policy": {"generated_at":generated_at,"cache_enabled":allow_cache,"undated_excluded_from_time_windows":True,"published_at_format":"ISO-8601 UTC or empty string"},
+        "method": "Reddit public archive API and YouTube Data API v3 (when YOUTUBE_API_KEY is set) or public YouTube search page; Tavily (when TAVILY_API_KEY is set) and Google HTML are public search-index fallbacks; strict platform-native URL/path validation; index dates and relative YouTube dates remain estimated; undated records are excluded from verified trend windows; cache disabled by default; autocomplete is a separate search-intent layer.",
+        "freshness_policy": {"generated_at":generated_at,"cache_enabled":allow_cache,
+                             "undated_excluded_from_time_windows":True,
+                             "estimated_dates_excluded_from_verified_growth":True,
+                             "published_at_format":"ISO-8601 UTC or empty string",
+                             "configured_optional_adapters":{"tavily":bool(os.getenv("TAVILY_API_KEY")),
+                                                              "youtube_data_api_v3":bool(os.getenv("YOUTUBE_API_KEY")),
+                                                              "you_com_mcp":os.getenv("ENABLE_YOU_MCP","false").lower() in ("1","true","yes")}},
     }
 
     os.makedirs("output/consumer/tasks", exist_ok=True)

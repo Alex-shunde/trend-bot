@@ -65,6 +65,9 @@ jobs:
           SEARCH_PERIOD_DAYS: ${{ github.event.inputs.period || '30' }}
           SEARCH_TASK_ID: ${{ github.run_id }}
           SEARCH_ALLOW_CACHE: "false"
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          ENABLE_YOU_MCP: "false"
         run: python search_consumer_task.py
       - name: Commit task result
         run: |

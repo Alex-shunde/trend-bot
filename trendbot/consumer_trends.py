@@ -6,7 +6,14 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 STOP=set("""a about after again all also am an and any are as at be been before being between both but by can could did do does doing down during each few for from get got had has have he her here him his how i if in into is it its just me more most my new no nor not now of off on once only or other our out over own same she should so some such than that the their them then there these they this those through to too under until up very was we were what when where which while who why will with would you your s t ve re ll""".split())
 GENERIC=set("home house room space decor decoration ideas thing things stuff look style product products item items something".split())
-NOISE={"a lot","a lot of","kind of","sort of","not sure","no idea","want to","i want","i love","i think","i have","have a","into a","the room","the space","a little","lot of","there is","there are","it is","this is","what is","how to","how do","can you","do you","does it","would be","could be","should be","need to","going to","moved into","looking for"}
+NOISE={"a lot","a lot of","kind of","sort of","not sure","no idea","want to","i want","i love","i think","i have","have a","into a","the room","the space","a little","lot of","there is","there are","it is","this is","what is","how to","how do","can you","do you","does it","would be","could be","should be","need to","going to","moved into","looking for","need help","love to hear","feel like","any ideas","need some","help me","home was built","s bathroom"}
+BRAND_PHRASES=("home depot","home decorators collection","glacier bay","style selections","hampton bay","allen roth","lowes","lowe s","ikea","wayfair","walmart","target","kohler","moen","delta faucet","american standard")
+BRAND_NGRAMS=set()
+for phrase in BRAND_PHRASES:
+    words=phrase.split()
+    for n in range(1,min(4,len(words))+1):
+        for i in range(len(words)-n+1):
+            BRAND_NGRAMS.add(" ".join(words[i:i+n]))
 VOCAB={
  "style_or_aesthetic":set("modern farmhouse rustic minimalist boho vintage coastal industrial maximalist cottagecore scandinavian".split()),
  "material_or_finish":set("wood wooden metal brass ceramic glass marble stone rattan wicker linen cotton velvet acrylic matte glossy".split()),
@@ -32,6 +39,7 @@ def _category(term):
 def _good(tokens):
     phrase=" ".join(tokens)
     if len(tokens)<2 or len(tokens)>4 or phrase in NOISE:return False
+    if phrase in BRAND_NGRAMS or any(len(token)==1 for token in tokens):return False
     if any(phrase.startswith(x+" ") for x in NOISE):return False
     if tokens[0] in STOP or tokens[-1] in STOP:return False
     if all(x in GENERIC for x in tokens):return False
@@ -77,6 +85,12 @@ def build_snapshot(payload):
             platforms[name]={
                 "status":source.get("status") or "unknown",
                 "candidate_count":int(source.get("candidate_count") or 0),
+                "collection_mode":source.get("collection_mode") or "unknown",
+                "providers":source.get("providers") or [],
+                "native_count":int(source.get("native_count") or 0),
+                "search_index_count":int(source.get("search_index_count") or 0),
+                "exact_date_count":int(source.get("exact_date_count") or 0),
+                "estimated_date_count":int(source.get("estimated_date_count") or 0),
                 "live_count":0,"cached_count":0,"dated_count":0,
                 "estimated_dated_count":0,"undated_count":0,
                 "latest_published_at":"","latest_estimated_published_at":"",
@@ -100,7 +114,7 @@ def build_snapshot(payload):
             row["live_count"]+=1
         published=_dt(item.get("published_at"))
         precision=str(item.get("published_date_precision") or "exact").lower()
-        is_estimated=precision in ("relative_estimate","estimated","approximate")
+        is_estimated=precision in ("relative_estimate","estimated","approximate","search_index_estimate")
         if published:
             if is_estimated:
                 estimated+=1

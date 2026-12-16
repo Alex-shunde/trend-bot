@@ -28,14 +28,26 @@ class FakeSession:
     def __init__(self, responses):
         self.responses = list(responses)
         self.headers = {}
+        self.calls = []
 
     def get(self, url, timeout=25, **kwargs):
+        self.calls.append(url)
         if not self.responses:
             raise AssertionError("Unexpected additional HTTP request")
         item = self.responses.pop(0)
         if isinstance(item, Exception):
             raise item
         return item if isinstance(item, FakeResponse) else FakeResponse(item)
+
+class FakeTavilySession:
+    def __init__(self, body):
+        self.body = body
+        self.headers = {}
+        self.calls = []
+
+    def post(self, url, json=None, headers=None, timeout=35):
+        self.calls.append({"url":url,"json":json,"headers":headers})
+        return FakeResponse(self.body.encode("utf-8"))
 
 
 def rss(items):
@@ -102,6 +114,8 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["platform"], "youtube")
         self.assertIn("youtube.com/watch", rows[0]["url"])
+        self.assertEqual(rows[0]["source_provider"], "youtube_public_search_page")
+        self.assertEqual(rows[0]["collection_mode"], "native_public_page")
 
 
     def test_platform_host_validation_rejects_lookalike_domain(self):
@@ -161,23 +175,26 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(target["signal_strength"], "cross_platform_evidence")
 
     def test_search_platform_filters_domain_relevance_and_date(self):
-        old = (datetime.now(timezone.utc) - timedelta(days=180)).strftime("%a, %d %b %Y %H:%M:%S GMT")
-        recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
-        xml = rss([
-            ("Removable wall hooks for renters", "https://www.reddit.com/r/home/comments/a/removable-wall-hooks?utm_source=x", "A useful removable wall hooks discussion", recent),
-            ("Removable wall hooks", "https://reddit.com.example.org/r/a", "Looks similar but wrong host", recent),
-            ("Party art ideas", "https://reddit.com/r/home/comments/b/irrelevant", "Irrelevant to the keyword", recent),
-            ("Removable wall hooks old", "https://reddit.com/r/home/comments/c/old", "Old result", old),
-        ])
-        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
-        rows, stats = search.search_platform(
-            FakeSession([xml] * 2), "reddit", ["reddit.com"], "removable wall hooks",
-            datetime.now(timezone.utc)-timedelta(days=30), rejected
-        )
-        self.assertEqual(len(rows), 1)
-        self.assertEqual(stats["candidate_count"], 4)
-        self.assertEqual(rejected["wrong_platform_domain"], 1)
-        self.assertEqual(rejected["outside_period"], 1)
+        old = (datetime.now(timezone.utc) - timedelta(days=180)).isoformat()
+        recent = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+        body = json.dumps({"results":[
+            {"title":"Removable wall hooks for renters","url":"https://www.reddit.com/r/home/comments/a/removable-wall-hooks","content":"A useful removable wall hooks discussion","published_date":recent},
+            {"title":"Removable wall hooks","url":"https://reddit.com.example.org/r/a","content":"Looks similar but wrong host","published_date":recent},
+            {"title":"Party art ideas","url":"https://reddit.com/r/home/comments/b/irrelevant","content":"Irrelevant to the keyword","published_date":recent},
+            {"title":"Removable wall hooks old","url":"https://reddit.com/r/home/comments/c/old","content":"Old result","published_date":old},
+        ]})
+        rejected = {"wrong_platform_domain":0,"irrelevant":0,"duplicate":0,"invalid":0,"outside_period":0}
+        session = FakeTavilySession(body)
+        cutoff = datetime.now(timezone.utc)-timedelta(days=30)
+        with patch.dict(os.environ, {"TAVILY_API_KEY":"test-key"}, clear=False):
+            rows, stats = search.search_platform(session, "reddit", ["reddit.com"],
+                                                 "removable wall hooks", cutoff, rejected)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(stats["candidate_count"],4)
+        self.assertEqual(rows[0]["source_provider"],"tavily_public_index")
+        self.assertEqual(rows[0]["published_date_precision"],"search_index_estimate")
+        self.assertEqual(rejected["wrong_platform_domain"],1)
+        self.assertEqual(rejected["outside_period"],1)
 
     def test_run_writes_category_free_payload_and_cross_platform_signal_for_valid_results(self):
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
@@ -230,10 +247,14 @@ class ConsumerSearchTests(unittest.TestCase):
             {"id": "a5", "title": "Home decor from last year", "selftext": "home decor", "created_utc": recent - 90 * 86400, "subreddit": "HomeDecorating"},
         ]}
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
+        session = FakeSession([FakeResponse(json.dumps(payload).encode())])
         with patch.object(search.time, "sleep", return_value=None):
-            rows, stats = search.search_reddit_archive(
-                FakeSession([FakeResponse(json.dumps(payload).encode())]),
-                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["HomeDecorating"])
+            rows, stats = search.search_reddit_archive(session, "home decor", cutoff, rejected, subs=["HomeDecorating"])
+        from urllib.parse import parse_qs, urlparse
+        params = parse_qs(urlparse(session.calls[0]).query)
+        self.assertNotIn("sort_type", params)
+        self.assertEqual(params["after"][0], cutoff.strftime("%Y-%m-%dT%H:%M:%SZ"))
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["platform"], "reddit")
         self.assertIn("/r/HomeDecorating/comments/a1/", rows[0]["url"])
@@ -261,10 +282,14 @@ class ConsumerSearchTests(unittest.TestCase):
              "created_utc": recent, "score": 1, "num_comments": 0, "subreddit": "DesignMyRoom", "author": "u3", "over_18": False},
         ]}).encode())
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        session = FakeSession([limited, limited, newest])
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
         with patch.object(search.time, "sleep", return_value=None):
-            rows, stats = search.search_reddit_archive(
-                FakeSession([limited, limited, newest]),
-                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["DesignMyRoom"])
+            rows, stats = search.search_reddit_archive(session, "home decor", cutoff, rejected, subs=["DesignMyRoom"])
+        from urllib.parse import parse_qs, urlparse
+        fallback_params = parse_qs(urlparse(session.calls[2]).query)
+        self.assertNotIn("after", fallback_params)
+        self.assertNotIn("sort_type", fallback_params)
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["title"], "Small home budget: how would you spend on decor?")
         self.assertEqual(stats["per_subreddit"][0]["mode"], "newest_fallback")
