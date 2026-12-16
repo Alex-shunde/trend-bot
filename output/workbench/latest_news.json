@@ -1,6 +1,156 @@
 {
   "items": [
     {
+      "title": "24家店铺被击中！7幅魔幻画作发起TRO！",
+      "source": "雨果网",
+      "date": "2026-12-16",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.cifnews.com/article/190695",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-16",
+      "fit_score": 5,
+      "fit_tags": [
+        "tro",
+        "店铺"
+      ],
+      "relevant": true,
+      "author": ""
+    },
+    {
+      "title": "亚马逊的新战略，如何重构卖家的供应链管理方式？",
+      "source": "雨果网",
+      "date": "2026-12-16",
+      "category": "平台政策",
+      "summary": "跨境物流环节的定位悄然改变。",
+      "link": "https://www.cifnews.com/article/190694",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-16",
+      "fit_score": 8,
+      "fit_tags": [
+        "亚马逊",
+        "供应链",
+        "卖家"
+      ],
+      "relevant": true,
+      "author": ""
+    },
+    {
+      "title": "千万众筹之后，一把中国椅子如何跨过美国的“最后一公里”？",
+      "source": "雨果网",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "三年“狂奔”",
+      "link": "https://www.cifnews.com/article/190693",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-16",
+      "fit_score": 6,
+      "fit_tags": [
+        "美国",
+        "中国"
+      ],
+      "relevant": true,
+      "author": "雨果网的朋友们"
+    },
+    {
+      "title": "亚马逊新人手里压着上千套库存、日销才1套，明年销量目标和备货计划到底该怎么定？",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 8 个回复 · 1189 次浏览",
+      "link": "https://www.wearesellers.com/question/127427",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 7,
+      "fit_tags": [
+        "亚马逊",
+        "库存",
+        "备货"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "实操案例拆解-Listing优化篇三：以抹茶类目为例，用MCP结合市场及链接基本情况汇总分析",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "平台政策",
+      "summary": "社区讨论 · Amazon · 5 个回复 · 2070 次浏览",
+      "link": "https://www.wearesellers.com/question/127402",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 6,
+      "fit_tags": [
+        "listing"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "# 运营案例分析 # 美国咖啡机红海类目｜9 月中上架、10.18 启动起量、11.11 拿下 BS，前台 3K + 销量，拆解推广节奏……之前看到其他变体也绑过几千的评论去推广过，这些链接是靠僵尸链接的评论去合并的吗？",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Amazon · 5 个回复 · 3122 次浏览",
+      "link": "https://www.wearesellers.com/question/127363",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 6,
+      "fit_tags": [
+        "美国",
+        "销量"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "各位大佬我是一名在校做Temu的学生，用5万做Temu庭院家具全托管。现在5个品每天出20-40单、每单利润3-5元，怎么进一步优化选品、推品和备货？",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Temu · 6 个回复 · 878 次浏览",
+      "link": "https://www.wearesellers.com/question/127430",
+      "importance": "重要",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 4,
+      "fit_tags": [
+        "利润",
+        "备货"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "对话美客多Nicola：工厂型、品牌型卖家入局拉美的三种高效路径",
+      "source": "雨果网",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "雨果跨境对话美客多托管业务中国区负责人Nicola",
+      "link": "https://www.cifnews.com/article/190666",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
+      "fit_score": 4,
+      "fit_tags": [
+        "卖家",
+        "工厂"
+      ],
+      "relevant": true,
+      "author": "雨果快报"
+    },
+    {
+      "title": "对话美客多Thomaz：从进入拉美到深耕拉美，中国卖家如何走向长期增长？",
+      "source": "雨果网",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "雨果跨境对话美客多跨境业务中国区负责人Thomaz",
+      "link": "https://www.cifnews.com/article/190663",
+      "importance": "重要",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
+      "fit_score": 4,
+      "fit_tags": [
+        "中国",
+        "卖家"
+      ],
+      "relevant": true,
+      "author": "雨果快报"
+    },
+    {
       "title": "亚马逊宠物绝育服侵权，发明专利中立评估程序（APEX）已发起",
       "source": "雨果网",
       "date": "2026-12-15",
@@ -34,55 +184,37 @@
       "author": "Yiju谈跨境"
     },
     {
-      "title": "亚马逊2027年新卖家资质审核流程升级",
-      "source": "雨果网",
+      "title": "亚马逊发布2027年出口跨境电商增长全战略 成立“AI应用孵化中心”",
+      "source": "亿邦动力",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "亚马逊2027年新卖家资质审核流程升级",
-      "link": "https://www.cifnews.com/article/190684",
+      "summary": "12月15日，2026亚马逊全球开店跨境峰会在厦门国际会展中心开幕。峰会期间，亚马逊全球开店正式发布了“开售即全球（Global from Day One, GfD）”2027年出口跨境电商增长全战略。",
+      "link": "https://www.ebrun.com/20261215/728637.shtml",
       "importance": "重要",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
-      "fit_score": 5,
-      "fit_tags": [
-        "亚马逊",
-        "卖家"
-      ],
-      "relevant": true,
-      "author": "小黄银站外推广"
-    },
-    {
-      "title": "什么情况下，美国公司适合聘请一位兼职CFO？",
-      "source": "雨果网",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "从现金流管理到融资、业务扩张，越来越复杂的经营决策对美国中小企业的财务团队提出了新的要求。",
-      "link": "https://www.cifnews.com/article/190681",
-      "importance": "重要",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
-      "fit_score": 4,
-      "fit_tags": [
-        "美国"
-      ],
-      "relevant": true,
-      "author": "Sheng老师跨境财税"
-    },
-    {
-      "title": "亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
-      "source": "雨果网",
-      "date": "2026-12-15",
-      "category": "平台政策",
-      "summary": "亚马逊全球开店亚太区创新中心首个“AI应用孵化中心”正式成立",
-      "link": "https://www.cifnews.com/article/190680",
-      "importance": "重要",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
       "fit_score": 7,
       "fit_tags": [
         "亚马逊",
         "出口",
         "跨境"
       ],
-      "relevant": true,
-      "author": "雨果跨境编辑部"
+      "relevant": true
+    },
+    {
+      "title": "美迈科技入选2026福布斯中国出海全球化领军品牌Top 30",
+      "source": "亿邦动力",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "12月13日，2026福布斯中国出海全球化30&30系列评选结果正式揭晓。美迈科技凭借在科技鞋履出海赛道的持续创新与全球化深耕，成功入选2026福布斯中国出海全球化领军品牌TOP30。",
+      "link": "https://www.ebrun.com/20261215/728629.shtml",
+      "importance": "重要",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
+      "fit_score": 4,
+      "fit_tags": [
+        "中国",
+        "品牌"
+      ],
+      "relevant": true
     },
     {
       "title": "Meta Muse日访30.8万次 关税最高40% | 邦小白日报",
@@ -167,84 +299,134 @@
       "relevant": true
     },
     {
-      "title": "美国拟对14个经济体加征301关税 中国商品税率上限40%",
-      "source": "亿邦动力",
+      "title": "亚马逊2027年1月19日起对不合规图片实施拦截",
+      "source": "AMZ123 早报",
       "date": "2026-12-15",
-      "category": "物流关税",
-      "summary": "美拟对14个经济体加征301关税，中国商品税率上限40%，欧盟约20%、多国25%，跨境卖家面临利润与供应链冲击。",
-      "link": "https://www.ebrun.com/20261215/728544.shtml",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/qIBeqzIY",
       "importance": "重要",
-      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
+      "fit_score": 6,
+      "fit_tags": [
+        "亚马逊",
+        "合规"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "亚马逊要求卖家12月22日前提交四大品牌供应链文件",
+      "source": "AMZ123 早报",
+      "date": "2026-12-15",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/Chd5LFnm",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
       "fit_score": 10,
       "fit_tags": [
+        "亚马逊",
+        "供应链",
+        "卖家",
+        "品牌"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "亚马逊北美站便携电源检测改由TIC机构审核",
+      "source": "AMZ123 早报",
+      "date": "2026-12-15",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/44qve00L",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
+      "fit_score": 7,
+      "fit_tags": [
+        "北美",
+        "亚马逊"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "美国CBP：外国进口商IOR新规设4个月过渡期",
+      "source": "AMZ123 早报",
+      "date": "2026-12-15",
+      "category": "平台政策",
+      "summary": "",
+      "link": "https://www.amz123.com/kx/BKANQH1N",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
+      "fit_score": 4,
+      "fit_tags": [
+        "美国"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "亚马逊美国站新规：2027年1月11日起捆绑商品须由品牌方完成组配",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "平台政策",
+      "summary": "亚马逊美国站将对商品捆绑包政策作出调整，自2027年1月11日起，大多数以单一ASIN形式销售的实体捆绑商品，须由原始制造商或品牌方完成包装组合。此前卖家自行采购不同商品、在仓库重新组合后以一个ASIN上架的操作方式将受到限制。以下情形可获豁免：持有品牌方书面授权的卖家、礼品浏览节点相关商品及相机类商品。品牌所有者及授权经销商仍可通过虚拟捆绑工具创建组合销售。对于不符合新规要求的商品，届时可能面临下架处理，并在账户状况页面产生违规记录。新规生效前，卖家可继续销售现有库存。",
+      "link": "https://www.amz123.com/kx/FWPdPBZW",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 14分钟前",
+      "fit_score": 13,
+      "fit_tags": [
         "美国",
-        "关税",
+        "美国站",
+        "亚马逊",
+        "品牌"
+      ],
+      "relevant": true
+    },
+    {
+      "title": "东方海外订造并租入27艘集装箱船",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "中远海运旗下东方海外已订造12艘11,900 TEU集装箱船，并安排15艘长期租船，合计27艘，总运力约240,600 TEU。12艘新造船由沪东中华造船（集团）和中国船舶工业贸易公司承接，交付期从2029年第三季度延续至2030年第四季度；这批船舶采用常规燃料，并加装脱硫塔以满足全球排放要求。",
+      "link": "https://www.amz123.com/kx/cK5CqqqH",
+      "importance": "重要",
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
+      "fit_score": 5,
+      "fit_tags": [
+        "海运",
         "中国"
       ],
       "relevant": true
     },
     {
-      "title": "亚马逊2027年上线葡萄牙站 卖家即日开放备货",
-      "source": "亿邦动力",
+      "title": "Sea-Intelligence：维持2026年空班力度，2027年美西及地中海运力仍将分别增长11%与15%",
+      "source": "AMZ123",
       "date": "2026-12-15",
-      "category": "平台政策",
-      "summary": "亚马逊宣布2027年上线葡萄牙专属站点Amazon.pt，卖家即日可备货。此前葡萄牙消费者通过西班牙站购物，亚马逊已布局配送网络与本土品牌专区，但费率及物流政策尚未公布。",
-      "link": "https://www.ebrun.com/20261215/728545.shtml",
+      "category": "物流关税",
+      "summary": "据Sea-Intelligence测算，2027年东西向四条主干航线需较2026年加大航次取消力度，否则新船交付带来的运力增量将难以有效消化。若船公司维持2026年的空班力度，亚洲至美西航线名义运力将增长23%，扣除空班后仍增长11%；亚洲至地中海航线名义运力增长27%，扣除空班后仍增长15%。亚洲至北欧及亚洲至美东两条航线名义运力均增长16%，扣除空班后分别仅增长4%和3%。Sea-Intelligence指出，2027年上半年四条航线均面临大规模运力注入，下半年新船集中交付将进一步推高运力水平，船公司需在上半年",
+      "link": "https://www.amz123.com/kx/8vMWKIJc",
       "importance": "重要",
-      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
       "fit_score": 7,
       "fit_tags": [
-        "亚马逊",
-        "卖家",
-        "备货"
+        "美西",
+        "海运"
       ],
       "relevant": true
     },
     {
-      "title": "亚马逊选品遇到这种名字，销量越好越要小心",
-      "source": "知无不言",
+      "title": "亚马逊要求卖家12月22日前补交供应链材料，逾期将停售",
+      "source": "AMZ123",
       "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "社区讨论 · 知识产权 · 2 个回复 · 1971 次浏览",
-      "link": "https://www.wearesellers.com/question/127408",
+      "summary": "亚马逊要求卖家在12月22日前补交供应链相关材料，逾期未提交的相关商品将被下架停售。本轮核验涉及牧田、微软、联想和大疆四个品牌，部分未销售上述品牌商品的卖家同样收到了相关通知。平台要求提交的材料包括：供应商近180天内开具、数量不少于100件的发票副本，以及供应商的公司名称、联系电话、地址、邮箱和官网等完整联系信息。",
+      "link": "https://www.amz123.com/kx/zfEoG6Va",
       "importance": "重要",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 7,
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
+      "fit_score": 8,
       "fit_tags": [
         "亚马逊",
-        "选品",
-        "销量"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "实操案例拆解-Listing优化篇三：以抹茶类目为例，用MCP结合市场及链接基本情况汇总分析",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "平台政策",
-      "summary": "社区讨论 · Amazon · 5 个回复 · 1903 次浏览",
-      "link": "https://www.wearesellers.com/question/127402",
-      "importance": "重要",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 6,
-      "fit_tags": [
-        "listing"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "# 运营案例分析 # 美国咖啡机红海类目｜9 月中上架、10.18 启动起量、11.11 拿下 BS，前台 3K + 销量，拆解推广节奏……之前看到其他变体也绑过几千的评论去推广过，这些链接是靠僵尸链接的评论去合并的吗？",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 5 个回复 · 2929 次浏览",
-      "link": "https://www.wearesellers.com/question/127363",
-      "importance": "重要",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 6,
-      "fit_tags": [
-        "美国",
-        "销量"
+        "供应链",
+        "卖家"
       ],
       "relevant": true
     },
@@ -318,111 +500,11 @@
       "relevant": true
     },
     {
-      "title": "亚马逊发布2027战略，中国卖家新兴站点销售额同比增超35%",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "平台政策",
-      "summary": "12月15日，亚马逊在2026全球开店跨境峰会上正式公布2027年主战略，推出\"开售即全球（GfD）\"战略及逾20项创新举措，并成立全球开店亚太区创新中心旗下首个\"AI应用孵化中心\"。亚马逊源仓全球履约服务（FFO）正式启动试运营，首批开放日本、澳大利亚及英国站点；全球智能枢纽仓（GWD）年内将进一步扩展，全球共享库存池（GIP）同步上线；亚马逊计划于2027年推出葡萄牙站点，中国卖家即日起可开始筹备入驻。2026年1月至10月，中国卖家在亚马逊全球站点累计售出数十亿件商品，逾四分之一卖家的销售额达到去年同期的2倍",
-      "link": "https://www.amz123.com/kx/lhtIPwbL",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 25分钟前",
-      "fit_score": 7,
-      "fit_tags": [
-        "亚马逊",
-        "中国",
-        "卖家"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "美泰以75美元发售梅西收藏人偶",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "12月8日，美泰正式推出\"芭比签名系列肯大使\"梅西收藏人偶，定价75美元（约合人民币530元）。梅西由此成为该系列历史上首位足球运动员。该产品在亚马逊和沃尔玛平台上线销售，线下渠道由Target独家经营，极少数门店将同步提供梅西亲笔签名包装盒。",
-      "link": "https://www.amz123.com/kx/1c7K3Z6Z",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 25分钟前",
-      "fit_score": 5,
-      "fit_tags": [
-        "亚马逊",
-        "定价"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "海关两项报关新规2027年起实施，买单出口空间进一步收窄",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "物流关税",
-      "summary": "12月1日，海关总署发布2026年第167号、第168号公告，两项新规均于2027年1月1日起正式施行。第167号公告要求报关企业在接受委托前须审查代理报关关系的真实性，接单后需核对商品名称、数量、编码、价格、原产地等申报信息与相关单证之间是否存在逻辑冲突；违规的收发货人及未尽合理审查义务的报关企业将面临处罚，并可能对其信用等级产生影响。第168号公告明确，委托记录存在失信、严重失信或信用评估被标注为\"异常\"的报关企业将受到严密监管；已完成备案的报关单位须于2027年3月31日前完成法定代表人或主要负责人的身份核验",
-      "link": "https://www.amz123.com/kx/sOXsk8O0",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 25分钟前",
-      "fit_score": 10,
-      "fit_tags": [
-        "报关",
-        "海关",
-        "出口"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "追觅遭供应商起诉追讨1651.9万元，股权冻结超6.1亿",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "春光科技于11月26日发布公告，已对追觅智能、追觅创新提起诉讼，要求其支付货款及逾期利息合计1651.90万元。12月15日工商信息显示，追觅创新科技（苏州）有限公司新增12条股权冻结记录，涉及股权数额合计超6.1亿元。追觅方面于12月12日回应称，股权冻结系诉讼财产保全措施，不等同于资产处置，不会直接影响日常经营。此前有自称追觅员工的人士反映11月工资未能按时到账，公司亦被曝出因拖欠合作款项而面临停用飞书账号的情况。目前，追觅已就历史逾期货款向部分供应商提出分24期偿还的方案，并对复产新物料采取现结现付方式，但部",
-      "link": "https://www.amz123.com/kx/KVHjIrb6",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境快讯 25分钟前",
-      "fit_score": 5,
-      "fit_tags": [
-        "起诉",
-        "供应商"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "亚马逊要求卖家补充品牌供应链文件，截止日期为12月22日",
-      "source": "AMZ123 早报",
-      "date": "2026-12-13",
-      "category": "平台政策",
-      "summary": "",
-      "link": "https://www.amz123.com/kx/FSYimGxt",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-13",
-      "fit_score": 10,
-      "fit_tags": [
-        "亚马逊",
-        "供应链",
-        "卖家",
-        "品牌"
-      ],
-      "relevant": true
-    },
-    {
-      "title": "亚马逊将于2027年1月19日起对商品图片实施实时合规检测",
-      "source": "AMZ123 早报",
-      "date": "2026-12-13",
-      "category": "平台政策",
-      "summary": "",
-      "link": "https://www.amz123.com/kx/5Awif6zH",
-      "importance": "重要",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-13",
-      "fit_score": 6,
-      "fit_tags": [
-        "亚马逊",
-        "合规"
-      ],
-      "relevant": true
-    },
-    {
       "title": "知无不言 | 同城会 2026.12~01月活动，涵盖亚马逊广告选品、AI实战、品牌化与视觉及沃尔玛运营……",
       "source": "知无不言",
       "date": "2026-12-01",
       "category": "平台政策",
-      "summary": "社区讨论 · 服务&资源信息 · 0 个回复 · 3871 次浏览",
+      "summary": "社区讨论 · 服务&资源信息 · 0 个回复 · 3961 次浏览",
       "link": "https://www.wearesellers.com/question/127032",
       "importance": "重要",
       "verified": "已核实 · wearesellers.com 社区帖子 2026-12-01",
@@ -449,6 +531,150 @@
         "holiday"
       ],
       "relevant": true
+    },
+    {
+      "title": "小众品类也能卖破亿！广州工厂在这个平台逆袭了",
+      "source": "雨果网",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "用产品力把一个小众品类做成了可以跑量的生意。",
+      "link": "https://www.cifnews.com/article/190697",
+      "importance": "一般",
+      "verified": "已核实 · cifnews.com 列表页 2026-12-16",
+      "fit_score": 2,
+      "fit_tags": [
+        "工厂"
+      ],
+      "relevant": false,
+      "author": "雨果跨境编辑部"
+    },
+    {
+      "title": "12月16日电商早报：三只羊旗下电商公司拟注销；TikTok墨西哥黑五增306%",
+      "source": "亿邦动力",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "三只羊旗下电商公司拟注销；TikTok墨西哥黑五增306%",
+      "link": "https://www.ebrun.com/20261216/728676.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-16",
+      "fit_score": 0,
+      "fit_tags": [
+        "黑五"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "2027 跨境电商 AI 技术实战研习会暨同城会大湾区年度大课",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Amazon · 1 个回复 · 3257 次浏览",
+      "link": "https://www.wearesellers.com/question/127198",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 2,
+      "fit_tags": [
+        "跨境"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "分享一下我们团队在AI上的一些使用场景，顺便请教几个问题",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Amazon · 9 个回复 · 3043 次浏览",
+      "link": "https://www.wearesellers.com/question/127389",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 3,
+      "fit_tags": [
+        "amazon"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "仓库BHX4签收一个月未登记未上架，调查找到后上架，解决方案分享。",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Amazon · 9 个回复 · 1513 次浏览",
+      "link": "https://www.wearesellers.com/question/127405",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 3,
+      "fit_tags": [
+        "amazon"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "论坛最全 跨境AI 带逛贴 2.0 - 从焦虑到上手的 107 篇【建议关注，附开源整理项目】",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · AI应用与场景 · 12 个回复 · 3281 次浏览",
+      "link": "https://www.wearesellers.com/question/127311",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": -1,
+      "fit_tags": [
+        "跨境"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "# 超级话题 # 我想知道codex和其他ai工具的出现，能帮助亚马逊创业者做到哪些地步？",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "平台政策",
+      "summary": "社区讨论 · AI发展与生态 · 212 个回复 · 33959 次浏览",
+      "link": "https://www.wearesellers.com/question/124794",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 3,
+      "fit_tags": [
+        "亚马逊"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "帮公司从零注册一个沃尔玛店，注册资料废了两次，几个月不开广告月销做到3千美金左右，分享下我的打法",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Walmart · 9 个回复 · 2022 次浏览",
+      "link": "https://www.wearesellers.com/question/127347",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "68%的划线价如何保持的，竞品没有按高价卖过，尝试抓取过成交订单，未显示有这个价格成交记录，但就是能保持打折扣划线价",
+      "source": "知无不言",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "社区讨论 · Amazon · 4 个回复 · 742 次浏览",
+      "link": "https://www.wearesellers.com/question/127418",
+      "importance": "一般",
+      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-16",
+      "fit_score": 3,
+      "fit_tags": [
+        "amazon"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "本周有 1 个数据源未取到，对应内容不完整",
+      "source": "采集脚本",
+      "date": "2026-12-16",
+      "category": "行业趋势",
+      "summary": "TikTok Creative Center (US)：TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但",
+      "link": "https://github.com/Alex-shunde/trend-bot/actions",
+      "importance": "一般",
+      "verified": "运行日志 · 2026-12-16"
     },
     {
       "title": "一分钟直出，5倍速交付！爱诗PixVerse V7正式发布，雨果用户最高立省60%",
@@ -513,54 +739,6 @@
       "author": "Jackson跨境智多星"
     },
     {
-      "title": "海外网红营销沟通太累？能帮你省下80%精力的AI Agent长这样",
-      "source": "雨果网",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "做海外网红营销，最消耗团队精力的往往不是没流量，而是与海量达人之间没完没了的沟通成本。靠谱的AI Agent不应该只是个简单的聊天机器人，而应是高效的“翻译官”和“管家”。",
-      "link": "https://www.cifnews.com/article/190685",
-      "importance": "一般",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
-      "fit_score": 2,
-      "fit_tags": [
-        "成本"
-      ],
-      "relevant": false,
-      "author": "网红营销克里塞"
-    },
-    {
-      "title": "26-CV-10855 | 猴子睡衣卖爆了？Roller Rabbit盯上4家中国公司",
-      "source": "雨果网",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "",
-      "link": "https://www.cifnews.com/article/190683",
-      "importance": "一般",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
-      "fit_score": 2,
-      "fit_tags": [
-        "中国"
-      ],
-      "relevant": false,
-      "author": "麦小天谈侵权"
-    },
-    {
-      "title": "从日均12单到76单：连续3轮WOOT BD如何重新激活Electronics老链接",
-      "source": "雨果网",
-      "date": "2026-12-15",
-      "category": "平台政策",
-      "summary": "",
-      "link": "https://www.cifnews.com/article/190682",
-      "importance": "一般",
-      "verified": "已核实 · cifnews.com 列表页 2026-12-15",
-      "fit_score": 3,
-      "fit_tags": [
-        "tro"
-      ],
-      "relevant": false,
-      "author": "殷锋海"
-    },
-    {
       "title": "亚马逊全球副总裁戴竫斐：让全球化成为起点 以AI驱动生意增长",
       "source": "亿邦动力",
       "date": "2026-12-15",
@@ -572,6 +750,22 @@
       "fit_score": 3,
       "fit_tags": [
         "亚马逊"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "从AI经营到智能支付 连连数字携LianLian XWorker亮相亚马逊全球开店跨境峰会",
+      "source": "亿邦动力",
+      "date": "2026-12-15",
+      "category": "平台政策",
+      "summary": "2026年12月15日至17日，2026亚马逊全球开店跨境峰会在厦门举行，主题为“AI新动能，开售即全球”。",
+      "link": "https://www.ebrun.com/20261215/728625.shtml",
+      "importance": "一般",
+      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
+      "fit_score": 2,
+      "fit_tags": [
+        "亚马逊",
+        "跨境"
       ],
       "relevant": false
     },
@@ -604,276 +798,31 @@
       "relevant": false
     },
     {
-      "title": "谷歌上线Gemini Agent 对标下载量超3500万的Muse",
-      "source": "亿邦动力",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "谷歌推出Gemini Agent，对标下载量超3500万的Meta Muse，免费开放并支持短信邮件交互，可代用户登录购物、致电预约，定位主动式智能体以撬动超10亿用户增长。",
-      "link": "https://www.ebrun.com/20261215/728546.shtml",
-      "importance": "一般",
-      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
-      "fit_score": 0,
-      "fit_tags": [],
-      "relevant": false
-    },
-    {
-      "title": "谁是12.12最强带货搭档？Shopee跨境MCN实力榜单揭晓！",
-      "source": "亿邦动力",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "Shopee 12.12生日大促圆满收官，年终购物狂欢再掀消费热潮！面对消费者集中释放的购物需求，直播间成为跨境卖家抢抓大促商机的重要阵地",
-      "link": "https://www.ebrun.com/20261215/728572.shtml",
-      "importance": "一般",
-      "verified": "已核实 · ebrun.com 跨境电商频道 2026-12-15",
-      "fit_score": -1,
-      "fit_tags": [
-        "跨境"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "2027 跨境电商 AI 技术实战研习会暨同城会大湾区年度大课",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 1 个回复 · 3071 次浏览",
-      "link": "https://www.wearesellers.com/question/127198",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 2,
-      "fit_tags": [
-        "跨境"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "AI发展这么快，我为什么选择从运营转行做美工？",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · 职业生涯发展 · 16 个回复 · 1434 次浏览",
-      "link": "https://www.wearesellers.com/question/127416",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 0,
-      "fit_tags": [],
-      "relevant": false
-    },
-    {
-      "title": "分享一下我们团队在AI上的一些使用场景，顺便请教几个问题",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 8 个回复 · 2652 次浏览",
-      "link": "https://www.wearesellers.com/question/127389",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 3,
-      "fit_tags": [
-        "amazon"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "仓库BHX4签收一个月未登记未上架，调查找到后上架，解决方案分享。",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 5 个回复 · 1177 次浏览",
-      "link": "https://www.wearesellers.com/question/127405",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 3,
-      "fit_tags": [
-        "amazon"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "论坛最全 跨境AI 带逛贴 2.0 - 从焦虑到上手的 107 篇【建议关注，附开源整理项目】",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · AI应用与场景 · 12 个回复 · 3033 次浏览",
-      "link": "https://www.wearesellers.com/question/127311",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": -1,
-      "fit_tags": [
-        "跨境"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "# 超级话题 # 我想知道codex和其他ai工具的出现，能帮助亚马逊创业者做到哪些地步？",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "平台政策",
-      "summary": "社区讨论 · AI发展与生态 · 211 个回复 · 33824 次浏览",
-      "link": "https://www.wearesellers.com/question/124794",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 3,
-      "fit_tags": [
-        "亚马逊"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "帮公司从零注册一个沃尔玛店，注册资料废了两次，几个月不开广告月销做到3千美金左右，分享下我的打法",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Walmart · 9 个回复 · 1886 次浏览",
-      "link": "https://www.wearesellers.com/question/127347",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 0,
-      "fit_tags": [],
-      "relevant": false
-    },
-    {
-      "title": "68%的划线价如何保持的，竞品没有按高价卖过，尝试抓取过成交订单，未显示有这个价格成交记录，但就是能保持打折扣划线价",
-      "source": "知无不言",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "社区讨论 · Amazon · 4 个回复 · 628 次浏览",
-      "link": "https://www.wearesellers.com/question/127418",
-      "importance": "一般",
-      "verified": "已核实 · wearesellers.com 社区帖子 2026-12-15",
-      "fit_score": 3,
-      "fit_tags": [
-        "amazon"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "本周有 1 个数据源未取到，对应内容不完整",
-      "source": "采集脚本",
-      "date": "2026-12-15",
-      "category": "行业趋势",
-      "summary": "TikTok Creative Center (US)：TikTok 返回里没有标签数据（code=40101, msg=no permission） / 浏览器已渲染页面，但",
-      "link": "https://github.com/Alex-shunde/trend-bot/actions",
-      "importance": "一般",
-      "verified": "运行日志 · 2026-12-15"
-    },
-    {
-      "title": "亚马逊推出印度商品库存出口模式，首站瞄准阿联酋",
+      "title": "亚马逊日本站公布2027年费用，下调FBA配送费",
       "source": "AMZ123 早报",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "平台政策",
       "summary": "",
-      "link": "https://www.amz123.com/t/2PVhKFAm",
+      "link": "https://www.amz123.com/t/6pzwee2o",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-14",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
       "fit_score": 3,
       "fit_tags": [
         "亚马逊",
-        "出口",
-        "库存"
+        "fba",
+        "费用"
       ],
       "relevant": false
     },
     {
-      "title": "亚马逊拟继续扩张阿联酋数据中心，2032年前投资54.5亿美元",
+      "title": "亚马逊GWD枢纽仓年内扩至六站，首批开放加拿大与澳大利亚",
       "source": "AMZ123 早报",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "平台政策",
       "summary": "",
-      "link": "https://www.amz123.com/t/4wwUpvLS",
+      "link": "https://www.amz123.com/kx/oJMa8Ckm",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-14",
-      "fit_score": 3,
-      "fit_tags": [
-        "亚马逊"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "TikTok Shop六站上线客户之声功能，汇总差评与质量退货数据",
-      "source": "AMZ123 早报",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "",
-      "link": "https://www.amz123.com/kx/zSeJTEL6",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-14",
-      "fit_score": 3,
-      "fit_tags": [
-        "退货"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "11月我国动力和储能电池出口53.2GWh，同比增长65.2%",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "中国汽车动力电池产业创新联盟发布2026年11月动力电池月度数据。11月，我国动力和储能电池合计出口53.2GWh，环比增长15.3%，同比增长65.2%，占当月销量的20.3%。其中，动力电池出口30.1GWh，占总出口量的56.5%，同比增长41.4%；储能电池出口23.1GWh，占总出口量的43.5%，环比增长35.2%，同比增长111.3%。1至11月累计出口402.2GWh，累计同比增长54.5%，占累计销量的18.5%，其中动力电池累计出口258.8GWh，储能电池累计出口143.4GWh。",
-      "link": "https://www.amz123.com/kx/cAQaaAgg",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 35分钟前",
-      "fit_score": 2,
-      "fit_tags": [
-        "出口"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "深圳拟奖励41家企业4300万元，赛维时代、华凯易佰等跨境企业入选",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "12月8日，深圳市商务局公示2026年服务贸易发展扶持计划拟奖励名单，共41家企业入围，合计奖励金额约4300万元。入围名单涵盖赛维时代、华凯易佰、智汇创想等跨境企业，以及Shopee、Lazada的深圳经营主体，单家奖励金额为100万元。腾讯、英伟达、高通等企业同样位列名单之中。值得关注的是本次评定的申报门槛。信息技术外包方向要求2025年度实际服务出口额不低于1000万美元，软件产品或软件研发服务方向的门槛则为2000万美元。考核口径以实际收汇的服务收入为准，商品销售收入不计入其中。这意味着入榜的跨境企业所依据",
-      "link": "https://www.amz123.com/kx/zEGgVxSa",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 35分钟前",
-      "fit_score": 2,
-      "fit_tags": [
-        "跨境"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "欧洲高温带动中国风扇与空调出口，慈溪对欧出口额增长50.4%",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "受今夏欧洲罕见高温天气影响，移动空调、冷风扇等降温产品一度在欧洲市场出现断货现象。作为全球小家电制造重镇，浙江慈溪随之迎来反常备货潮，当地风扇企业提前两个月启动夏季产品生产，产线保持满负荷运转。移动空调因安装便捷成为市场爆款，总价约1000欧元，远低于分体式空调含安装费近3000至4000欧元的成本。当地预计移动空调产量较去年增加50%。海关数据显示，前11个月慈溪电扇出口额达18亿元，同比增长8.4%。其中11月单月出口额为9869.6万元，同比增长66.5%；同期对欧盟出口额达4.1亿元，同比增长50.4%。",
-      "link": "https://www.amz123.com/kx/b9yQfZq4",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 35分钟前",
-      "fit_score": 1,
-      "fit_tags": [
-        "中国",
-        "出口"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "英国更新CBAM碳价减免清单，中国全国碳市场和上海试点均在列",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "12月15日，英国税务海关总署对碳边境调节机制（CBAM）认可的碳定价机制清单进行了更新。此次更新后的清单共列出29项机制，其中包括中国全国碳排放权交易市场及上海碳排放权交易试点。英国进口商能否申请碳价减免及减免幅度，取决于相关商品实际承担的碳价。免费配额所覆盖的排放量不在减免范围之内，已获退费或返还的部分亦须相应扣减。自2027年1月1日起，进口相关商品的英国进口商须依规留存进口记录。根据同日发布的更新指引，申请生产环节碳价减免的进口商须向生产工厂或供应链相关方取得由具备资质的独立核查机构填写的碳定价核查表，并保",
-      "link": "https://www.amz123.com/kx/KFd5uWl2",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 45分钟前",
-      "fit_score": -1,
-      "fit_tags": [
-        "中国"
-      ],
-      "relevant": false
-    },
-    {
-      "title": "亚马逊亚太区创新中心首个AI应用孵化中心正式落地",
-      "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "平台政策",
-      "summary": "亚马逊全球开店亚太区创新中心首个AI应用孵化中心正式成立，重点推动AI技术在跨境企业真实业务场景中的落地应用。该中心第一年将围绕跨境运营、产品创新与组织能力建设三大领域开展线上线下系列活动。其中，跨境运营方向聚焦AI在信息处理、分析与决策中的具体应用；产品创新方向关注AI如何助力卖家挖掘站点机会与洞察消费者需求；组织能力建设方向则致力于推动AI能力在不同岗位与业务流程中的沉淀与复用。在配套工具方面，亚马逊卖家助手已向全球超过90%的卖家开放，使用过该工具的卖家对其建议的采纳率超过90%。此外，本届峰会还推出了多渠道",
-      "link": "https://www.amz123.com/kx/BPItpOCX",
-      "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 55分钟前",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
       "fit_score": 3,
       "fit_tags": [
         "亚马逊"
@@ -882,13 +831,13 @@
     },
     {
       "title": "亚马逊发布\"开售即全球\"战略，同步推出20余项创新举措",
-      "source": "AMZ123",
-      "date": "2026-12-14",
+      "source": "AMZ123 早报",
+      "date": "2026-12-15",
       "category": "平台政策",
-      "summary": "12月15日，2026亚马逊全球开店跨境峰会在厦门正式开幕。亚马逊全球开店于会上发布\"开售即全球\"增长战略，并同步揭晓20余项创新举措。该战略围绕\"一次规划、一次上架、一次入仓、一站智营\"的核心主张展开。履约层面，亚马逊推出源仓全球履约服务（FFO），卖家仅需报备供货价并将货物入驻东莞仓，即可在多个站点完成上架，清关、税费、配送及售后均由亚马逊负责处理。该服务目前已进入试运营阶段，计划于2027年第一季度全面上线，首批覆盖日本、澳大利亚与英国站点。全球智能枢纽仓（GWD）将于年内扩展至法国、德国、意大利、西班牙、英",
+      "summary": "",
       "link": "https://www.amz123.com/kx/cD7aSZnF",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 55分钟前",
+      "verified": "已核实 · amz123.com 跨境早报 2026-12-15",
       "fit_score": 3,
       "fit_tags": [
         "亚马逊"
@@ -896,51 +845,114 @@
       "relevant": false
     },
     {
-      "title": "Shopee泰国站公布2027年新年假期发货安排",
+      "title": "Shopee 12.12大促收官，数万跨境店铺订单量增长12倍",
       "source": "AMZ123",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "category": "行业趋势",
-      "summary": "Shopee泰国本土站发布2027年新年假期物流安排，各渠道订单发货时限有所延长，并同步更新12月物流承运商休假排班。普通快递订单方面，2026年12月31日至2027年1月2日生成的订单最晚须于1月4日发货；1月3日至4日的订单最晚须于1月5日发货；1月5日与6日的订单以当日12时为节点，12时前生成的订单须于1月6日前发货，12时后生成的订单则顺延至次日。大件订单的发货截止时间整体较普通快递提前一天。当日达与极速达订单不适用上述延期规则，仍按原有政策正常发货。假期期间，延迟发货率与未完成率的考核采用特殊计入口径",
-      "link": "https://www.amz123.com/kx/WqJxoklE",
+      "summary": "Shopee 12.12生日大促正式收官，大促当天数万家跨境店铺的订单量实现12倍增长。",
+      "link": "https://www.amz123.com/kx/Mo0sdI8g",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 55分钟前",
-      "fit_score": 0,
+      "verified": "已核实 · amz123.com 跨境快讯 24分钟前",
+      "fit_score": 3,
       "fit_tags": [
-        "物流"
+        "大促",
+        "跨境",
+        "店铺"
       ],
       "relevant": false
     },
     {
-      "title": "泰国施压三大电商平台降费，2021至2025年收入增长3.58倍",
+      "title": "俄罗斯Avito联合CDEK推出空运快递服务，起价955卢布",
       "source": "AMZ123",
-      "date": "2026-12-14",
-      "category": "行业趋势",
-      "summary": "泰国副总理兼商务部长苏帕吉号召Shopee、TikTok Shop与Lazada三大平台下调收费标准，并要求将费率冻结至2027年5月。目前，相关措施以协商劝导为主，政府暂不具备强制执行的法律依据。与此同时，泰国政府正推进《数字平台经济法》的立法进程，拟规定平台涨价须提前180天向公众公示。12月14日，泰国议员帕武指出，泰国电商市场高度集中于上述三家外资平台。2021年至2025年间，三家平台总收入从684亿泰铢增至2450亿泰铢，增幅达3.58倍，其中直播购物业务的兴起推动TikTok Shop快速扩张。帕武认",
-      "link": "https://www.amz123.com/kx/rkgf6a36",
+      "date": "2026-12-15",
+      "category": "物流关税",
+      "summary": "俄罗斯分类信息平台Avito与物流运营商CDEK正筹备试点项目，计划推出商品航空快递服务。首阶段将覆盖从莫斯科出发至25个城市的包裹配送，时效最快1天。航空快件最低定价为955卢布，实际费用依重量和距离浮动，约为陆运或铁路运输的3至5倍。该服务适用于价值在3000卢布至8万卢布之间、重量不超过25公斤的高价值紧凑型商品，涵盖电子产品、零部件、收藏品及品牌配饰等品类。大多数线路可实现1日达，偏远地区则需3至4天。",
+      "link": "https://www.amz123.com/kx/uAlvtIuk",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境快讯 55分钟前",
+      "verified": "已核实 · amz123.com 跨境快讯 24分钟前",
       "fit_score": 2,
       "fit_tags": [
-        "费率",
-        "涨价"
+        "物流",
+        "费用"
       ],
       "relevant": false
     },
     {
-      "title": "12月26日起，亚马逊日本站锂电池商品须提交安全证明",
-      "source": "AMZ123 早报",
-      "date": "2026-12-13",
-      "category": "平台政策",
-      "summary": "",
-      "link": "https://www.amz123.com/t/p2Gf31Tl",
+      "title": "山东海运首艘风帆甲醇双燃料矿砂船交付，10艘订单总额近百亿元",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "物流关税",
+      "summary": "山东海运首艘32.5万吨甲醇双燃料矿砂船\"山东智海\"轮于12月15日在青岛正式命名交付，较合同约定交期提前3个月。该船由青岛北海造船联合中船贸易承建，是全球首艘搭载风帆助力系统的甲醇双燃料矿砂船。该轮船体全长339.9米、型宽62米，船上配备5台高度为35米的国产旋筒风帆，理论日节油量可达5吨，综合节能率超过12%。本批共10艘船舶，合计载重吨位325万吨，建造合同总金额近100亿元。巴西矿业巨头淡水河谷已与山东海运签订25年租约，该批船舶将专项承担巴西至中国的铁矿石运输业务。",
+      "link": "https://www.amz123.com/kx/o8A9dRFi",
       "importance": "一般",
-      "verified": "已核实 · amz123.com 跨境早报 2026-12-13",
-      "fit_score": 0,
+      "verified": "已核实 · amz123.com 跨境快讯 34分钟前",
+      "fit_score": 3,
       "fit_tags": [
-        "亚马逊"
+        "海运"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "Lazada升级跨境卖家财务板块，12月28日起每周一自动打款",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "Lazada跨境商家财务板块将进行全面升级。自2026年12月21日起，Lazada卖家中心将上线\"我的余额\"页面，结算余额可直接用于广告充值等用途；自12月28日起，店铺款项将调整为每周一自动打款至店铺默认直连收款账户。升级后，系统将依据店铺风险等级自动确定订单结算时间，分为订单妥投后、买家确认收货后、退货退款窗口关闭后三种情形。未完成升级的商家，财务板块将于12月21日起自动完成升级，已升级商家不受影响。Lazada提示商家尽快确认已绑定有效的默认直连收款账户，若未绑定或账户无效将导致无法打款。",
+      "link": "https://www.amz123.com/kx/48O4a736",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 34分钟前",
+      "fit_score": 1,
+      "fit_tags": [
+        "跨境",
+        "卖家"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "赫伯罗特提交以星收购修订方案，新公司船队扩至25艘",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "12月14日，赫伯罗特与以色列投资基金FIMI向以色列政府提交了针对以星航运的修订版收购方案。根据新方案，New ZIM的船队规模将由16艘扩展至25艘，年运力提升至约200万TEU，股权资本增至约10亿美元。德国联邦政府及汉堡市政府已表达提供国家担保的意向，以支持赫伯罗特与FIMI围绕New ZIM展开的合作。目前相关担保仍处于意向阶段，收购尚待监管审批，交易最终结果有待确认。",
+      "link": "https://www.amz123.com/kx/HJnh6SMY",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
+      "fit_score": 0,
+      "fit_tags": [],
+      "relevant": false
+    },
+    {
+      "title": "Qoo10日本站11月香水榜：LUAFEE包揽冠亚军",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "12月15日，eBay Japan公布了Qoo10日本站11月美妆销售榜单。在香水类目前五名中，LUAFEE占据三席，其中香水位列第一，发肤两用香氛喷雾排名第二，白杏香水位居第五。该榜单依据11月1日至30日Qoo10日本站相应类目官方店铺的商品销售件数进行排名，eBay Japan未披露具体销量及销售额数据。",
+      "link": "https://www.amz123.com/kx/pebKAd8b",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
+      "fit_score": -1,
+      "fit_tags": [
+        "店铺"
+      ],
+      "relevant": false
+    },
+    {
+      "title": "欧盟拟设统一市场监管费，直邮小包按申报项逐项收取",
+      "source": "AMZ123",
+      "date": "2026-12-15",
+      "category": "行业趋势",
+      "summary": "2026年12月10日，欧盟委员会提交《欧洲产品法案》草案，第112条拟新设\"统一市场监管费\"，按商品海关申报项逐项收取，由进口关税债务人承担，至少按月缴纳且不可退还，具体金额待实施法案公布。草案指出，进入欧盟的包裹数量已从2022年的不足20亿件增至2025年的59亿件，而平均每百万件商品仅抽查65件。草案首次依据履约模式对费率进行差异化设置：跨境直邮适用标准费率，远程销售专用保税仓适用较低费率，普通海外仓原则上不在收费范围之内。",
+      "link": "https://www.amz123.com/kx/pUmo3Oyg",
+      "importance": "一般",
+      "verified": "已核实 · amz123.com 跨境快讯 44分钟前",
+      "fit_score": 3,
+      "fit_tags": [
+        "关税",
+        "费率",
+        "跨境"
       ],
       "relevant": false
     }
   ],
-  "updated": "2026-12-15T18:20:48+0800"
+  "updated": "2026-12-16T10:05:50+0800"
 }

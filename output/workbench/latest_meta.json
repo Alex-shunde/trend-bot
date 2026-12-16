@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T18:20:48+0800",
-  "date": "2026-12-15",
+  "generated_at": "2026-12-16T10:05:50+0800",
+  "date": "2026-12-16",
   "counts": {
     "keywords": 196,
     "news": 60,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
-    "charts": 12
+    "charts": 10
   },
   "keywords_by_source": {
     "Etsy": 20,
@@ -16,10 +16,10 @@
   },
   "news_by_source": {
     "雨果网": 12,
-    "亿邦动力": 12,
     "知无不言": 12,
-    "AMZ123 早报": 10,
-    "AMZ123": 12,
+    "亿邦动力": 12,
+    "AMZ123 早报": 11,
+    "AMZ123": 11,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
   },
@@ -49,8 +49,8 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 360,
-      "note": "12 个榜 × 前 30 名"
+      "count": 300,
+      "note": "畅销榜 · 家居厨房总榜：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）；畅销榜 · 墙面装饰：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
     },
     {
       "name": "Exploding Topics",
@@ -98,7 +98,7 @@
       "name": "知无不言",
       "status": "成功",
       "count": 12,
-      "note": "社区首页 12 条（其中出口美国相关 4 条）"
+      "note": "社区首页 12 条（其中出口美国相关 5 条）"
     },
     {
       "name": "Amazon 卖家公告",
