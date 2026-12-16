@@ -4,7 +4,7 @@ from __future__ import annotations
 import hashlib, json, re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-STOP=set("""a about after again all also am an and any are as at be been before being between both but by can could did do does doing down during each few for from get got had has have he her here him his how i if in into is it its just me more most my new no nor not now of off on once only or other our out over own same she should so some such than that the their them then there these they this those through to too under until up very was we were what when where which while who why will with would you your""".split())
+STOP=set("""a about after again all also am an and any are as at be been before being between both but by can could did do does doing down during each few for from get got had has have he her here him his how i if in into is it its just me more most my new no nor not now of off on once only or other our out over own same she should so some such than that the their them then there these they this those through to too under until up very was we were what when where which while who why will with would you your s t ve re ll""".split())
 GENERIC=set("home house room space decor decoration ideas thing things stuff look style product products item items something".split())
 NOISE={"a lot","a lot of","kind of","sort of","not sure","no idea","want to","i want","i love","i think","i have","have a","into a","the room","the space","a little","lot of","there is","there are","it is","this is","what is","how to","how do","can you","do you","does it","would be","could be","should be","need to","going to","moved into","looking for"}
 VOCAB={
@@ -109,7 +109,26 @@ def build_snapshot(payload):
         "generated_at":gen.isoformat().replace("+00:00","Z"),"date":gen.date().isoformat(),
         "period_days":period,"date_policy_version":"exact_only_v2","total_items":len(items),
         "live_items":live,"cached_items":cached,"dated_items":dated,"estimated_dated_items":estimated,"undated_items":undated,
-        "platforms":dict(sorted(platforms.items())),"windows":wins,"keyword_signals":(payload.get("keyword_signals") or [])[:160]}
+            search_demand = payload.get("search_demand") or {}
+    search_demand_snapshot = {"generated_at": search_demand.get("generated_at") or payload.get("generated_at"),
+        "count": int(search_demand.get("count") or 0),
+        "cross_platform_count": int(search_demand.get("cross_platform_count") or 0),
+        "providers": search_demand.get("providers") or [], "terms": []}
+    seen_terms = set()
+    for raw in search_demand.get("terms") or []:
+        term = str(raw.get("term") or raw.get("keyword") or "").strip()
+        normalized = " ".join(re.findall(r"[a-z0-9]+", term.casefold()))
+        if not term or not normalized or normalized in seen_terms:
+            continue
+        seen_terms.add(normalized)
+        search_demand_snapshot["terms"].append({"term": term, "normalized_term": normalized,
+            "providers": sorted({str(x).lower() for x in (raw.get("providers") or []) if x}),
+            "provider_count": int(raw.get("provider_count") or len(raw.get("providers") or [])),
+            "rank": int(raw.get("rank") or 0), "best_rank": int(raw.get("best_rank") or raw.get("rank") or 0),
+            "depths": list(raw.get("depths") or [])})
+    search_demand_snapshot["terms"].sort(key=lambda x: (x["rank"] or 999999, -x["provider_count"], x["term"].casefold()))
+    search_demand_snapshot["terms"] = search_demand_snapshot["terms"][:200]
+"platforms":dict(sorted(platforms.items())),"windows":wins,"search_demand":search_demand_snapshot,"keyword_signals":(payload.get("keyword_signals") or [])[:160]}
 
 def _lifecycle(history,current):
     same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0) and x.get("date_policy_version")==current.get("date_policy_version")]
@@ -142,10 +161,49 @@ def build_demand_relations(current,limit=100):
         edges.append({"source":"root","target":nid,"relation":"textually_related"})
     nodes.sort(key=lambda x:(-x["platform_count"],-x["evidence_count"],x["label"].casefold()));keep={x["id"] for x in nodes[:limit]}
     return {"root":{"id":"root","label":root},"nodes":nodes[:limit],"edges":[e for e in edges if e["target"] in keep],"note":"关联词来自去噪后的真实内容短语；连线仅表示文本关联，不代表因果关系。"}
+
+def build_search_keyword_trends(history, current, limit=30):
+    """Compare autocomplete suggestion ranks/coverage, never infer search volume."""
+    period = int(current.get("period_days") or 0)
+    same_period = [x for x in history
+        if int(x.get("period_days") or 0) == period
+        and x.get("date_policy_version") == current.get("date_policy_version")
+        and str(x.get("date") or "") < str(current.get("date") or "")
+        and (x.get("search_demand") or {}).get("terms")]
+    same_period.sort(key=lambda x: x.get("generated_at") or "")
+    baseline = same_period[-1] if same_period else None
+    previous = {x.get("normalized_term"): x
+        for x in (((baseline or {}).get("search_demand") or {}).get("terms") or [])
+        if x.get("normalized_term")}
+    current_terms = ((current.get("search_demand") or {}).get("terms") or [])
+    rows = []
+    for item in current_terms[:limit]:
+        key = item.get("normalized_term")
+        old = previous.get(key) if key else None
+        rank = int(item.get("rank") or 0)
+        old_rank = int(old.get("rank") or 0) if old else 0
+        providers = int(item.get("provider_count") or 0)
+        old_providers = int(old.get("provider_count") or 0) if old else 0
+        rows.append({"term": item.get("term"), "current_rank": rank,
+            "previous_rank": old_rank or None,
+            "rank_change": old_rank - rank if old and old_rank and rank else None,
+            "current_provider_count": providers,
+            "previous_provider_count": old_providers if old else None,
+            "provider_change": providers - old_providers if old else None,
+            "status": "持续出现" if old else ("首次观察" if baseline else "等待历史基线"),
+            "providers": item.get("providers") or []})
+    return {"available": bool(baseline and current_terms),
+        "baseline_date": baseline.get("date") if baseline else None,
+        "current_date": current.get("date"),
+        "baseline_task_id": baseline.get("task_id") if baseline else None,
+        "compared_terms": len(rows) if baseline else 0, "terms": rows,
+        "note": "比较同关键词、同周期较早日期的 Amazon/eBay/Bing 搜索建议排名和平台覆盖；不是搜索量或销量。" if baseline else "暂无更早日期的同关键词快照，先累计历史采样。"}
+
 def build_trend_payload(payload,history):
     cur=build_snapshot(payload);merged=[x for x in history if x.get("task_id")!=cur["task_id"]]+[cur];merged.sort(key=lambda x:x.get("generated_at") or "")
     kh=[x for x in merged if x.get("keyword_key")==cur["keyword_key"]]
-    return {"schema_version":"1.0","keyword":cur["keyword"],"generated_at":cur["generated_at"],"task_id":cur["task_id"],"period_days":cur["period_days"],"current":cur,"history":kh[-90:],"lifecycle":_lifecycle(kh,cur),"seasonality":_seasonality(kh,cur),"demand_relations":build_demand_relations(cur),"interpretation_rules":{"fresh_only":True,"cached_excluded_from_growth":True,"undated_excluded_from_windows":True,"search_volume_not_inferred":True}}
+    return {"schema_version":"1.0","keyword":cur["keyword"],"generated_at":cur["generated_at"],"task_id":cur["task_id"],"period_days":cur["period_days"],"current":cur,"history":kh[-90:],"lifecycle":_lifecycle(kh,cur),"seasonality":_seasonality(kh,cur),"search_keyword_trends":build_search_keyword_trends(kh,cur),"demand_relations":build_demand_relations(cur),"interpretation_rules":{"fresh_only":True,"cached_excluded_from_growth":True,"undated_excluded_from_windows":True,"search_volume_not_inferred":True}}
+
 def persist_trend_payload(payload,root_dir="."):
     root=Path(root_dir);hd=root/"output"/"consumer"/"trend_history";hd.mkdir(parents=True,exist_ok=True)
     keyword=str(payload.get("keyword") or "");hp=hd/(slugify(keyword)+".json");history=[]

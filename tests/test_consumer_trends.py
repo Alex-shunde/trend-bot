@@ -7,7 +7,21 @@ class ConsumerTrendTests(unittest.TestCase):
         rows=[{"record_id":"1","platform":"reddit","title":"Looking for bathroom vanity storage","raw_text":"Need a narrow bathroom vanity with more storage."},{"record_id":"2","platform":"youtube","title":"Bathroom vanity storage ideas","raw_text":"Narrow vanity storage for small bathrooms."}]
         terms={x["keyword"] for x in clean_keyword_signals(rows,"bathroom vanity")}
         self.assertIn("bathroom vanity",terms);self.assertTrue(any("storage" in x for x in terms))
-        self.assertFalse(any(x in terms for x in ("a lot","into a","the room","want to")))
+        self.assertFalse(any(x in terms for x in ("a lot","into a","the room","want to","s bathroom")))
+    def test_search_suggestion_terms_are_trended_across_snapshots(self):
+        now=datetime(2026,12,16,3,0,tzinfo=timezone.utc); old_at=now-timedelta(days=1)
+        old={"task_id":"old","keyword":"bathroom vanity","period_days":30,"generated_at":old_at.isoformat(),"sources":[],"items":[],
+             "search_demand":{"generated_at":old_at.isoformat(),"count":1,"cross_platform_count":1,"terms":[
+                 {"term":"bathroom vanity with sink","providers":["amazon"],"provider_count":1,"rank":6,"best_rank":2}]}}
+        cur={"task_id":"new","keyword":"bathroom vanity","period_days":30,"generated_at":now.isoformat(),"sources":[],"items":[],
+             "search_demand":{"generated_at":now.isoformat(),"count":1,"cross_platform_count":2,"terms":[
+                 {"term":"bathroom vanity with sink","providers":["amazon","ebay"],"provider_count":2,"rank":2,"best_rank":1}]}}
+        trend=build_trend_payload(cur,[build_snapshot(old)])
+        self.assertTrue(trend["search_keyword_trends"]["available"])
+        term=trend["search_keyword_trends"]["terms"][0]
+        self.assertEqual(term["rank_change"],4)
+        self.assertEqual(term["provider_change"],1)
+
     def test_snapshot_separates_fresh_cached_and_undated(self):
         now=datetime.now(timezone.utc);p={"task_id":"1","keyword":"bathroom vanity","period_days":30,"generated_at":now.isoformat(),"sources":[{"source":"reddit","status":"partial","count":3}],"items":[{"platform":"reddit","published_at":(now-timedelta(days=2)).isoformat(),"quality_flags":[]},{"platform":"reddit","published_at":(now-timedelta(days=1)).isoformat(),"quality_flags":["cached_result"]},{"platform":"reddit","published_at":"","quality_flags":[]}]}
         s=build_snapshot(p);self.assertEqual((s["live_items"],s["cached_items"],s["undated_items"]),(2,1,1))
