@@ -1164,11 +1164,36 @@ def run() -> dict:
                               x.get("published_date_precision") in
                               ("relative_estimate","estimated","approximate","search_index_estimate"))
         undated_count = sum(1 for x in platform_rows if not x.get("published_at"))
-        native_count = sum(1 for x in platform_rows if str(x.get("collection_mode","")).startswith("native"))
+        native_rows = [x for x in platform_rows if str(x.get("collection_mode","")).startswith("native")]
+        native_count = len(native_rows)
+        native_provider_counts = {}
+        for row in native_rows:
+            provider_name = row.get("source_provider") or "unknown_native_source"
+            native_provider_counts[provider_name] = native_provider_counts.get(provider_name, 0) + 1
+        known_provider_names = {x.get("provider") for x in providers}
+        for provider_name, provider_count in native_provider_counts.items():
+            if provider_name not in known_provider_names:
+                providers.append({"provider":provider_name,"status":"success","count":provider_count,
+                                  "collection_mode":next((x.get("collection_mode") for x in native_rows
+                                                          if x.get("source_provider") == provider_name),"native")})
+        source_modes = {str(x.get("collection_mode") or "") for x in platform_rows}
+        if native_count and added > native_count:
+            collection_mode = "mixed"
+        elif source_modes == {"native_public_archive"}:
+            collection_mode = "public_archive"
+        elif source_modes == {"native_public_page"}:
+            collection_mode = "public_page"
+        elif source_modes == {"native_api"}:
+            collection_mode = "native_api"
+        elif source_modes and all(x.startswith("native") for x in source_modes):
+            collection_mode = "native_multi"
+        elif source_modes:
+            collection_mode = "public_search_index"
+        else:
+            collection_mode = "public_search_index"
         sources.append({
             "source":name,"status":status,"count":added,"candidate_count":stats["candidate_count"],
-            "collection_mode":("mixed" if native_count and added>native_count else
-                               ("native" if native_count else "public_search_index")),
+            "collection_mode":collection_mode,
             "native_count":native_count,"search_index_count":max(0,added-native_count),
             "exact_date_count":exact_count,"estimated_date_count":estimated_count,"undated_count":undated_count,
             "providers":providers,"rejected_samples":stats["rejected_samples"],
