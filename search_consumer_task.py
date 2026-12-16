@@ -877,7 +877,7 @@ class YouComMCPClient:
 
 def search_platform(session: requests.Session, name: str, domains: list[str], keyword: str,
                     cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
-    """Public search-index adapter; final URLs must pass platform-specific path validation."""
+    """Search public indexes through several no-key engines; never claim native platform API data."""
     rows, errors, rejected_samples, request_samples, provider_outcomes = [], [], [], [], []
     candidate_count, seen = 0, set()
 
@@ -892,87 +892,139 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
             return
         if not belongs_to_platform(link, domains) or not is_platform_content_url(name, link):
             rejected["wrong_platform_domain"] += 1
-            if len(rejected_samples) < 8:
-                rejected_samples.append({"engine":provider,"title":title[:140],"resolved_url":link[:400]})
+            if len(rejected_samples) < 12:
+                rejected_samples.append({"engine": provider, "title": title[:140], "resolved_url": link[:400]})
             return
         if not is_relevant(keyword, title, desc):
             rejected["irrelevant"] += 1
             return
         published = node.get("published_date") or node.get("published_at") or node.get("published") or ""
-        published_dt = parse_published(published)
-        if published_dt and published_dt < cutoff:
+        dt = parse_published(published)
+        if dt and dt < cutoff:
             rejected["outside_period"] += 1
             return
         canonical = normalize_url(link)
         if canonical and canonical not in seen:
             seen.add(canonical)
-            rows.append({"platform":name,"title":title,"url":link,"canonical_url":canonical,
-                         "published_at":published,
-                         "published_date_precision":"search_index_estimate" if published_dt else "unknown",
-                         "source_provider":provider,"collection_mode":"public_search_index","raw_text":desc})
+            rows.append({
+                "platform": name, "title": title, "url": link, "canonical_url": canonical,
+                "published_at": published,
+                "published_date_precision": "search_index_estimate" if dt else "unknown",
+                "source_provider": provider, "collection_mode": "public_search_index",
+                "raw_text": desc,
+            })
 
-    # Optional domain-restricted search index adapter, not native Meta/TikTok/Pinterest API access.
-    tavily_key = os.getenv("TAVILY_API_KEY", "").strip()
-    if tavily_key:
+    key = os.getenv("TAVILY_API_KEY", "").strip()
+    if key:
         try:
-            response = session.post("https://api.tavily.com/search",
-                json={"query":keyword,"search_depth":"advanced","max_results":20,
-                      "include_domains":domains,"include_domains_mode":"restrict",
-                      "start_date":cutoff.strftime("%Y-%m-%d")},
-                headers={"Authorization":"Bearer "+tavily_key,"Content-Type":"application/json"},
-                timeout=35)
+            response = session.post(
+                "https://api.tavily.com/search",
+                json={"query": keyword, "search_depth": "advanced", "max_results": 20,
+                      "include_domains": domains, "include_domains_mode": "restrict",
+                      "start_date": cutoff.strftime("%Y-%m-%d")},
+                headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"},
+                timeout=35,
+            )
             response.raise_for_status()
             nodes = response.json().get("results", [])
             before = len(rows)
-            for node in nodes: accept(node,"tavily_public_index")
-            provider_outcomes.append({"provider":"tavily","status":"success" if len(rows)>before else "no_qualified_results",
-                                      "candidate_count":len(nodes),"count":len(rows)-before})
-            request_samples.append({"engine":"tavily","http_status":getattr(response,"status_code",200),
-                                    "feed_titles":[x["title"][:120] for x in rows[before:before+5]]})
-        except (requests.RequestException,ValueError,TypeError) as exc:
-            errors.append("tavily: "+str(exc)[:160])
-            provider_outcomes.append({"provider":"tavily","status":"blocked_or_failed","error":str(exc)[:160]})
+            for node in nodes:
+                accept(node, "tavily_public_index")
+            provider_outcomes.append({
+                "provider": "tavily",
+                "status": "success" if len(rows) > before else "no_qualified_results",
+                "candidate_count": len(nodes), "count": len(rows) - before,
+            })
+        except (requests.RequestException, ValueError, TypeError) as exc:
+            errors.append("tavily: " + str(exc)[:160])
+            provider_outcomes.append({"provider": "tavily", "status": "blocked_or_failed", "error": str(exc)[:160]})
     else:
-        provider_outcomes.append({"provider":"tavily","status":"not_configured"})
+        provider_outcomes.append({"provider": "tavily", "status": "not_configured"})
 
-    # Keep Google as no-key fallback. Bing/RSS and DuckDuckGo Lite are disabled:
-    # recent real runs returned unrelated redirects/spam pages and empty 202 responses.
+    # TikTok and Instagram are especially poorly covered by a single Google query.
+    # Probe three independent public search frontends, with post/video-specific queries.
+    # These are index discovery leads only; page access/login and post dates are not inferred.
+    ua = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+          "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
+    headers = {"User-Agent": ua, "Accept-Language": "en-US,en;q=0.9"}
+    targets = []
     for domain in domains:
-        if rows:
-            break
-        query = f"site:{domain} {keyword}"
-        request_url = "https://www.google.com/search?" + urlencode({"q":query,"num":"20","filter":"0"})
-        try:
-            response = session.get(request_url,timeout=20,headers={
-                "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
-                "Accept-Language":"en-US,en;q=0.9"})
-            response.raise_for_status()
-            body = getattr(response,"text","") or ""
-            lower = body.casefold()
-            if not body or any(flag in lower for flag in ("unusual traffic","our systems have detected","captcha")):
-                provider_outcomes.append({"provider":"google","status":"blocked",
-                                          "http_status":getattr(response,"status_code",200)})
-                errors.append("google: challenge/empty response")
-                continue
-            nodes = parse_google_results(response)
-            before = len(rows)
-            for node in nodes: accept(node,"google_public_index")
-            provider_outcomes.append({"provider":"google",
-                "status":"success" if len(rows)>before else "no_qualified_results",
-                "http_status":getattr(response,"status_code",200),
-                "candidate_count":len(nodes),"count":len(rows)-before})
-            request_samples.append({"engine":"google","http_status":getattr(response,"status_code",200),
-                                    "request_url":request_url[:500],
-                                    "feed_titles":[x.get("title","")[:120] for x in nodes[:5]]})
-            if rows: break
-        except (requests.RequestException,ValueError) as exc:
-            errors.append("google: "+str(exc)[:160])
-            provider_outcomes.append({"provider":"google","status":"blocked_or_failed","error":str(exc)[:160]})
-    usable = any(x.get("status") in ("success","no_qualified_results") for x in provider_outcomes)
-    return rows, {"candidate_count":candidate_count,"errors":errors,"rejected_samples":rejected_samples,
-                  "request_samples":request_samples,"providers":provider_outcomes,
-                  "usable_provider":usable,"collection_mode":"public_search_index"}
+        if name == "tiktok":
+            targets.append((domain, f'site:{domain}/video/ "{keyword}"'))
+        elif name == "instagram":
+            targets.append((domain, f'site:{domain}/p/ "{keyword}"'))
+            targets.append((domain, f'site:{domain}/reel/ "{keyword}"'))
+        else:
+            targets.append((domain, f'site:{domain} "{keyword}"'))
 
+    engines = [("google", "https://www.google.com/search", "google_public_index")]
+    if name in ("tiktok", "instagram"):
+        engines.extend([
+            ("bing", "https://www.bing.com/search", "bing_public_index"),
+            ("duckduckgo", "https://html.duckduckgo.com/html/", "duckduckgo_public_index"),
+        ])
+
+    for domain, query in targets:
+        for engine, base_url, provider in engines:
+            request_url = base_url + "?" + urlencode(
+                {"q": query, "num": "20", "filter": "0"} if engine == "google"
+                else ({"q": query, "count": "20", "setlang": "en-us"} if engine == "bing"
+                      else {"q": query})
+            )
+            before = len(rows)
+            try:
+                response = session.get(request_url, timeout=14, headers=headers)
+                response.raise_for_status()
+                body = getattr(response, "text", "") or ""
+                lower = body.casefold()
+                if not body or any(flag in lower for flag in (
+                    "unusual traffic", "our systems have detected", "captcha", "verify you are human"
+                )):
+                    provider_outcomes.append({
+                        "provider": engine, "status": "blocked_or_empty",
+                        "http_status": getattr(response, "status_code", 0),
+                        "query_domain": domain,
+                    })
+                    errors.append(f"{engine}/{domain}: challenge or empty response")
+                    continue
+                if engine == "google":
+                    nodes = parse_google_results(response)
+                elif engine == "bing":
+                    parser = BingHtmlResultParser()
+                    parser.feed(body)
+                    nodes = parser.items
+                else:
+                    parser = DuckDuckGoHtmlResultParser()
+                    parser.feed(body)
+                    nodes = parser.items
+                for node in nodes:
+                    accept(node, provider)
+                provider_outcomes.append({
+                    "provider": engine,
+                    "status": "success" if len(rows) > before else "no_qualified_results",
+                    "http_status": getattr(response, "status_code", 200),
+                    "candidate_count": len(nodes), "count": len(rows) - before,
+                    "query_domain": domain,
+                })
+                request_samples.append({
+                    "engine": engine, "http_status": getattr(response, "status_code", 200),
+                    "query_domain": domain, "request_url": request_url[:500],
+                    "feed_titles": [x.get("title", "")[:120] for x in nodes[:4]],
+                })
+            except (requests.RequestException, ValueError, TypeError) as exc:
+                errors.append(f"{engine}/{domain}: " + str(exc)[:140])
+                provider_outcomes.append({
+                    "provider": engine, "status": "blocked_or_failed",
+                    "error": str(exc)[:140], "query_domain": domain,
+                })
+
+    usable = any(x.get("status") in ("success", "no_qualified_results") for x in provider_outcomes)
+    return rows, {
+        "candidate_count": candidate_count, "errors": errors,
+        "rejected_samples": rejected_samples, "request_samples": request_samples,
+        "providers": provider_outcomes, "usable_provider": usable,
+        "collection_mode": "public_search_index",
+    }
 
 def load_recent_cached_results(keyword: str, platform: str, now: datetime, seen_urls: set[str], max_age_hours: int = 24) -> tuple[list[dict], str]:
     """Reuse only recently collected, same-keyword platform records when live search is unavailable."""
