@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16 11:23",
-  "generated_at": "2026-12-16T11:23:46+0800",
+  "updated": "2026-12-16 11:50",
+  "generated_at": "2026-12-16T11:50:47+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,14 +8,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-16 11:20",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
           "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulat",
           "price": "",
           "rating": "4.6",
-          "reviews": "151,045",
+          "reviews": "151,047",
           "asin": "B0BZYCJK89",
           "url": "https://www.amazon.com/dp/B0BZYCJK89"
         },
@@ -42,7 +42,7 @@
           "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
           "price": "",
           "rating": "4.6",
-          "reviews": "17,257",
+          "reviews": "17,258",
           "asin": "B0DF472VMZ",
           "url": "https://www.amazon.com/dp/B0DF472VMZ"
         },
@@ -60,7 +60,7 @@
           "title": "Queen Size 4 Piece Sheet Set - Breathable &amp; Cooling Sheets - Dark Grey | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wrin",
           "price": "",
           "rating": "4.5",
-          "reviews": "467,786",
+          "reviews": "467,788",
           "asin": "B06WWRCZXX",
           "url": "https://www.amazon.com/dp/B06WWRCZXX"
         },
@@ -132,7 +132,7 @@
           "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio, Designed for Alexa+, Graphite",
           "price": "",
           "rating": "4.2",
-          "reviews": "10,344",
+          "reviews": "10,345",
           "asin": "B0DC8ZMR1P",
           "url": "https://www.amazon.com/dp/B0DC8ZMR1P"
         },
@@ -168,7 +168,7 @@
           "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gifts for Women Mom Her Girls, Cozy Fleece Soft Blanket, Off W",
           "price": "",
           "rating": "4.6",
-          "reviews": "30,465",
+          "reviews": "30,467",
           "asin": "B0BPLB81LX",
           "url": "https://www.amazon.com/dp/B0BPLB81LX"
         },
@@ -195,7 +195,7 @@
           "title": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom Magnets, Cute Lightweight Bathroom Curtain, Fits Standar",
           "price": "",
           "rating": "4.5",
-          "reviews": "104,051",
+          "reviews": "104,052",
           "asin": "B08QRFZ6TH",
           "url": "https://www.amazon.com/dp/B08QRFZ6TH"
         },
@@ -231,7 +231,7 @@
           "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
           "price": "",
           "rating": "4.8",
-          "reviews": "184,747",
+          "reviews": "184,749",
           "asin": "B0G67239QQ",
           "url": "https://www.amazon.com/dp/B0G67239QQ"
         },
@@ -258,7 +258,7 @@
           "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum Sealer Machine, Seal Meal Saver, Portable Food Sealer",
           "price": "",
           "rating": "4.6",
-          "reviews": "16,961",
+          "reviews": "16,962",
           "asin": "B0D3ZBFMW6",
           "url": "https://www.amazon.com/dp/B0D3ZBFMW6"
         },
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-16 11:20",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
@@ -376,7 +376,7 @@
           "title": "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heated Throw Warms Fast; 5 Levels for Bed, Office or Sofa. ETL Certified &amp; Machine Wa",
           "price": "",
           "rating": "4.5",
-          "reviews": "145",
+          "reviews": "146",
           "asin": "B0HN1SY6V8",
           "url": "https://www.amazon.com/dp/B0HN1SY6V8"
         },
@@ -394,7 +394,7 @@
           "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Rodent Deterrent for Car Engine, RV, Garage, Attic, Pantry - 4",
           "price": "",
           "rating": "3.9",
-          "reviews": "5,301",
+          "reviews": "5,302",
           "asin": "B0H81WQBHR",
           "url": "https://www.amazon.com/dp/B0H81WQBHR"
         },
@@ -529,7 +529,7 @@
           "title": "STANLEY District Pulse Mug, 16 oz, Rouge Plaid | Attached Leakproof Covered Lid with Push Button to Open | Insulated Stainless Steel Travel Coffee Cup | Cup Holder Compatible",
           "price": "",
           "rating": "4.0",
-          "reviews": "58",
+          "reviews": "59",
           "asin": "B0HJBHVX1C",
           "url": "https://www.amazon.com/dp/B0HJBHVX1C"
         },
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-16 11:20",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
@@ -584,7 +584,7 @@
           "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl",
           "price": "",
           "rating": "4.3",
-          "reviews": "65,801",
+          "reviews": "65,802",
           "asin": "B07D5DN269",
           "url": "https://www.amazon.com/dp/B07D5DN269"
         },
@@ -629,7 +629,7 @@
           "title": "USX MOUNT Full Motion TV Wall Mount for Most 32-70 inch TVs up to 99 lbs, Wall Mount Bracket with Dual Articulating Arms, Swivel, Tilt, Max VESA 400x400mm, TV Mount Fits 12”/16” Wo",
           "price": "",
           "rating": "4.7",
-          "reviews": "29,665",
+          "reviews": "29,666",
           "asin": "B0CSK16X7B",
           "url": "https://www.amazon.com/dp/B0CSK16X7B"
         },
@@ -647,7 +647,7 @@
           "title": "Pipishell Full Motion TV Wall Mount for Echo Show 21/15 and 13-43 Inch Flat Curved Screen TVs &amp; Monitors, Max VESA 200x200mm up to 44lbs, TV Mount Wall Bracket with Rotation Sw",
           "price": "",
           "rating": "4.6",
-          "reviews": "176,713",
+          "reviews": "176,714",
           "asin": "B07SHFPD8S",
           "url": "https://www.amazon.com/dp/B07SHFPD8S"
         },
@@ -665,7 +665,7 @@
           "title": "Kitsure Shoe Rack - Non-Woven Shoe Rack Shelf, 27.5&quot; Wide - 3 Tier, Black | Shoe Organizer for Closet, Entryway, Garage, Stackable Shoe Shelves, college dorm&amp;apartment ess",
           "price": "",
           "rating": "4.3",
-          "reviews": "19,016",
+          "reviews": "19,017",
           "asin": "B0CNGTZ3B5",
           "url": "https://www.amazon.com/dp/B0CNGTZ3B5"
         },
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-16 11:20",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
@@ -1026,7 +1026,7 @@
           "title": "VKT 12 Inch Queen Size Mattress, Pocket Spring &amp; Memory Foam, Medium Firm | Hybrid Queen Mattress in a Box, Motion Isolation, Fiberglass Free, Pressure Relief for Side Back Sle",
           "price": "",
           "rating": "4.4",
-          "reviews": "1,246",
+          "reviews": "1,247",
           "asin": "B0HNVLMVPS",
           "url": "https://www.amazon.com/dp/B0HNVLMVPS"
         },
@@ -1128,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-16 11:20",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
@@ -1171,7 +1171,7 @@
           "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7&quot; display with spatial audio, Designed for Alexa+, Graphite",
           "price": "",
           "rating": "4.2",
-          "reviews": "10,344",
+          "reviews": "10,345",
           "asin": "B0DC8ZMR1P",
           "url": "https://www.amazon.com/dp/B0DC8ZMR1P"
         },
@@ -1207,7 +1207,7 @@
           "title": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
           "price": "",
           "rating": "4.2",
-          "reviews": "75,309",
+          "reviews": "75,311",
           "asin": "B09B2SBHQK",
           "url": "https://www.amazon.com/dp/B09B2SBHQK"
         },
@@ -1243,7 +1243,7 @@
           "title": "LaVie Home 8x10 Picture Frame for Wall Display, 8x10 Black Picture Frame with HD Plexiglas, 8 x 10 Poster Frame 1 Pack, Display Frame for Vertical or Horizontal, Classic Collection",
           "price": "",
           "rating": "4.5",
-          "reviews": "12,768",
+          "reviews": "12,769",
           "asin": "B0D4LJ6CMW",
           "url": "https://www.amazon.com/dp/B0D4LJ6CMW"
         },
@@ -1261,7 +1261,7 @@
           "title": "Utopia Bedding 18x18 Pillow Inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for Bed, Sofa &amp; Couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,759",
+          "reviews": "220,762",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1324,7 +1324,7 @@
           "title": "Yankee Candle Balsam &amp; Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Gi",
           "price": "",
           "rating": "4.5",
-          "reviews": "3,393",
+          "reviews": "3,394",
           "asin": "B0F3DPXQP1",
           "url": "https://www.amazon.com/dp/B0F3DPXQP1"
         },
@@ -1403,19 +1403,299 @@
       ]
     },
     {
+      "key": "new-releases_decor",
+      "name": "新品榜 · 家居装饰",
+      "platform": "amazon",
+      "status": "ok",
+      "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
+      "fetchedAt": "2026-12-16 11:49",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Amazon Echo Time (all-new), Customizable smart clock, Smart alarms, Ambient sounds, Smart home hub, Ideal for bedrooms, Designed for Alexa+, Graphite",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "430",
+          "asin": "B0FRPDXJYC",
+          "url": "https://www.amazon.com/dp/B0FRPDXJYC"
+        },
+        {
+          "rank": 2,
+          "title": "Qaimish Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | Dimmable Wax Melt Warmer with 2 Bulbs, Fall Decor for Home Living Room Halloween Decorations Gifts for ",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "303",
+          "asin": "B0HF8139SZ",
+          "url": "https://www.amazon.com/dp/B0HF8139SZ"
+        },
+        {
+          "rank": 3,
+          "title": "2026 Mystery Plush Stuffed Dumpling Pillow Squishies for Adults Xmas Gifts | Giant Dumpling Pillow with Steamer,Cute Plush Stuffed Steamed Bun Pillow,Christmas Stocking gifts",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "203",
+          "asin": "B0HLTMKGCL",
+          "url": "https://www.amazon.com/dp/B0HLTMKGCL"
+        },
+        {
+          "rank": 4,
+          "title": "Christmas Ornament 2026, Dumpling Christmas Ornaments, Merry Squishmas | for sons, Daughters, Nieces, Nephews and Cute Character Fans; Christmas, Birthdays, Secret Santa and Holida",
+          "price": "",
+          "rating": "3.3",
+          "reviews": "32",
+          "asin": "B0HLZFRS23",
+          "url": "https://www.amazon.com/dp/B0HLZFRS23"
+        },
+        {
+          "rank": 5,
+          "title": "Bemaytar Personalized Christmas Ornaments with Photo &amp; Text, Xmas Gifts | Made in USA, personalized ornaments, Custom Ornaments, Photo Ornament, Christmas Tree Decor, Personali",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "2,086",
+          "asin": "B0HK7FHJSY",
+          "url": "https://www.amazon.com/dp/B0HK7FHJSY"
+        },
+        {
+          "rank": 6,
+          "title": "Bears Gifts for Women / Men - Smells like a Bears Win Candle, USA Made | Inspired by Scent of Bears - Bergamot, Spices &amp; Cedarwood Soy Candle, 50 Hour Clean Burn, Football Them",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "68",
+          "asin": "B0HGP3PHNQ",
+          "url": "https://www.amazon.com/dp/B0HGP3PHNQ"
+        },
+        {
+          "rank": 7,
+          "title": "SHEHIM 2-Pack Resin Joy &amp; Peace Snowman Ornament for Christmas Tree Garland | Bark-Textured Hats, Glitter Scarves and Hanging Cords; Cheerful Winter displays and Seasonal Gifts",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "202",
+          "asin": "B0HHK37J55",
+          "url": "https://www.amazon.com/dp/B0HHK37J55"
+        },
+        {
+          "rank": 8,
+          "title": "PixieCrush Adopt Me Dog Stuffed Animals for Girls Ages 3 and Up - Plush Labradoodle Dog Pillow with 4 Surprise Puppies Inside - Soft Puppy Toys for Kids - Cute Dogs Plush Set for I",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "9,156",
+          "asin": "B08H7XKSCF",
+          "url": "https://www.amazon.com/dp/B08H7XKSCF"
+        },
+        {
+          "rank": 9,
+          "title": "DUMOS 64&quot;x21&quot; Arched Full Length Mirror with Stand, Full Body Floor Mirror | Shatterproof Tempered Glass, Modern Aluminum Alloy Frame, Free Standing or Leaning for Home D",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "588",
+          "asin": "B0HLDTP82H",
+          "url": "https://www.amazon.com/dp/B0HLDTP82H"
+        },
+        {
+          "rank": 10,
+          "title": "Christmas Ornament 2026, Dumpling Christmas Ornament for Kid,Boy,Girl,Teen | Dumplings Squishy, Squishy Ornament, Acylic Christmas Dumpling Squishy Gifts for Women, Teen, Kids, Chr",
+          "price": "",
+          "rating": "3.8",
+          "reviews": "97",
+          "asin": "B0HMP24LPQ",
+          "url": "https://www.amazon.com/dp/B0HMP24LPQ"
+        },
+        {
+          "rank": 11,
+          "title": "Babys First Christmas Ornament 2026 Boy Girl - Baby&#x27;s First Christmas Frame | Wooden, 3.5x3.5 Inches, Baby&#x27;s First Christmas Keepsake, Photo Ornament for Boy, Girl",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "85",
+          "asin": "B0HL8K94MP",
+          "url": "https://www.amazon.com/dp/B0HL8K94MP"
+        },
+        {
+          "rank": 12,
+          "title": "Candle Warmer Lamp with Timer, Birthday Gifts for Women Living Room Decor | Height Adjustable Candle Warmer for Jar Candles, Dimmable Wax Melt Warmer, Christmas Decorations for Hom",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "52",
+          "asin": "B0HG8ZQ87K",
+          "url": "https://www.amazon.com/dp/B0HG8ZQ87K"
+        },
+        {
+          "rank": 13,
+          "title": "Upgraded Astronaut Galaxy Projector for Bedroom Decor Birthday Gifts | Ceiling Space Star Night Light Projector for Kids Room Decor Aesthetic, Adults Teen Girl Gifts Ambient Lighti",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "85",
+          "asin": "B0HHD4JPQR",
+          "url": "https://www.amazon.com/dp/B0HHD4JPQR"
+        },
+        {
+          "rank": 14,
+          "title": "Kepwam Candle Warmer Plate - Coffee Cup Mug Warmer for Desk Candle Melter | Wax Melt Warmer, No Open Flame, Safe Release of Fragrance, Electric Mug Heater for Beverages, Coffee Acc",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "112",
+          "asin": "B0HFMTRJ8Q",
+          "url": "https://www.amazon.com/dp/B0HFMTRJ8Q"
+        },
+        {
+          "rank": 15,
+          "title": "ZylYve Under Pillow Speaker for Sleeping, Bluetooth Sleep Speaker with White Noise Machine and Timer, Headphone-Free Mini Sound Speaker for Side Sleepers-Fabric (Dusty Blue)",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "258",
+          "asin": "B0HMNHQ8J5",
+          "url": "https://www.amazon.com/dp/B0HMNHQ8J5"
+        },
+        {
+          "rank": 16,
+          "title": "Rabenda Extra Large Rug Tape Gripper for Hardwood Floors ,4Pack Carpet Tape | Double Sided Rug Stickers, Non-Slip Rug Pads for Area Rugs, Keeps Corners Flat on Tile &amp; Vinyl, Re",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "102",
+          "asin": "B0HJH3WZCX",
+          "url": "https://www.amazon.com/dp/B0HJH3WZCX"
+        },
+        {
+          "rank": 17,
+          "title": "SUPHELPU Custom Cardinal Ornament with Picture Inside, Photo Ornaments for Christmas Tree, Personalized Christmas Projection Ornament, Customized Memorial Pendant for Xmas Family",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "114",
+          "asin": "B0HSNV3VND",
+          "url": "https://www.amazon.com/dp/B0HSNV3VND"
+        },
+        {
+          "rank": 18,
+          "title": "Personalized Pet Photo Christmas Ornaments, Custom Crystal Dog Ornament | Dog Memorial Gifts for Loss of Dog, Customized Pet Memorial Ornament with Picture, Christmas Keepsake Gift",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "14",
+          "asin": "B0HQ41F4FS",
+          "url": "https://www.amazon.com/dp/B0HQ41F4FS"
+        },
+        {
+          "rank": 19,
+          "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "70",
+          "asin": "B0HLDZDFB5",
+          "url": "https://www.amazon.com/dp/B0HLDZDFB5"
+        },
+        {
+          "rank": 20,
+          "title": "Personalized Cat Ornaments for Christmas Tree 2026, Custom Photo Ornaments | Custom Pet Christmas Ornament with Name, Customized Dog Christmas Keepsake Gifts for Pet Lover, Persona",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "36",
+          "asin": "B0HLD3Z97C",
+          "url": "https://www.amazon.com/dp/B0HLD3Z97C"
+        },
+        {
+          "rank": 21,
+          "title": "OESINS Woodland Animal Ornaments, Animal Christmas Tree Decorations (Cat) | Relief Lightweight Christmas Ornaments, Decorative Acorns for Home Decor, for Christmas Wreaths, Door Wr",
+          "price": "",
+          "rating": "3.6",
+          "reviews": "115",
+          "asin": "B0HK4584DM",
+          "url": "https://www.amazon.com/dp/B0HK4584DM"
+        },
+        {
+          "rank": 22,
+          "title": "Dinosaur Ornament 2026, Kids Ornaments for Christmas Tree, Funny Ornament | Dinosaur Christmas Ornament, Funny Dinosaur Gifts for Kid, Boy - Dino Wood Ornament 2026",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "30",
+          "asin": "B0HL27HR43",
+          "url": "https://www.amazon.com/dp/B0HL27HR43"
+        },
+        {
+          "rank": 23,
+          "title": "Hummingbird Gifts for Women Mom Grandma Nana Wife, Christmas Tree Ornament | Hummingbird Gifts for Mom Grandma Nana Wife Sister in Law, Mothers Day Gifts, Garden Bird Gifts, Christ",
+          "price": "",
+          "rating": "3.9",
+          "reviews": "247",
+          "asin": "B0HKRLW4BY",
+          "url": "https://www.amazon.com/dp/B0HKRLW4BY"
+        },
+        {
+          "rank": 24,
+          "title": "Baseball Ornament 2026, Baseball Gifts for Boy, Men, Kids, Teen | Baseball Glove Ornament, Baseball Ornaments for Christmas Tree Decorations 2026, Base Ball Gifts",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "18",
+          "asin": "B0HKWQNXJP",
+          "url": "https://www.amazon.com/dp/B0HKWQNXJP"
+        },
+        {
+          "rank": 25,
+          "title": "Computer Ornament, Laptop Ornament Christmas Tree 2026, Computer Gift | Computer Christmas Ornaments, Laptop Christmas Ornament, Computer Gift, Wood Ornament 2026",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "147",
+          "asin": "B0HL1VM81Q",
+          "url": "https://www.amazon.com/dp/B0HL1VM81Q"
+        },
+        {
+          "rank": 26,
+          "title": "ZAGKOO Wine Ornaments for Christmas Tree - Gifts for Wine Lovers | Funny Ornaments for Adults - Holiday Gift Exchange, White Elephant Ideas for Friends, Women - Acrylic Pun Ornamen",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "253",
+          "asin": "B0HFT28PQ7",
+          "url": "https://www.amazon.com/dp/B0HFT28PQ7"
+        },
+        {
+          "rank": 27,
+          "title": "Nail Ornaments for Christmas Tree 2026 - Nail Tech Ornament | Acrylic Nail Polish Christmas Ornament - Nail Polish Ornament - Nail Tech Gifts for Women, Nail Lovers",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "19",
+          "asin": "B0HNZWZGYY",
+          "url": "https://www.amazon.com/dp/B0HNZWZGYY"
+        },
+        {
+          "rank": 28,
+          "title": "Train Ornament, Vintage Train Christmas Ornaments 2026 | Train Ornaments for Christmas Tree, Train Gifts for Boys, Men, Train Decor, Wood Acrylic Christmas Ornament 2026",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "93",
+          "asin": "B0HL1RC79D",
+          "url": "https://www.amazon.com/dp/B0HL1RC79D"
+        },
+        {
+          "rank": 29,
+          "title": "Grill Ornament 2026, BBQ Christmas Ornament, Cooking Ornaments | Grilling Ornament, Grill Master Gifts For Men, Lovers, Smoker BBQ Ornament for Christmas Tree 2026",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "113",
+          "asin": "B0HKWV2V1M",
+          "url": "https://www.amazon.com/dp/B0HKWV2V1M"
+        },
+        {
+          "rank": 30,
+          "title": "Beeswax Taper Candles 8 Inch, Non Toxic Candle Sticks 4 Pack, 100% Natural | 8 H long clean burnning devotional candles,candlesticks ,pure bee wax tapered candle for dinner table, ",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "146",
+          "asin": "B0HCJMKWN8",
+          "url": "https://www.amazon.com/dp/B0HCJMKWN8"
+        }
+      ]
+    },
+    {
       "key": "bestsellers_bedding",
       "name": "畅销榜 · 床品",
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-16 11:21",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
           "title": "Queen Size 4 Piece Sheet Set - Breathable &amp; Cooling Sheets - Dark Grey | Hotel Luxury Bed Sheets for Women, Men, Kids &amp; Teens, Deep Pockets, Easy-Fit, Extra Soft &amp; Wrin",
           "price": "",
           "rating": "4.5",
-          "reviews": "467,786",
+          "reviews": "467,788",
           "asin": "B06WWRCZXX",
           "url": "https://www.amazon.com/dp/B06WWRCZXX"
         },
@@ -1451,7 +1731,7 @@
           "title": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Valentines Day Birthday Gifts for Women Mom Her Girls, Cozy Fleece Soft Blanket, Off W",
           "price": "",
           "rating": "4.6",
-          "reviews": "30,465",
+          "reviews": "30,467",
           "asin": "B0BPLB81LX",
           "url": "https://www.amazon.com/dp/B0BPLB81LX"
         },
@@ -1496,7 +1776,7 @@
           "title": "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from Bamboo, 20&quot; Deep Pocket, Breathable Pillow Top Mattress Pad, Perfect for Hot Sl",
           "price": "",
           "rating": "4.3",
-          "reviews": "65,801",
+          "reviews": "65,802",
           "asin": "B07D5DN269",
           "url": "https://www.amazon.com/dp/B07D5DN269"
         },
@@ -1523,7 +1803,7 @@
           "title": "Queen Sheets Set, 4 Pieces 16&quot; Deep Pocket Hotel Luxury Bed Sheets, Grey | Hotel Luxury Sheets Set, Comfy &amp; Breathable, Soft Bedsheet for Women, Men &amp; Kids, 1 Fitted S",
           "price": "",
           "rating": "4.6",
-          "reviews": "248,000",
+          "reviews": "248,001",
           "asin": "B00NX0WXQI",
           "url": "https://www.amazon.com/dp/B00NX0WXQI"
         },
@@ -1550,7 +1830,7 @@
           "title": "Utopia Bedding 18x18 Pillow Inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for Bed, Sofa &amp; Couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,759",
+          "reviews": "220,762",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1568,7 +1848,7 @@
           "title": "Extra Deep Queen Sheet Set - 6 Piece Breathable and Cooling Sheets - Grey | Hotel Luxury Bed Sheets Set, Easy &amp; Secure Fit, Ultra-Soft, Wrinkle &amp; Fade Free, Comfy Sheets Se",
           "price": "",
           "rating": "4.4",
-          "reviews": "107,843",
+          "reviews": "107,844",
           "asin": "B07F97MPYT",
           "url": "https://www.amazon.com/dp/B07F97MPYT"
         },
@@ -1640,7 +1920,7 @@
           "title": "Bedsure Cloud Bubble Throw Blanket, Pink Christmas Decor Gifts, 50&quot;×60&quot; | Lightweight Decorative, Christmas Birthday Gift for Teen Girls, Pink Gifts for Women/Girls, Flee",
           "price": "",
           "rating": "4.4",
-          "reviews": "2,647",
+          "reviews": "2,649",
           "asin": "B0F6SZF9XM",
           "url": "https://www.amazon.com/dp/B0F6SZF9XM"
         },
@@ -1688,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-16 11:21",
+      "fetchedAt": "2026-12-16 11:49",
       "items": [
         {
           "rank": 1,
@@ -1722,7 +2002,7 @@
           "title": "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heated Throw Warms Fast; 5 Levels for Bed, Office or Sofa. ETL Certified &amp; Machine Wa",
           "price": "",
           "rating": "4.5",
-          "reviews": "145",
+          "reviews": "146",
           "asin": "B0HN1SY6V8",
           "url": "https://www.amazon.com/dp/B0HN1SY6V8"
         },
@@ -1963,12 +2243,572 @@
       ]
     },
     {
+      "key": "bestsellers_kitchen",
+      "name": "畅销榜 · 厨房餐厅",
+      "platform": "amazon",
+      "status": "ok",
+      "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
+      "fetchedAt": "2026-12-16 11:49",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulat",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "151,047",
+          "asin": "B0BZYCJK89",
+          "url": "https://www.amazon.com/dp/B0BZYCJK89"
+        },
+        {
+          "rank": 2,
+          "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Rose Quartz 2.0",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "209,682",
+          "asin": "B0CP9YB3Q4",
+          "url": "https://www.amazon.com/dp/B0CP9YB3Q4"
+        },
+        {
+          "rank": 3,
+          "title": "Nespresso Vertuo, Variety Pack, Mixed Roast, 30-Count Coffee Pods | Mixed-Roast Coffee Capsules, Spicy, woody, cereal and honeyed notes",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "68,427",
+          "asin": "B01N05APQY",
+          "url": "https://www.amazon.com/dp/B01N05APQY"
+        },
+        {
+          "rank": 4,
+          "title": "Bounty Paper Towels Quick Size, White, 16 Family Rolls = 40 Regular Rolls",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "239,410",
+          "asin": "B079VP6DH5",
+          "url": "https://www.amazon.com/dp/B079VP6DH5"
+        },
+        {
+          "rank": 5,
+          "title": "Bounty Select-A-Size Paper Towels, White, 2 Triple Rolls = 6 Regular Rolls",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "28,156",
+          "asin": "B0DQYR6X8R",
+          "url": "https://www.amazon.com/dp/B0DQYR6X8R"
+        },
+        {
+          "rank": 6,
+          "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick&#x27;d | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-fre",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "22,781",
+          "asin": "B0H4WB5B3G",
+          "url": "https://www.amazon.com/dp/B0H4WB5B3G"
+        },
+        {
+          "rank": 7,
+          "title": "Amazon Basics Everyday Disposable Paper Plates, 8.62 Inch, Microwave-Safe, Cut Resistant, Soak-Proof, 100 Count, Packaging May Vary",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "64,718",
+          "asin": "B0C2CY22B8",
+          "url": "https://www.amazon.com/dp/B0C2CY22B8"
+        },
+        {
+          "rank": 8,
+          "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "17,258",
+          "asin": "B0DF472VMZ",
+          "url": "https://www.amazon.com/dp/B0DF472VMZ"
+        },
+        {
+          "rank": 9,
+          "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insu",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "15,775",
+          "asin": "B0FK124QCT",
+          "url": "https://www.amazon.com/dp/B0FK124QCT"
+        },
+        {
+          "rank": 10,
+          "title": "Scott Paper Towels, Choose-A-Sheet, 6 Double Rolls, 108 Sheets Per Roll | Absorbent, Deep-Cleaning Ridges, Virtually Lint-Free, Reliable",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "52,003",
+          "asin": "B0DF8RSVJK",
+          "url": "https://www.amazon.com/dp/B0DF8RSVJK"
+        },
+        {
+          "rank": 11,
+          "title": "Lavazza Super Crema Whole Bean Coffee, Medium Espresso Roast, Arabica and Robusta Blend, 2.2 lb Bag, Package May Vary (Pack of 1)",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "44,342",
+          "asin": "B000SDKDM4",
+          "url": "https://www.amazon.com/dp/B000SDKDM4"
+        },
+        {
+          "rank": 12,
+          "title": "Dixie Paper Plates 8.5 Inch, Medium Disposable Plates, 90 Count | Durable paper plates, microwave-safe, soak-proof, cut-resistant, party plates, dessert plates, picnics, easy clean",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "71,037",
+          "asin": "B0748J34WZ",
+          "url": "https://www.amazon.com/dp/B0748J34WZ"
+        },
+        {
+          "rank": 13,
+          "title": "Amazon Basics 2-Ply Flex-Sheets Paper Towels, 12 Basics Rolls = 40 Regular Rolls, Everyday Value with 150 Sheets per Roll, Packaging May Vary",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "77,840",
+          "asin": "B09BWFX1L6",
+          "url": "https://www.amazon.com/dp/B09BWFX1L6"
+        },
+        {
+          "rank": 14,
+          "title": "Crock-Pot Electric Lunch Box, Portable Food Warmer, Faded Blue, 20 oz | Personal 20-Oz. Size, Detachable Cord for Storage, Tight-Sealing Lid, Dishwasher-Safe",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "14,208",
+          "asin": "B09BDG5RP3",
+          "url": "https://www.amazon.com/dp/B09BDG5RP3"
+        },
+        {
+          "rank": 15,
+          "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof (IP67), Pre-Calibrated &amp; Read",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "94,158",
+          "asin": "B00S93EQUK",
+          "url": "https://www.amazon.com/dp/B00S93EQUK"
+        },
+        {
+          "rank": 16,
+          "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 6 Double Rolls = 12 Regular Rolls | Strong, absorbent, and durable to tackle any tough mess",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "9,737",
+          "asin": "B0DFHMZ922",
+          "url": "https://www.amazon.com/dp/B0DFHMZ922"
+        },
+        {
+          "rank": 17,
+          "title": "Nespresso Vertuo, Barista Flavored Pack, Medium Roast, 30-Count Coffee Pods, Medium-Roast Coffee Capsules, Caramel, Roasted Hazelnut and Sweet Vanilla Flavors",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "9,742",
+          "asin": "B0BZJVFFNM",
+          "url": "https://www.amazon.com/dp/B0BZJVFFNM"
+        },
+        {
+          "rank": 18,
+          "title": "Bounty Essentials Select-A-Size Paper Towels, 6 Double Rolls, White, 108 Sheets Per Roll",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "26,722",
+          "asin": "B0CZ5THL73",
+          "url": "https://www.amazon.com/dp/B0CZ5THL73"
+        },
+        {
+          "rank": 19,
+          "title": "Twinings English Breakfast Black Tea Individually Wrapped Bags, 100 Count (Pack of 1), Smooth, Flavourful, and Robust, Caffeinated, Enjoy Hot or Iced, 100 Teabags",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "20,436",
+          "asin": "B001GM60LE",
+          "url": "https://www.amazon.com/dp/B001GM60LE"
+        },
+        {
+          "rank": 20,
+          "title": "Bounty Paper Napkins, White, 200 Count, Packaging may vary",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "44,237",
+          "asin": "B000VCFB0G",
+          "url": "https://www.amazon.com/dp/B000VCFB0G"
+        },
+        {
+          "rank": 21,
+          "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "4,128",
+          "asin": "B0FH6YL3XC",
+          "url": "https://www.amazon.com/dp/B0FH6YL3XC"
+        },
+        {
+          "rank": 22,
+          "title": "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "19,309",
+          "asin": "B07NYQ6ML7",
+          "url": "https://www.amazon.com/dp/B07NYQ6ML7"
+        },
+        {
+          "rank": 23,
+          "title": "Sparkle Pick-A-Size Paper Towels, 2-Ply, 6 Double Rolls, 660 Sheets | Strong, absorbent kitchen paper towels for wiping spills and quick cleanups, kitchen towels for everyday clean",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "58,109",
+          "asin": "B09NW92T8Q",
+          "url": "https://www.amazon.com/dp/B09NW92T8Q"
+        },
+        {
+          "rank": 24,
+          "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "184,749",
+          "asin": "B0G67239QQ",
+          "url": "https://www.amazon.com/dp/B0G67239QQ"
+        },
+        {
+          "rank": 25,
+          "title": "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) Powerful Handheld Vacuum Sealer Machine, Seal Meal Saver, Portable Food Sealer",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "16,962",
+          "asin": "B0D3ZBFMW6",
+          "url": "https://www.amazon.com/dp/B0D3ZBFMW6"
+        },
+        {
+          "rank": 26,
+          "title": "Sok It JavaSok Iced Coffee &amp; Cold Soda Insulated Neoprene Cup Sleeve (Like Fine China, Medium: 22-28oz)",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "15,151",
+          "asin": "B0BYB99QZQ",
+          "url": "https://www.amazon.com/dp/B0BYB99QZQ"
+        },
+        {
+          "rank": 27,
+          "title": "Dixie Ultra Large Paper Plates 10 Inch, Heavy Duty Disposable Plates, 172ct | Large paper plates: microwave-safe; sturdy disposable dinner plates; durable, soak-proof, cut resistan",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "41,224",
+          "asin": "B099BWGZBP",
+          "url": "https://www.amazon.com/dp/B099BWGZBP"
+        },
+        {
+          "rank": 28,
+          "title": "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Coffee Mixer, Durable Foam Maker Stick, Hand Blender Whisker, Hand Frother for Protein",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "235,662",
+          "asin": "B082314NFL",
+          "url": "https://www.amazon.com/dp/B082314NFL"
+        },
+        {
+          "rank": 29,
+          "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Sorbet Garden | Built-In Straw &amp; Handle | Cupholder Compatible for Travel | Leakproof Insulated Stainless Steel Cup | BPA-Fre",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "23,141",
+          "asin": "B0H1YJM5W8",
+          "url": "https://www.amazon.com/dp/B0H1YJM5W8"
+        },
+        {
+          "rank": 30,
+          "title": "Sparkle Tear-A-Square Paper Towels, 12 Double Rolls - Strong 2-Ply Towels for Kitchen Cleanup and Everyday Messes",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "58,520",
+          "asin": "B0FN5154SV",
+          "url": "https://www.amazon.com/dp/B0FN5154SV"
+        }
+      ]
+    },
+    {
+      "key": "new-releases_kitchen",
+      "name": "新品榜 · 厨房餐厅",
+      "platform": "amazon",
+      "status": "ok",
+      "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
+      "fetchedAt": "2026-12-16 11:49",
+      "items": [
+        {
+          "rank": 1,
+          "title": "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 16 oz, Black | Stainless Steel self Heating Black Mug, Dishwasher Safe, lid Included, Temperature Control on Ember app or o",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "271",
+          "asin": "B0HM9MSSL1",
+          "url": "https://www.amazon.com/dp/B0HM9MSSL1"
+        },
+        {
+          "rank": 2,
+          "title": "STANLEY Flowstate Spring Bottle, 20 oz, Shadow Green Night Sky | Leakproof Water Bottle with Carry Strap &amp; Flip-Top Locking Lid | Insulated Stainless Steel | Fits Most Cup Hold",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "1,379",
+          "asin": "B0HJ9YNK68",
+          "url": "https://www.amazon.com/dp/B0HJ9YNK68"
+        },
+        {
+          "rank": 3,
+          "title": "Hefty Party On Disposable Cups, Assorted Holiday Colors and Print, 76ct | 16oz and 18oz Plastic Cups, Disposable, Easy Cleanup, Seasonal Colors and Holiday Tree Print, Great for Ho",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "77",
+          "asin": "B0HKLLTWSP",
+          "url": "https://www.amazon.com/dp/B0HKLLTWSP"
+        },
+        {
+          "rank": 4,
+          "title": "Owala Coke Tumbler Stainless Steel Water Bottle 24 oz Diet Coke | 2-in-1 Sip-or-Swig Lid | Splash-Resistant | Cup Holder Friendly | Removable Straw | Triple-Wall Insulated",
+          "price": "",
+          "rating": "4.9",
+          "reviews": "133",
+          "asin": "B0HHJYF7SS",
+          "url": "https://www.amazon.com/dp/B0HHJYF7SS"
+        },
+        {
+          "rank": 5,
+          "title": "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulated, 100% Leakproof Stronghold Lid, Easy-Grip Handle, Cupholder Compatible, Dishwashe",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "76",
+          "asin": "B0HGTMX8ZF",
+          "url": "https://www.amazon.com/dp/B0HGTMX8ZF"
+        },
+        {
+          "rank": 6,
+          "title": "650ml Insulated Food Jar with Handle, Stainless Steel Thermal Lunch Container for Hot and Cold Food, Leak Resistant Portable Soup Container for Home Office Travel Picnic",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "62",
+          "asin": "B0HQ761T1X",
+          "url": "https://www.amazon.com/dp/B0HQ761T1X"
+        },
+        {
+          "rank": 7,
+          "title": "Ello Pop &amp; Fill Insulated Stainless Steel Water Bottle with Quick Fill Lid, Leakproof Locking, Sip or Chug Spout, BPA-Free, Double Wall Vacuum Insulated for Sports, Travel &amp",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "8,550",
+          "asin": "B0H9N3W5Q8",
+          "url": "https://www.amazon.com/dp/B0H9N3W5Q8"
+        },
+        {
+          "rank": 8,
+          "title": "Meatmeet Wireless Meat Thermometer Bluetooth, 6-Sensor, ±1°F Accuracy | Replaceable AAA Batteries, AI Guidance, Magnetic Mounting, an IPX8 Ultra-Thin Probe for BBQ, Grill, Oven, Sm",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "204",
+          "asin": "B0GYDCV3DM",
+          "url": "https://www.amazon.com/dp/B0GYDCV3DM"
+        },
+        {
+          "rank": 9,
+          "title": "STANLEY Reserve Wine Tumbler with Lid, 11 oz, Shadow Green Night Sky | Insulated Stainless Steel Travel Cup | Stackable Design | Press Fit Slider LId | Silicone Non-Slip Bottom | B",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "544",
+          "asin": "B0HJ9WCQWT",
+          "url": "https://www.amazon.com/dp/B0HJ9WCQWT"
+        },
+        {
+          "rank": 10,
+          "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "2,356",
+          "asin": "B0HKMQBFWY",
+          "url": "https://www.amazon.com/dp/B0HKMQBFWY"
+        },
+        {
+          "rank": 11,
+          "title": "Dolly&#x27;s Cup of Ambition Medium Roast Ground Coffee, 12 Oz Bag | 100% Arabica | Milk Chocolate, Berry &amp; Caramel Notes | Smooth All-Day Blend | Perfect for Drip, Pour-Over &",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "294",
+          "asin": "B0HBS593CS",
+          "url": "https://www.amazon.com/dp/B0HBS593CS"
+        },
+        {
+          "rank": 12,
+          "title": "STANLEY District Pulse Mug, 16 oz, Rouge Plaid | Attached Leakproof Covered Lid with Push Button to Open | Insulated Stainless Steel Travel Coffee Cup | Cup Holder Compatible",
+          "price": "",
+          "rating": "4.0",
+          "reviews": "59",
+          "asin": "B0HJBHVX1C",
+          "url": "https://www.amazon.com/dp/B0HJBHVX1C"
+        },
+        {
+          "rank": 13,
+          "title": "Titanium Cutting Boards for Kitchen, Pure Titanium Cutting Board, Dishwasher Safe Non-Slip Chopping &amp; Kneading Board, Non-Toxic Cutting Board for Meat, Fruits, Vegetables &amp;",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "39",
+          "asin": "B0HRHQ7F1Q",
+          "url": "https://www.amazon.com/dp/B0HRHQ7F1Q"
+        },
+        {
+          "rank": 14,
+          "title": "SORON Sourdough Starter Kit Gift Set, Banneton Bread Proofing Baskets &amp; Jar | Beginner-Friendly, All-in-One Sourdough Bread Baking Supplies, 9&quot; Round &amp; 10&quot; Oval B",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "383",
+          "asin": "B0HHM7BVZ9",
+          "url": "https://www.amazon.com/dp/B0HHM7BVZ9"
+        },
+        {
+          "rank": 15,
+          "title": "EUIRIO 24 Piece Black Silverware Set with Steak Knives Stainless Steel Black Flatware Set for 4 Cutlery Utensil Sets Includes Knife Spoon and Fork Mirror Polished Dishwasher Safe f",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "697",
+          "asin": "B0H82ZS8ZW",
+          "url": "https://www.amazon.com/dp/B0H82ZS8ZW"
+        },
+        {
+          "rank": 16,
+          "title": "Ecoflarix 350ml Electric Milk Frother: 4-in-1 Hot &amp; Cold Foam Maker, 120s Fast Frothing Milk Steamer with Stainless Steel - Auto Shut-Off Warmer for Latte - Premium Black",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "262",
+          "asin": "B0HMHCXG46",
+          "url": "https://www.amazon.com/dp/B0HMHCXG46"
+        },
+        {
+          "rank": 17,
+          "title": "Ninja® MultiPot™ DualZone™ Multicooker, Amazon Exclusive Bone &amp; Champagne | 13 functions, 3 pots, Slow Cook, Sear/Sauté, Braise, Oven-Safe, Nontoxic Ceramic, Dishwasher Safe, S",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "411",
+          "asin": "B0HCR6VLGV",
+          "url": "https://www.amazon.com/dp/B0HCR6VLGV"
+        },
+        {
+          "rank": 18,
+          "title": "YETI Rambler 30 oz Travel Mug 2.0, Stainless Steel, Leakproof, Black | Double-Wall Vacuum Insulated, 100% Leakproof Stronghold Lid, Easy-Grip Handle, Cupholder Compatible, Dishwash",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "31",
+          "asin": "B0HGGH1M16",
+          "url": "https://www.amazon.com/dp/B0HGGH1M16"
+        },
+        {
+          "rank": 19,
+          "title": "German-made rust-resistant stainless steel Blade, Glossy black coating, 15° V-shaped cutting edge, ergonomically designed non-slip full-tang handle",
+          "price": "$99.99",
+          "rating": "4.7",
+          "reviews": "452",
+          "asin": "B0HTXKDZ9K",
+          "url": "https://www.amazon.com/dp/B0HTXKDZ9K"
+        },
+        {
+          "rank": 20,
+          "title": "Niuara Christmas Red Tablecloth, Plastic Table Cloth Disposable, 2pcs | Christmas Party, Holiday Gathering Decorations, Rectangle, 6 ft Tables, Waterproof &amp; Stain Resistant, 54",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "602",
+          "asin": "B0H6JL368D",
+          "url": "https://www.amazon.com/dp/B0H6JL368D"
+        },
+        {
+          "rank": 21,
+          "title": "Simple Modern Insulated Water Bottle with Straw | 30oz | Tortoise | Summit Stainless Steel Water Bottles, Metal Cup | Leak Proof for School, Gym, Travel, Sports | Tortoise",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "9,085",
+          "asin": "B0HNR3F2WM",
+          "url": "https://www.amazon.com/dp/B0HNR3F2WM"
+        },
+        {
+          "rank": 22,
+          "title": "Electric Salt and Pepper Grinder Set, Rechargeable Pepper Mill Shakers | Automatic Salt Pepper Shaker with 6-Level Even Grind, Stainless Steel Kitchen Appliances White Elephant Chr",
+          "price": "",
+          "rating": "4.9",
+          "reviews": "88",
+          "asin": "B0HHDQB52P",
+          "url": "https://www.amazon.com/dp/B0HHDQB52P"
+        },
+        {
+          "rank": 23,
+          "title": "Bonsenkitchen Vacuum Sealer Machine, Multiple Modes For Meal Prep,Silver | Compact Vacuum Sealer for Kitchen Food Storage &amp; Sous-Vide, External Vacuum System, 6x Longer Freshne",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "28,308",
+          "asin": "B0HG8YBJ4W",
+          "url": "https://www.amazon.com/dp/B0HG8YBJ4W"
+        },
+        {
+          "rank": 24,
+          "title": "Ninja Nutri-Plus Personal Blender, 900PW, (3) 20oz Cups, Blue, BN301BLBRN | 900-peak-watt push-to-blend motor, smoothies and sauces. (3) 20-oz cups, 2 spout lids and storage lid. D",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "6,381",
+          "asin": "B0HC753Q29",
+          "url": "https://www.amazon.com/dp/B0HC753Q29"
+        },
+        {
+          "rank": 25,
+          "title": "Baketivity Gingerbread House Kit, Edible Christmas Baking Kit for Kids | Bake, Build &amp; Decorate An Edible Christmas Gingerbread House with Pre-Measured Ingredients, Candy, Cutt",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "",
+          "asin": "B0HK61TM8S",
+          "url": "https://www.amazon.com/dp/B0HK61TM8S"
+        },
+        {
+          "rank": 26,
+          "title": "Greenloom 21 PCS Khaki Mixing Bowls with Lids Set, Stainless Steel Bowls | Size 4.5, 4, 3.5, 2.1, 1.5, 1.1 QT for Mixing, Kitchen Bowls with Non-Slip Silicone Base and Grater Attac",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "324",
+          "asin": "B0HP94BYMB",
+          "url": "https://www.amazon.com/dp/B0HP94BYMB"
+        },
+        {
+          "rank": 27,
+          "title": "1PC Insulated Food Jar with Handle, Leakproof Lunch Container,Green",
+          "price": "",
+          "rating": "5.0",
+          "reviews": "",
+          "asin": "B0HS4F773K",
+          "url": "https://www.amazon.com/dp/B0HS4F773K"
+        },
+        {
+          "rank": 28,
+          "title": "Magnetic Stem Wine Tumbler 10oz Insulated Stainless Steel Wine Cup with Lid | 2 in 1 Convertible Wine Glass, Detachable Magnetic Stem, Leak-Proof Lid, Hot or Cold, Home Travel Part",
+          "price": "",
+          "rating": "",
+          "reviews": "",
+          "asin": "B0HSBMQ257",
+          "url": "https://www.amazon.com/dp/B0HSBMQ257"
+        },
+        {
+          "rank": 29,
+          "title": "Titanium Cutting Board, with a One-Piece, Glue-Free Bamboo Side, 16 x 11 in | Double-sided chopping board for meat, fish, fruit and vegetables, juice groove, four non-slip corner g",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "720",
+          "asin": "B0HNN4M7GR",
+          "url": "https://www.amazon.com/dp/B0HNN4M7GR"
+        },
+        {
+          "rank": 30,
+          "title": "Kelxora Coffee Mug Warmer Set for Desk with 18oz Heated Coffee Mug, Blue | Coffee Cup Warmer 4H Auto Shutoff, Stainless Steel Heated Cup, Birthday Christmas Coffee Gift for Men/Wom",
+          "price": "",
+          "rating": "3.9",
+          "reviews": "56",
+          "asin": "B0H9LRCYWV",
+          "url": "https://www.amazon.com/dp/B0H9LRCYWV"
+        }
+      ]
+    },
+    {
       "key": "bestsellers_wall",
       "name": "畅销榜 · 墙面装饰",
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-16 11:21",
+      "fetchedAt": "2026-12-16 11:50",
       "items": [
         {
           "rank": 1,
@@ -2056,7 +2896,7 @@
           "title": "Personalized Photo to Canvas Print - Canvas Prints With Your Photos on Custom Wall Art for Bedroom, Living Room, Wedding Baby Pet Family Picture Framed Wall Art (6&quot; W x 8&quot",
           "price": "",
           "rating": "4.6",
-          "reviews": "7,419",
+          "reviews": "7,420",
           "asin": "B08P9BQXJH",
           "url": "https://www.amazon.com/dp/B08P9BQXJH"
         },
@@ -2241,287 +3081,7 @@
           "url": "https://www.amazon.com/dp/B0F5DXWQQF"
         }
       ]
-    },
-    {
-      "key": "new-releases_wall",
-      "name": "新品榜 · 墙面装饰",
-      "platform": "amazon",
-      "status": "ok",
-      "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-16 11:21",
-      "items": [
-        {
-          "rank": 1,
-          "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "",
-          "rating": "3.0",
-          "reviews": "",
-          "asin": "B0HS8P8GWG",
-          "url": "https://www.amazon.com/dp/B0HS8P8GWG"
-        },
-        {
-          "rank": 2,
-          "title": "GTA 6 POSTER - Measures 24x36 inches - Includes Adhesive Dots - (unframed)",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "14",
-          "asin": "B0HRWXKQPM",
-          "url": "https://www.amazon.com/dp/B0HRWXKQPM"
-        },
-        {
-          "rank": 3,
-          "title": "Rustic Christmas Tree Canvas Wall Decor,Framed Christmas Pictures 8x12 inch | Christmas Decorations Indoor, Christmas Wall Art for Living Room, Snowy Holiday Artwork, Winter Canvas",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "83",
-          "asin": "B0HL6HMM6J",
-          "url": "https://www.amazon.com/dp/B0HL6HMM6J"
-        },
-        {
-          "rank": 4,
-          "title": "POSTER STOP ONLINE The Biggest 2000&#x27;s Music Bands &amp; Artists - Music Poster for Linkin Park (Hybrid Theory - Album Cover) (Size: 24&quot; x 36&quot;)",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "31",
-          "asin": "B0HNGY3XPX",
-          "url": "https://www.amazon.com/dp/B0HNGY3XPX"
-        },
-        {
-          "rank": 5,
-          "title": "Josh Allen Football Canvas Wall Art, Sports Player Poster, 12x16 Inch | Abstract Paint Splatter Athletic Artwork for Motivational Teen Boys Bedroom, Living Room, Home Gym, Office o",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HTDSLKQF",
-          "url": "https://www.amazon.com/dp/B0HTDSLKQF"
-        },
-        {
-          "rank": 6,
-          "title": "Personalized Photo Prints 4x6 5x7 6×8 8×10 Custom Picture prints with your Photos Glossy Finish Standard Size UNFRAMED - Gift Wrapping Same Day Pick Up Great Personalized Gift Idea",
-          "price": "",
-          "rating": "3.3",
-          "reviews": "",
-          "asin": "B0HR45XVTV",
-          "url": "https://www.amazon.com/dp/B0HR45XVTV"
-        },
-        {
-          "rank": 7,
-          "title": "BHDUDF Taylor Swift Poster,Wall Art, Taylor Swift Posters Canvas Print Picture for Bedroom, Living Room, Game Room and Fans",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HR44YV9B",
-          "url": "https://www.amazon.com/dp/B0HR44YV9B"
-        },
-        {
-          "rank": 8,
-          "title": "16 PCS Soccer Posters for Boys Bedroom,11x14In,Soccer Wall Decor Posters | Includes Yamal,Messi,Ronaldo, Haaland,Mbappe,Kane,Gifts Ideal for Boys Soccer Fans,Soccer wall art,Unfram",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "",
-          "asin": "B0HLQCZHM4",
-          "url": "https://www.amazon.com/dp/B0HLQCZHM4"
-        },
-        {
-          "rank": 9,
-          "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster &amp; Mount Bundle",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "",
-          "asin": "B0HRLCQK7Q",
-          "url": "https://www.amazon.com/dp/B0HRLCQK7Q"
-        },
-        {
-          "rank": 10,
-          "title": "6PC Lana Del Rey Singer Album Poster Set, Music Album Cover Wall Art, Pop Star Poster Prints, Aesthetic Room Decor for Bedroom, Living Room and Music Fans",
-          "price": "",
-          "rating": "",
-          "reviews": "",
-          "asin": "B0HR4P8HKC",
-          "url": "https://www.amazon.com/dp/B0HR4P8HKC"
-        },
-        {
-          "rank": 11,
-          "title": "8x10 Inch Lymphatic Drainage Massage Poster – Face &amp; Body Lymph Flow Technique Guide Chart, Self-Care Spa &amp; Esthetician Office Decor (No Frame)",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HN25D88K",
-          "url": "https://www.amazon.com/dp/B0HN25D88K"
-        },
-        {
-          "rank": 12,
-          "title": "Marvel Avengers: Doomsday (2026) Poster Book Poster Book",
-          "price": "",
-          "rating": "4.0",
-          "reviews": "",
-          "asin": "B0HM276XP5",
-          "url": "https://www.amazon.com/dp/B0HM276XP5"
-        },
-        {
-          "rank": 13,
-          "title": "Funny Santa Christmas Wall Art, Santa in Martini Glass Canvas Prints | Christmas Print Picture for Living Room Bedroom Decor, Ideal Christmas Wall Art Decorations and Holiday Gifts",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "298",
-          "asin": "B0HQ4JHT1N",
-          "url": "https://www.amazon.com/dp/B0HQ4JHT1N"
-        },
-        {
-          "rank": 14,
-          "title": "BHDUDF GTA 6 Poster, Video Game Wall Art, Action Adventure Canvas Print, Gaming Room Decor for Bedroom, Living Room and Game Room",
-          "price": "",
-          "rating": "",
-          "reviews": "",
-          "asin": "B0HRV8Q2CZ",
-          "url": "https://www.amazon.com/dp/B0HRV8Q2CZ"
-        },
-        {
-          "rank": 15,
-          "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "",
-          "asin": "B0HM1RZ7S9",
-          "url": "https://www.amazon.com/dp/B0HM1RZ7S9"
-        },
-        {
-          "rank": 16,
-          "title": "Framed Vintage Christmas Canvas Wall Art, Wooden Sled with Greenery Print | Retro Dark Rustic Winter Poster Painting Artwork, Farmhouse Holiday Wall Decor for Living Room Entryway ",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "21",
-          "asin": "B0HL7XDNZW",
-          "url": "https://www.amazon.com/dp/B0HL7XDNZW"
-        },
-        {
-          "rank": 17,
-          "title": "Naruto Posters for Room Decor 12 Pc Bundle - Posters for Kids Teens Adults | 8.5&quot; x 11&quot; Shippuden Anime Wall Art Posters Set Plus Stickers - Naruto Decorations for Bedroo",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HQ5HKJGR",
-          "url": "https://www.amazon.com/dp/B0HQ5HKJGR"
-        },
-        {
-          "rank": 18,
-          "title": "WBYMZWP Hamilton Poster Musical Inspirational Canvas Wall Art Aesthetic Decorative Painting Living Room Style 12x18inch",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "",
-          "asin": "B0HKNS9QV6",
-          "url": "https://www.amazon.com/dp/B0HKNS9QV6"
-        },
-        {
-          "rank": 19,
-          "title": "Trends International Marvel Avengers: Doomsday (2026) - Stained Glass Doom Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HM22M479",
-          "url": "https://www.amazon.com/dp/B0HM22M479"
-        },
-        {
-          "rank": 20,
-          "title": "inteluck Ariana Grande Music Poster Set, 6 PCS, 8x10 inch, for Girl Boy | Canvas, Unframed, Merch, Bedroom Wall Art Decor, Gifts",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HQSPYYCS",
-          "url": "https://www.amazon.com/dp/B0HQSPYYCS"
-        },
-        {
-          "rank": 21,
-          "title": "Trends International Chiikawa - Chiikawa, Hachiware, Usagi Selfie Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
-          "rating": "",
-          "reviews": "",
-          "asin": "B0HRKZCV9K",
-          "url": "https://www.amazon.com/dp/B0HRKZCV9K"
-        },
-        {
-          "rank": 22,
-          "title": "Hamduker Winter Ice Skating Wall Art Decor,Gold Vintage Framed, Holiday Landscape Christmas Wall Decor.12 x 9.5 in",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "104",
-          "asin": "B0HLKG56PM",
-          "url": "https://www.amazon.com/dp/B0HLKG56PM"
-        },
-        {
-          "rank": 23,
-          "title": "MENKARWHY LaMelo Ball 1 Signed Poster For Kids Room Bedroom Wall Decor-Canvas Art Prints Picture Fo Fans Gifts",
-          "price": "",
-          "rating": "",
-          "reviews": "",
-          "asin": "B0HK428LN5",
-          "url": "https://www.amazon.com/dp/B0HK428LN5"
-        },
-        {
-          "rank": 24,
-          "title": "JMENGSSFL Vintage Boston Terrier Martini Oval Wall Art Decor, 8.6x11.4 Inch | Dog Lover Gift for Boston Terrier Owners Canvas Prints,Rustic Floral Dog Framed for Bathroom Washroom ",
-          "price": "",
-          "rating": "4.9",
-          "reviews": "12",
-          "asin": "B0HNSLG3TV",
-          "url": "https://www.amazon.com/dp/B0HNSLG3TV"
-        },
-        {
-          "rank": 25,
-          "title": "HNIDBWRIB Phoebe Bridgers 1 Canvas Poster Wall Decorative Art Painting Living Room Bedroom Decoration Gift Unframe-style8 L X 12&quot; W",
-          "price": "",
-          "rating": "",
-          "reviews": "",
-          "asin": "B0HPCHS835",
-          "url": "https://www.amazon.com/dp/B0HPCHS835"
-        },
-        {
-          "rank": 26,
-          "title": "TUOCYERD Katseye Merch Poster Set of 6, 8x10 Inch Unframed, for Teens | Birthday Decorations, Room Aesthetic, Music Wall Art, Room Decor, Gifts",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HNWBQZZH",
-          "url": "https://www.amazon.com/dp/B0HNWBQZZH"
-        },
-        {
-          "rank": 27,
-          "title": "Ship Next Day Custom Canvas Prints with Your Photos Wall Art 8x10in | Ready to Hang, Gallery Wrapped Picture Print Gifts for Mom Dad Baby Couple Pets Family Wedding Anniversary Hom",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HR1BKZLD",
-          "url": "https://www.amazon.com/dp/B0HR1BKZLD"
-        },
-        {
-          "rank": 28,
-          "title": "Elegant Christmas Barn Canvas Art, Framed Farmhouse Wall Decor | Christmas Wall Art Above Fireplace, Christmas Wall Decor for Hallway, Winter Tree Pictures, Cozy Living Room Accent",
-          "price": "",
-          "rating": "4.9",
-          "reviews": "15",
-          "asin": "B0HSJY4GL4",
-          "url": "https://www.amazon.com/dp/B0HSJY4GL4"
-        },
-        {
-          "rank": 29,
-          "title": "TEXTURE OF DREAMS Custom Canvas Prints with Your Photos, Personalized Framed Photo Wall Art, Family Wedding Pet Gifts, Antique Gold, 11x14 Inches",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HN3P65GF",
-          "url": "https://www.amazon.com/dp/B0HN3P65GF"
-        },
-        {
-          "rank": 30,
-          "title": "B.B.F MAKE Framed Gallery Poster Canvas for Tame Impala Decor | Made in USA with a 1.25&quot; solid wood wrap, turning Currents psychedelic wave art into a bold bedroom centerpiece",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "asin": "B0HQRSK4MJ",
-          "url": "https://www.amazon.com/dp/B0HQRSK4MJ"
-        }
-      ]
     }
   ],
-  "total": 270
+  "total": 330
 }
