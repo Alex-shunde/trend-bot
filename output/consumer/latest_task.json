@@ -1,12 +1,12 @@
 {
   "schema_version": "3.4",
-  "task_id": "49707438651",
+  "task_id": "49708159111",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-16T03:11:40Z",
-  "count": 27,
+  "generated_at": "2026-12-16T03:16:32Z",
+  "count": 22,
   "items": [
     {
       "record_id": "05780b7db0f1efba3e57",
@@ -27,7 +27,7 @@
       "published_at": "2026-12-11T13:58:59Z",
       "raw_text": "We’re slowly making our first home our own and recently had to do a pretty large renovation to our hall bathroom. I’ve been dragging my feet on painting because I keep going back and forth with colors, but the renovation forced me to decide on one and go with it. Once we had that bathroom tackled, I must have gotten the painting bug because I wanted to elevate our primary bathroom. I got foam stencils from Etsy and used the same green we used in our hall bathroom renovation to hand-stencil the walls in this bathroom. I still want to make some further cosmetic improvements in this bathroom (new LVP that’s not gray, new vanity), but I could not be happier with how this turned out!",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 91,
       "comments": 8,
@@ -38,7 +38,7 @@
       "source_provider": "arctic_shift_archive"
     },
     {
-      "record_id": "37dc2b0de8fc452fce86",
+      "record_id": "35802b35e14251b63780",
       "platform": "reddit",
       "source_domain": "reddit.com",
       "is_platform_verified": true,
@@ -50,78 +50,20 @@
         "public_archive_post_text",
         "author_not_contacted"
       ],
-      "title": "Where to hang towels?",
-      "url": "https://www.reddit.com/r/HomeDecorating/comments/1yfn6ac/",
-      "canonical_url": "https://reddit.com/r/HomeDecorating/comments/1yfn6ac",
-      "published_at": "2026-12-08T03:38:11Z",
-      "raw_text": "Just had our bathroom redone. It's quite small and lacking all the towel rails, toilet roll holder, etc. We are 2 adults and a child, I have no idea where to functionally hang our towels! To the right of the shower is the toilet area, so that just seems unhygienic. To the immediate left there isnt the space for 3 hooks. To the left of the vanity we will somehow have to place a hand towel, plus the light switch/socket is there. The main bathroom door is a sliding wooden door so the wall to the right of the bidet is a no, and I worry about mold issues on the door itself (we live in a very humid country!). Over shower hooks are problematic because of the wide metallic frame at the top, and the sliding shower door getting in the way. Am I missing something? Does anyone have any good recommendations? We are also super low on storage space in here,,, but that's a whole other issue!",
+      "title": "Before & After: Bathroom Remodel, self-designed.",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1ylpygv/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1ylpygv",
+      "published_at": "2026-12-15T20:07:26Z",
+      "raw_text": "***Japandi interior design throughout home*** Purchased a new build 2 years ago. Hated the vanity cabinets, instead of drawers. It was a custom size of 99’ inches, so there was no pre-fab option. So we redid the entire thing. Completed today!",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
-      "likes": 6,
-      "comments": 17,
+      "likes": 14,
+      "comments": 16,
       "rights_basis": "public_post_archive_api",
       "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
-      "subreddit": "HomeDecorating",
-      "author": "elinadc",
-      "source_provider": "arctic_shift_archive"
-    },
-    {
-      "record_id": "765b4781d83cda74215a",
-      "platform": "reddit",
-      "source_domain": "reddit.com",
-      "is_platform_verified": true,
-      "content_type": "post",
-      "evidence_type": "archived_reddit_post",
-      "evidence_strength": "public_archive_post_text",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_archive_post_text",
-        "author_not_contacted"
-      ],
-      "title": "Help with baseboard color matching and sheen?",
-      "url": "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-      "canonical_url": "https://reddit.com/r/HomeDecorating/comments/1yfm343",
-      "published_at": "2026-12-08T02:44:58Z",
-      "raw_text": "Let me preface by saying I have literally negative interior design skills lol. I'm terrible with colors and matching things, it took me weeks to pick out this green, the vanity color and floors etc. I needed a million opinions from friends and family. I just remodeled my bathroom and the baseboards are going in this week. I really don't wanna do basic white (unless you absolutely tell me that's only color that will work). What would look good? And what sheen? I really want it to finish it off and 'pop'. Bonus points for different color mats - I'm not wild about the dark green. Let me know if you have any questions that could help. Thanks in advance!",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
-      "views": "",
-      "likes": 4,
-      "comments": 2,
-      "rights_basis": "public_post_archive_api",
-      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
-      "subreddit": "HomeDecorating",
-      "author": "Big_Bee_5125",
-      "source_provider": "arctic_shift_archive"
-    },
-    {
-      "record_id": "424e6367512e51f98524",
-      "platform": "reddit",
-      "source_domain": "reddit.com",
-      "is_platform_verified": true,
-      "content_type": "post",
-      "evidence_type": "archived_reddit_post",
-      "evidence_strength": "public_archive_post_text",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_archive_post_text",
-        "author_not_contacted"
-      ],
-      "title": "Mini Bathroom Reno: Goodbye Grey!",
-      "url": "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/",
-      "canonical_url": "https://reddit.com/r/HomeDecorating/comments/1y9sk1s",
-      "published_at": "2026-12-01T03:26:55Z",
-      "raw_text": "Several months ago, I asked this sub to share its favorite terracotta paint colors. We recently finished our basement and originally planned to leave the already-finished bathroom alone. But at the last minute, we decided to have our GC replace the flooring while he was working on the rest of the basement. One thing led to another... I ended up painting the vanity, walls, and hardware, replacing the faucet, changing lightbulbs to 2700K, and slapping up an old honey oak mirror we already had. The vanity color is **Roycroft Adobe by Sherwin-Williams**.",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
-      "views": "",
-      "likes": 147,
-      "comments": 17,
-      "rights_basis": "public_post_archive_api",
-      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
-      "subreddit": "HomeDecorating",
-      "author": "amycol421",
+      "subreddit": "interiordecorating",
+      "author": "ThePetiteBaker",
       "source_provider": "arctic_shift_archive"
     },
     {
@@ -143,7 +85,7 @@
       "published_at": "2026-12-15T01:16:42Z",
       "raw_text": "We are looking for a new vanity for our hall bathroom and cannot figure out what would look best. Please give us recommendations on color and style. We also do not like the mirror at all and are planning on replacing it. The only thing not changing is the toilet and the floors. Room is roughly 5 ft by 7 ft. We would appreciate any advice. Thank you.",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 2,
       "comments": 4,
@@ -172,7 +114,7 @@
       "published_at": "2026-12-14T17:48:10Z",
       "raw_text": "Hello designers! Our home was built last year, and the construction process was a mess. The General Contractor was awful and took so many liberties with our house, ignoring tons of things we wanted and requested. With this bathroom specifically: \\- The layout was 100% decided by him \\- He chose to order and install unfinished kitchen cabinetry to be our vanity rather than installing the preassembled vanity we picked out \\- He installed the huge builder grade mirror when we told him we'd find mirrors ourselves \\- The floor tile isn't what I originally wanted \\- I didn't pick any of the fixtures, and \\- I had no idea the shower would be so huge and that the shower wall tile would be half the bathroom. Anyway, now I feel stuck not knowing how to design/decorate this space. The different tile colors don't blend well together to my eye as they are, so I need help making everything look more cohesive and stylish. What would you personally do with this bathroom in terms of styling? We can't renovate, so I need ideas for paint color or wallpaper, new fixtures, cabinet color, decor, accents, etc. We live rural in the mountains on 4 acres, so our home was meant to be farmhouse/rustic style, ",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 28,
       "comments": 53,
@@ -180,6 +122,35 @@
       "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
       "subreddit": "DesignMyRoom",
       "author": "Sugartina",
+      "source_provider": "arctic_shift_archive"
+    },
+    {
+      "record_id": "fd4847be92fd57a18868",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Need some help with bathroom renovation",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1yghc8k",
+      "published_at": "2026-12-09T04:26:55Z",
+      "raw_text": "In the process of renovating our bathroom and I'm not sure how I feel about the wall color, is it too blue? The new vanity's footprint is smaller than the old one so we're also thinking of replacing the LVP with tile. I feel like these 3 options here are too close the shower tile. Any ideas? Thank you in advance for the help",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:22Z",
+      "views": "",
+      "likes": 1,
+      "comments": 0,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "subreddit": "DesignMyRoom",
+      "author": "Southern_Bread4836",
       "source_provider": "arctic_shift_archive"
     },
     {
@@ -201,7 +172,7 @@
       "published_at": "2026-12-14T20:52:19Z",
       "raw_text": "I'm sharing my second bathroom as well! I went for a slightly different look in this one, with dusty pink tiles, sage green panelling, a walnut vanity, and brushed brass details. I love how the pink and green work together, and the herringbone layout in the shower adds a little extra detail. Another space in my new build that I'm really happy with! Would love to hear your thoughts 😊",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 2023,
       "comments": 41,
@@ -230,7 +201,7 @@
       "published_at": "2026-12-14T15:53:00Z",
       "raw_text": "I was told I should share my bathroom in here, so here it is! 😊 I'm in a new build, and I wanted to do something a little different with this bathroom rather than going for a more traditional, neutral look. I went with floral botanical tiles, soft pink panelling, brushed brass fittings, and a walnut vanity. I also love how the backlit round mirror brings everything together. Would love to hear what you think! 🌸",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 364,
       "comments": 27,
@@ -259,7 +230,7 @@
       "published_at": "2026-12-07T17:52:30Z",
       "raw_text": "Looking for help on colors! My home was built in 1954 and I just purchased this year. I only have one bathroom, and the entire bottom half of it is white (white tile, white vanity & storage cabinet, white shower insert). I just primed the room from the very bright Aqua color it had. I REALLY would like to paint the upper half INCLUDING CEILING a fun color that goes with this new stained glass-look shower curtain I purchased. On the wall I have (from left to right in first picture): SW6706 Offbeat Green, SW9030 Limón Fresco, SW0026 Rachel Pink, and SW6318 Resounding Rose. Which would look the best with the ceiling also painted? I’m planning to get an atomic clock and put some MCM style art on the wall above the tile as well. If none of the 4 colors on the wall look good, what color would you all choose? I can’t do a house with white walls and need some fun color for my space! 💕",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:32Z",
+      "collected_at": "2026-12-16T03:16:22Z",
       "views": "",
       "likes": 259,
       "comments": 209,
@@ -268,58 +239,6 @@
       "subreddit": "femalelivingspace",
       "author": "SullyEF",
       "source_provider": "arctic_shift_archive"
-    },
-    {
-      "record_id": "92b5623c5e0227de1ee5",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-      "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "7e62e5905b9d9d3641f0",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
     },
     {
       "record_id": "3a6ebcce4287ba8d5b6f",
@@ -337,15 +256,45 @@
       "title": "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
       "url": "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
       "canonical_url": "https://youtube.com/watch?v=_b4rgp3Qbpc",
-      "published_at": "2026-11-25T03:11:33Z",
+      "published_at": "2026-11-25T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago"
+    },
+    {
+      "record_id": "92b5623c5e0227de1ee5",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+      "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+      "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
+      "published_at": "2026-12-02T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
     },
     {
       "record_id": "69daa5ef9927fe868ca6",
@@ -363,223 +312,17 @@
       "title": "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
       "url": "https://www.youtube.com/watch?v=qscjLD6stuc",
       "canonical_url": "https://youtube.com/watch?v=qscjLD6stuc",
-      "published_at": "2026-12-02T03:11:33Z",
+      "published_at": "2026-12-02T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "494f2dc3434fc5ec8c48",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made",
-      "url": "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-      "canonical_url": "https://youtube.com/watch?v=BXRmffsRt9Y",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "3bb93b4bcbffe2763344",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
-      "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "9cec409b3eb912cee50a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
-      "published_at": "2026-11-18T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "30e8d8a8b38d74e47d62",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "d209a40c261e2b5c19d1",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
-      "published_at": "2026-12-02T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "4d45dfa5de510fa4fb6a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Home Decorators Collection Craye Deep Blue Bath Vanity Cabinet - Home Depot",
-      "url": "https://www.youtube.com/watch?v=hzjZXwGMAHo",
-      "canonical_url": "https://youtube.com/watch?v=hzjZXwGMAHo",
-      "published_at": "2026-11-18T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "2a3ce58064ab4a39365a",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
-      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
-      "published_at": "2026-11-25T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
-    },
-    {
-      "record_id": "443533143324f8557ee2",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Bathroom Makeover | My New White Bathroom Vanity from Lowe’s",
-      "url": "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-      "canonical_url": "https://youtube.com/watch?v=VOI1zzFYBuk",
-      "published_at": "2026-12-13T03:11:33Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
     },
     {
       "record_id": "f1b42b388801ab3de0df",
@@ -597,18 +340,20 @@
       "title": "This Bathroom Vanity Hides a Huge Secret",
       "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
       "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
-      "published_at": "2026-11-25T03:11:33Z",
+      "published_at": "2026-11-25T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago"
     },
     {
-      "record_id": "0dfb14f0af472c597869",
+      "record_id": "7e62e5905b9d9d3641f0",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -620,21 +365,23 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
-      "url": "https://www.youtube.com/watch?v=umWCBvQBHVo",
-      "canonical_url": "https://youtube.com/watch?v=umWCBvQBHVo",
-      "published_at": "2026-11-18T03:11:33Z",
+      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
+      "published_at": "2026-12-02T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
     },
     {
-      "record_id": "89bc598a9b23d563f172",
+      "record_id": "9cec409b3eb912cee50a",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -646,21 +393,23 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "Home Decorators Collection Doveton Bathroom Vanity – Single & Double Sink, 4 Colors | Home Depot",
-      "url": "https://www.youtube.com/watch?v=690tTr43aaU",
-      "canonical_url": "https://youtube.com/watch?v=690tTr43aaU",
-      "published_at": "2026-12-02T03:11:33Z",
+      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
+      "published_at": "2026-11-18T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "4w ago"
     },
     {
-      "record_id": "7edd1eee4381a15ee097",
+      "record_id": "3bb93b4bcbffe2763344",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -672,18 +421,160 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "Prices of Bathroom Cabinets, Sinks, Bathtubs & More in Ghana 🇬🇭 | Esi Rhule",
-      "url": "https://www.youtube.com/watch?v=MoMjl6dqpxg",
-      "canonical_url": "https://youtube.com/watch?v=MoMjl6dqpxg",
-      "published_at": "2026-12-14T03:11:33Z",
+      "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
+      "published_at": "2026-12-02T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
+    },
+    {
+      "record_id": "d209a40c261e2b5c19d1",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
+      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
+      "published_at": "2026-12-02T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
+    },
+    {
+      "record_id": "443533143324f8557ee2",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Bathroom Makeover | My New White Bathroom Vanity from Lowe’s",
+      "url": "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+      "canonical_url": "https://youtube.com/watch?v=VOI1zzFYBuk",
+      "published_at": "2026-12-13T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3d ago"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2026-12-02T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
+    },
+    {
+      "record_id": "2a3ce58064ab4a39365a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
+      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
+      "published_at": "2026-11-25T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago"
+    },
+    {
+      "record_id": "4d45dfa5de510fa4fb6a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Craye Deep Blue Bath Vanity Cabinet - Home Depot",
+      "url": "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "canonical_url": "https://youtube.com/watch?v=hzjZXwGMAHo",
+      "published_at": "2026-11-18T03:16:24Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:16:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "4w ago"
     },
     {
       "record_id": "2ea01a02358ad660cddd",
@@ -701,18 +592,20 @@
       "title": "GOTEFULL 36 inch LED Modern Bathroom Vanity Lighting Fixtures Over Mirror, Brushed Nickel Review",
       "url": "https://www.youtube.com/watch?v=argEX3zW6I8",
       "canonical_url": "https://youtube.com/watch?v=argEX3zW6I8",
-      "published_at": "2026-11-25T03:11:33Z",
+      "published_at": "2026-11-25T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago"
     },
     {
-      "record_id": "e039a32d115f6de7b41c",
+      "record_id": "89bc598a9b23d563f172",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -724,82 +617,84 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review",
-      "url": "https://www.youtube.com/watch?v=DlQMugGcvik",
-      "canonical_url": "https://youtube.com/watch?v=DlQMugGcvik",
-      "published_at": "2026-11-25T03:11:33Z",
+      "title": "Home Decorators Collection Doveton Bathroom Vanity – Single & Double Sink, 4 Colors | Home Depot",
+      "url": "https://www.youtube.com/watch?v=690tTr43aaU",
+      "canonical_url": "https://youtube.com/watch?v=690tTr43aaU",
+      "published_at": "2026-12-02T03:16:24Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-16T03:11:34Z",
+      "collected_at": "2026-12-16T03:16:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago"
     }
   ],
   "sources": [
     {
       "source": "reddit",
       "status": "部分结果",
-      "count": 9,
-      "candidate_count": 934,
+      "count": 8,
+      "candidate_count": 1320,
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -812,17 +707,17 @@
           "engine": "arctic_shift_archive",
           "feed_titles": [
             "Stenciled Bathroom!",
-            "Where to hang towels?",
-            "Help with baseboard color matching and sheen?",
-            "Mini Bathroom Reno: Goodbye Grey!",
-            "Need help finishing first floor powder room"
+            "Before & After: Bathroom Remodel, self-designed.",
+            "Need help finishing first floor powder room",
+            "Bathroom not what I wanted - what would you do with this?",
+            "Need some help with bathroom renovation"
           ],
           "subreddits": [
             {
               "subreddit": "HomeDecorating",
-              "rows": 4,
-              "pages": 1,
-              "mode": "keyword",
+              "rows": 1,
+              "pages": 3,
+              "mode": "newest_fallback",
               "error": ""
             },
             {
@@ -834,15 +729,15 @@
             },
             {
               "subreddit": "InteriorDecorating",
-              "rows": 0,
-              "pages": 0,
+              "rows": 1,
+              "pages": 1,
               "mode": "newest_fallback",
-              "error": "422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Interi"
+              "error": ""
             },
             {
               "subreddit": "DesignMyRoom",
-              "rows": 2,
-              "pages": 2,
+              "rows": 3,
+              "pages": 3,
               "mode": "newest_fallback",
               "error": ""
             },
@@ -870,7 +765,7 @@
             {
               "subreddit": "AmateurRoomPorn",
               "rows": 0,
-              "pages": 2,
+              "pages": 0,
               "mode": "newest_fallback",
               "error": "422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Amateu"
             }
@@ -880,7 +775,7 @@
           "engine": "you.com_mcp",
           "feed_titles": [],
           "total_domain_results": 0,
-          "raw_preview": ""
+          "raw_preview": "{\"results\":{\"web\":[{\"url\":\"https://happyhomehue.com/bathroom-vanity/\",\"title\":\"Bathroom Vanity\",\"snippets\":[\"## Bathroom Vanity\",\"### How Bathroom Vanity Cabinet Decides Whether Your Morning Runs Smooth or Sideways\",\"My friend Nora renovated her bathroom last spring and picked the vanity dead last, almost as an afterthought the way you grab gum at a checkout counter.\",\"A bathroom vanity looks like a background player. It isnât. It hides your plumbing, holds your sink, gives you a place to set "
         },
         {
           "engine": "google",
@@ -897,9 +792,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Areddit.com+inurl%3Acomments+bathroom+vanity+reddit+forum+discussion+experience",
           "response_url": "https://www.bing.com/search?q=site%3Areddit.com+inurl%3Acomments+bathroom+vanity+reddit+forum+discussion+experience",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -917,75 +812,75 @@
           "request_url": "https://www.bing.com/search?q=site%3Areddit.com+inurl%3Acomments+bathroom+vanity+reddit+forum+discussion+experience&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Areddit.com+inurl%3Acomments+bathroom+vanity+reddit+forum+discussion+experience&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; InteriorDecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea"
     },
     {
       "source": "facebook",
-      "status": "搜索失败",
+      "status": "无合格结果",
       "count": 0,
       "candidate_count": 20,
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -1010,9 +905,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+%28inurl%3Aposts+OR+inurl%3Apermalink+OR+inurl%3Avideos+OR+inurl%3Areel%29+bathroom+vanity+facebook+group+post+discussion",
           "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+%28inurl%3Aposts+OR+inurl%3Apermalink+OR+inurl%3Avideos+OR+inurl%3Areel%29+bathroom+vanity+facebook+group+post+discussion",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1030,75 +925,75 @@
           "request_url": "https://www.bing.com/search?q=site%3Afacebook.com+%28inurl%3Aposts+OR+inurl%3Apermalink+OR+inurl%3Avideos+OR+inurl%3Areel%29+bathroom+vanity+facebook+group+post+discussion&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Afacebook.com+%28inurl%3Aposts+OR+inurl%3Apermalink+OR+inurl%3Avideos+OR+inurl%3Areel%29+bathroom+vanity+facebook+group+post+discussion&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "tiktok",
-      "status": "搜索失败",
+      "status": "无合格结果",
       "count": 0,
       "candidate_count": 20,
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -1123,9 +1018,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+inurl%3Avideo+bathroom+vanity+tiktok+video+creator",
           "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+inurl%3Avideo+bathroom+vanity+tiktok+video+creator",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1143,75 +1038,75 @@
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com+inurl%3Avideo+bathroom+vanity+tiktok+video+creator&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Atiktok.com+inurl%3Avideo+bathroom+vanity+tiktok+video+creator&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+      "note": "仅保留平台原生公开结果并进行关键词与时间校验"
     },
     {
       "source": "youtube",
       "status": "部分结果",
-      "count": 18,
-      "candidate_count": 58,
+      "count": 14,
+      "candidate_count": 54,
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -1219,11 +1114,11 @@
           "engine": "youtube_search_page",
           "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity&sp=EgIIBA%3D%3D",
           "feed_titles": [
-            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
             "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
             "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-            "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+            "This Bathroom Vanity Hides a Huge Secret",
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
           ]
         },
         {
@@ -1233,23 +1128,15 @@
           "raw_preview": ""
         },
         {
-          "engine": "google",
-          "http_status": 200,
-          "content_type": "text/html; charset=UTF-8",
-          "request_url": "https://www.google.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&num=20&filter=0",
-          "response_url": "https://www.google.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&num=20&filter=0",
-          "feed_titles": []
-        },
-        {
           "engine": "bing",
           "http_status": 200,
           "content_type": "text/html; charset=utf-8",
           "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1267,9 +1154,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutube.com+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         },
         {
@@ -1279,9 +1166,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1299,13 +1186,13 @@
           "request_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ayoutu.be+%28inurl%3Awatch+OR+inurl%3Ashorts%29+bathroom+vanity+youtube+video&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
+      "note": "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutube.com%2B%2; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
     },
     {
       "source": "instagram",
@@ -1315,59 +1202,59 @@
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -1384,9 +1271,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%28inurl%3Ap+OR+inurl%3Areel%29+bathroom+vanity+instagram+post+reel",
           "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%28inurl%3Ap+OR+inurl%3Areel%29+bathroom+vanity+instagram+post+reel",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1404,13 +1291,13 @@
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%28inurl%3Ap+OR+inurl%3Areel%29+bathroom+vanity+instagram+post+reel&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Ainstagram.com+%28inurl%3Ap+OR+inurl%3Areel%29+bathroom+vanity+instagram+post+reel&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
+      "note": "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
     },
     {
       "source": "pinterest",
@@ -1420,59 +1307,59 @@
       "rejected_samples": [
         {
           "engine": "bing",
-          "title": "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=cfe47c0fba09566fc31bb41fd2bf16cfb4000d860d5469b6d1c07f9735098d7eJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=dd601e52f86b6894f2c89548e96a836b9f9af58d0f44921fbc1ea0d1113e53a5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjI0NTAx&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29224501",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "2014 INFINITI Q60 - Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e6cb13c29a731d3d978641657a62f1c0ef11a0b0ceffb27d600e554119162d21JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vdmVoaWNsZS80ODgwNzU0P21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/vehicle/4880754?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=5bb208c970feda34599290969d4b0ec2e14ce15bdc4f3a5bc95112e299834893JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTg5NDI4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29189428",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Photography - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=e8f396799888a329004d37e199bdddd4fd66a735ce1995a62178e1302fa9bf52JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9tZWRpYS1hc3NldHMvcGhvdG9zLw&ntb=1",
-          "resolved_url": "https://press.carvana.com/media-assets/photos/",
-          "resolved_host": "press.carvana.com"
+          "title": "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=70212663364cd00f75907a394ef47a72d90802c26cfd7ea222ae30c310ae6d76JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkwOTM4&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29190938",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Governance Documents | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=937f055ab13bbd025e33dd88fb2df0373f6b65dd11e0a363b8fd8f1f39bd23d5JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29ycG9yYXRlLWdvdmVybmFuY2UvZ292ZXJuYW5jZS1kb2N1bWVudHM&ntb=1",
-          "resolved_url": "https://investors.carvana.com/corporate-governance/governance-documents",
-          "resolved_host": "investors.carvana.com"
+          "title": "3D HCG, Comics & Artwork - Page 624 - Free Porn & Adult Videos …",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=1343637b4c0f08598bea0c9023d91a062dc33d1ad287a02f4eec4bc4d1da7b38JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTkyNTI1&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29192525",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "About Carvana - Carvana Newsroom",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=7b8f19fa49c5432edd12d75537a9d8c53cc178a1275a0da0839f6c7abc89eb29JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9wcmVzcy5jYXJ2YW5hLmNvbS9hYm91dC8&ntb=1",
-          "resolved_url": "https://press.carvana.com/about/",
-          "resolved_host": "press.carvana.com"
+          "title": "Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=6db5b91fad53e8c6619cb06137ce05a35f9378759a72ba352e664abe9d8a6494JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy8&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Contact Us | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=a6b5b85b4302d68dba539dd1328323d2c3cde6d0564d4160bbbf4cd896a5248fJmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly9pbnZlc3RvcnMuY2FydmFuYS5jb20vY29udGFjdC11cy9jb250YWN0LXVz&ntb=1",
-          "resolved_url": "https://investors.carvana.com/contact-us/contact-us",
-          "resolved_host": "investors.carvana.com"
+          "title": "Asian Porno Uncensored - Page 260 - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=360ea9448f45ec74f116dc411a371621ca619ca23d897f9751e562557986d644JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MjIzNDI3&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29223427",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Used Cars For Sale - Buy, Sell, Trade and Finance 100% Online | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=1d55f8b7fc39caff185b26943cda5d64931b425d69589a4aaf90f171b148e322JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vY2Fycz9tc29ja2lkPTMwNzA2NzU5YjMwZTYxYTkyNzZhN2Y2OGIyMTk2MDE3&ntb=1",
-          "resolved_url": "https://www.carvana.com/cars?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Luxurious Milfs want irrepressible sex - Page 205 - Free Porn & Adult ...",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=c7183e430a9046c62b1bd1a8576f6654231fa2d41fa3f97037afbf7f6c7654c8JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk0Mjk5&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29194299",
+          "resolved_host": "www.planetsuzy.org"
         },
         {
           "engine": "bing",
-          "title": "Finance Your Next Vehicle Purchase | Carvana",
-          "raw_url": "https://www.bing.com/ck/a?!&&p=d7d96b7c096b11f2e9c80c695e816dea4fceefbc18fe68ae1710ea5535d8a0f2JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=30706759-b30e-61a9-276a-7f68b2196017&u=a1aHR0cHM6Ly93d3cuY2FydmFuYS5jb20vZmluYW5jaW5nP21zb2NraWQ9MzA3MDY3NTliMzBlNjFhOTI3NmE3ZjY4YjIxOTYwMTc&ntb=1",
-          "resolved_url": "https://www.carvana.com/financing?msockid=30706759b30e61a9276a7f68b2196017",
-          "resolved_host": "www.carvana.com"
+          "title": "Gib Ihn Mir (1995) - Free Porn & Adult Videos Forum",
+          "raw_url": "https://www.bing.com/ck/a?!&&p=be0c26b43025c136642ce6b1a23c1f090a26c9994f67da713735a4c7f22ad274JmltdHM9MTc5NzI5MjgwMA&ptn=3&ver=2&hsh=4&fclid=05248485-09e7-6eb5-12c2-9cb408876f58&u=a1aHR0cDovL3d3dy5wbGFuZXRzdXp5Lm9yZy9zaG93dGhyZWFkLnBocD9wPTI5MTk4MjEz&ntb=1",
+          "resolved_url": "http://www.planetsuzy.org/showthread.php?p=29198213",
+          "resolved_host": "www.planetsuzy.org"
         }
       ],
       "request_samples": [
@@ -1489,9 +1376,9 @@
           "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+inurl%3Apin+bathroom+vanity+pinterest+pin+ideas",
           "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+inurl%3Apin+bathroom+vanity+pinterest+pin+ideas",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, …",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos …",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult …"
           ]
         },
         {
@@ -1509,91 +1396,60 @@
           "request_url": "https://www.bing.com/search?q=site%3Apinterest.com+inurl%3Apin+bathroom+vanity+pinterest+pin+ideas&format=rss",
           "response_url": "https://www.bing.com/search?q=site%3Apinterest.com+inurl%3Apin+bathroom+vanity+pinterest+pin+ideas&format=rss",
           "feed_titles": [
-            "Carvana | Buy & Finance Used Cars Online | At Home Delivery",
-            "2014 INFINITI Q60 - Carvana",
-            "Photography - Carvana Newsroom"
+            "Only The Finest Scenes From 2000-Today! 0day, Anal, POV, Lez, Request ...",
+            "Bukkake |Girls love to suck - Page 345 - Free Porn & Adult Videos Forum",
+            "Crazy Collection of Many Fetishes - Page 43 - Free Porn & Adult Videos ..."
           ]
         }
       ],
-      "note": "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
+      "note": "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
     }
   ],
   "keyword_signals": [
     {
-      "keyword": "paint colors",
-      "normalized_keyword": "paint colors",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "424e6367512e51f98524",
-        "2a3ce58064ab4a39365a"
-      ],
-      "urls": [
-        "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/",
-        "https://www.youtube.com/watch?v=A3-t88-Ps6U"
-      ],
-      "platforms": [
-        "reddit",
-        "youtube"
-      ],
-      "examples": [
-        "Mini Bathroom Reno: Goodbye Grey!",
-        "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
-      ],
-      "category": "product_or_need_phrase",
-      "count": 2,
-      "platform_count": 2,
-      "signal_strength": "cross_platform_evidence"
-    },
-    {
       "keyword": "bathroom vanity",
       "normalized_keyword": "bathroom vanity",
-      "evidence_count": 16,
+      "evidence_count": 13,
       "evidence_ids": [
-        "92b5623c5e0227de1ee5",
-        "7e62e5905b9d9d3641f0",
         "3a6ebcce4287ba8d5b6f",
+        "92b5623c5e0227de1ee5",
         "69daa5ef9927fe868ca6",
-        "494f2dc3434fc5ec8c48",
-        "3bb93b4bcbffe2763344",
-        "9cec409b3eb912cee50a",
-        "30e8d8a8b38d74e47d62",
-        "d209a40c261e2b5c19d1",
-        "2a3ce58064ab4a39365a",
-        "443533143324f8557ee2",
         "f1b42b388801ab3de0df",
-        "0dfb14f0af472c597869",
-        "89bc598a9b23d563f172",
+        "7e62e5905b9d9d3641f0",
+        "9cec409b3eb912cee50a",
+        "3bb93b4bcbffe2763344",
+        "d209a40c261e2b5c19d1",
+        "443533143324f8557ee2",
+        "30e8d8a8b38d74e47d62",
+        "2a3ce58064ab4a39365a",
         "2ea01a02358ad660cddd",
-        "e039a32d115f6de7b41c"
+        "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
         "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=qscjLD6stuc",
-        "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-        "https://www.youtube.com/watch?v=GwUbxQtfABw",
-        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-        "https://www.youtube.com/watch?v=VOI1zzFYBuk",
         "https://www.youtube.com/watch?v=lmo0wlw26qs",
-        "https://www.youtube.com/watch?v=umWCBvQBHVo",
-        "https://www.youtube.com/watch?v=690tTr43aaU",
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
         "https://www.youtube.com/watch?v=argEX3zW6I8",
-        "https://www.youtube.com/watch?v=DlQMugGcvik"
+        "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
+        "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
         "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-        "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
       ],
       "category": "use_case_or_scenario",
-      "count": 16,
+      "count": 13,
       "platform_count": 1,
       "signal_strength": "repeated_evidence"
     },
@@ -1604,16 +1460,16 @@
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
         "3bb93b4bcbffe2763344",
-        "30e8d8a8b38d74e47d62",
         "d209a40c261e2b5c19d1",
+        "30e8d8a8b38d74e47d62",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
-        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
       ],
@@ -1623,7 +1479,7 @@
       "examples": [
         "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
         "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
-        "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+        "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
       ],
       "category": "product_or_need_phrase",
       "count": 6,
@@ -1635,15 +1491,15 @@
       "normalized_keyword": "decorators collection",
       "evidence_count": 5,
       "evidence_ids": [
-        "3bb93b4bcbffe2763344",
         "9cec409b3eb912cee50a",
+        "3bb93b4bcbffe2763344",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1652,8 +1508,8 @@
         "youtube"
       ],
       "examples": [
-        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
       ],
       "category": "product_or_need_phrase",
@@ -1666,15 +1522,15 @@
       "normalized_keyword": "home decorators",
       "evidence_count": 5,
       "evidence_ids": [
-        "3bb93b4bcbffe2763344",
         "9cec409b3eb912cee50a",
+        "3bb93b4bcbffe2763344",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1683,8 +1539,8 @@
         "youtube"
       ],
       "examples": [
-        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
       ],
       "category": "product_or_need_phrase",
@@ -1697,15 +1553,15 @@
       "normalized_keyword": "home decorators collection",
       "evidence_count": 5,
       "evidence_ids": [
-        "3bb93b4bcbffe2763344",
         "9cec409b3eb912cee50a",
+        "3bb93b4bcbffe2763344",
         "d209a40c261e2b5c19d1",
         "4d45dfa5de510fa4fb6a",
         "89bc598a9b23d563f172"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
         "https://www.youtube.com/watch?v=hzjZXwGMAHo",
         "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -1714,8 +1570,8 @@
         "youtube"
       ],
       "examples": [
-        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+        "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
         "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
       ],
       "category": "product_or_need_phrase",
@@ -1724,23 +1580,23 @@
       "signal_strength": "repeated_evidence"
     },
     {
-      "keyword": "bathroom vanity light",
-      "normalized_keyword": "bathroom vanity light",
+      "keyword": "bathroom renovation",
+      "normalized_keyword": "bathroom renovation",
       "evidence_count": 2,
       "evidence_ids": [
-        "0dfb14f0af472c597869",
-        "e039a32d115f6de7b41c"
+        "05780b7db0f1efba3e57",
+        "fd4847be92fd57a18868"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=umWCBvQBHVo",
-        "https://www.youtube.com/watch?v=DlQMugGcvik"
+        "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
       ],
       "platforms": [
-        "youtube"
+        "reddit"
       ],
       "examples": [
-        "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
-        "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+        "Stenciled Bathroom!",
+        "Need some help with bathroom renovation"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1868,30 +1724,6 @@
       "signal_strength": "repeated_evidence"
     },
     {
-      "keyword": "look good",
-      "normalized_keyword": "look good",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "765b4781d83cda74215a",
-        "6e2bded5df60b0e91486"
-      ],
-      "urls": [
-        "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-      ],
-      "platforms": [
-        "reddit"
-      ],
-      "examples": [
-        "Help with baseboard color matching and sheen?",
-        "Bathroom Paint Color?"
-      ],
-      "category": "product_or_need_phrase",
-      "count": 2,
-      "platform_count": 1,
-      "signal_strength": "repeated_evidence"
-    },
-    {
       "keyword": "love to hear",
       "normalized_keyword": "love to hear",
       "evidence_count": 2,
@@ -1964,119 +1796,23 @@
       "signal_strength": "repeated_evidence"
     },
     {
-      "keyword": "s bathroom",
-      "normalized_keyword": "s bathroom",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f",
-        "494f2dc3434fc5ec8c48"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "examples": [
-        "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-        "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
-      ],
-      "category": "use_case_or_scenario",
-      "count": 2,
-      "platform_count": 1,
-      "signal_strength": "repeated_evidence"
-    },
-    {
-      "keyword": "s bathroom vanity",
-      "normalized_keyword": "s bathroom vanity",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "3a6ebcce4287ba8d5b6f",
-        "494f2dc3434fc5ec8c48"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-        "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "examples": [
-        "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-        "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
-      ],
-      "category": "use_case_or_scenario",
-      "count": 2,
-      "platform_count": 1,
-      "signal_strength": "repeated_evidence"
-    },
-    {
       "keyword": "style selections",
       "normalized_keyword": "style selections",
       "evidence_count": 2,
       "evidence_ids": [
-        "7e62e5905b9d9d3641f0",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "7e62e5905b9d9d3641f0"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
-      ],
-      "category": "product_or_need_phrase",
-      "count": 2,
-      "platform_count": 1,
-      "signal_strength": "repeated_evidence"
-    },
-    {
-      "keyword": "vanity color",
-      "normalized_keyword": "vanity color",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "765b4781d83cda74215a",
-        "424e6367512e51f98524"
-      ],
-      "urls": [
-        "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-        "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
-      ],
-      "platforms": [
-        "reddit"
-      ],
-      "examples": [
-        "Help with baseboard color matching and sheen?",
-        "Mini Bathroom Reno: Goodbye Grey!"
-      ],
-      "category": "product_or_need_phrase",
-      "count": 2,
-      "platform_count": 1,
-      "signal_strength": "repeated_evidence"
-    },
-    {
-      "keyword": "vanity light",
-      "normalized_keyword": "vanity light",
-      "evidence_count": 2,
-      "evidence_ids": [
-        "0dfb14f0af472c597869",
-        "e039a32d115f6de7b41c"
-      ],
-      "urls": [
-        "https://www.youtube.com/watch?v=umWCBvQBHVo",
-        "https://www.youtube.com/watch?v=DlQMugGcvik"
-      ],
-      "platforms": [
-        "youtube"
-      ],
-      "examples": [
-        "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
-        "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
       ],
       "category": "product_or_need_phrase",
       "count": 2,
@@ -2135,9 +1871,9 @@
   "search_demand": {
     "schema_version": "1.0",
     "keyword": "bathroom vanity",
-    "generated_at": "2026-12-16T03:11:40Z",
-    "count": 123,
-    "cross_platform_count": 13,
+    "generated_at": "2026-12-16T03:16:32Z",
+    "count": 51,
+    "cross_platform_count": 8,
     "providers": [
       {
         "key": "amazon",
@@ -2214,38 +1950,11 @@
       {
         "key": "bing",
         "label": "Bing 搜索框",
-        "status": "成功",
-        "count": 18,
-        "error": "",
+        "status": "失败",
+        "count": 0,
+        "error": "HTTP 204",
         "prefix": "bathroom vanity",
         "depth": "base"
-      },
-      {
-        "key": "bing",
-        "label": "Bing 搜索框",
-        "status": "成功",
-        "count": 24,
-        "error": "",
-        "prefix": "bathroom vanity s",
-        "depth": "letter"
-      },
-      {
-        "key": "bing",
-        "label": "Bing 搜索框",
-        "status": "成功",
-        "count": 21,
-        "error": "",
-        "prefix": "bathroom vanity w",
-        "depth": "letter"
-      },
-      {
-        "key": "bing",
-        "label": "Bing 搜索框",
-        "status": "成功",
-        "count": 21,
-        "error": "",
-        "prefix": "bathroom vanity d",
-        "depth": "letter"
       }
     ],
     "terms": [
@@ -2254,10 +1963,9 @@
         "keyword": "bathroom vanity with sink",
         "providers": [
           "amazon",
-          "ebay",
-          "bing"
+          "ebay"
         ],
-        "provider_count": 3,
+        "provider_count": 2,
         "best_rank": 1,
         "depths": [
           "base",
@@ -2272,10 +1980,9 @@
         "keyword": "bathroom vanity with sink 30 inch",
         "providers": [
           "amazon",
-          "ebay",
-          "bing"
+          "ebay"
         ],
-        "provider_count": 3,
+        "provider_count": 2,
         "best_rank": 1,
         "depths": [
           "base",
@@ -2285,42 +1992,6 @@
         ],
         "contains_keyword": true,
         "rank": 2
-      },
-      {
-        "term": "bathroom vanity with sink 36",
-        "keyword": "bathroom vanity with sink 36",
-        "providers": [
-          "amazon",
-          "ebay",
-          "bing"
-        ],
-        "provider_count": 3,
-        "best_rank": 2,
-        "depths": [
-          "long_tail",
-          "base",
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 3
-      },
-      {
-        "term": "bathroom vanity with sink 24",
-        "keyword": "bathroom vanity with sink 24",
-        "providers": [
-          "amazon",
-          "ebay",
-          "bing"
-        ],
-        "provider_count": 3,
-        "best_rank": 5,
-        "depths": [
-          "long_tail",
-          "base",
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 4
       },
       {
         "term": "bathroom vanity light",
@@ -2336,29 +2007,14 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 5
+        "rank": 3
       },
       {
-        "term": "bathroom vanity sink",
-        "keyword": "bathroom vanity sink",
-        "providers": [
-          "ebay",
-          "bing"
-        ],
-        "provider_count": 2,
-        "best_rank": 2,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 6
-      },
-      {
-        "term": "bathroom vanity with sink 36 inch",
-        "keyword": "bathroom vanity with sink 36 inch",
+        "term": "bathroom vanity with sink 36",
+        "keyword": "bathroom vanity with sink 36",
         "providers": [
           "amazon",
-          "bing"
+          "ebay"
         ],
         "provider_count": 2,
         "best_rank": 2,
@@ -2368,7 +2024,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 7
+        "rank": 4
       },
       {
         "term": "bathroom vanity mirror",
@@ -2384,55 +2040,24 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 8
+        "rank": 5
       },
       {
-        "term": "bathroom vanity with sink 30",
-        "keyword": "bathroom vanity with sink 30",
-        "providers": [
-          "ebay",
-          "bing"
-        ],
-        "provider_count": 2,
-        "best_rank": 3,
-        "depths": [
-          "base",
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 9
-      },
-      {
-        "term": "bathroom vanity with sink 48 inch",
-        "keyword": "bathroom vanity with sink 48 inch",
+        "term": "bathroom vanity with sink 24",
+        "keyword": "bathroom vanity with sink 24",
         "providers": [
           "amazon",
-          "bing"
-        ],
-        "provider_count": 2,
-        "best_rank": 4,
-        "depths": [
-          "long_tail",
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 10
-      },
-      {
-        "term": "bathroom vanity lights over mirror",
-        "keyword": "bathroom vanity lights over mirror",
-        "providers": [
-          "amazon",
-          "bing"
+          "ebay"
         ],
         "provider_count": 2,
         "best_rank": 5,
         "depths": [
+          "long_tail",
           "base",
-          "next_word"
+          "letter"
         ],
         "contains_keyword": true,
-        "rank": 11
+        "rank": 6
       },
       {
         "term": "bathroom vanity with sink 60",
@@ -2449,7 +2074,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 12
+        "rank": 7
       },
       {
         "term": "bathroom vanity with sink and faucet",
@@ -2465,7 +2090,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 13
+        "rank": 8
       },
       {
         "term": "72 inch double sink bathroom vanity",
@@ -2479,21 +2104,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 14
-      },
-      {
-        "term": "bathroom vanity depth",
-        "keyword": "bathroom vanity depth",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 1,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 15
+        "rank": 9
       },
       {
         "term": "bathroom vanity light bulbs",
@@ -2507,7 +2118,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 16
+        "rank": 10
       },
       {
         "term": "bathroom vanity sink cabinet sets",
@@ -2521,21 +2132,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 17
-      },
-      {
-        "term": "bathroom vanity sizes",
-        "keyword": "bathroom vanity sizes",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 1,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 18
+        "rank": 11
       },
       {
         "term": "60 inch double sink bathroom vanity",
@@ -2549,21 +2146,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 19
-      },
-      {
-        "term": "bathroom vanity double sink",
-        "keyword": "bathroom vanity double sink",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 2,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 20
+        "rank": 12
       },
       {
         "term": "bathroom vanity light fixtures",
@@ -2577,7 +2160,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 21
+        "rank": 13
       },
       {
         "term": "bathroom vanity solid wood",
@@ -2591,35 +2174,21 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 22
+        "rank": 14
       },
       {
-        "term": "bathroom vanity with top",
-        "keyword": "bathroom vanity with top",
+        "term": "bathroom vanity with sink 36 inch",
+        "keyword": "bathroom vanity with sink 36 inch",
         "providers": [
-          "bing"
+          "amazon"
         ],
         "provider_count": 1,
         "best_rank": 2,
         "depths": [
-          "letter"
+          "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 23
-      },
-      {
-        "term": "bathroom vanity dimensions",
-        "keyword": "bathroom vanity dimensions",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 3,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 24
+        "rank": 15
       },
       {
         "term": "bathroom vanity light black",
@@ -2633,27 +2202,13 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 25
+        "rank": 16
       },
       {
-        "term": "bathroom vanity lights",
-        "keyword": "bathroom vanity lights",
+        "term": "bathroom vanity sink",
+        "keyword": "bathroom vanity sink",
         "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 3,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 26
-      },
-      {
-        "term": "bathroom vanity stores near me",
-        "keyword": "bathroom vanity stores near me",
-        "providers": [
-          "bing"
+          "ebay"
         ],
         "provider_count": 1,
         "best_rank": 3,
@@ -2661,21 +2216,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 27
-      },
-      {
-        "term": "bathroom vanity with makeup area",
-        "keyword": "bathroom vanity with makeup area",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 3,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 28
+        "rank": 17
       },
       {
         "term": "bathroom vanity with sink 24 inch",
@@ -2689,7 +2230,22 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 29
+        "rank": 18
+      },
+      {
+        "term": "bathroom vanity with sink 30",
+        "keyword": "bathroom vanity with sink 30",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 19
       },
       {
         "term": "double sink bathroom vanity",
@@ -2703,21 +2259,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 30
-      },
-      {
-        "term": "bathroom vanity designs",
-        "keyword": "bathroom vanity designs",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 4,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 31
+        "rank": 20
       },
       {
         "term": "bathroom vanity light bar",
@@ -2731,21 +2273,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 32
-      },
-      {
-        "term": "bathroom vanity mirrors",
-        "keyword": "bathroom vanity mirrors",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 4,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 33
+        "rank": 21
       },
       {
         "term": "bathroom vanity organizer",
@@ -2760,35 +2288,7 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 34
-      },
-      {
-        "term": "bathroom vanity sale",
-        "keyword": "bathroom vanity sale",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 4,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 35
-      },
-      {
-        "term": "bathroom vanity with drawers",
-        "keyword": "bathroom vanity with drawers",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 4,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 36
+        "rank": 22
       },
       {
         "term": "bathroom vanity with sink 48",
@@ -2803,7 +2303,21 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 37
+        "rank": 23
+      },
+      {
+        "term": "bathroom vanity with sink 48 inch",
+        "keyword": "bathroom vanity with sink 48 inch",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 24
       },
       {
         "term": "double sink bathroom vanity 72",
@@ -2817,7 +2331,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 38
+        "rank": 25
       },
       {
         "term": "60 bathroom vanity double sink",
@@ -2831,35 +2345,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 39
-      },
-      {
-        "term": "bathroom vanity cabinets",
-        "keyword": "bathroom vanity cabinets",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 5,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 40
-      },
-      {
-        "term": "bathroom vanity decor",
-        "keyword": "bathroom vanity decor",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 5,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 41
+        "rank": 26
       },
       {
         "term": "bathroom vanity light gold",
@@ -2873,35 +2359,22 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 42
+        "rank": 27
       },
       {
-        "term": "bathroom vanity sets",
-        "keyword": "bathroom vanity sets",
+        "term": "bathroom vanity lights over mirror",
+        "keyword": "bathroom vanity lights over mirror",
         "providers": [
-          "bing"
+          "amazon"
         ],
         "provider_count": 1,
         "best_rank": 5,
         "depths": [
-          "letter"
+          "base",
+          "next_word"
         ],
         "contains_keyword": true,
-        "rank": 43
-      },
-      {
-        "term": "bathroom vanity with linen tower",
-        "keyword": "bathroom vanity with linen tower",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 5,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 44
+        "rank": 28
       },
       {
         "term": "bathroom vanity with sink 42 inch",
@@ -2915,7 +2388,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 45
+        "rank": 29
       },
       {
         "term": "48 inch bathroom vanity with double sink",
@@ -2929,49 +2402,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 46
-      },
-      {
-        "term": "bathroom vanity drawers",
-        "keyword": "bathroom vanity drawers",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 6,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 47
-      },
-      {
-        "term": "bathroom vanity stool",
-        "keyword": "bathroom vanity stool",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 6,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 48
-      },
-      {
-        "term": "bathroom vanity tops",
-        "keyword": "bathroom vanity tops",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 6,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 49
+        "rank": 30
       },
       {
         "term": "bathroom vanity tray",
@@ -2986,7 +2417,7 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 50
+        "rank": 31
       },
       {
         "term": "izorro bathroom vanity light fixture",
@@ -3000,7 +2431,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 51
+        "rank": 32
       },
       {
         "term": "3 light bathroom vanity light",
@@ -3014,35 +2445,7 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 52
-      },
-      {
-        "term": "bathroom vanity black friday deal 2026",
-        "keyword": "bathroom vanity black friday deal 2026",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 7,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 53
-      },
-      {
-        "term": "bathroom vanity depth standard",
-        "keyword": "bathroom vanity depth standard",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 7,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 54
+        "rank": 33
       },
       {
         "term": "bathroom vanity light cover",
@@ -3056,21 +2459,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 55
-      },
-      {
-        "term": "bathroom vanity sink tops",
-        "keyword": "bathroom vanity sink tops",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 7,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 56
+        "rank": 34
       },
       {
         "term": "double sink bathroom vanity 60",
@@ -3084,7 +2473,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 57
+        "rank": 35
       },
       {
         "term": "36 inch bathroom vanity with sink",
@@ -3098,7 +2487,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 58
+        "rank": 36
       },
       {
         "term": "72 in. double sink bathroom vanity",
@@ -3112,35 +2501,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 59
-      },
-      {
-        "term": "bathroom vanity doors",
-        "keyword": "bathroom vanity doors",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 8,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 60
-      },
-      {
-        "term": "bathroom vanity ideas",
-        "keyword": "bathroom vanity ideas",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 8,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 61
+        "rank": 37
       },
       {
         "term": "bathroom vanity light fixture",
@@ -3154,35 +2515,7 @@
           "base"
         ],
         "contains_keyword": true,
-        "rank": 62
-      },
-      {
-        "term": "bathroom vanity styles",
-        "keyword": "bathroom vanity styles",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 8,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 63
-      },
-      {
-        "term": "bathroom vanity with mirror",
-        "keyword": "bathroom vanity with mirror",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 8,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 64
+        "rank": 38
       },
       {
         "term": "bathroom vanity with sink traditional",
@@ -3196,7 +2529,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 65
+        "rank": 39
       },
       {
         "term": "floating bathroom vanity",
@@ -3210,7 +2543,7 @@
           "base"
         ],
         "contains_keyword": true,
-        "rank": 66
+        "rank": 40
       },
       {
         "term": "led bathroom vanity light fixtures",
@@ -3224,7 +2557,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 67
+        "rank": 41
       },
       {
         "term": "small bathroom vanity with sink",
@@ -3239,7 +2572,7 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 68
+        "rank": 42
       },
       {
         "term": "48 inch bathroom vanity with sink",
@@ -3253,7 +2586,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 69
+        "rank": 43
       },
       {
         "term": "60 double sink bathroom vanity",
@@ -3267,21 +2600,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 70
-      },
-      {
-        "term": "bathroom vanity decor ideas",
-        "keyword": "bathroom vanity decor ideas",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 9,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 71
+        "rank": 44
       },
       {
         "term": "bathroom vanity light led",
@@ -3295,21 +2614,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 72
-      },
-      {
-        "term": "bathroom vanity single sink",
-        "keyword": "bathroom vanity single sink",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 9,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 73
+        "rank": 45
       },
       {
         "term": "bathroom vanity with sink 42 inches wide",
@@ -3323,7 +2628,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 74
+        "rank": 46
       },
       {
         "term": "30 inch bathroom vanity with sink",
@@ -3337,21 +2642,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 75
-      },
-      {
-        "term": "bathroom vanity doors replacement",
-        "keyword": "bathroom vanity doors replacement",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 10,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 76
+        "rank": 47
       },
       {
         "term": "bathroom vanity light chrome",
@@ -3365,21 +2656,7 @@
           "long_tail"
         ],
         "contains_keyword": true,
-        "rank": 77
-      },
-      {
-        "term": "bathroom vanity lowes",
-        "keyword": "bathroom vanity lowes",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 10,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 78
+        "rank": 48
       },
       {
         "term": "bathroom vanity mirrors for over sink",
@@ -3393,35 +2670,7 @@
           "next_word"
         ],
         "contains_keyword": true,
-        "rank": 79
-      },
-      {
-        "term": "bathroom vanity storage",
-        "keyword": "bathroom vanity storage",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 10,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 80
-      },
-      {
-        "term": "bathroom vanity with sink near me",
-        "keyword": "bathroom vanity with sink near me",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 10,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 81
+        "rank": 49
       },
       {
         "term": "bathroom vanity without sink",
@@ -3435,7 +2684,7 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 82
+        "rank": 50
       },
       {
         "term": "double sink bathroom vanity 72 in",
@@ -3449,582 +2698,22 @@
           "letter"
         ],
         "contains_keyword": true,
-        "rank": 83
-      },
-      {
-        "term": "bathroom vanity dimensions cm",
-        "keyword": "bathroom vanity dimensions cm",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 11,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 84
-      },
-      {
-        "term": "bathroom vanity near me",
-        "keyword": "bathroom vanity near me",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 11,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 85
-      },
-      {
-        "term": "bathroom vanity small",
-        "keyword": "bathroom vanity small",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 11,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 86
-      },
-      {
-        "term": "bathroom vanity drawer organizers",
-        "keyword": "bathroom vanity drawer organizers",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 12,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 87
-      },
-      {
-        "term": "bathroom vanity showrooms near me",
-        "keyword": "bathroom vanity showrooms near me",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 12,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 88
-      },
-      {
-        "term": "bathroom vanity with sink 42 inches",
-        "keyword": "bathroom vanity with sink 42 inches",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 12,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 89
-      },
-      {
-        "term": "bathroom vanity definition",
-        "keyword": "bathroom vanity definition",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 13,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 90
-      },
-      {
-        "term": "bathroom vanity height",
-        "keyword": "bathroom vanity height",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 13,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 91
-      },
-      {
-        "term": "bathroom vanity sconces",
-        "keyword": "bathroom vanity sconces",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 13,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 92
-      },
-      {
-        "term": "bathroom vanity without countertop",
-        "keyword": "bathroom vanity without countertop",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 13,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 93
-      },
-      {
-        "term": "bathroom vanity design ideas",
-        "keyword": "bathroom vanity design ideas",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 14,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 94
-      },
-      {
-        "term": "bathroom vanity seattle",
-        "keyword": "bathroom vanity seattle",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 14,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 95
-      },
-      {
-        "term": "bathroom vanity units",
-        "keyword": "bathroom vanity units",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 14,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 96
-      },
-      {
-        "term": "bathroom vanity double sink 60 inches",
-        "keyword": "bathroom vanity double sink 60 inches",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 15,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 97
-      },
-      {
-        "term": "bathroom vanity sacramento ca",
-        "keyword": "bathroom vanity sacramento ca",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 15,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 98
-      },
-      {
-        "term": "bathroom vanity sydney",
-        "keyword": "bathroom vanity sydney",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 15,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 99
-      },
-      {
-        "term": "bathroom vanity with sink and backsplash",
-        "keyword": "bathroom vanity with sink and backsplash",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 15,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 100
-      },
-      {
-        "term": "bathroom vanity drawer pulls",
-        "keyword": "bathroom vanity drawer pulls",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 16,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 101
-      },
-      {
-        "term": "bathroom vanity nz",
-        "keyword": "bathroom vanity nz",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 16,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 102
-      },
-      {
-        "term": "bathroom vanity sacramento",
-        "keyword": "bathroom vanity sacramento",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 16,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 103
-      },
-      {
-        "term": "bathroom vanity wall sconces",
-        "keyword": "bathroom vanity wall sconces",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 16,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 104
-      },
-      {
-        "term": "bathroom vanity doral",
-        "keyword": "bathroom vanity doral",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 17,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 105
-      },
-      {
-        "term": "bathroom vanity springfield mo",
-        "keyword": "bathroom vanity springfield mo",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 17,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 106
-      },
-      {
-        "term": "bathroom vanity units and basins",
-        "keyword": "bathroom vanity units and basins",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 17,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 107
-      },
-      {
-        "term": "bathroom vanity with matching linen cabinet",
-        "keyword": "bathroom vanity with matching linen cabinet",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 17,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 108
-      },
-      {
-        "term": "bathroom vanity denver",
-        "keyword": "bathroom vanity denver",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 18,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 109
-      },
-      {
-        "term": "bathroom vanity spokane",
-        "keyword": "bathroom vanity spokane",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 18,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 110
-      },
-      {
-        "term": "bathroom vanity units uk",
-        "keyword": "bathroom vanity units uk",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 18,
-        "depths": [
-          "base"
-        ],
-        "contains_keyword": true,
-        "rank": 111
-      },
-      {
-        "term": "bathroom vanity with double sink",
-        "keyword": "bathroom vanity with double sink",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 18,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 112
-      },
-      {
-        "term": "bathroom vanity des moines",
-        "keyword": "bathroom vanity des moines",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 19,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 113
-      },
-      {
-        "term": "bathroom vanity showroom in santa ana",
-        "keyword": "bathroom vanity showroom in santa ana",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 19,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 114
-      },
-      {
-        "term": "bathroom vanity dayton ohio",
-        "keyword": "bathroom vanity dayton ohio",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 20,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 115
-      },
-      {
-        "term": "bathroom vanity stores in new jersey",
-        "keyword": "bathroom vanity stores in new jersey",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 20,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 116
-      },
-      {
-        "term": "bathroom vanity walnut",
-        "keyword": "bathroom vanity walnut",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 20,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 117
-      },
-      {
-        "term": "bathroom vanity denver colorado",
-        "keyword": "bathroom vanity denver colorado",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 21,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 118
-      },
-      {
-        "term": "bathroom vanity san diego",
-        "keyword": "bathroom vanity san diego",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 21,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 119
-      },
-      {
-        "term": "bathroom vanity white oak",
-        "keyword": "bathroom vanity white oak",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 21,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 120
-      },
-      {
-        "term": "bathroom vanity stores miami",
-        "keyword": "bathroom vanity stores miami",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 22,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 121
-      },
-      {
-        "term": "bathroom vanity san antonio",
-        "keyword": "bathroom vanity san antonio",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 23,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 122
-      },
-      {
-        "term": "bathroom vanity salt lake city",
-        "keyword": "bathroom vanity salt lake city",
-        "providers": [
-          "bing"
-        ],
-        "provider_count": 1,
-        "best_rank": 24,
-        "depths": [
-          "letter"
-        ],
-        "contains_keyword": true,
-        "rank": 123
+        "rank": 51
       }
     ],
-    "seconds": 5.1,
+    "seconds": 5.9,
     "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
   },
   "quality_summary": {
-    "unique_records": 27,
+    "unique_records": 22,
     "rejected_records": {
       "wrong_platform_domain": 140,
-      "irrelevant": 879,
+      "irrelevant": 1274,
       "duplicate": 0,
       "invalid": 0,
       "outside_period": 0,
-      "over_18": 22,
-      "promo_or_deal": 4
+      "over_18": 10,
+      "promo_or_deal": 8
     },
     "platform_domain_verified": true,
     "limitations": [
@@ -4036,7 +2725,7 @@
   },
   "method": "Reddit public archive API and YouTube public search page as native public sources; Google HTML, Bing HTML/RSS and DuckDuckGo Lite as public search-index fallbacks; strict platform-native URL/path validation; ISO dates only when parseable; cache disabled by default; global URL deduplication; autocomplete is a separate search-intent layer.",
   "freshness_policy": {
-    "generated_at": "2026-12-16T03:11:40Z",
+    "generated_at": "2026-12-16T03:16:32Z",
     "cache_enabled": false,
     "undated_excluded_from_time_windows": true,
     "published_at_format": "ISO-8601 UTC or empty string"

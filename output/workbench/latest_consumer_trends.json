@@ -1,26 +1,26 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-16T03:11:40Z",
-  "task_id": "49707438651",
+  "generated_at": "2026-12-16T03:16:32Z",
+  "task_id": "49708159111",
   "period_days": 30,
   "current": {
-    "task_id": "49707438651",
+    "task_id": "49708159111",
     "keyword": "bathroom vanity",
     "keyword_key": "bathroom vanity",
-    "generated_at": "2026-12-16T03:11:40Z",
+    "generated_at": "2026-12-16T03:16:32Z",
     "date": "2026-12-16",
     "period_days": 30,
     "date_policy_version": "exact_only_v2",
-    "total_items": 27,
-    "live_items": 27,
+    "total_items": 22,
+    "live_items": 22,
     "cached_items": 0,
-    "dated_items": 27,
-    "estimated_dated_items": 0,
+    "dated_items": 8,
+    "estimated_dated_items": 14,
     "undated_items": 0,
     "platforms": {
       "facebook": {
-        "status": "搜索失败",
+        "status": "无合格结果",
         "candidate_count": 20,
         "live_count": 0,
         "cached_count": 0,
@@ -30,7 +30,7 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          "仅保留平台原生公开结果并进行关键词与时间校验"
         ]
       },
       "instagram": {
@@ -44,7 +44,7 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
+          "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
         ]
       },
       "pinterest": {
@@ -58,25 +58,25 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
+          "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
         ]
       },
       "reddit": {
         "status": "部分结果",
-        "candidate_count": 934,
-        "live_count": 9,
+        "candidate_count": 1320,
+        "live_count": 8,
         "cached_count": 0,
-        "dated_count": 9,
+        "dated_count": 8,
         "estimated_dated_count": 0,
         "undated_count": 0,
-        "latest_published_at": "2026-12-15T01:16:42Z",
+        "latest_published_at": "2026-12-15T20:07:26Z",
         "latest_estimated_published_at": "",
         "errors": [
-          "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; InteriorDecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea"
         ]
       },
       "tiktok": {
-        "status": "搜索失败",
+        "status": "无合格结果",
         "candidate_count": 20,
         "live_count": 0,
         "cached_count": 0,
@@ -86,21 +86,21 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          "仅保留平台原生公开结果并进行关键词与时间校验"
         ]
       },
       "youtube": {
         "status": "部分结果",
-        "candidate_count": 58,
-        "live_count": 18,
+        "candidate_count": 54,
+        "live_count": 14,
         "cached_count": 0,
-        "dated_count": 18,
-        "estimated_dated_count": 0,
+        "dated_count": 0,
+        "estimated_dated_count": 14,
         "undated_count": 0,
-        "latest_published_at": "2026-12-14T03:11:33Z",
-        "latest_estimated_published_at": "",
+        "latest_published_at": "",
+        "latest_estimated_published_at": "2026-12-13T03:16:24Z",
         "errors": [
-          "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
+          "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutube.com%2B%2; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
         ]
       }
     },
@@ -108,14 +108,14 @@
       "7": {
         "available": true,
         "verified_live_count": 7,
-        "estimated_live_count": 0,
+        "estimated_live_count": 1,
         "cached_count": 0,
         "undated_count": 0
       },
       "30": {
         "available": true,
-        "verified_live_count": 27,
-        "estimated_live_count": 0,
+        "verified_live_count": 8,
+        "estimated_live_count": 14,
         "cached_count": 0,
         "undated_count": 0
       },
@@ -129,80 +129,49 @@
     },
     "keyword_signals": [
       {
-        "keyword": "paint colors",
-        "normalized_keyword": "paint colors",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "424e6367512e51f98524",
-          "2a3ce58064ab4a39365a"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/",
-          "https://www.youtube.com/watch?v=A3-t88-Ps6U"
-        ],
-        "platforms": [
-          "reddit",
-          "youtube"
-        ],
-        "examples": [
-          "Mini Bathroom Reno: Goodbye Grey!",
-          "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 2,
-        "signal_strength": "cross_platform_evidence"
-      },
-      {
         "keyword": "bathroom vanity",
         "normalized_keyword": "bathroom vanity",
-        "evidence_count": 16,
+        "evidence_count": 13,
         "evidence_ids": [
-          "92b5623c5e0227de1ee5",
-          "7e62e5905b9d9d3641f0",
           "3a6ebcce4287ba8d5b6f",
+          "92b5623c5e0227de1ee5",
           "69daa5ef9927fe868ca6",
-          "494f2dc3434fc5ec8c48",
-          "3bb93b4bcbffe2763344",
-          "9cec409b3eb912cee50a",
-          "30e8d8a8b38d74e47d62",
-          "d209a40c261e2b5c19d1",
-          "2a3ce58064ab4a39365a",
-          "443533143324f8557ee2",
           "f1b42b388801ab3de0df",
-          "0dfb14f0af472c597869",
-          "89bc598a9b23d563f172",
+          "7e62e5905b9d9d3641f0",
+          "9cec409b3eb912cee50a",
+          "3bb93b4bcbffe2763344",
+          "d209a40c261e2b5c19d1",
+          "443533143324f8557ee2",
+          "30e8d8a8b38d74e47d62",
+          "2a3ce58064ab4a39365a",
           "2ea01a02358ad660cddd",
-          "e039a32d115f6de7b41c"
+          "89bc598a9b23d563f172"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
           "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+          "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
           "https://www.youtube.com/watch?v=qscjLD6stuc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-          "https://www.youtube.com/watch?v=GwUbxQtfABw",
-          "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-          "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-          "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-          "https://www.youtube.com/watch?v=VOI1zzFYBuk",
           "https://www.youtube.com/watch?v=lmo0wlw26qs",
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=690tTr43aaU",
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+          "https://www.youtube.com/watch?v=GwUbxQtfABw",
+          "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+          "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+          "https://www.youtube.com/watch?v=A3-t88-Ps6U",
           "https://www.youtube.com/watch?v=argEX3zW6I8",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
+          "https://www.youtube.com/watch?v=690tTr43aaU"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
+          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
           "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
         ],
         "category": "use_case_or_scenario",
-        "count": 16,
+        "count": 13,
         "platform_count": 1,
         "signal_strength": "repeated_evidence"
       },
@@ -213,16 +182,16 @@
         "evidence_ids": [
           "92b5623c5e0227de1ee5",
           "3bb93b4bcbffe2763344",
-          "30e8d8a8b38d74e47d62",
           "d209a40c261e2b5c19d1",
+          "30e8d8a8b38d74e47d62",
           "4d45dfa5de510fa4fb6a",
           "89bc598a9b23d563f172"
         ],
         "urls": [
           "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
           "https://www.youtube.com/watch?v=GwUbxQtfABw",
-          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
           "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
           "https://www.youtube.com/watch?v=hzjZXwGMAHo",
           "https://www.youtube.com/watch?v=690tTr43aaU"
         ],
@@ -232,7 +201,7 @@
         "examples": [
           "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
           "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
-          "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
         ],
         "category": "product_or_need_phrase",
         "count": 6,
@@ -244,15 +213,15 @@
         "normalized_keyword": "decorators collection",
         "evidence_count": 5,
         "evidence_ids": [
-          "3bb93b4bcbffe2763344",
           "9cec409b3eb912cee50a",
+          "3bb93b4bcbffe2763344",
           "d209a40c261e2b5c19d1",
           "4d45dfa5de510fa4fb6a",
           "89bc598a9b23d563f172"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
           "https://www.youtube.com/watch?v=hzjZXwGMAHo",
           "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -261,8 +230,8 @@
           "youtube"
         ],
         "examples": [
-          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
         ],
         "category": "product_or_need_phrase",
@@ -275,15 +244,15 @@
         "normalized_keyword": "home decorators",
         "evidence_count": 5,
         "evidence_ids": [
-          "3bb93b4bcbffe2763344",
           "9cec409b3eb912cee50a",
+          "3bb93b4bcbffe2763344",
           "d209a40c261e2b5c19d1",
           "4d45dfa5de510fa4fb6a",
           "89bc598a9b23d563f172"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
           "https://www.youtube.com/watch?v=hzjZXwGMAHo",
           "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -292,8 +261,8 @@
           "youtube"
         ],
         "examples": [
-          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
         ],
         "category": "product_or_need_phrase",
@@ -306,15 +275,15 @@
         "normalized_keyword": "home decorators collection",
         "evidence_count": 5,
         "evidence_ids": [
-          "3bb93b4bcbffe2763344",
           "9cec409b3eb912cee50a",
+          "3bb93b4bcbffe2763344",
           "d209a40c261e2b5c19d1",
           "4d45dfa5de510fa4fb6a",
           "89bc598a9b23d563f172"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+          "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
           "https://www.youtube.com/watch?v=hzjZXwGMAHo",
           "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -323,8 +292,8 @@
           "youtube"
         ],
         "examples": [
-          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+          "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
           "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
         ],
         "category": "product_or_need_phrase",
@@ -333,23 +302,23 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "bathroom vanity light",
-        "normalized_keyword": "bathroom vanity light",
+        "keyword": "bathroom renovation",
+        "normalized_keyword": "bathroom renovation",
         "evidence_count": 2,
         "evidence_ids": [
-          "0dfb14f0af472c597869",
-          "e039a32d115f6de7b41c"
+          "05780b7db0f1efba3e57",
+          "fd4847be92fd57a18868"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
+          "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+          "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
         ],
         "platforms": [
-          "youtube"
+          "reddit"
         ],
         "examples": [
-          "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
-          "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+          "Stenciled Bathroom!",
+          "Need some help with bathroom renovation"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -477,30 +446,6 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "look good",
-        "normalized_keyword": "look good",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "765b4781d83cda74215a",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Help with baseboard color matching and sheen?",
-          "Bathroom Paint Color?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "love to hear",
         "normalized_keyword": "love to hear",
         "evidence_count": 2,
@@ -573,119 +518,23 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "s bathroom",
-        "normalized_keyword": "s bathroom",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "3a6ebcce4287ba8d5b6f",
-          "494f2dc3434fc5ec8c48"
-        ],
-        "urls": [
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ],
-        "platforms": [
-          "youtube"
-        ],
-        "examples": [
-          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-          "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "s bathroom vanity",
-        "normalized_keyword": "s bathroom vanity",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "3a6ebcce4287ba8d5b6f",
-          "494f2dc3434fc5ec8c48"
-        ],
-        "urls": [
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ],
-        "platforms": [
-          "youtube"
-        ],
-        "examples": [
-          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-          "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "style selections",
         "normalized_keyword": "style selections",
         "evidence_count": 2,
         "evidence_ids": [
-          "7e62e5905b9d9d3641f0",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "7e62e5905b9d9d3641f0"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "vanity color",
-        "normalized_keyword": "vanity color",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "765b4781d83cda74215a",
-          "424e6367512e51f98524"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Help with baseboard color matching and sheen?",
-          "Mini Bathroom Reno: Goodbye Grey!"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "vanity light",
-        "normalized_keyword": "vanity light",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "0dfb14f0af472c597869",
-          "e039a32d115f6de7b41c"
-        ],
-        "urls": [
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
-        ],
-        "platforms": [
-          "youtube"
-        ],
-        "examples": [
-          "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
-          "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -3954,6 +3803,593 @@
           "signal_strength": "repeated_evidence"
         }
       ]
+    },
+    {
+      "task_id": "49708159111",
+      "keyword": "bathroom vanity",
+      "keyword_key": "bathroom vanity",
+      "generated_at": "2026-12-16T03:16:32Z",
+      "date": "2026-12-16",
+      "period_days": 30,
+      "date_policy_version": "exact_only_v2",
+      "total_items": 22,
+      "live_items": 22,
+      "cached_items": 0,
+      "dated_items": 8,
+      "estimated_dated_items": 14,
+      "undated_items": 0,
+      "platforms": {
+        "facebook": {
+          "status": "无合格结果",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "仅保留平台原生公开结果并进行关键词与时间校验"
+          ]
+        },
+        "instagram": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
+          ]
+        },
+        "pinterest": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
+          ]
+        },
+        "reddit": {
+          "status": "部分结果",
+          "candidate_count": 1320,
+          "live_count": 8,
+          "cached_count": 0,
+          "dated_count": 8,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "2026-12-15T20:07:26Z",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea"
+          ]
+        },
+        "tiktok": {
+          "status": "无合格结果",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "仅保留平台原生公开结果并进行关键词与时间校验"
+          ]
+        },
+        "youtube": {
+          "status": "部分结果",
+          "candidate_count": 54,
+          "live_count": 14,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 14,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "2026-12-13T03:16:24Z",
+          "errors": [
+            "google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutube.com%2B%2; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
+          ]
+        }
+      },
+      "windows": {
+        "7": {
+          "available": true,
+          "verified_live_count": 7,
+          "estimated_live_count": 1,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "30": {
+          "available": true,
+          "verified_live_count": 8,
+          "estimated_live_count": 14,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "90": {
+          "available": false,
+          "verified_live_count": 0,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        }
+      },
+      "keyword_signals": [
+        {
+          "keyword": "bathroom vanity",
+          "normalized_keyword": "bathroom vanity",
+          "evidence_count": 13,
+          "evidence_ids": [
+            "3a6ebcce4287ba8d5b6f",
+            "92b5623c5e0227de1ee5",
+            "69daa5ef9927fe868ca6",
+            "f1b42b388801ab3de0df",
+            "7e62e5905b9d9d3641f0",
+            "9cec409b3eb912cee50a",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "443533143324f8557ee2",
+            "30e8d8a8b38d74e47d62",
+            "2a3ce58064ab4a39365a",
+            "2ea01a02358ad660cddd",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=lmo0wlw26qs",
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+            "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+            "https://www.youtube.com/watch?v=argEX3zW6I8",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 13,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home depot",
+          "normalized_keyword": "home depot",
+          "evidence_count": 6,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "30e8d8a8b38d74e47d62",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 6,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "decorators collection",
+          "normalized_keyword": "decorators collection",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "9cec409b3eb912cee50a",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home decorators",
+          "normalized_keyword": "home decorators",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "9cec409b3eb912cee50a",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home decorators collection",
+          "normalized_keyword": "home decorators collection",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "9cec409b3eb912cee50a",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom renovation",
+          "normalized_keyword": "bathroom renovation",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "05780b7db0f1efba3e57",
+            "fd4847be92fd57a18868"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+            "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stenciled Bathroom!",
+            "Need some help with bathroom renovation"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom vanity sizes",
+          "normalized_keyword": "bathroom vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "brushed brass",
+          "normalized_keyword": "brushed brass",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "material_or_finish",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "glacier bay",
+          "normalized_keyword": "glacier bay",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hall bathroom",
+          "normalized_keyword": "hall bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "05780b7db0f1efba3e57",
+            "88b0b15b17d7415097f0"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+            "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stenciled Bathroom!",
+            "Need help finishing first floor powder room"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home was built",
+          "normalized_keyword": "home was built",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "00bee7e55b67238e013e",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom not what I wanted - what would you do with this?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "love to hear",
+          "normalized_keyword": "love to hear",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "need help",
+          "normalized_keyword": "need help",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "88b0b15b17d7415097f0",
+            "00bee7e55b67238e013e"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Need help finishing first floor powder room",
+            "Bathroom not what I wanted - what would you do with this?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "paint color",
+          "normalized_keyword": "paint color",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "00bee7e55b67238e013e",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom not what I wanted - what would you do with this?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "style selections",
+          "normalized_keyword": "style selections",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "7e62e5905b9d9d3641f0"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "vanity sizes",
+          "normalized_keyword": "vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "walnut vanity",
+          "normalized_keyword": "walnut vanity",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        }
+      ]
     }
   ],
   "lifecycle": {
@@ -3981,17 +4417,17 @@
     },
     "nodes": [
       {
-        "id": "aae3fc58b25b",
-        "label": "bathroom vanity light",
+        "id": "e756da4f18b5",
+        "label": "bathroom renovation",
         "category": "use_case_or_scenario",
         "evidence_count": 2,
         "platforms": [
-          "youtube"
+          "reddit"
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
+          "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+          "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
         ]
       },
       {
@@ -4020,62 +4456,6 @@
         "evidence_urls": [
           "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
           "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/"
-        ]
-      },
-      {
-        "id": "a8fc90a24381",
-        "label": "s bathroom",
-        "category": "use_case_or_scenario",
-        "evidence_count": 2,
-        "platforms": [
-          "youtube"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ]
-      },
-      {
-        "id": "69ae8688e66b",
-        "label": "s bathroom vanity",
-        "category": "use_case_or_scenario",
-        "evidence_count": 2,
-        "platforms": [
-          "youtube"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ]
-      },
-      {
-        "id": "8e4628cc8f51",
-        "label": "vanity color",
-        "category": "product_or_need_phrase",
-        "evidence_count": 2,
-        "platforms": [
-          "reddit"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
-          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
-        ]
-      },
-      {
-        "id": "f2dc763965df",
-        "label": "vanity light",
-        "category": "product_or_need_phrase",
-        "evidence_count": 2,
-        "platforms": [
-          "youtube"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
         ]
       },
       {
@@ -4110,7 +4490,7 @@
     "edges": [
       {
         "source": "root",
-        "target": "aae3fc58b25b",
+        "target": "e756da4f18b5",
         "relation": "textually_related"
       },
       {
@@ -4121,26 +4501,6 @@
       {
         "source": "root",
         "target": "245dd409c6a4",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "a8fc90a24381",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "69ae8688e66b",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "8e4628cc8f51",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "f2dc763965df",
         "relation": "textually_related"
       },
       {
