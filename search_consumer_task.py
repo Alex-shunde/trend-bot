@@ -964,59 +964,60 @@ def search_platform(session: requests.Session, name: str, domains: list[str], ke
             ("duckduckgo", "https://html.duckduckgo.com/html/", "duckduckgo_public_index"),
         ])
 
-    for domain, query in targets:
-        for engine, base_url, provider in engines:
-            request_url = base_url + "?" + urlencode(
-                {"q": query, "num": "20", "filter": "0"} if engine == "google"
-                else ({"q": query, "count": "20", "setlang": "en-us"} if engine == "bing"
-                      else {"q": query})
-            )
-            before = len(rows)
-            try:
-                response = session.get(request_url, timeout=14, headers=headers)
-                response.raise_for_status()
-                body = getattr(response, "text", "") or ""
-                lower = body.casefold()
-                if not body or any(flag in lower for flag in (
-                    "unusual traffic", "our systems have detected", "captcha", "verify you are human"
-                )):
+    if not rows:
+        for domain, query in targets:
+            for engine, base_url, provider in engines:
+                request_url = base_url + "?" + urlencode(
+                    {"q": query, "num": "20", "filter": "0"} if engine == "google"
+                    else ({"q": query, "count": "20", "setlang": "en-us"} if engine == "bing"
+                          else {"q": query})
+                )
+                before = len(rows)
+                try:
+                    response = session.get(request_url, timeout=14, headers=headers)
+                    response.raise_for_status()
+                    body = getattr(response, "text", "") or ""
+                    lower = body.casefold()
+                    if not body or any(flag in lower for flag in (
+                        "unusual traffic", "our systems have detected", "captcha", "verify you are human"
+                    )):
+                        provider_outcomes.append({
+                            "provider": engine, "status": "blocked_or_empty",
+                            "http_status": getattr(response, "status_code", 0),
+                            "query_domain": domain,
+                        })
+                        errors.append(f"{engine}/{domain}: challenge or empty response")
+                        continue
+                    if engine == "google":
+                        nodes = parse_google_results(response)
+                    elif engine == "bing":
+                        parser = BingHtmlResultParser()
+                        parser.feed(body)
+                        nodes = parser.items
+                    else:
+                        parser = DuckDuckGoHtmlResultParser()
+                        parser.feed(body)
+                        nodes = parser.items
+                    for node in nodes:
+                        accept(node, provider)
                     provider_outcomes.append({
-                        "provider": engine, "status": "blocked_or_empty",
-                        "http_status": getattr(response, "status_code", 0),
+                        "provider": engine,
+                        "status": "success" if len(rows) > before else "no_qualified_results",
+                        "http_status": getattr(response, "status_code", 200),
+                        "candidate_count": len(nodes), "count": len(rows) - before,
                         "query_domain": domain,
                     })
-                    errors.append(f"{engine}/{domain}: challenge or empty response")
-                    continue
-                if engine == "google":
-                    nodes = parse_google_results(response)
-                elif engine == "bing":
-                    parser = BingHtmlResultParser()
-                    parser.feed(body)
-                    nodes = parser.items
-                else:
-                    parser = DuckDuckGoHtmlResultParser()
-                    parser.feed(body)
-                    nodes = parser.items
-                for node in nodes:
-                    accept(node, provider)
-                provider_outcomes.append({
-                    "provider": engine,
-                    "status": "success" if len(rows) > before else "no_qualified_results",
-                    "http_status": getattr(response, "status_code", 200),
-                    "candidate_count": len(nodes), "count": len(rows) - before,
-                    "query_domain": domain,
-                })
-                request_samples.append({
-                    "engine": engine, "http_status": getattr(response, "status_code", 200),
-                    "query_domain": domain, "request_url": request_url[:500],
-                    "feed_titles": [x.get("title", "")[:120] for x in nodes[:4]],
-                })
-            except (requests.RequestException, ValueError, TypeError) as exc:
-                errors.append(f"{engine}/{domain}: " + str(exc)[:140])
-                provider_outcomes.append({
-                    "provider": engine, "status": "blocked_or_failed",
-                    "error": str(exc)[:140], "query_domain": domain,
-                })
+                    request_samples.append({
+                        "engine": engine, "http_status": getattr(response, "status_code", 200),
+                        "query_domain": domain, "request_url": request_url[:500],
+                        "feed_titles": [x.get("title", "")[:120] for x in nodes[:4]],
+                    })
+                except (requests.RequestException, ValueError, TypeError) as exc:
+                    errors.append(f"{engine}/{domain}: " + str(exc)[:140])
+                    provider_outcomes.append({
+                        "provider": engine, "status": "blocked_or_failed",
+                        "error": str(exc)[:140], "query_domain": domain,
+                    })
 
     usable = any(x.get("status") in ("success", "no_qualified_results") for x in provider_outcomes)
     return rows, {
