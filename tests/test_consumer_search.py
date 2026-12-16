@@ -114,6 +114,8 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["platform"], "youtube")
         self.assertIn("youtube.com/watch", rows[0]["url"])
+        self.assertEqual(rows[0]["source_provider"], "youtube_public_search_page")
+        self.assertEqual(rows[0]["collection_mode"], "native_public_page")
 
 
     def test_platform_host_validation_rejects_lookalike_domain(self):

@@ -462,6 +462,8 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                              "canonical_url": canonical, "published_at": published_value,
                              "published_label": age,
                              "published_date_precision": published_precision,
+                             "source_provider": "youtube_public_search_page",
+                             "collection_mode": "native_public_page",
                              "raw_text": description})
         samples = [row["title"][:160] for row in rows[:5]]
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
