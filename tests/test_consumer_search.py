@@ -39,6 +39,16 @@ class FakeSession:
             raise item
         return item if isinstance(item, FakeResponse) else FakeResponse(item)
 
+class FakeTavilySession:
+    def __init__(self, body):
+        self.body = body
+        self.headers = {}
+        self.calls = []
+
+    def post(self, url, json=None, headers=None, timeout=35):
+        self.calls.append({"url":url,"json":json,"headers":headers})
+        return FakeResponse(self.body.encode("utf-8"))
+
 
 def rss(items):
     body = "".join(
@@ -163,23 +173,26 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(target["signal_strength"], "cross_platform_evidence")
 
     def test_search_platform_filters_domain_relevance_and_date(self):
-        old = (datetime.now(timezone.utc) - timedelta(days=180)).strftime("%a, %d %b %Y %H:%M:%S GMT")
-        recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
-        xml = rss([
-            ("Removable wall hooks for renters", "https://www.reddit.com/r/home/comments/a/removable-wall-hooks?utm_source=x", "A useful removable wall hooks discussion", recent),
-            ("Removable wall hooks", "https://reddit.com.example.org/r/a", "Looks similar but wrong host", recent),
-            ("Party art ideas", "https://reddit.com/r/home/comments/b/irrelevant", "Irrelevant to the keyword", recent),
-            ("Removable wall hooks old", "https://reddit.com/r/home/comments/c/old", "Old result", old),
-        ])
-        rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
-        rows, stats = search.search_platform(
-            FakeSession([xml] * 2), "reddit", ["reddit.com"], "removable wall hooks",
-            datetime.now(timezone.utc)-timedelta(days=30), rejected
-        )
-        self.assertEqual(len(rows), 1)
-        self.assertEqual(stats["candidate_count"], 4)
-        self.assertEqual(rejected["wrong_platform_domain"], 1)
-        self.assertEqual(rejected["outside_period"], 1)
+        old = (datetime.now(timezone.utc) - timedelta(days=180)).isoformat()
+        recent = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
+        body = json.dumps({"results":[
+            {"title":"Removable wall hooks for renters","url":"https://www.reddit.com/r/home/comments/a/removable-wall-hooks","content":"A useful removable wall hooks discussion","published_date":recent},
+            {"title":"Removable wall hooks","url":"https://reddit.com.example.org/r/a","content":"Looks similar but wrong host","published_date":recent},
+            {"title":"Party art ideas","url":"https://reddit.com/r/home/comments/b/irrelevant","content":"Irrelevant to the keyword","published_date":recent},
+            {"title":"Removable wall hooks old","url":"https://reddit.com/r/home/comments/c/old","content":"Old result","published_date":old},
+        ]})
+        rejected = {"wrong_platform_domain":0,"irrelevant":0,"duplicate":0,"invalid":0,"outside_period":0}
+        session = FakeTavilySession(body)
+        cutoff = datetime.now(timezone.utc)-timedelta(days=30)
+        with patch.dict(os.environ, {"TAVILY_API_KEY":"test-key"}, clear=False):
+            rows, stats = search.search_platform(session, "reddit", ["reddit.com"],
+                                                 "removable wall hooks", cutoff, rejected)
+        self.assertEqual(len(rows),1)
+        self.assertEqual(stats["candidate_count"],4)
+        self.assertEqual(rows[0]["source_provider"],"tavily_public_index")
+        self.assertEqual(rows[0]["published_date_precision"],"search_index_estimate")
+        self.assertEqual(rejected["wrong_platform_domain"],1)
+        self.assertEqual(rejected["outside_period"],1)
 
     def test_run_writes_category_free_payload_and_cross_platform_signal_for_valid_results(self):
         recent = (datetime.now(timezone.utc) - timedelta(days=2)).strftime("%a, %d %b %Y %H:%M:%S GMT")
