@@ -11,12 +11,15 @@ class ConsumerTrendTests(unittest.TestCase):
              "raw_text":"Need help finding narrow bathroom vanity storage with brass fixtures."},
             {"record_id":"3","platform":"reddit","title":"Bathroom vanity storage ideas for small bathrooms",
              "raw_text":"Narrow bathroom vanity storage helps keep the small bathroom organized."},
+            {"record_id":"4","platform":"reddit","title":"I feel like my bathroom is not cohesive",
+             "raw_text":"I feel like the bathroom needs more storage, can anyone suggest ideas?"},
         ]
         terms={x["keyword"] for x in clean_keyword_signals(rows,"bathroom vanity")}
         self.assertNotIn("home depot",terms)
         self.assertNotIn("glacier bay",terms)
         self.assertNotIn("home decorators collection",terms)
         self.assertNotIn("need help",terms)
+        self.assertNotIn("feel like",terms)
         self.assertIn("bathroom vanity storage",terms)
 
     def test_noise_filter_keeps_product_terms(self):
