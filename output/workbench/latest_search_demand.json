@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-16T03:04:58Z",
+  "generated_at": "2026-12-16T03:11:40Z",
   "count": 123,
   "cross_platform_count": 13,
   "providers": [
@@ -189,21 +189,6 @@
       "rank": 4
     },
     {
-      "term": "bathroom vanity sink",
-      "keyword": "bathroom vanity sink",
-      "providers": [
-        "ebay",
-        "bing"
-      ],
-      "provider_count": 2,
-      "best_rank": 1,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 5
-    },
-    {
       "term": "bathroom vanity light",
       "keyword": "bathroom vanity light",
       "providers": [
@@ -215,6 +200,21 @@
       "depths": [
         "base",
         "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 5
+    },
+    {
+      "term": "bathroom vanity sink",
+      "keyword": "bathroom vanity sink",
+      "providers": [
+        "ebay",
+        "bing"
+      ],
+      "provider_count": 2,
+      "best_rank": 2,
+      "depths": [
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 6
@@ -390,6 +390,20 @@
       "rank": 17
     },
     {
+      "term": "bathroom vanity sizes",
+      "keyword": "bathroom vanity sizes",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 1,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 18
+    },
+    {
       "term": "60 inch double sink bathroom vanity",
       "keyword": "60 inch double sink bathroom vanity",
       "providers": [
@@ -401,7 +415,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 18
+      "rank": 19
     },
     {
       "term": "bathroom vanity double sink",
@@ -415,7 +429,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 19
+      "rank": 20
     },
     {
       "term": "bathroom vanity light fixtures",
@@ -427,20 +441,6 @@
       "best_rank": 2,
       "depths": [
         "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 20
-    },
-    {
-      "term": "bathroom vanity sizes",
-      "keyword": "bathroom vanity sizes",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 2,
-      "depths": [
-        "letter"
       ],
       "contains_keyword": true,
       "rank": 21
@@ -474,20 +474,6 @@
       "rank": 23
     },
     {
-      "term": "bathroom vanity cabinets",
-      "keyword": "bathroom vanity cabinets",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 3,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 24
-    },
-    {
       "term": "bathroom vanity dimensions",
       "keyword": "bathroom vanity dimensions",
       "providers": [
@@ -499,7 +485,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 25
+      "rank": 24
     },
     {
       "term": "bathroom vanity light black",
@@ -511,6 +497,20 @@
       "best_rank": 3,
       "depths": [
         "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 25
+    },
+    {
+      "term": "bathroom vanity lights",
+      "keyword": "bathroom vanity lights",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 3,
+      "depths": [
+        "base"
       ],
       "contains_keyword": true,
       "rank": 26
@@ -600,8 +600,8 @@
       "rank": 32
     },
     {
-      "term": "bathroom vanity lights",
-      "keyword": "bathroom vanity lights",
+      "term": "bathroom vanity mirrors",
+      "keyword": "bathroom vanity mirrors",
       "providers": [
         "bing"
       ],
@@ -700,6 +700,20 @@
       "rank": 39
     },
     {
+      "term": "bathroom vanity cabinets",
+      "keyword": "bathroom vanity cabinets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 40
+    },
+    {
       "term": "bathroom vanity decor",
       "keyword": "bathroom vanity decor",
       "providers": [
@@ -711,7 +725,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 40
+      "rank": 41
     },
     {
       "term": "bathroom vanity light gold",
@@ -723,20 +737,6 @@
       "best_rank": 5,
       "depths": [
         "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 41
-    },
-    {
-      "term": "bathroom vanity mirrors",
-      "keyword": "bathroom vanity mirrors",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "base"
       ],
       "contains_keyword": true,
       "rank": 42
@@ -883,6 +883,20 @@
       "rank": 52
     },
     {
+      "term": "bathroom vanity black friday deal 2026",
+      "keyword": "bathroom vanity black friday deal 2026",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 53
+    },
+    {
       "term": "bathroom vanity depth standard",
       "keyword": "bathroom vanity depth standard",
       "providers": [
@@ -892,20 +906,6 @@
       "best_rank": 7,
       "depths": [
         "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 53
-    },
-    {
-      "term": "bathroom vanity ideas",
-      "keyword": "bathroom vanity ideas",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 7,
-      "depths": [
-        "base"
       ],
       "contains_keyword": true,
       "rank": 54
@@ -939,20 +939,6 @@
       "rank": 56
     },
     {
-      "term": "bathroom vanity with mirror",
-      "keyword": "bathroom vanity with mirror",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 7,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 57
-    },
-    {
       "term": "double sink bathroom vanity 60",
       "keyword": "double sink bathroom vanity 60",
       "providers": [
@@ -964,7 +950,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 58
+      "rank": 57
     },
     {
       "term": "36 inch bathroom vanity with sink",
@@ -978,7 +964,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 59
+      "rank": 58
     },
     {
       "term": "72 in. double sink bathroom vanity",
@@ -992,21 +978,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 60
-    },
-    {
-      "term": "bathroom vanity black friday deal 2026",
-      "keyword": "bathroom vanity black friday deal 2026",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 61
+      "rank": 59
     },
     {
       "term": "bathroom vanity doors",
@@ -1020,7 +992,21 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 62
+      "rank": 60
+    },
+    {
+      "term": "bathroom vanity ideas",
+      "keyword": "bathroom vanity ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 61
     },
     {
       "term": "bathroom vanity light fixture",
@@ -1034,11 +1020,25 @@
         "base"
       ],
       "contains_keyword": true,
-      "rank": 63
+      "rank": 62
     },
     {
       "term": "bathroom vanity styles",
       "keyword": "bathroom vanity styles",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 63
+    },
+    {
+      "term": "bathroom vanity with mirror",
+      "keyword": "bathroom vanity with mirror",
       "providers": [
         "bing"
       ],
@@ -1206,8 +1206,8 @@
       "rank": 75
     },
     {
-      "term": "bathroom vanity des moines",
-      "keyword": "bathroom vanity des moines",
+      "term": "bathroom vanity doors replacement",
+      "keyword": "bathroom vanity doors replacement",
       "providers": [
         "bing"
       ],
@@ -1220,20 +1220,6 @@
       "rank": 76
     },
     {
-      "term": "bathroom vanity home depot",
-      "keyword": "bathroom vanity home depot",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 10,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 77
-    },
-    {
       "term": "bathroom vanity light chrome",
       "keyword": "bathroom vanity light chrome",
       "providers": [
@@ -1243,6 +1229,20 @@
       "best_rank": 10,
       "depths": [
         "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 77
+    },
+    {
+      "term": "bathroom vanity lowes",
+      "keyword": "bathroom vanity lowes",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "base"
       ],
       "contains_keyword": true,
       "rank": 78
@@ -1318,8 +1318,8 @@
       "rank": 83
     },
     {
-      "term": "bathroom vanity doors replacement",
-      "keyword": "bathroom vanity doors replacement",
+      "term": "bathroom vanity dimensions cm",
+      "keyword": "bathroom vanity dimensions cm",
       "providers": [
         "bing"
       ],
@@ -1360,8 +1360,8 @@
       "rank": 86
     },
     {
-      "term": "bathroom vanity dimensions cm",
-      "keyword": "bathroom vanity dimensions cm",
+      "term": "bathroom vanity drawer organizers",
+      "keyword": "bathroom vanity drawer organizers",
       "providers": [
         "bing"
       ],
@@ -1372,20 +1372,6 @@
       ],
       "contains_keyword": true,
       "rank": 87
-    },
-    {
-      "term": "bathroom vanity height",
-      "keyword": "bathroom vanity height",
-      "providers": [
-        "bing"
-      ],
-      "provider_count": 1,
-      "best_rank": 12,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 88
     },
     {
       "term": "bathroom vanity showrooms near me",
@@ -1399,7 +1385,7 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 89
+      "rank": 88
     },
     {
       "term": "bathroom vanity with sink 42 inches",
@@ -1413,11 +1399,11 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 90
+      "rank": 89
     },
     {
-      "term": "bathroom vanity drawer organizers",
-      "keyword": "bathroom vanity drawer organizers",
+      "term": "bathroom vanity definition",
+      "keyword": "bathroom vanity definition",
       "providers": [
         "bing"
       ],
@@ -1425,6 +1411,20 @@
       "best_rank": 13,
       "depths": [
         "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 90
+    },
+    {
+      "term": "bathroom vanity height",
+      "keyword": "bathroom vanity height",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 13,
+      "depths": [
+        "base"
       ],
       "contains_keyword": true,
       "rank": 91
@@ -1458,8 +1458,8 @@
       "rank": 93
     },
     {
-      "term": "bathroom vanity definition",
-      "keyword": "bathroom vanity definition",
+      "term": "bathroom vanity design ideas",
+      "keyword": "bathroom vanity design ideas",
       "providers": [
         "bing"
       ],
@@ -1500,8 +1500,8 @@
       "rank": 96
     },
     {
-      "term": "bathroom vanity design ideas",
-      "keyword": "bathroom vanity design ideas",
+      "term": "bathroom vanity double sink 60 inches",
+      "keyword": "bathroom vanity double sink 60 inches",
       "providers": [
         "bing"
       ],
@@ -1556,8 +1556,8 @@
       "rank": 100
     },
     {
-      "term": "bathroom vanity double sink 60 inches",
-      "keyword": "bathroom vanity double sink 60 inches",
+      "term": "bathroom vanity drawer pulls",
+      "keyword": "bathroom vanity drawer pulls",
       "providers": [
         "bing"
       ],
@@ -1612,8 +1612,8 @@
       "rank": 104
     },
     {
-      "term": "bathroom vanity drawer pulls",
-      "keyword": "bathroom vanity drawer pulls",
+      "term": "bathroom vanity doral",
+      "keyword": "bathroom vanity doral",
       "providers": [
         "bing"
       ],
@@ -1668,8 +1668,8 @@
       "rank": 108
     },
     {
-      "term": "bathroom vanity doral",
-      "keyword": "bathroom vanity doral",
+      "term": "bathroom vanity denver",
+      "keyword": "bathroom vanity denver",
       "providers": [
         "bing"
       ],
@@ -1724,8 +1724,8 @@
       "rank": 112
     },
     {
-      "term": "bathroom vanity denver",
-      "keyword": "bathroom vanity denver",
+      "term": "bathroom vanity des moines",
+      "keyword": "bathroom vanity des moines",
       "providers": [
         "bing"
       ],
@@ -1878,6 +1878,6 @@
       "rank": 123
     }
   ],
-  "seconds": 4.6,
+  "seconds": 5.1,
   "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
 }

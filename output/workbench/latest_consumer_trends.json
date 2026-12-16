@@ -1,21 +1,21 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-16T03:04:58Z",
-  "task_id": "49706521563",
+  "generated_at": "2026-12-16T03:11:40Z",
+  "task_id": "49707438651",
   "period_days": 30,
   "current": {
-    "task_id": "49706521563",
+    "task_id": "49707438651",
     "keyword": "bathroom vanity",
     "keyword_key": "bathroom vanity",
-    "generated_at": "2026-12-16T03:04:58Z",
+    "generated_at": "2026-12-16T03:11:40Z",
     "date": "2026-12-16",
     "period_days": 30,
     "date_policy_version": "exact_only_v2",
-    "total_items": 35,
-    "live_items": 35,
+    "total_items": 27,
+    "live_items": 27,
     "cached_items": 0,
-    "dated_items": 35,
+    "dated_items": 27,
     "estimated_dated_items": 0,
     "undated_items": 0,
     "platforms": {
@@ -63,16 +63,16 @@
       },
       "reddit": {
         "status": "部分结果",
-        "candidate_count": 735,
-        "live_count": 18,
+        "candidate_count": 934,
+        "live_count": 9,
         "cached_count": 0,
-        "dated_count": 18,
+        "dated_count": 9,
         "estimated_dated_count": 0,
         "undated_count": 0,
         "latest_published_at": "2026-12-15T01:16:42Z",
         "latest_estimated_published_at": "",
         "errors": [
-          "malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; InteriorDecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; You.com MCP: Error: Rate limited by You.com API. Please try again later."
         ]
       },
       "tiktok": {
@@ -91,13 +91,13 @@
       },
       "youtube": {
         "status": "部分结果",
-        "candidate_count": 57,
-        "live_count": 17,
+        "candidate_count": 58,
+        "live_count": 18,
         "cached_count": 0,
-        "dated_count": 17,
+        "dated_count": 18,
         "estimated_dated_count": 0,
         "undated_count": 0,
-        "latest_published_at": "2026-12-13T03:04:50Z",
+        "latest_published_at": "2026-12-14T03:11:33Z",
         "latest_estimated_published_at": "",
         "errors": [
           "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
@@ -107,14 +107,14 @@
     "windows": {
       "7": {
         "available": true,
-        "verified_live_count": 6,
+        "verified_live_count": 7,
         "estimated_live_count": 0,
         "cached_count": 0,
         "undated_count": 0
       },
       "30": {
         "available": true,
-        "verified_live_count": 35,
+        "verified_live_count": 27,
         "estimated_live_count": 0,
         "cached_count": 0,
         "undated_count": 0
@@ -129,99 +129,15 @@
     },
     "keyword_signals": [
       {
-        "keyword": "bathroom vanity",
-        "normalized_keyword": "bathroom vanity",
-        "evidence_count": 17,
-        "evidence_ids": [
-          "9850d395ee7775c84dc0",
-          "92b5623c5e0227de1ee5",
-          "3a6ebcce4287ba8d5b6f",
-          "7e62e5905b9d9d3641f0",
-          "494f2dc3434fc5ec8c48",
-          "3bb93b4bcbffe2763344",
-          "f1b42b388801ab3de0df",
-          "69daa5ef9927fe868ca6",
-          "9cec409b3eb912cee50a",
-          "30e8d8a8b38d74e47d62",
-          "2a3ce58064ab4a39365a",
-          "d209a40c261e2b5c19d1",
-          "443533143324f8557ee2",
-          "2ea01a02358ad660cddd",
-          "89bc598a9b23d563f172",
-          "0dfb14f0af472c597869",
-          "e039a32d115f6de7b41c"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
-          "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-          "https://www.youtube.com/watch?v=GwUbxQtfABw",
-          "https://www.youtube.com/watch?v=lmo0wlw26qs",
-          "https://www.youtube.com/watch?v=qscjLD6stuc",
-          "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-          "https://www.youtube.com/watch?v=A3-t88-Ps6U",
-          "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-          "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-          "https://www.youtube.com/watch?v=argEX3zW6I8",
-          "https://www.youtube.com/watch?v=690tTr43aaU",
-          "https://www.youtube.com/watch?v=umWCBvQBHVo",
-          "https://www.youtube.com/watch?v=DlQMugGcvik"
-        ],
-        "platforms": [
-          "reddit",
-          "youtube"
-        ],
-        "examples": [
-          "Choosing a marble slab",
-          "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 17,
-        "platform_count": 2,
-        "signal_strength": "cross_platform_evidence"
-      },
-      {
-        "keyword": "s bathroom",
-        "normalized_keyword": "s bathroom",
-        "evidence_count": 3,
-        "evidence_ids": [
-          "b04fd1f3685a4092c5cc",
-          "3a6ebcce4287ba8d5b6f",
-          "494f2dc3434fc5ec8c48"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/",
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ],
-        "platforms": [
-          "reddit",
-          "youtube"
-        ],
-        "examples": [
-          "Early 2000s Bathroom Tile",
-          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
-          "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 3,
-        "platform_count": 2,
-        "signal_strength": "cross_platform_evidence"
-      },
-      {
         "keyword": "paint colors",
         "normalized_keyword": "paint colors",
         "evidence_count": 2,
         "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
+          "424e6367512e51f98524",
           "2a3ce58064ab4a39365a"
         ],
         "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/",
           "https://www.youtube.com/watch?v=A3-t88-Ps6U"
         ],
         "platforms": [
@@ -229,13 +145,66 @@
           "youtube"
         ],
         "examples": [
-          "Bathroom paint color help",
+          "Mini Bathroom Reno: Goodbye Grey!",
           "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
         "platform_count": 2,
         "signal_strength": "cross_platform_evidence"
+      },
+      {
+        "keyword": "bathroom vanity",
+        "normalized_keyword": "bathroom vanity",
+        "evidence_count": 16,
+        "evidence_ids": [
+          "92b5623c5e0227de1ee5",
+          "7e62e5905b9d9d3641f0",
+          "3a6ebcce4287ba8d5b6f",
+          "69daa5ef9927fe868ca6",
+          "494f2dc3434fc5ec8c48",
+          "3bb93b4bcbffe2763344",
+          "9cec409b3eb912cee50a",
+          "30e8d8a8b38d74e47d62",
+          "d209a40c261e2b5c19d1",
+          "2a3ce58064ab4a39365a",
+          "443533143324f8557ee2",
+          "f1b42b388801ab3de0df",
+          "0dfb14f0af472c597869",
+          "89bc598a9b23d563f172",
+          "2ea01a02358ad660cddd",
+          "e039a32d115f6de7b41c"
+        ],
+        "urls": [
+          "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+          "https://www.youtube.com/watch?v=GwUbxQtfABw",
+          "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+          "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+          "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+          "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+          "https://www.youtube.com/watch?v=lmo0wlw26qs",
+          "https://www.youtube.com/watch?v=umWCBvQBHVo",
+          "https://www.youtube.com/watch?v=690tTr43aaU",
+          "https://www.youtube.com/watch?v=argEX3zW6I8",
+          "https://www.youtube.com/watch?v=DlQMugGcvik"
+        ],
+        "platforms": [
+          "youtube"
+        ],
+        "examples": [
+          "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
+        ],
+        "category": "use_case_or_scenario",
+        "count": 16,
+        "platform_count": 1,
+        "signal_strength": "repeated_evidence"
       },
       {
         "keyword": "home depot",
@@ -364,162 +333,6 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "floor tile",
-        "normalized_keyword": "floor tile",
-        "evidence_count": 3,
-        "evidence_ids": [
-          "d3daad7be0ae063b5403",
-          "2aeae9eb15b7db6a820a",
-          "00bee7e55b67238e013e"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "need some wainscotting small bathroom advice, would love examples",
-          "Bathroom paint color help",
-          "Bathroom not what I wanted - what would you do with this?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 3,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "love to hear",
-        "normalized_keyword": "love to hear",
-        "evidence_count": 3,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "64cc73276cf0ff729d22",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "My second bathroom, a bit of pink and sage 🌸",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 3,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "need help",
-        "normalized_keyword": "need help",
-        "evidence_count": 3,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "88b0b15b17d7415097f0",
-          "00bee7e55b67238e013e"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
-          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Need help finishing first floor powder room",
-          "Bathroom not what I wanted - what would you do with this?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 3,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "paint color",
-        "normalized_keyword": "paint color",
-        "evidence_count": 3,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "00bee7e55b67238e013e",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Bathroom not what I wanted - what would you do with this?",
-          "Bathroom Paint Color?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 3,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "bathroom paint",
-        "normalized_keyword": "bathroom paint",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Bathroom Paint Color?"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "bathroom paint color",
-        "normalized_keyword": "bathroom paint color",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Bathroom Paint Color?"
-        ],
-        "category": "use_case_or_scenario",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "bathroom vanity light",
         "normalized_keyword": "bathroom vanity light",
         "evidence_count": 2,
@@ -568,78 +381,6 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "bottom half",
-        "normalized_keyword": "bottom half",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Bathroom Paint Color?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "brass details",
-        "normalized_keyword": "brass details",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "64cc73276cf0ff729d22"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "My second bathroom, a bit of pink and sage 🌸"
-        ],
-        "category": "material_or_finish",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "brass fittings",
-        "normalized_keyword": "brass fittings",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "material_or_finish",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "brushed brass",
         "normalized_keyword": "brushed brass",
         "evidence_count": 2,
@@ -659,102 +400,6 @@
           "A little botanical bathroom 🌿 | New build"
         ],
         "category": "material_or_finish",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "builder grade",
-        "normalized_keyword": "builder grade",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "3cbf82f8889b0378f69e",
-          "00bee7e55b67238e013e"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
-          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom Update, success",
-          "Bathroom not what I wanted - what would you do with this?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "don t know",
-        "normalized_keyword": "don t know",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "9850d395ee7775c84dc0",
-          "1f7309c4520a235862b4"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
-          "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Choosing a marble slab",
-          "Very small bathroom"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "everything together",
-        "normalized_keyword": "everything together",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "everything together would love",
-        "normalized_keyword": "everything together would love",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
         "count": 2,
         "platform_count": 1,
         "signal_strength": "repeated_evidence"
@@ -832,118 +477,22 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "i'm really",
-        "normalized_keyword": "i'm really",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "64cc73276cf0ff729d22"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "My second bathroom, a bit of pink and sage 🌸"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "i'm really happy",
-        "normalized_keyword": "i'm really happy",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "64cc73276cf0ff729d22"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "My second bathroom, a bit of pink and sage 🌸"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "interior design",
-        "normalized_keyword": "interior design",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "fb67d7af3ee2fb780873",
-          "b04fd1f3685a4092c5cc"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
-          "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Help with matching baseboard color & sheen?",
-          "Early 2000s Bathroom Tile"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "little different",
-        "normalized_keyword": "little different",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "look good",
         "normalized_keyword": "look good",
         "evidence_count": 2,
         "evidence_ids": [
-          "fb67d7af3ee2fb780873",
+          "765b4781d83cda74215a",
           "6e2bded5df60b0e91486"
         ],
         "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
           "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
         ],
         "platforms": [
           "reddit"
         ],
         "examples": [
-          "Help with matching baseboard color & sheen?",
+          "Help with baseboard color matching and sheen?",
           "Bathroom Paint Color?"
         ],
         "category": "product_or_need_phrase",
@@ -952,23 +501,23 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "really don't",
-        "normalized_keyword": "really don't",
+        "keyword": "love to hear",
+        "normalized_keyword": "love to hear",
         "evidence_count": 2,
         "evidence_ids": [
-          "fb67d7af3ee2fb780873",
-          "d3daad7be0ae063b5403"
+          "64cc73276cf0ff729d22",
+          "11a7251dae29d4b16728"
         ],
         "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
-          "https://www.reddit.com/r/interiordecorating/comments/1y91rid/"
+          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
         ],
         "platforms": [
           "reddit"
         ],
         "examples": [
-          "Help with matching baseboard color & sheen?",
-          "need some wainscotting small bathroom advice, would love examples"
+          "My second bathroom, a bit of pink and sage 🌸",
+          "A little botanical bathroom 🌿 | New build"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -976,25 +525,73 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "really happy",
-        "normalized_keyword": "really happy",
+        "keyword": "need help",
+        "normalized_keyword": "need help",
         "evidence_count": 2,
         "evidence_ids": [
-          "70edf40cbd376326fead",
-          "64cc73276cf0ff729d22"
+          "88b0b15b17d7415097f0",
+          "00bee7e55b67238e013e"
         ],
         "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+          "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
+          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
         ],
         "platforms": [
           "reddit"
         ],
         "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "My second bathroom, a bit of pink and sage 🌸"
+          "Need help finishing first floor powder room",
+          "Bathroom not what I wanted - what would you do with this?"
         ],
         "category": "product_or_need_phrase",
+        "count": 2,
+        "platform_count": 1,
+        "signal_strength": "repeated_evidence"
+      },
+      {
+        "keyword": "paint color",
+        "normalized_keyword": "paint color",
+        "evidence_count": 2,
+        "evidence_ids": [
+          "00bee7e55b67238e013e",
+          "6e2bded5df60b0e91486"
+        ],
+        "urls": [
+          "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+        ],
+        "platforms": [
+          "reddit"
+        ],
+        "examples": [
+          "Bathroom not what I wanted - what would you do with this?",
+          "Bathroom Paint Color?"
+        ],
+        "category": "product_or_need_phrase",
+        "count": 2,
+        "platform_count": 1,
+        "signal_strength": "repeated_evidence"
+      },
+      {
+        "keyword": "s bathroom",
+        "normalized_keyword": "s bathroom",
+        "evidence_count": 2,
+        "evidence_ids": [
+          "3a6ebcce4287ba8d5b6f",
+          "494f2dc3434fc5ec8c48"
+        ],
+        "urls": [
+          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+        ],
+        "platforms": [
+          "youtube"
+        ],
+        "examples": [
+          "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+          "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+        ],
+        "category": "use_case_or_scenario",
         "count": 2,
         "platform_count": 1,
         "signal_strength": "repeated_evidence"
@@ -1024,102 +621,6 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "shower insert",
-        "normalized_keyword": "shower insert",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "3cbf82f8889b0378f69e",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom Update, success",
-          "Bathroom Paint Color?"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "small bathroom",
-        "normalized_keyword": "small bathroom",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "d3daad7be0ae063b5403",
-          "1f7309c4520a235862b4"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
-          "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "need some wainscotting small bathroom advice, would love examples",
-          "Very small bathroom"
-        ],
-        "category": "size_or_fit",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "something a little",
-        "normalized_keyword": "something a little",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "something a little different",
-        "normalized_keyword": "something a little different",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
         "keyword": "style selections",
         "normalized_keyword": "style selections",
         "evidence_count": 2,
@@ -1144,23 +645,23 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "together would love",
-        "normalized_keyword": "together would love",
+        "keyword": "vanity color",
+        "normalized_keyword": "vanity color",
         "evidence_count": 2,
         "evidence_ids": [
-          "70edf40cbd376326fead",
-          "11a7251dae29d4b16728"
+          "765b4781d83cda74215a",
+          "424e6367512e51f98524"
         ],
         "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
+          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
         ],
         "platforms": [
           "reddit"
         ],
         "examples": [
-          "Third finished bathroom in our new build! 💙",
-          "A little botanical bathroom 🌿 | New build"
+          "Help with baseboard color matching and sheen?",
+          "Mini Bathroom Reno: Goodbye Grey!"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -1233,30 +734,6 @@
         "examples": [
           "My second bathroom, a bit of pink and sage 🌸",
           "A little botanical bathroom 🌿 | New build"
-        ],
-        "category": "product_or_need_phrase",
-        "count": 2,
-        "platform_count": 1,
-        "signal_strength": "repeated_evidence"
-      },
-      {
-        "keyword": "white vanity",
-        "normalized_keyword": "white vanity",
-        "evidence_count": 2,
-        "evidence_ids": [
-          "2aeae9eb15b7db6a820a",
-          "6e2bded5df60b0e91486"
-        ],
-        "urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ],
-        "platforms": [
-          "reddit"
-        ],
-        "examples": [
-          "Bathroom paint color help",
-          "Bathroom Paint Color?"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -3739,6 +3216,744 @@
           "signal_strength": "repeated_evidence"
         }
       ]
+    },
+    {
+      "task_id": "49707438651",
+      "keyword": "bathroom vanity",
+      "keyword_key": "bathroom vanity",
+      "generated_at": "2026-12-16T03:11:40Z",
+      "date": "2026-12-16",
+      "period_days": 30,
+      "date_policy_version": "exact_only_v2",
+      "total_items": 27,
+      "live_items": 27,
+      "cached_items": 0,
+      "dated_items": 27,
+      "estimated_dated_items": 0,
+      "undated_items": 0,
+      "platforms": {
+        "facebook": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          ]
+        },
+        "instagram": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstagram.com%2B"
+          ]
+        },
+        "pinterest": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinterest.com%2B"
+          ]
+        },
+        "reddit": {
+          "status": "部分结果",
+          "candidate_count": 934,
+          "live_count": 9,
+          "cached_count": 0,
+          "dated_count": 9,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "2026-12-15T01:16:42Z",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "interiordecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; InteriorDecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          ]
+        },
+        "tiktok": {
+          "status": "搜索失败",
+          "candidate_count": 20,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "You.com MCP: Error: Rate limited by You.com API. Please try again later."
+          ]
+        },
+        "youtube": {
+          "status": "部分结果",
+          "candidate_count": 58,
+          "live_count": 18,
+          "cached_count": 0,
+          "dated_count": 18,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "2026-12-14T03:11:33Z",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "You.com MCP: Error: Rate limited by You.com API. Please try again later.; google: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ayoutu.be%2B%2528"
+          ]
+        }
+      },
+      "windows": {
+        "7": {
+          "available": true,
+          "verified_live_count": 7,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "30": {
+          "available": true,
+          "verified_live_count": 27,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "90": {
+          "available": false,
+          "verified_live_count": 0,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        }
+      },
+      "keyword_signals": [
+        {
+          "keyword": "paint colors",
+          "normalized_keyword": "paint colors",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "424e6367512e51f98524",
+            "2a3ce58064ab4a39365a"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/",
+            "https://www.youtube.com/watch?v=A3-t88-Ps6U"
+          ],
+          "platforms": [
+            "reddit",
+            "youtube"
+          ],
+          "examples": [
+            "Mini Bathroom Reno: Goodbye Grey!",
+            "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 2,
+          "signal_strength": "cross_platform_evidence"
+        },
+        {
+          "keyword": "bathroom vanity",
+          "normalized_keyword": "bathroom vanity",
+          "evidence_count": 16,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "7e62e5905b9d9d3641f0",
+            "3a6ebcce4287ba8d5b6f",
+            "69daa5ef9927fe868ca6",
+            "494f2dc3434fc5ec8c48",
+            "3bb93b4bcbffe2763344",
+            "9cec409b3eb912cee50a",
+            "30e8d8a8b38d74e47d62",
+            "d209a40c261e2b5c19d1",
+            "2a3ce58064ab4a39365a",
+            "443533143324f8557ee2",
+            "f1b42b388801ab3de0df",
+            "0dfb14f0af472c597869",
+            "89bc598a9b23d563f172",
+            "2ea01a02358ad660cddd",
+            "e039a32d115f6de7b41c"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+            "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+            "https://www.youtube.com/watch?v=lmo0wlw26qs",
+            "https://www.youtube.com/watch?v=umWCBvQBHVo",
+            "https://www.youtube.com/watch?v=690tTr43aaU",
+            "https://www.youtube.com/watch?v=argEX3zW6I8",
+            "https://www.youtube.com/watch?v=DlQMugGcvik"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 16,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home depot",
+          "normalized_keyword": "home depot",
+          "evidence_count": 6,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "3bb93b4bcbffe2763344",
+            "30e8d8a8b38d74e47d62",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 6,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "decorators collection",
+          "normalized_keyword": "decorators collection",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "3bb93b4bcbffe2763344",
+            "9cec409b3eb912cee50a",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home decorators",
+          "normalized_keyword": "home decorators",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "3bb93b4bcbffe2763344",
+            "9cec409b3eb912cee50a",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home decorators collection",
+          "normalized_keyword": "home decorators collection",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "3bb93b4bcbffe2763344",
+            "9cec409b3eb912cee50a",
+            "d209a40c261e2b5c19d1",
+            "4d45dfa5de510fa4fb6a",
+            "89bc598a9b23d563f172"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+            "https://www.youtube.com/watch?v=690tTr43aaU"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+            "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+            "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom vanity light",
+          "normalized_keyword": "bathroom vanity light",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "0dfb14f0af472c597869",
+            "e039a32d115f6de7b41c"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=umWCBvQBHVo",
+            "https://www.youtube.com/watch?v=DlQMugGcvik"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
+            "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom vanity sizes",
+          "normalized_keyword": "bathroom vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "brushed brass",
+          "normalized_keyword": "brushed brass",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "material_or_finish",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "glacier bay",
+          "normalized_keyword": "glacier bay",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hall bathroom",
+          "normalized_keyword": "hall bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "05780b7db0f1efba3e57",
+            "88b0b15b17d7415097f0"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+            "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stenciled Bathroom!",
+            "Need help finishing first floor powder room"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "home was built",
+          "normalized_keyword": "home was built",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "00bee7e55b67238e013e",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom not what I wanted - what would you do with this?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "look good",
+          "normalized_keyword": "look good",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "765b4781d83cda74215a",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with baseboard color matching and sheen?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "love to hear",
+          "normalized_keyword": "love to hear",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "need help",
+          "normalized_keyword": "need help",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "88b0b15b17d7415097f0",
+            "00bee7e55b67238e013e"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Need help finishing first floor powder room",
+            "Bathroom not what I wanted - what would you do with this?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "paint color",
+          "normalized_keyword": "paint color",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "00bee7e55b67238e013e",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom not what I wanted - what would you do with this?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "s bathroom",
+          "normalized_keyword": "s bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "3a6ebcce4287ba8d5b6f",
+            "494f2dc3434fc5ec8c48"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+            "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+            "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "s bathroom vanity",
+          "normalized_keyword": "s bathroom vanity",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "3a6ebcce4287ba8d5b6f",
+            "494f2dc3434fc5ec8c48"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+            "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+            "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "style selections",
+          "normalized_keyword": "style selections",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "69daa5ef9927fe868ca6"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=qscjLD6stuc"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "vanity color",
+          "normalized_keyword": "vanity color",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "765b4781d83cda74215a",
+            "424e6367512e51f98524"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
+            "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with baseboard color matching and sheen?",
+            "Mini Bathroom Reno: Goodbye Grey!"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "vanity light",
+          "normalized_keyword": "vanity light",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "0dfb14f0af472c597869",
+            "e039a32d115f6de7b41c"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=umWCBvQBHVo",
+            "https://www.youtube.com/watch?v=DlQMugGcvik"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
+            "Alabaster 20in Linear Gold Brass Wall Sconces, Luxury Marble Look Bathroom Vanity Light Review"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "vanity sizes",
+          "normalized_keyword": "vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "walnut vanity",
+          "normalized_keyword": "walnut vanity",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        }
+      ]
     }
   ],
   "lifecycle": {
@@ -3765,50 +3980,6 @@
       "label": "bathroom vanity"
     },
     "nodes": [
-      {
-        "id": "a8fc90a24381",
-        "label": "s bathroom",
-        "category": "use_case_or_scenario",
-        "evidence_count": 3,
-        "platforms": [
-          "reddit",
-          "youtube"
-        ],
-        "platform_count": 2,
-        "evidence_urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/",
-          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
-        ]
-      },
-      {
-        "id": "44e0031c3003",
-        "label": "bathroom paint",
-        "category": "use_case_or_scenario",
-        "evidence_count": 2,
-        "platforms": [
-          "reddit"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ]
-      },
-      {
-        "id": "6079f6b114e8",
-        "label": "bathroom paint color",
-        "category": "use_case_or_scenario",
-        "evidence_count": 2,
-        "platforms": [
-          "reddit"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ]
-      },
       {
         "id": "aae3fc58b25b",
         "label": "bathroom vanity light",
@@ -3852,6 +4023,20 @@
         ]
       },
       {
+        "id": "a8fc90a24381",
+        "label": "s bathroom",
+        "category": "use_case_or_scenario",
+        "evidence_count": 2,
+        "platforms": [
+          "youtube"
+        ],
+        "platform_count": 1,
+        "evidence_urls": [
+          "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+          "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+        ]
+      },
+      {
         "id": "69ae8688e66b",
         "label": "s bathroom vanity",
         "category": "use_case_or_scenario",
@@ -3866,17 +4051,17 @@
         ]
       },
       {
-        "id": "97134930a507",
-        "label": "small bathroom",
-        "category": "size_or_fit",
+        "id": "8e4628cc8f51",
+        "label": "vanity color",
+        "category": "product_or_need_phrase",
         "evidence_count": 2,
         "platforms": [
           "reddit"
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
-          "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/"
+          "https://www.reddit.com/r/HomeDecorating/comments/1yfm343/",
+          "https://www.reddit.com/r/HomeDecorating/comments/1y9sk1s/"
         ]
       },
       {
@@ -3920,38 +4105,9 @@
           "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
           "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
         ]
-      },
-      {
-        "id": "5bbcc709bf83",
-        "label": "white vanity",
-        "category": "product_or_need_phrase",
-        "evidence_count": 2,
-        "platforms": [
-          "reddit"
-        ],
-        "platform_count": 1,
-        "evidence_urls": [
-          "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-          "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-        ]
       }
     ],
     "edges": [
-      {
-        "source": "root",
-        "target": "a8fc90a24381",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "44e0031c3003",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "6079f6b114e8",
-        "relation": "textually_related"
-      },
       {
         "source": "root",
         "target": "aae3fc58b25b",
@@ -3969,12 +4125,17 @@
       },
       {
         "source": "root",
+        "target": "a8fc90a24381",
+        "relation": "textually_related"
+      },
+      {
+        "source": "root",
         "target": "69ae8688e66b",
         "relation": "textually_related"
       },
       {
         "source": "root",
-        "target": "97134930a507",
+        "target": "8e4628cc8f51",
         "relation": "textually_related"
       },
       {
@@ -3990,11 +4151,6 @@
       {
         "source": "root",
         "target": "2b19c0422241",
-        "relation": "textually_related"
-      },
-      {
-        "source": "root",
-        "target": "5bbcc709bf83",
         "relation": "textually_related"
       }
     ],
