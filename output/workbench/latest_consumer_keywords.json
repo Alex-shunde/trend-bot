@@ -2,45 +2,57 @@
   {
     "keyword": "bathroom vanity",
     "normalized_keyword": "bathroom vanity",
-    "evidence_count": 12,
+    "evidence_count": 18,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
+      "92b5623c5e0227de1ee5",
       "7e62e5905b9d9d3641f0",
       "3a6ebcce4287ba8d5b6f",
-      "92b5623c5e0227de1ee5",
-      "9cec409b3eb912cee50a",
-      "3bb93b4bcbffe2763344",
-      "d209a40c261e2b5c19d1",
       "69daa5ef9927fe868ca6",
+      "494f2dc3434fc5ec8c48",
+      "3bb93b4bcbffe2763344",
+      "30e8d8a8b38d74e47d62",
+      "f1b42b388801ab3de0df",
+      "9cec409b3eb912cee50a",
+      "d209a40c261e2b5c19d1",
       "2a3ce58064ab4a39365a",
       "443533143324f8557ee2",
-      "f1b42b388801ab3de0df",
-      "89bc598a9b23d563f172"
+      "b743fcc027cc99cb003c",
+      "0dfb14f0af472c597869",
+      "2ea01a02358ad660cddd",
+      "89bc598a9b23d563f172",
+      "0394b8540086dbe846f3",
+      "efb8b8155b9bcb21a788"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=SsFG5xW5yu4",
       "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=qscjLD6stuc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+      "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=A3-t88-Ps6U",
       "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-      "https://www.youtube.com/watch?v=lmo0wlw26qs",
-      "https://www.youtube.com/watch?v=690tTr43aaU"
+      "https://www.youtube.com/watch?v=QDK79o3aMaQ",
+      "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "https://www.youtube.com/watch?v=argEX3zW6I8",
+      "https://www.youtube.com/watch?v=690tTr43aaU",
+      "https://www.youtube.com/watch?v=Pj5ffCqvwvA",
+      "https://www.youtube.com/watch?v=_VBxRWI1PuE"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
       "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
       "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget"
     ],
     "category": "use_case_or_scenario",
-    "count": 12,
+    "count": 18,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
   },
@@ -49,17 +61,17 @@
     "normalized_keyword": "home depot",
     "evidence_count": 6,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
       "92b5623c5e0227de1ee5",
       "3bb93b4bcbffe2763344",
+      "30e8d8a8b38d74e47d62",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -68,9 +80,9 @@
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
       "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot"
+      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "product_or_need_phrase",
     "count": 6,
@@ -82,15 +94,15 @@
     "normalized_keyword": "decorators collection",
     "evidence_count": 5,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -99,8 +111,8 @@
       "youtube"
     ],
     "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
     ],
     "category": "product_or_need_phrase",
@@ -113,15 +125,15 @@
     "normalized_keyword": "home decorators",
     "evidence_count": 5,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -130,8 +142,8 @@
       "youtube"
     ],
     "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
     ],
     "category": "product_or_need_phrase",
@@ -144,15 +156,15 @@
     "normalized_keyword": "home decorators collection",
     "evidence_count": 5,
     "evidence_ids": [
-      "9cec409b3eb912cee50a",
       "3bb93b4bcbffe2763344",
+      "9cec409b3eb912cee50a",
       "d209a40c261e2b5c19d1",
       "4d45dfa5de510fa4fb6a",
       "89bc598a9b23d563f172"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "https://www.youtube.com/watch?v=hzjZXwGMAHo",
       "https://www.youtube.com/watch?v=690tTr43aaU"
@@ -161,8 +173,8 @@
       "youtube"
     ],
     "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
       "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
     ],
     "category": "product_or_need_phrase",
@@ -199,19 +211,19 @@
     "normalized_keyword": "bathroom vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -247,19 +259,19 @@
     "normalized_keyword": "glacier bay",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "92b5623c5e0227de1ee5"
+      "92b5623c5e0227de1ee5",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y"
+      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot"
+      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -387,6 +399,54 @@
     "signal_strength": "repeated_evidence"
   },
   {
+    "keyword": "s bathroom",
+    "normalized_keyword": "s bathroom",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "examples": [
+      "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+      "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+    ],
+    "category": "use_case_or_scenario",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "s bathroom vanity",
+    "normalized_keyword": "s bathroom vanity",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "3a6ebcce4287ba8d5b6f",
+      "494f2dc3434fc5ec8c48"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "examples": [
+      "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+      "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made"
+    ],
+    "category": "use_case_or_scenario",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
     "keyword": "style selections",
     "normalized_keyword": "style selections",
     "evidence_count": 2,
@@ -415,19 +475,19 @@
     "normalized_keyword": "vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
