@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T11:11:28+0800",
-  "current_updated": "2026-12-16 11:11",
+  "generated_at": "2026-12-16T11:23:47+0800",
+  "current_updated": "2026-12-16 11:23",
   "previous_updated": "2026-12-07 14:24",
   "previous_date": "20261207",
   "gap_days": 8,
   "compared": true,
   "summary": {
-    "boards_compared": 7,
-    "new_entries": 56,
-    "risers": 33,
-    "rising_keywords": 25
+    "boards_compared": 9,
+    "new_entries": 70,
+    "risers": 39,
+    "rising_keywords": 40
   },
   "boards": [
     {
@@ -286,6 +286,214 @@
       ]
     },
     {
+      "key": "bestsellers_furniture",
+      "name": "畅销榜 · 家具",
+      "kind": "bestsellers",
+      "new": [
+        {
+          "rank": 6,
+          "title": "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair or Home Office Use: Premium PU Leather, Reclining Backrest, Linkage Armrests & E",
+          "asin": "B0FXWZPD1X",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "3,212",
+          "url": "https://www.amazon.com/dp/B0FXWZPD1X"
+        },
+        {
+          "rank": 7,
+          "title": "USX MOUNT Full Motion TV Wall Mount for Most 32-70 inch TVs up to 99 lbs, Wall Mount Bracket with Dual Articulating Arms, Swivel, Tilt, Max VESA 400x400mm, TV Mount Fits 12”/16” Wo",
+          "asin": "B0CSK16X7B",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "29,665",
+          "url": "https://www.amazon.com/dp/B0CSK16X7B"
+        },
+        {
+          "rank": 20,
+          "title": "6 Feet Foldable Table with Built in Handle & Steel Legs | 6FT Heavy Duty Folding Portable | Perfect for Party, Dining, Wedding, Events, Picnic Indoor, Outdoor, Camping, Utility",
+          "asin": "B0D8K66FZJ",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "5,160",
+          "url": "https://www.amazon.com/dp/B0D8K66FZJ"
+        },
+        {
+          "rank": 22,
+          "title": "Homall Gaming Chair, Ergonomic, Footrest & Massage Lumbar Support, White | PU Leather, Massage Lumbar, Slide-Out Footrest, 135° Recline, 360° Swivel, 300lbs Capacity, Adjustabl",
+          "asin": "B0C4Q7M3VC",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "3,465",
+          "url": "https://www.amazon.com/dp/B0C4Q7M3VC"
+        },
+        {
+          "rank": 23,
+          "title": "LIVELYGLOW White Makeup Vanity Desk with Charging Station & 4 Drawers | Smart LED Mirror, Cushioned-Stool, Hairdryer Rack",
+          "asin": "B0HFR8BQ93",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "462",
+          "url": "https://www.amazon.com/dp/B0HFR8BQ93"
+        },
+        {
+          "rank": 27,
+          "title": "Siveit CD/DVD Cases 40 Capacity Disc Storage Binder for Car(Black) | Hard Shell CD Wallet Case, Portable DVD Holder Disc Organizer for Home Office Travel",
+          "asin": "B07QXF4SGJ",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "9,896",
+          "url": "https://www.amazon.com/dp/B07QXF4SGJ"
+        },
+        {
+          "rank": 29,
+          "title": "Foldable Plastic Step Stool, 9 Inch, Built-in Carry Handle, Black, Pack 1 | Textured Surface and Rubber feet Enhance Grip and Stability, While the 300 lbs Capacity Offers Reliable ",
+          "asin": "B071JB9SC8",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "30,983",
+          "url": "https://www.amazon.com/dp/B071JB9SC8"
+        }
+      ],
+      "risers": [
+        {
+          "rank": 21,
+          "title": "UVIAHOMI 20-30 Pairs Over the Door Shoe Organizer, 10-Tier Door Shoes Rack | Black Clear Pockets Hanging Shoe Storage for Closet, Handing Shoes Holder Fit All the Family's Sne",
+          "asin": "B0FG6MR8HJ",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "2,854",
+          "url": "https://www.amazon.com/dp/B0FG6MR8HJ",
+          "prev_rank": 30,
+          "delta": 9
+        }
+      ]
+    },
+    {
+      "key": "new-releases_furniture",
+      "name": "新品榜 · 家具",
+      "kind": "new-releases",
+      "new": [
+        {
+          "rank": 1,
+          "title": "Fluffy Bean Bag Chair for Kids, 2.5FT Round Memory Foam Filled Bean Bag for Teens & Kids, Ultra Soft Faux Fur Fabric Bean Bag Chairs for Playroom, Living Room, Bedroom, Lavende",
+          "asin": "B0FG8CVDYQ",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "1,169",
+          "url": "https://www.amazon.com/dp/B0FG8CVDYQ"
+        },
+        {
+          "rank": 10,
+          "title": "Tourpear White Vanity Set with Tempered Glass Top, Smart RGB Drawer & Chair | 31.5\"W, APP+Remote, 60,000+ Colors, Music-Pulse Lights & Timer, Big LED Mirror with 3-Col",
+          "asin": "B0HN1TKB5Q",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "24",
+          "url": "https://www.amazon.com/dp/B0HN1TKB5Q"
+        },
+        {
+          "rank": 12,
+          "title": "Sweetcrispy 47\" Computer Desk with 6 Fabric Drawers & Storage Shelves | Reversible Gaming Desk, Computer Workstation, Corner Desk with Storage for Home Office, Living Room",
+          "asin": "B0HKJ352PS",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "814",
+          "url": "https://www.amazon.com/dp/B0HKJ352PS"
+        },
+        {
+          "rank": 14,
+          "title": "Sensory Rocking Chair for Kids with Autism, Inflatable Chair for Sensory Seeking, ADHD & Calming, Ultra-Durable & Extra-Reinforced,Inflatable Rocker Birthday Gifts for Kids",
+          "asin": "B0HC2ZMR6G",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "207",
+          "url": "https://www.amazon.com/dp/B0HC2ZMR6G"
+        },
+        {
+          "rank": 16,
+          "title": "VASAGLE Full Bed Frame, Heavy Duty Metal Platform, Matte Black | Headboard Compatible, 75.2 x 53.9 x 14 in, Noise-Free, Under-Bed Storage, Bedroom, Conner Collection URMB752B101S",
+          "asin": "B0H9MDKZXP",
+          "price": "",
+          "rating": "4.1",
+          "reviews": "90",
+          "url": "https://www.amazon.com/dp/B0H9MDKZXP"
+        },
+        {
+          "rank": 17,
+          "title": "GTPLAYER Big & Tall Gaming Chair, Wide Seat with Footrest, Soft Black | Ergonomic Video Game Chair for Adults, Comfort Padded Seat with Lumbar Support Armrests Recliner & H",
+          "asin": "B0HMC6Z5SL",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "3,153",
+          "url": "https://www.amazon.com/dp/B0HMC6Z5SL"
+        },
+        {
+          "rank": 19,
+          "title": "Comfy Saucer Chair, Oversized Folding Accent Chair, Lazy Chair for Adults | Saucer Style, Indoor Seating, Living room chair, reading chair, dorm chair",
+          "asin": "B0HK796WR7",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "813",
+          "url": "https://www.amazon.com/dp/B0HK796WR7"
+        },
+        {
+          "rank": 20,
+          "title": "VKT 12 Inch Queen Size Mattress, Pocket Spring & Memory Foam, Medium Firm | Hybrid Queen Mattress in a Box, Motion Isolation, Fiberglass Free, Pressure Relief for Side Back Sle",
+          "asin": "B0HNVLMVPS",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "1,246",
+          "url": "https://www.amazon.com/dp/B0HNVLMVPS"
+        }
+      ],
+      "risers": [
+        {
+          "rank": 6,
+          "title": "DUMOS Ergonomic Office Chair, Executive Desk Chair with Lumbar Support | Fixed Armrest, Mid Back, Breathable Backrest, Height Adjustable, 360° Swivel, Computer Gaming, Meeting, Bla",
+          "asin": "B0HKM9BJV2",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "1,448",
+          "url": "https://www.amazon.com/dp/B0HKM9BJV2",
+          "prev_rank": 17,
+          "delta": 11
+        },
+        {
+          "rank": 15,
+          "title": "CIOUDWAY Full Size Mattress, 12 Inch Full Mattresses Hybrid with Memory Foam and Individual Pocket Spring for Motion Isolation, Pressure Relief, Medium Firm Mattress in a Box",
+          "asin": "B0HP1PGNT1",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "41",
+          "url": "https://www.amazon.com/dp/B0HP1PGNT1",
+          "prev_rank": 22,
+          "delta": 7
+        },
+        {
+          "rank": 3,
+          "title": "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boys & Girls, Watching, Reading & Playing, Removable Washable Cover, Purple Pon",
+          "asin": "B0DHR918GR",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "1,014",
+          "url": "https://www.amazon.com/dp/B0DHR918GR",
+          "prev_rank": 9,
+          "delta": 6
+        },
+        {
+          "rank": 18,
+          "title": "Queen Mattress 12 Inch, Upgraded Hybrid Mattress in a Box, Hotel Comfort | Cooling-Gel Memory Foam & Pocketed Coils with Zoned Suppport, Motion Isolation, Pressure Relief, Fibe",
+          "asin": "B0HL7KV548",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "106",
+          "url": "https://www.amazon.com/dp/B0HL7KV548",
+          "prev_rank": 23,
+          "delta": 5
+        }
+      ]
+    },
+    {
       "key": "bestsellers_decor",
       "name": "畅销榜 · 家居装饰",
       "kind": "bestsellers",
@@ -433,6 +641,100 @@
       ]
     },
     {
+      "key": "bestsellers_bedding",
+      "name": "畅销榜 · 床品",
+      "kind": "bestsellers",
+      "new": [
+        {
+          "rank": 11,
+          "title": "Burrito Tortilla Throw Blanket White Elephant Gifts for Kids Teens Adults | Funny Taco Blankets, Toddler Kids Stuff Useful, Children Party Novelty Gag Wrap, Boy Girl Pets, Soft Fle",
+          "asin": "B0D9XCG47S",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "2,603",
+          "url": "https://www.amazon.com/dp/B0D9XCG47S"
+        },
+        {
+          "rank": 12,
+          "title": "Krifey Wearable Blanket Hoodie, Oversized Sherpa Hooded Blanket for Adults | Warm Soft Cozy Fleece Sweatshirt, Birthday Gifts for Women, Moms & Sisters",
+          "asin": "B09NVB368H",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "7,810",
+          "url": "https://www.amazon.com/dp/B09NVB368H"
+        },
+        {
+          "rank": 15,
+          "title": "Utopia Bedding Soft Warm Fleece Bed Blanket Queen Size Grey (90x90 Inches) | Christmas Blanket Holiday Gifts for Women and Men, Breathable Microfiber Cozy Plush Warm Lightweight, W",
+          "asin": "B073H8STZ7",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "95,413",
+          "url": "https://www.amazon.com/dp/B073H8STZ7"
+        },
+        {
+          "rank": 23,
+          "title": "Waitu Wearable Blanket Sweatshirt Gifts for Women and Men, Warm and Cozy Giant Blanket Hoodie, Thick Flannel Hooded Blanket with Sleeves and Giant Pocket - Dark Gray",
+          "asin": "B07Z5LGZJM",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "29,510",
+          "url": "https://www.amazon.com/dp/B07Z5LGZJM"
+        },
+        {
+          "rank": 24,
+          "title": "Catalonia Oversized Wearable Blanket Hoodie Sweatshirt for Adults | Warm Pullover Blanket for Reading, Watching TV and Relaxing, Christmas and Birthday Gift for Women and Men",
+          "asin": "B07JHN77L3",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "29,300",
+          "url": "https://www.amazon.com/dp/B07JHN77L3"
+        },
+        {
+          "rank": 27,
+          "title": "Bedsure GentleSoft Heated Blanket Throw - Soft Ribbed Flannel Electric Blanket, Gifts for Grandma (50x60 inches, Grey)",
+          "asin": "B0BZSCS613",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "5,049",
+          "url": "https://www.amazon.com/dp/B0BZSCS613"
+        },
+        {
+          "rank": 30,
+          "title": "BEDELITE Satin Pillowcases, Queen Size 20x30 Inch, Dark Grey, Set of 2 | Similar to Silk Pillow Cases, Soft and Cooling, Reduces Friction, Gentle on Hair and Skin, Envelope Closure",
+          "asin": "B087JJ3M15",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "60,537",
+          "url": "https://www.amazon.com/dp/B087JJ3M15"
+        }
+      ],
+      "risers": [
+        {
+          "rank": 9,
+          "title": "BEDELITE Ribbed Fleece Throw Blanket for Couch, Cream, 50\"x60\" | Ultra-Soft Plush Warm Fleece, Ribbed Texture, Home Living Room Decor for Christmas Winter, Holiday Gifts,",
+          "asin": "B0CSFJR66V",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "5,557",
+          "url": "https://www.amazon.com/dp/B0CSFJR66V",
+          "prev_rank": 25,
+          "delta": 16
+        },
+        {
+          "rank": 19,
+          "title": "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper | Viscose Bamboo, Stretchable Pockets Fit 6”-18”, Breathable Mattress Topper for Back Pain Relief and Hot Sleepers(D",
+          "asin": "B0D3D5LKG9",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "18,149",
+          "url": "https://www.amazon.com/dp/B0D3D5LKG9",
+          "prev_rank": 24,
+          "delta": 5
+        }
+      ]
+    },
+    {
       "key": "new-releases_bedding",
       "name": "新品榜 · 床品",
       "kind": "new-releases",
@@ -543,98 +845,6 @@
           "url": "https://www.amazon.com/dp/B0H2WZXHPC",
           "prev_rank": 29,
           "delta": 11
-        }
-      ]
-    },
-    {
-      "key": "new-releases_kitchen",
-      "name": "新品榜 · 厨房餐厅",
-      "kind": "new-releases",
-      "new": [
-        {
-          "rank": 7,
-          "title": "Ello Pop & Fill Insulated Stainless Steel Water Bottle with Quick Fill Lid, Leakproof Locking, Sip or Chug Spout, BPA-Free, Double Wall Vacuum Insulated for Sports, Travel &",
-          "asin": "B0H9N3W5Q8",
-          "price": "",
-          "rating": "4.1",
-          "reviews": "8,550",
-          "url": "https://www.amazon.com/dp/B0H9N3W5Q8"
-        },
-        {
-          "rank": 9,
-          "title": "STANLEY Reserve Wine Tumbler with Lid, 11 oz, Shadow Green Night Sky | Insulated Stainless Steel Travel Cup | Stackable Design | Press Fit Slider LId | Silicone Non-Slip Bottom | B",
-          "asin": "B0HJ9WCQWT",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "544",
-          "url": "https://www.amazon.com/dp/B0HJ9WCQWT"
-        },
-        {
-          "rank": 10,
-          "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
-          "asin": "B0HKMQBFWY",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "2,356",
-          "url": "https://www.amazon.com/dp/B0HKMQBFWY"
-        },
-        {
-          "rank": 12,
-          "title": "STANLEY District Pulse Mug, 16 oz, Rouge Plaid | Attached Leakproof Covered Lid with Push Button to Open | Insulated Stainless Steel Travel Coffee Cup | Cup Holder Compatible",
-          "asin": "B0HJBHVX1C",
-          "price": "",
-          "rating": "4.0",
-          "reviews": "58",
-          "url": "https://www.amazon.com/dp/B0HJBHVX1C"
-        },
-        {
-          "rank": 13,
-          "title": "Titanium Cutting Boards for Kitchen, Pure Titanium Cutting Board, Dishwasher Safe Non-Slip Chopping & Kneading Board, Non-Toxic Cutting Board for Meat, Fruits, Vegetables &",
-          "asin": "B0HRHQ7F1Q",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "39",
-          "url": "https://www.amazon.com/dp/B0HRHQ7F1Q"
-        },
-        {
-          "rank": 14,
-          "title": "SORON Sourdough Starter Kit Gift Set, Banneton Bread Proofing Baskets & Jar | Beginner-Friendly, All-in-One Sourdough Bread Baking Supplies, 9\" Round & 10\" Oval B",
-          "asin": "B0HHM7BVZ9",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "383",
-          "url": "https://www.amazon.com/dp/B0HHM7BVZ9"
-        },
-        {
-          "rank": 15,
-          "title": "EUIRIO 24 Piece Black Silverware Set with Steak Knives Stainless Steel Black Flatware Set for 4 Cutlery Utensil Sets Includes Knife Spoon and Fork Mirror Polished Dishwasher Safe f",
-          "asin": "B0H82ZS8ZW",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "697",
-          "url": "https://www.amazon.com/dp/B0H82ZS8ZW"
-        },
-        {
-          "rank": 16,
-          "title": "Ecoflarix 350ml Electric Milk Frother: 4-in-1 Hot & Cold Foam Maker, 120s Fast Frothing Milk Steamer with Stainless Steel - Auto Shut-Off Warmer for Latte - Premium Black",
-          "asin": "B0HMHCXG46",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "262",
-          "url": "https://www.amazon.com/dp/B0HMHCXG46"
-        }
-      ],
-      "risers": [
-        {
-          "rank": 5,
-          "title": "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulated, 100% Leakproof Stronghold Lid, Easy-Grip Handle, Cupholder Compatible, Dishwashe",
-          "asin": "B0HGTMX8ZF",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "76",
-          "url": "https://www.amazon.com/dp/B0HGTMX8ZF",
-          "prev_rank": 10,
-          "delta": 5
         }
       ]
     },
@@ -890,7 +1100,7 @@
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
           "asin": "B0HM1RZ7S9",
-          "price": "$9.99",
+          "price": "",
           "rating": "4.6",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HM1RZ7S9",
@@ -946,6 +1156,39 @@
   ],
   "keywords": [
     {
+      "term": "chair",
+      "now": 22,
+      "prev": 13,
+      "delta": 9,
+      "lift": 1.64,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_bedding",
+        "bestsellers_wall"
+      ],
+      "examples": [
+        "Fluffy Bean Bag Chair for Kids, 2.5FT Round Memory Foam Filled Bean Bag for Teens & Kids, Ultra ",
+        "GTPLAYER Gaming Chair, Computer Chair with Footrest and Lumbar Support, Height Adjustable Game C"
+      ]
+    },
+    {
+      "term": "capacity",
+      "now": 6,
+      "prev": 1,
+      "delta": 5,
+      "lift": 3.5,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "Homall Gaming Chair, Ergonomic, Footrest & Massage Lumbar Support, White | PU Leather, Massage L",
+        "Siveit CD/DVD Cases 40 Capacity Disc Storage Binder for Car(Black) | Hard Shell CD Wallet Case, "
+      ]
+    },
+    {
       "term": "glass",
       "now": 7,
       "prev": 2,
@@ -953,14 +1196,46 @@
       "lift": 2.67,
       "boards": [
         "new-releases_home",
+        "new-releases_furniture",
         "bestsellers_decor",
         "new-releases_bedding",
-        "new-releases_kitchen",
         "new-releases_wall"
       ],
       "examples": [
         "DUMOS 64\"x21\" Arched Full Length Mirror with Stand, Full Body Floor Mirror | Shatterproof Temper",
-        "Ambient Lighting, 16 Colors Led Lights for Bedroom,Teen & Women Gift,Decor | 3-in-1 Sunset/Ocean"
+        "Tourpear White Vanity Set with Tempered Glass Top, Smart RGB Drawer & Chair | 31.5\"W, APP+Remote"
+      ]
+    },
+    {
+      "term": "lumbar support",
+      "now": 11,
+      "prev": 6,
+      "delta": 5,
+      "lift": 1.71,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "GTPLAYER Gaming Chair, Computer Chair with Footrest and Lumbar Support, Height Adjustable Game C",
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair "
+      ]
+    },
+    {
+      "term": "ergonomic",
+      "now": 12,
+      "prev": 7,
+      "delta": 5,
+      "lift": 1.62,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair ",
+        "BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black | with Lumbar Suppor"
       ]
     },
     {
@@ -1023,19 +1298,130 @@
       ]
     },
     {
-      "term": "vacuum",
-      "now": 6,
-      "prev": 2,
+      "term": "drawers",
+      "now": 7,
+      "prev": 3,
       "delta": 4,
-      "lift": 2.33,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "SONGMICS Dresser for Bedroom, Wide Dresser with 5 Fabric Drawers | Chest of Drawers with Steel F",
+        "LIVELYGLOW White Makeup Vanity Desk with Charging Station & 4 Drawers | Smart LED Mirror, Cushio"
+      ]
+    },
+    {
+      "term": "vanity",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dua",
+        "LIVELYGLOW White Makeup Vanity Desk with Charging Station & 4 Drawers | Smart LED Mirror, Cushio"
+      ]
+    },
+    {
+      "term": "gaming chair",
+      "now": 8,
+      "prev": 4,
+      "delta": 4,
+      "lift": 1.8,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "GTPLAYER Gaming Chair, Computer Chair with Footrest and Lumbar Support, Height Adjustable Game C",
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair "
+      ]
+    },
+    {
+      "term": "mirror",
+      "now": 8,
+      "prev": 4,
+      "delta": 4,
+      "lift": 1.8,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished C",
+        "DUMOS 64\"x21\" Arched Full Length Mirror with Stand, Full Body Floor Mirror | Shatterproof Temper"
+      ]
+    },
+    {
+      "term": "flannel",
+      "now": 9,
+      "prev": 5,
+      "delta": 4,
+      "lift": 1.67,
       "boards": [
         "bestsellers_home",
         "new-releases_home",
-        "new-releases_kitchen"
+        "bestsellers_bedding",
+        "new-releases_bedding"
       ],
       "examples": [
-        "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
-        "Chef Preserve Compact Vacuum Sealer for Food (Vacuum Sealer Machine + 30 Reusable Vacuum Bags) P"
+        "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/6 Timer Settings",
+        "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heate"
+      ]
+    },
+    {
+      "term": "smart",
+      "now": 9,
+      "prev": 5,
+      "delta": 4,
+      "lift": 1.67,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_decor",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for A",
+        "Ember Mug 3 Smart Heated Coffee Mug Temperature Control, 16 oz, Black | Stainless Steel self Hea"
+      ]
+    },
+    {
+      "term": "computer desk",
+      "now": 4,
+      "prev": 1,
+      "delta": 3,
+      "lift": 2.5,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair ",
+        "DUMOS 31.5 Inch Small Computer Desk, Home Office Desks for Bedroom, Black | Modern Study Writing"
+      ]
+    },
+    {
+      "term": "folding",
+      "now": 4,
+      "prev": 1,
+      "delta": 3,
+      "lift": 2.5,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "Handy Laundry Folding Step Stool 9 Inch, Black, Non-Slip Holds 300 lbs | 9 Inch, Black, Foldable",
+        "6 Feet Foldable Table with Built in Handle & Steel Legs | 6FT Heavy Duty Folding Portable | Perf"
       ]
     },
     {
@@ -1083,19 +1469,36 @@
       ]
     },
     {
-      "term": "vacuum insulated",
+      "term": "remote",
       "now": 4,
       "prev": 1,
       "delta": 3,
       "lift": 2.5,
       "boards": [
         "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
+        "new-releases_furniture",
+        "bestsellers_decor"
       ],
       "examples": [
-        "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
-        "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulat"
+        "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34d",
+        "Tourpear White Vanity Set with Tempered Glass Top, Smart RGB Drawer & Chair | 31.5\"W, APP+Remote"
+      ]
+    },
+    {
+      "term": "blanket throw",
+      "now": 5,
+      "prev": 2,
+      "delta": 3,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/6 Timer Settings",
+        "Heated Blanket Throw, Gray Electric Blanket with Preheat | 10 heat settings, fast heating up to "
       ]
     },
     {
@@ -1111,6 +1514,35 @@
       "examples": [
         "Fast Heating Electric Throw Blanket for Couch, Soft Flannel, 5 Levels, ETL | Silky Flannel Heate",
         "Heated Blanket Throw 50\"x60\" Soft Warming Electric Blanket Flannel Grey | 10 Heating Levels & 9 "
+      ]
+    },
+    {
+      "term": "music",
+      "now": 5,
+      "prev": 2,
+      "delta": 3,
+      "lift": 2.0,
+      "boards": [
+        "new-releases_furniture",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Tourpear White Vanity Set with Tempered Glass Top, Smart RGB Drawer & Chair | 31.5\"W, APP+Remote",
+        "POSTER STOP ONLINE The Biggest 2000's Music Bands & Artists - Music Poster for Linkin Park (Hybr"
+      ]
+    },
+    {
+      "term": "pocket spring",
+      "now": 5,
+      "prev": 2,
+      "delta": 3,
+      "lift": 2.0,
+      "boards": [
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "Video Gaming Chair for Adults with Footrest,Wide 52cm Seat Ergonomic Chair | 4-Layer Pocket Spri",
+        "CIOUDWAY Full Size Mattress, 12 Inch Full Mattresses Hybrid with Memory Foam and Individual Pock"
       ]
     },
     {
@@ -1158,83 +1590,52 @@
       ]
     },
     {
-      "term": "sports",
+      "term": "reading",
       "now": 6,
       "prev": 3,
       "delta": 3,
       "lift": 1.75,
       "boards": [
-        "new-releases_kitchen",
-        "bestsellers_wall",
+        "new-releases_furniture",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boy",
+        "Comfy Saucer Chair, Oversized Folding Accent Chair, Lazy Chair for Adults | Saucer Style, Indoor"
+      ]
+    },
+    {
+      "term": "video",
+      "now": 6,
+      "prev": 3,
+      "delta": 3,
+      "lift": 1.75,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
         "new-releases_wall"
       ],
       "examples": [
-        "Ello Pop & Fill Insulated Stainless Steel Water Bottle with Quick Fill Lid, Leakproof Locking, S",
-        "Simple Modern Insulated Water Bottle with Straw | 30oz | Tortoise | Summit Stainless Steel Water"
+        "Bird Feeder Camera No Subscription - Free AI Forever for 11,000+ Species | 2K HD Auto-Capture Bi",
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair "
       ]
     },
     {
-      "term": "tumbler",
-      "now": 6,
-      "prev": 3,
-      "delta": 3,
-      "lift": 1.75,
+      "term": "armrests",
+      "now": 4,
+      "prev": 2,
+      "delta": 2,
+      "lift": 1.67,
       "boards": [
-        "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_bedding"
       ],
       "examples": [
-        "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holde",
-        "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot C"
-      ]
-    },
-    {
-      "term": "insulated stainless",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holde",
-        "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot C"
-      ]
-    },
-    {
-      "term": "insulated stainless steel",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holde",
-        "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot C"
-      ]
-    },
-    {
-      "term": "leakproof",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof wh",
-        "YETI Rambler 20 oz Travel Mug 2.0, Stainless Steel, Leakproof, Navy | Double-Wall Vacuum Insulat"
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair ",
+        "Video Gaming Chair for Adults with Footrest,Wide 52cm Seat Ergonomic Chair | 4-Layer Pocket Spri"
       ]
     },
     {
@@ -1253,7 +1654,55 @@
       ]
     },
     {
-      "term": "blanket throw",
+      "term": "built",
+      "now": 4,
+      "prev": 2,
+      "delta": 2,
+      "lift": 1.67,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "bestsellers_bedding"
+      ],
+      "examples": [
+        "Bird Feeder Camera No Subscription - Free AI Forever for 11,000+ Species | 2K HD Auto-Capture Bi",
+        "6 Feet Foldable Table with Built in Handle & Steel Legs | 6FT Heavy Duty Folding Portable | Perf"
+      ]
+    },
+    {
+      "term": "collection",
+      "now": 4,
+      "prev": 2,
+      "delta": 2,
+      "lift": 1.67,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_decor"
+      ],
+      "examples": [
+        "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Sto",
+        "SONGMICS Dresser for Bedroom, Wide Dresser with 5 Fabric Drawers | Chest of Drawers with Steel F"
+      ]
+    },
+    {
+      "term": "headrest",
+      "now": 4,
+      "prev": 2,
+      "delta": 2,
+      "lift": 1.67,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture"
+      ],
+      "examples": [
+        "GTPLAYER Gaming Chair, Computer Chair with Footrest and Lumbar Support, Height Adjustable Game C",
+        "GTPLAYER Gaming Chair with Foot Rest & Pocket Spring Cushion, Ergonomic High Back Computer Desk "
+      ]
+    },
+    {
+      "term": "heated blanket throw",
       "now": 4,
       "prev": 2,
       "delta": 2,
@@ -1261,26 +1710,12 @@
       "boards": [
         "bestsellers_home",
         "new-releases_home",
+        "bestsellers_bedding",
         "new-releases_bedding"
       ],
       "examples": [
         "Bedsure Heated Blanket Throw, Soft Electric Blanket with Preheat, Grey | 6 Heat/6 Timer Settings",
         "Heated Blanket Throw, Gray Electric Blanket with Preheat | 10 heat settings, fast heating up to "
-      ]
-    },
-    {
-      "term": "cutting",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_home",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice g",
-        "Titanium Cutting Boards for Kitchen, Pure Titanium Cutting Board, Dishwasher Safe Non-Slip Chopp"
       ]
     },
     {
@@ -1299,33 +1734,51 @@
       ]
     },
     {
-      "term": "music",
+      "term": "leather",
       "now": 4,
       "prev": 2,
       "delta": 2,
       "lift": 1.67,
       "boards": [
-        "new-releases_wall"
+        "bestsellers_furniture",
+        "new-releases_furniture"
       ],
       "examples": [
-        "POSTER STOP ONLINE The Biggest 2000's Music Bands & Artists - Music Poster for Linkin Park (Hybr",
-        "6PC Lana Del Rey Singer Album Poster Set, Music Album Cover Wall Art, Pop Star Poster Prints, Ae"
+        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair ",
+        "Homall Gaming Chair, Ergonomic, Footrest & Massage Lumbar Support, White | PU Leather, Massage L"
       ]
     },
     {
-      "term": "stanley",
+      "term": "reversible",
       "now": 4,
       "prev": 2,
       "delta": 2,
       "lift": 1.67,
       "boards": [
         "bestsellers_home",
-        "new-releases_home",
-        "new-releases_kitchen"
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_bedding"
       ],
       "examples": [
-        "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holde",
-        "STANLEY Reserve Wine Tumbler with Lid, 11 oz, Shadow Green Night Sky | Insulated Stainless Steel"
+        "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice g",
+        "Furinno LUDER Book Shelf, 5-Cube Bookshelf, Reversible Bookcase, 9.4 x 19.5 x 31.5, Easy Assembl"
+      ]
+    },
+    {
+      "term": "style",
+      "now": 4,
+      "prev": 2,
+      "delta": 2,
+      "lift": 1.67,
+      "boards": [
+        "new-releases_furniture",
+        "new-releases_bedding",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Comfy Saucer Chair, Oversized Folding Accent Chair, Lazy Chair for Adults | Saucer Style, Indoor",
+        "BestOffice High-Back Gaming Chair, Ergonomic Office Chair, PC Computer Racing Style Executive Sw"
       ]
     }
   ]
