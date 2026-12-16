@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-16T03:45:18Z",
+  "generated_at": "2026-12-16T03:52:43Z",
   "count": 51,
   "cross_platform_count": 8,
   "providers": [
@@ -831,6 +831,6 @@
       "rank": 51
     }
   ],
-  "seconds": 5.7,
+  "seconds": 6.1,
   "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
 }
