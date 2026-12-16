@@ -1,0 +1,3705 @@
+{
+  "schema_version": "3.4",
+  "task_id": "49710135855",
+  "status": "completed",
+  "keyword": "bathroom vanity",
+  "platform": "all",
+  "period_days": 30,
+  "generated_at": "2026-12-16T03:29:47Z",
+  "count": 38,
+  "items": [
+    {
+      "record_id": "05780b7db0f1efba3e57",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Stenciled Bathroom!",
+      "url": "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+      "canonical_url": "https://reddit.com/r/HomeDecorating/comments/1yic4zg",
+      "published_at": "2026-12-11T13:58:59Z",
+      "raw_text": "We’re slowly making our first home our own and recently had to do a pretty large renovation to our hall bathroom. I’ve been dragging my feet on painting because I keep going back and forth with colors, but the renovation forced me to decide on one and go with it. Once we had that bathroom tackled, I must have gotten the painting bug because I wanted to elevate our primary bathroom. I got foam stencils from Etsy and used the same green we used in our hall bathroom renovation to hand-stencil the walls in this bathroom. I still want to make some further cosmetic improvements in this bathroom (new LVP that’s not gray, new vanity), but I could not be happier with how this turned out!",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 91,
+      "comments": 8,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "HomeDecorating",
+      "author": "haleyes213"
+    },
+    {
+      "record_id": "fb67d7af3ee2fb780873",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Help with matching baseboard color & sheen?",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1yfm27c",
+      "published_at": "2026-12-08T02:43:43Z",
+      "raw_text": "Let me preface by saying I have literally negative interior design skills lol. I'm terrible with colors and matching things, it took me weeks to pick out this green, the vanity color and floors etc. I needed a million opinions from friends and family. I just remodeled my bathroom and the baseboards are going in this week. I really don't wanna do basic white (unless you absolutely tell me that's only color that will work). What would look good? And what sheen? I really want it to finish it off and 'pop'. Bonus points for different color mats - I'm not wild about the dark green. Let me know if you have any questions that could help. Thanks in advance!",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 2,
+      "comments": 12,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "Big_Bee_5125"
+    },
+    {
+      "record_id": "9850d395ee7775c84dc0",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Choosing a marble slab",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1ycxpix",
+      "published_at": "2026-12-04T19:56:11Z",
+      "raw_text": "I´ve been given the choice of 4 marble slabs, but really don´t know how to judge them on which one looks the best. They will be used in my bathroom. Anyone able to help me with it? The will go on a wall and on the bathroom vanity.",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 23,
+      "comments": 49,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "Happythroughlife"
+    },
+    {
+      "record_id": "fa58d7a13a6c230cf612",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom layout help",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1yc8ujw/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1yc8ujw",
+      "published_at": "2026-12-03T23:32:19Z",
+      "raw_text": "Hi guys i need your help with a layout issue! This is an AI rendering for inspiration for our future bathroom that is currently being constructed as I write. (Please no comment on the weird ai pendant light, this is not going to happen) Long story short, we came into a plumbing issue, and we won’t be able to have the vanity and toilet layout as planned. The best option would be to switch them out and have the vanity under the window. I kinda like this option since it’s a little out of norm and would bring focus to the window. However husband is anxious about the miror placement and how to make it not look weird. Any thoughts? I need a little of reddit magic",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 3,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "lccrush"
+    },
+    {
+      "record_id": "577f856a7ca74d224e5f",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom Problem",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1yaji4c/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1yaji4c",
+      "published_at": "2026-12-02T00:04:39Z",
+      "raw_text": "We have a problem with our bathroom. The vanity is right next to the shower. The shower goes along the long side of the wall and the vanity spans the short side so the two of them make an L shape. The vanity gets wet constantly from the shower and is peeling apart. We have a whole house water filter under the sink that we need to hide. How would you all deal with this issue? Besides moving the sink and shower completely (which is really what should happen).",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 1,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "monkeyfaced"
+    },
+    {
+      "record_id": "cbde21ebe0d5479199b1",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "How can I improve my bathroom decor",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1yacykz/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1yacykz",
+      "published_at": "2026-12-01T19:41:05Z",
+      "raw_text": "My bathroom feels very bland. I update the mirror, lighting fixture and painted the vanity and changed the knobs. It still feels incomplete.",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 0,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "No-Manufacturer5153"
+    },
+    {
+      "record_id": "d3daad7be0ae063b5403",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "need some wainscotting small bathroom advice, would love examples",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1y91rid",
+      "published_at": "2026-11-30T07:12:58Z",
+      "raw_text": "attached images are the floorplan of my bathroom + inspo images I have a very small kind of awkward bathroom. Right now it has no wainscotting, very basic baseboard trim and everything is white with ugly 12x12 beige floor tile. I really don't have the budget for a full bathroom reno. My dream is painted wainscotting to ground the space, with a pegboard/small ledge to hang towels. My problem is that there is this weird small wall/corner turn between the sink and tub, and the toilet is so very close to the wall, the lid of the tank touches the wall currently, I'm not sure a bead board panel could nudge behind that. Would it be weird to only add wainscotting/pegs to the east wall? Alternatively I could do the north and east wall, but instead of a panel with beadboard, do like a board and batten where the toilet sits between two panels, I just dont like that look as much. and still, the weird wall between the tub and vanity will be odd. Does anyone have some unique examples? or advice? I am very new to DIY",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 3,
+      "comments": 1,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "AmateurPlantMom"
+    },
+    {
+      "record_id": "3cbf82f8889b0378f69e",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom Update, success",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1y3u05s",
+      "published_at": "2026-11-23T20:58:27Z",
+      "raw_text": "Posted my very builder grade random item bathroom a while ago. I’ve updated it - was not ready to drop the $$$ to replace the tub/shower insert yet but I’m pretty proud with how these swaps made a difference!!! The art is my own dog in the tub (good timing; was sprayed by a skunk) The vanity is an ikea Angsjon we cut to a custom depth and added an off cut quartz top to. Adding storage bins above the door and below the vanity as well acts for more space. I think moving the light fixture up made it look way bigger!",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 6,
+      "comments": 2,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "kvabr"
+    },
+    {
+      "record_id": "b04fd1f3685a4092c5cc",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Early 2000s Bathroom Tile",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1y2tj1y",
+      "published_at": "2026-11-22T16:37:03Z",
+      "raw_text": "Help! I have this hideous brown tile in my main bathroom and as much as I’d love to tear it out, I just put a new roof on, so funds are *tight*. I’m hoping to get advice on what kind of colors to use as far as decor and paint. The current stuff was brought over, which is why it very clearly does not match. I’m usually pretty good at figuring this stuff out but something about these tiles just stops me in my tracks, lol. I can do most everything as far as updates (vanity, mirror, lights), but I cannot replace the floor or the tiled beige-ish shower at the moment. I am purposefully not putting this into ChatGPT bc I don’t want to steal ideas, I’d like to learn from people who studied interior design :) Thank you!!! Images in comments bc it would not let me post here for some reason…",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 7,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "kmm987"
+    },
+    {
+      "record_id": "2aeae9eb15b7db6a820a",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom paint color help",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1y2p4uj",
+      "published_at": "2026-11-22T13:18:00Z",
+      "raw_text": "* We need help Choosing a color for our half bath. We have tried TEN paint colors and I just can’t decide. we are keeping the floor tile, are going to have white beadboard on the bottom half of the walls, & a white vanity. the bathroom is small 63inches by 60 inches and no natural light. I’ve attached a few pictures of the color options and the tile floor in different lighting.",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 2,
+      "comments": 7,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "Whdavis2020"
+    },
+    {
+      "record_id": "544bc453adf64d31c137",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Best wallpaper for bathroom?",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1y1gqw2/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1y1gqw2",
+      "published_at": "2026-11-20T22:27:53Z",
+      "raw_text": "Next project is a makeover for the ensuite bathroom: it's a small space and all the walls are tiled except the wall behind the toilet and vanity so I'm thinking we can go bold with either paint or wallpaper pattern. I'm leaving toward Spoonflower but I don't know if we need to use stick and peel, or vinyl, or high performance versions. 🤷‍♀️",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 2,
+      "comments": 2,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "eeg-18"
+    },
+    {
+      "record_id": "1f7309c4520a235862b4",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Very small bathroom",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1xzgsts",
+      "published_at": "2026-11-18T14:37:55Z",
+      "raw_text": "I have a very small bathroom and don’t have much money but I can replace the vanity and the sliding door if needed I just don’t know what to do",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 0,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "Spare-Lengthiness264"
+    },
+    {
+      "record_id": "70edf40cbd376326fead",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Third finished bathroom in our new build! 💙",
+      "url": "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+      "canonical_url": "https://reddit.com/r/interiordecorating/comments/1xy1rbt",
+      "published_at": "2026-11-16T21:24:58Z",
+      "raw_text": "Finally, I'm getting around to sharing our third bathroom! Two down, one more to go. This one is probably the boldest of the three, with the dark blue tiles, brass fittings, and fluted vanity. I wanted something a little different from the other bathrooms but still cohesive with the overall feel of the house. We went with the blue tiles as the main feature, paired with taupe/greige panelling, a fluted freestanding bath, and a dark wood fluted vanity. I'm really happy with how the brass details tie everything together. Would love to hear what people think! Is the combination of blue, brass, and wood working? 😊",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 207,
+      "comments": 24,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "interiordecorating",
+      "author": "Ciarabrady"
+    },
+    {
+      "record_id": "88b0b15b17d7415097f0",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Need help finishing first floor powder room",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1yl3r88",
+      "published_at": "2026-12-15T01:16:42Z",
+      "raw_text": "We are looking for a new vanity for our hall bathroom and cannot figure out what would look best. Please give us recommendations on color and style. We also do not like the mirror at all and are planning on replacing it. The only thing not changing is the toilet and the floors. Room is roughly 5 ft by 7 ft. We would appreciate any advice. Thank you.",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 2,
+      "comments": 4,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "helpwithcomic"
+    },
+    {
+      "record_id": "00bee7e55b67238e013e",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom not what I wanted - what would you do with this?",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1ykt8ls",
+      "published_at": "2026-12-14T17:48:10Z",
+      "raw_text": "Hello designers! Our home was built last year, and the construction process was a mess. The General Contractor was awful and took so many liberties with our house, ignoring tons of things we wanted and requested. With this bathroom specifically: \\- The layout was 100% decided by him \\- He chose to order and install unfinished kitchen cabinetry to be our vanity rather than installing the preassembled vanity we picked out \\- He installed the huge builder grade mirror when we told him we'd find mirrors ourselves \\- The floor tile isn't what I originally wanted \\- I didn't pick any of the fixtures, and \\- I had no idea the shower would be so huge and that the shower wall tile would be half the bathroom. Anyway, now I feel stuck not knowing how to design/decorate this space. The different tile colors don't blend well together to my eye as they are, so I need help making everything look more cohesive and stylish. What would you personally do with this bathroom in terms of styling? We can't renovate, so I need ideas for paint color or wallpaper, new fixtures, cabinet color, decor, accents, etc. We live rural in the mountains on 4 acres, so our home was meant to be farmhouse/rustic style, ",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 28,
+      "comments": 53,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "Sugartina"
+    },
+    {
+      "record_id": "fd4847be92fd57a18868",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Need some help with bathroom renovation",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1yghc8k",
+      "published_at": "2026-12-09T04:26:55Z",
+      "raw_text": "In the process of renovating our bathroom and I'm not sure how I feel about the wall color, is it too blue? The new vanity's footprint is smaller than the old one so we're also thinking of replacing the LVP with tile. I feel like these 3 options here are too close the shower tile. Any ideas? Thank you in advance for the help",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 0,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "Southern_Bread4836"
+    },
+    {
+      "record_id": "6a812abc96121bd0a819",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1ydzjad",
+      "published_at": "2026-12-06T03:05:30Z",
+      "raw_text": "We bought our first house a year ago, yay! It’s a 1940’s craftsman/ cape cod home and we love it, it has great bones but has not been well loved. Unfortunately the house was used as a rental by an out of state landlord who didn’t care about the house so we are undoing a lot of landlord specials and dirty previous tenant damage. We are updating our house slowly but the house was towards the top of our budget. Im trying to restore the home in a transitional/ traditional style. We were able to refinish the hardwood floors, remove the old galvanized pipes, and update the surprise knob and tube wiring but this wiped our remodel budget. This brings me to our main bathroom which I’ve decided to try to update… cheaply. I’m currently saving for a remodel but honestly the timeline keeps growing because it looks like we will need new siding and windows at some point too so I just wanted to make it look nicer till whenever that is. I really wanted to color-drench in a burgundy color but my partner vetoed that and we decided on this deep navy color. I did some peel and stick to cover the stained vinyl, painted our vanity and added a new countertop and sink as well as brass hardware and an antiq",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 38,
+      "comments": 58,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "epranterah"
+    },
+    {
+      "record_id": "72938f9e4d5f495ab1a2",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "What to do with a master bathroom that has it all??",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1y8wawc",
+      "published_at": "2026-11-30T02:20:52Z",
+      "raw_text": "Buying a home, this is the master bathroom. What you don’t see: a custom closet, large stand-up shower, and another vanity. In the water closet, there is flooring-to-ceiling cabinetry that you can kind of see in the picture. What do I do with the very large empty corner??",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 41,
+      "comments": 26,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "andlstar"
+    },
+    {
+      "record_id": "c98db6d81b62c245bacf",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "What to add to a master bathroom that has everything??",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1y8w387",
+      "published_at": "2026-11-30T02:10:22Z",
+      "raw_text": "Buying a home, this is the master bathroom. What you don’t see: a custom closet, large stand-up shower, and another vanity. In the water closet, there is flooring-to-ceiling cabinetry that you can kind of see in the picture. What do I do with the very large empty corner??",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 0,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "andlstar"
+    },
+    {
+      "record_id": "770ab9aebec7e12d44eb",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Hoping for MCM bathroom ideas",
+      "url": "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/",
+      "canonical_url": "https://reddit.com/r/DesignMyRoom/comments/1y4geoa",
+      "published_at": "2026-11-24T15:39:08Z",
+      "raw_text": "This is the main bathroom. Our house was built in 1970 and I would love to start leaning into the mid century modern vibe as both my partner and I tend to gravitate towards that look. For context, the bathroom is currently in a state of renovation - the baseboards are removed and there is a swatch of paint on the wall that I do not like and will not be using. When we moved in five years ago, we installed the floating vinyl tile floor over top of the old tile floor because we received it for free and wanted to make the bathroom feel like our own space. The old tile is shown in the second photo that also includes the old vanity. We put a coat of grey paint on the walls (mistake), installed a new toilet, installed new towel and toilet paper hardware, and replaced the old vanity (which was unfortunately full of mold). Now that I've had time to live in the home and recognize my own sense of style, I want 1) colour and 2) to lean more into a 1970s vibe. Things that cannot be changed at this moment are the toilet and the bathtub/shower insert. I would like to try and make the vanity work if possible, but everything else - hardware, faucet, decor, floor, wall colour, etc. - is open for cha",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 1,
+      "comments": 2,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "DesignMyRoom",
+      "author": "bakasana"
+    },
+    {
+      "record_id": "64cc73276cf0ff729d22",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "My second bathroom, a bit of pink and sage 🌸",
+      "url": "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+      "canonical_url": "https://reddit.com/r/femalelivingspace/comments/1ykxuk0",
+      "published_at": "2026-12-14T20:52:19Z",
+      "raw_text": "I'm sharing my second bathroom as well! I went for a slightly different look in this one, with dusty pink tiles, sage green panelling, a walnut vanity, and brushed brass details. I love how the pink and green work together, and the herringbone layout in the shower adds a little extra detail. Another space in my new build that I'm really happy with! Would love to hear your thoughts 😊",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 2023,
+      "comments": 41,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "femalelivingspace",
+      "author": "Ciarabrady"
+    },
+    {
+      "record_id": "11a7251dae29d4b16728",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "A little botanical bathroom 🌿 | New build",
+      "url": "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/",
+      "canonical_url": "https://reddit.com/r/femalelivingspace/comments/1ykqaj5",
+      "published_at": "2026-12-14T15:53:00Z",
+      "raw_text": "I was told I should share my bathroom in here, so here it is! 😊 I'm in a new build, and I wanted to do something a little different with this bathroom rather than going for a more traditional, neutral look. I went with floral botanical tiles, soft pink panelling, brushed brass fittings, and a walnut vanity. I also love how the backlit round mirror brings everything together. Would love to hear what you think! 🌸",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 364,
+      "comments": 27,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "femalelivingspace",
+      "author": "Ciarabrady"
+    },
+    {
+      "record_id": "6e2bded5df60b0e91486",
+      "platform": "reddit",
+      "source_domain": "reddit.com",
+      "is_platform_verified": true,
+      "content_type": "post",
+      "evidence_type": "archived_reddit_post",
+      "evidence_strength": "public_archive_post_text",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_archive_post_text",
+        "author_not_contacted"
+      ],
+      "title": "Bathroom Paint Color?",
+      "url": "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/",
+      "canonical_url": "https://reddit.com/r/femalelivingspace/comments/1yf9p6a",
+      "published_at": "2026-12-07T17:52:30Z",
+      "raw_text": "Looking for help on colors! My home was built in 1954 and I just purchased this year. I only have one bathroom, and the entire bottom half of it is white (white tile, white vanity & storage cabinet, white shower insert). I just primed the room from the very bright Aqua color it had. I REALLY would like to paint the upper half INCLUDING CEILING a fun color that goes with this new stained glass-look shower curtain I purchased. On the wall I have (from left to right in first picture): SW6706 Offbeat Green, SW9030 Limón Fresco, SW0026 Rachel Pink, and SW6318 Resounding Rose. Which would look the best with the ceiling also painted? I’m planning to get an atomic clock and put some MCM style art on the wall above the tile as well. If none of the 4 colors on the wall look good, what color would you all choose? I can’t do a house with white walls and need some fun color for my space! 💕",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:40Z",
+      "views": "",
+      "likes": 259,
+      "comments": 209,
+      "rights_basis": "public_post_archive_api",
+      "note": "Reddit 公开归档接口（Arctic Shift）返回的真实帖文：标题/正文来自原帖，未联系作者，建议打开原链接核对。",
+      "source_provider": "arctic_shift_archive",
+      "collection_mode": "native_public_archive",
+      "subreddit": "femalelivingspace",
+      "author": "SullyEF"
+    },
+    {
+      "record_id": "92b5623c5e0227de1ee5",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+      "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+      "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "7e62e5905b9d9d3641f0",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "3a6ebcce4287ba8d5b6f",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+      "url": "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+      "canonical_url": "https://youtube.com/watch?v=_b4rgp3Qbpc",
+      "published_at": "2026-11-25T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "69daa5ef9927fe868ca6",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+      "url": "https://www.youtube.com/watch?v=qscjLD6stuc",
+      "canonical_url": "https://youtube.com/watch?v=qscjLD6stuc",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "2a3ce58064ab4a39365a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes",
+      "url": "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "canonical_url": "https://youtube.com/watch?v=A3-t88-Ps6U",
+      "published_at": "2026-11-25T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "3bb93b4bcbffe2763344",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
+      "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "9cec409b3eb912cee50a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
+      "url": "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "canonical_url": "https://youtube.com/watch?v=HGmnwvbuJ8k",
+      "published_at": "2026-11-18T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "4w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "d209a40c261e2b5c19d1",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
+      "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "f1b42b388801ab3de0df",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "This Bathroom Vanity Hides a Huge Secret",
+      "url": "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "canonical_url": "https://youtube.com/watch?v=lmo0wlw26qs",
+      "published_at": "2026-11-25T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "4d45dfa5de510fa4fb6a",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Craye Deep Blue Bath Vanity Cabinet - Home Depot",
+      "url": "https://www.youtube.com/watch?v=hzjZXwGMAHo",
+      "canonical_url": "https://youtube.com/watch?v=hzjZXwGMAHo",
+      "published_at": "2026-11-18T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "4w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "443533143324f8557ee2",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Bathroom Makeover | My New White Bathroom Vanity from Lowe’s",
+      "url": "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+      "canonical_url": "https://youtube.com/watch?v=VOI1zzFYBuk",
+      "published_at": "2026-12-13T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3d ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "2ea01a02358ad660cddd",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "GOTEFULL 36 inch LED Modern Bathroom Vanity Lighting Fixtures Over Mirror, Brushed Nickel Review",
+      "url": "https://www.youtube.com/watch?v=argEX3zW6I8",
+      "canonical_url": "https://youtube.com/watch?v=argEX3zW6I8",
+      "published_at": "2026-11-25T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "89bc598a9b23d563f172",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Home Decorators Collection Doveton Bathroom Vanity – Single & Double Sink, 4 Colors | Home Depot",
+      "url": "https://www.youtube.com/watch?v=690tTr43aaU",
+      "canonical_url": "https://youtube.com/watch?v=690tTr43aaU",
+      "published_at": "2026-12-02T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "2w ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "0dfb14f0af472c597869",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "allen + roth Rexburg 2-Light Brushed Gold Bathroom Vanity Light Sconce",
+      "url": "https://www.youtube.com/watch?v=umWCBvQBHVo",
+      "canonical_url": "https://youtube.com/watch?v=umWCBvQBHVo",
+      "published_at": "2026-11-16T03:29:40Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-16T03:29:41Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "1mo ago",
+      "source_provider": "unknown_public_source",
+      "collection_mode": "native_public_page"
+    }
+  ],
+  "sources": [
+    {
+      "source": "reddit",
+      "status": "部分结果",
+      "count": 23,
+      "candidate_count": 922,
+      "collection_mode": "native",
+      "native_count": 23,
+      "search_index_count": 0,
+      "exact_date_count": 23,
+      "estimated_date_count": 0,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "reddit_search_json",
+          "request_url": "https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1",
+          "feed_titles": []
+        },
+        {
+          "engine": "arctic_shift_archive",
+          "feed_titles": [
+            "Stenciled Bathroom!",
+            "Help with matching baseboard color & sheen?",
+            "Choosing a marble slab",
+            "Bathroom layout help",
+            "Bathroom Problem"
+          ],
+          "subreddits": [
+            {
+              "subreddit": "HomeDecorating",
+              "rows": 1,
+              "pages": 3,
+              "mode": "newest_fallback",
+              "error": ""
+            },
+            {
+              "subreddit": "interiordecorating",
+              "rows": 12,
+              "pages": 1,
+              "mode": "keyword",
+              "error": ""
+            },
+            {
+              "subreddit": "InteriorDecorating",
+              "rows": 0,
+              "pages": 1,
+              "mode": "keyword",
+              "error": ""
+            },
+            {
+              "subreddit": "DesignMyRoom",
+              "rows": 7,
+              "pages": 1,
+              "mode": "keyword",
+              "error": ""
+            },
+            {
+              "subreddit": "malelivingspace",
+              "rows": 0,
+              "pages": 3,
+              "mode": "newest_fallback",
+              "error": "422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=maleli"
+            },
+            {
+              "subreddit": "femalelivingspace",
+              "rows": 3,
+              "pages": 1,
+              "mode": "keyword",
+              "error": ""
+            },
+            {
+              "subreddit": "CozyPlaces",
+              "rows": 0,
+              "pages": 3,
+              "mode": "newest_fallback",
+              "error": "422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=CozyPl"
+            },
+            {
+              "subreddit": "AmateurRoomPorn",
+              "rows": 0,
+              "pages": 1,
+              "mode": "keyword",
+              "error": ""
+            }
+          ]
+        },
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Areddit.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "malelivingspace: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea"
+    },
+    {
+      "source": "facebook",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 0,
+      "collection_mode": "public_search_index",
+      "native_count": 0,
+      "search_index_count": 0,
+      "exact_date_count": 0,
+      "estimated_date_count": 0,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Afacebook.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "本平台没有取得合格公开内容；这不代表市场没有需求。"
+    },
+    {
+      "source": "tiktok",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 0,
+      "collection_mode": "public_search_index",
+      "native_count": 0,
+      "search_index_count": 0,
+      "exact_date_count": 0,
+      "estimated_date_count": 0,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Atiktok.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "本平台没有取得合格公开内容；这不代表市场没有需求。"
+    },
+    {
+      "source": "youtube",
+      "status": "成功",
+      "count": 15,
+      "candidate_count": 15,
+      "collection_mode": "native",
+      "native_count": 15,
+      "search_index_count": 0,
+      "exact_date_count": 0,
+      "estimated_date_count": 15,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "youtube_search_page",
+          "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity&sp=EgIIBA%3D%3D",
+          "feed_titles": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "We Made Our 1980s Bathroom Vanity Look EXPENSIVE! ✨ DIY Makeover on a Budget",
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
+          ]
+        },
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Ayoutube.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Ayoutu.be+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "结果通过平台域名与内容路径校验；搜索索引发现不等于平台原生 API。"
+    },
+    {
+      "source": "instagram",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 0,
+      "collection_mode": "public_search_index",
+      "native_count": 0,
+      "search_index_count": 0,
+      "exact_date_count": 0,
+      "estimated_date_count": 0,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Ainstagram.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "本平台没有取得合格公开内容；这不代表市场没有需求。"
+    },
+    {
+      "source": "pinterest",
+      "status": "无合格结果",
+      "count": 0,
+      "candidate_count": 0,
+      "collection_mode": "public_search_index",
+      "native_count": 0,
+      "search_index_count": 0,
+      "exact_date_count": 0,
+      "estimated_date_count": 0,
+      "undated_count": 0,
+      "providers": [
+        {
+          "provider": "tavily",
+          "status": "not_configured"
+        },
+        {
+          "provider": "google",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0
+        }
+      ],
+      "rejected_samples": [],
+      "request_samples": [
+        {
+          "engine": "you.com_mcp",
+          "feed_titles": [],
+          "total_domain_results": 0,
+          "raw_preview": ""
+        },
+        {
+          "engine": "google",
+          "http_status": 200,
+          "request_url": "https://www.google.com/search?q=site%3Apinterest.com+bathroom+vanity&num=20&filter=0",
+          "feed_titles": []
+        }
+      ],
+      "note": "本平台没有取得合格公开内容；这不代表市场没有需求。"
+    }
+  ],
+  "keyword_signals": [
+    {
+      "keyword": "bathroom vanity",
+      "normalized_keyword": "bathroom vanity",
+      "evidence_count": 15,
+      "evidence_ids": [
+        "9850d395ee7775c84dc0",
+        "92b5623c5e0227de1ee5",
+        "7e62e5905b9d9d3641f0",
+        "3a6ebcce4287ba8d5b6f",
+        "69daa5ef9927fe868ca6",
+        "2a3ce58064ab4a39365a",
+        "3bb93b4bcbffe2763344",
+        "9cec409b3eb912cee50a",
+        "30e8d8a8b38d74e47d62",
+        "d209a40c261e2b5c19d1",
+        "f1b42b388801ab3de0df",
+        "443533143324f8557ee2",
+        "2ea01a02358ad660cddd",
+        "89bc598a9b23d563f172",
+        "0dfb14f0af472c597869"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
+        "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+        "https://www.youtube.com/watch?v=GwUbxQtfABw",
+        "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+        "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+        "https://www.youtube.com/watch?v=lmo0wlw26qs",
+        "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+        "https://www.youtube.com/watch?v=argEX3zW6I8",
+        "https://www.youtube.com/watch?v=690tTr43aaU",
+        "https://www.youtube.com/watch?v=umWCBvQBHVo"
+      ],
+      "platforms": [
+        "reddit",
+        "youtube"
+      ],
+      "examples": [
+        "Choosing a marble slab",
+        "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 15,
+      "platform_count": 2,
+      "signal_strength": "cross_platform_evidence"
+    },
+    {
+      "keyword": "paint colors",
+      "normalized_keyword": "paint colors",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "2a3ce58064ab4a39365a"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.youtube.com/watch?v=A3-t88-Ps6U"
+      ],
+      "platforms": [
+        "reddit",
+        "youtube"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom Vanity Paint Colors: 10 Designer Pairings With Exact Hex Codes"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 2,
+      "signal_strength": "cross_platform_evidence"
+    },
+    {
+      "keyword": "feel like",
+      "normalized_keyword": "feel like",
+      "evidence_count": 3,
+      "evidence_ids": [
+        "fd4847be92fd57a18868",
+        "6a812abc96121bd0a819",
+        "770ab9aebec7e12d44eb"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Need some help with bathroom renovation",
+        "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+        "Hoping for MCM bathroom ideas"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 3,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "floor tile",
+      "normalized_keyword": "floor tile",
+      "evidence_count": 3,
+      "evidence_ids": [
+        "d3daad7be0ae063b5403",
+        "2aeae9eb15b7db6a820a",
+        "00bee7e55b67238e013e"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "need some wainscotting small bathroom advice, would love examples",
+        "Bathroom paint color help",
+        "Bathroom not what I wanted - what would you do with this?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 3,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "main bathroom",
+      "normalized_keyword": "main bathroom",
+      "evidence_count": 3,
+      "evidence_ids": [
+        "b04fd1f3685a4092c5cc",
+        "6a812abc96121bd0a819",
+        "770ab9aebec7e12d44eb"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Early 2000s Bathroom Tile",
+        "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+        "Hoping for MCM bathroom ideas"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 3,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "paint color",
+      "normalized_keyword": "paint color",
+      "evidence_count": 3,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "00bee7e55b67238e013e",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom not what I wanted - what would you do with this?",
+        "Bathroom Paint Color?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 3,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "shower insert",
+      "normalized_keyword": "shower insert",
+      "evidence_count": 3,
+      "evidence_ids": [
+        "3cbf82f8889b0378f69e",
+        "770ab9aebec7e12d44eb",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom Update, success",
+        "Hoping for MCM bathroom ideas",
+        "Bathroom Paint Color?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 3,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "another vanity",
+      "normalized_keyword": "another vanity",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "bathroom paint",
+      "normalized_keyword": "bathroom paint",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom Paint Color?"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "bathroom paint color",
+      "normalized_keyword": "bathroom paint color",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom Paint Color?"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "bathroom renovation",
+      "normalized_keyword": "bathroom renovation",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "05780b7db0f1efba3e57",
+        "fd4847be92fd57a18868"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Stenciled Bathroom!",
+        "Need some help with bathroom renovation"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "bathroom vanity sizes",
+      "normalized_keyword": "bathroom vanity sizes",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "examples": [
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+        "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "bottom half",
+      "normalized_keyword": "bottom half",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom Paint Color?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "brass details",
+      "normalized_keyword": "brass details",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "64cc73276cf0ff729d22"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "My second bathroom, a bit of pink and sage 🌸"
+      ],
+      "category": "material_or_finish",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "brass fittings",
+      "normalized_keyword": "brass fittings",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "material_or_finish",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "brushed brass",
+      "normalized_keyword": "brushed brass",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "64cc73276cf0ff729d22",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "My second bathroom, a bit of pink and sage 🌸",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "material_or_finish",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "builder grade",
+      "normalized_keyword": "builder grade",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "3cbf82f8889b0378f69e",
+        "00bee7e55b67238e013e"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom Update, success",
+        "Bathroom not what I wanted - what would you do with this?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "closet large",
+      "normalized_keyword": "closet large",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "closet large stand-up",
+      "normalized_keyword": "closet large stand-up",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "closet large stand-up shower",
+      "normalized_keyword": "closet large stand-up shower",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "custom closet",
+      "normalized_keyword": "custom closet",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "custom closet large",
+      "normalized_keyword": "custom closet large",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "custom closet large stand-up",
+      "normalized_keyword": "custom closet large stand-up",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "empty corner",
+      "normalized_keyword": "empty corner",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "everything together",
+      "normalized_keyword": "everything together",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "everything together would love",
+      "normalized_keyword": "everything together would love",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "flooring-to-ceiling cabinetry",
+      "normalized_keyword": "flooring-to-ceiling cabinetry",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "hall bathroom",
+      "normalized_keyword": "hall bathroom",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "05780b7db0f1efba3e57",
+        "88b0b15b17d7415097f0"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Stenciled Bathroom!",
+        "Need help finishing first floor powder room"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "i'm not sure",
+      "normalized_keyword": "i'm not sure",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d3daad7be0ae063b5403",
+        "fd4847be92fd57a18868"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "need some wainscotting small bathroom advice, would love examples",
+        "Need some help with bathroom renovation"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "i'm really",
+      "normalized_keyword": "i'm really",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "64cc73276cf0ff729d22"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "My second bathroom, a bit of pink and sage 🌸"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "i'm really happy",
+      "normalized_keyword": "i'm really happy",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "64cc73276cf0ff729d22"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "My second bathroom, a bit of pink and sage 🌸"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "interior design",
+      "normalized_keyword": "interior design",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "fb67d7af3ee2fb780873",
+        "b04fd1f3685a4092c5cc"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+        "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Help with matching baseboard color & sheen?",
+        "Early 2000s Bathroom Tile"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "large empty",
+      "normalized_keyword": "large empty",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "large empty corner",
+      "normalized_keyword": "large empty corner",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "large stand-up",
+      "normalized_keyword": "large stand-up",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "large stand-up shower",
+      "normalized_keyword": "large stand-up shower",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "little different",
+      "normalized_keyword": "little different",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "look good",
+      "normalized_keyword": "look good",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "fb67d7af3ee2fb780873",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Help with matching baseboard color & sheen?",
+        "Bathroom Paint Color?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "master bathroom",
+      "normalized_keyword": "master bathroom",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "use_case_or_scenario",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "really don't",
+      "normalized_keyword": "really don't",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "fb67d7af3ee2fb780873",
+        "d3daad7be0ae063b5403"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+        "https://www.reddit.com/r/interiordecorating/comments/1y91rid/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Help with matching baseboard color & sheen?",
+        "need some wainscotting small bathroom advice, would love examples"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "really happy",
+      "normalized_keyword": "really happy",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "64cc73276cf0ff729d22"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "My second bathroom, a bit of pink and sage 🌸"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "shower and another",
+      "normalized_keyword": "shower and another",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "shower and another vanity",
+      "normalized_keyword": "shower and another vanity",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "small bathroom",
+      "normalized_keyword": "small bathroom",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "d3daad7be0ae063b5403",
+        "1f7309c4520a235862b4"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+        "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "need some wainscotting small bathroom advice, would love examples",
+        "Very small bathroom"
+      ],
+      "category": "size_or_fit",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "stand-up shower",
+      "normalized_keyword": "stand-up shower",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "stand-up shower and another",
+      "normalized_keyword": "stand-up shower and another",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "tile floor",
+      "normalized_keyword": "tile floor",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "770ab9aebec7e12d44eb"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Hoping for MCM bathroom ideas"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "together would love",
+      "normalized_keyword": "together would love",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "70edf40cbd376326fead",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Third finished bathroom in our new build! 💙",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "vanity sizes",
+      "normalized_keyword": "vanity sizes",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
+      ],
+      "urls": [
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+      ],
+      "platforms": [
+        "youtube"
+      ],
+      "examples": [
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+        "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "walnut vanity",
+      "normalized_keyword": "walnut vanity",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "64cc73276cf0ff729d22",
+        "11a7251dae29d4b16728"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "My second bathroom, a bit of pink and sage 🌸",
+        "A little botanical bathroom 🌿 | New build"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "wanted to make",
+      "normalized_keyword": "wanted to make",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "6a812abc96121bd0a819",
+        "770ab9aebec7e12d44eb"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+        "Hoping for MCM bathroom ideas"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "water closet",
+      "normalized_keyword": "water closet",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "72938f9e4d5f495ab1a2",
+        "c98db6d81b62c245bacf"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+        "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "What to do with a master bathroom that has it all??",
+        "What to add to a master bathroom that has everything??"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    },
+    {
+      "keyword": "white vanity",
+      "normalized_keyword": "white vanity",
+      "evidence_count": 2,
+      "evidence_ids": [
+        "2aeae9eb15b7db6a820a",
+        "6e2bded5df60b0e91486"
+      ],
+      "urls": [
+        "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+        "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      ],
+      "platforms": [
+        "reddit"
+      ],
+      "examples": [
+        "Bathroom paint color help",
+        "Bathroom Paint Color?"
+      ],
+      "category": "product_or_need_phrase",
+      "count": 2,
+      "platform_count": 1,
+      "signal_strength": "repeated_evidence"
+    }
+  ],
+  "search_demand": {
+    "schema_version": "1.0",
+    "keyword": "bathroom vanity",
+    "generated_at": "2026-12-16T03:29:47Z",
+    "count": 51,
+    "cross_platform_count": 8,
+    "providers": [
+      {
+        "key": "amazon",
+        "label": "Amazon 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity",
+        "depth": "base"
+      },
+      {
+        "key": "amazon",
+        "label": "Amazon 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity ",
+        "depth": "next_word"
+      },
+      {
+        "key": "amazon",
+        "label": "Amazon 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity with sink ",
+        "depth": "long_tail"
+      },
+      {
+        "key": "amazon",
+        "label": "Amazon 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity light ",
+        "depth": "long_tail"
+      },
+      {
+        "key": "ebay",
+        "label": "eBay 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity",
+        "depth": "base"
+      },
+      {
+        "key": "ebay",
+        "label": "eBay 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity s",
+        "depth": "letter"
+      },
+      {
+        "key": "ebay",
+        "label": "eBay 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity w",
+        "depth": "letter"
+      },
+      {
+        "key": "ebay",
+        "label": "eBay 搜索框",
+        "status": "成功",
+        "count": 10,
+        "error": "",
+        "prefix": "bathroom vanity d",
+        "depth": "letter"
+      },
+      {
+        "key": "bing",
+        "label": "Bing 搜索框",
+        "status": "失败",
+        "count": 0,
+        "error": "HTTP 204",
+        "prefix": "bathroom vanity",
+        "depth": "base"
+      }
+    ],
+    "terms": [
+      {
+        "term": "bathroom vanity with sink",
+        "keyword": "bathroom vanity with sink",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 1,
+        "depths": [
+          "base",
+          "next_word",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 1
+      },
+      {
+        "term": "bathroom vanity with sink 30 inch",
+        "keyword": "bathroom vanity with sink 30 inch",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 1,
+        "depths": [
+          "base",
+          "next_word",
+          "long_tail",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 2
+      },
+      {
+        "term": "bathroom vanity light",
+        "keyword": "bathroom vanity light",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 2,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 3
+      },
+      {
+        "term": "bathroom vanity with sink 36",
+        "keyword": "bathroom vanity with sink 36",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 2,
+        "depths": [
+          "long_tail",
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 4
+      },
+      {
+        "term": "bathroom vanity mirror",
+        "keyword": "bathroom vanity mirror",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 3,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 5
+      },
+      {
+        "term": "bathroom vanity with sink 24",
+        "keyword": "bathroom vanity with sink 24",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 5,
+        "depths": [
+          "long_tail",
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 6
+      },
+      {
+        "term": "bathroom vanity with sink 60",
+        "keyword": "bathroom vanity with sink 60",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 6,
+        "depths": [
+          "long_tail",
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 7
+      },
+      {
+        "term": "bathroom vanity with sink and faucet",
+        "keyword": "bathroom vanity with sink and faucet",
+        "providers": [
+          "amazon",
+          "ebay"
+        ],
+        "provider_count": 2,
+        "best_rank": 7,
+        "depths": [
+          "long_tail",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 8
+      },
+      {
+        "term": "72 inch double sink bathroom vanity",
+        "keyword": "72 inch double sink bathroom vanity",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 1,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 9
+      },
+      {
+        "term": "bathroom vanity light bulbs",
+        "keyword": "bathroom vanity light bulbs",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 1,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 10
+      },
+      {
+        "term": "bathroom vanity sink cabinet sets",
+        "keyword": "bathroom vanity sink cabinet sets",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 1,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 11
+      },
+      {
+        "term": "60 inch double sink bathroom vanity",
+        "keyword": "60 inch double sink bathroom vanity",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 2,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 12
+      },
+      {
+        "term": "bathroom vanity light fixtures",
+        "keyword": "bathroom vanity light fixtures",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 2,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 13
+      },
+      {
+        "term": "bathroom vanity solid wood",
+        "keyword": "bathroom vanity solid wood",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 2,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 14
+      },
+      {
+        "term": "bathroom vanity with sink 36 inch",
+        "keyword": "bathroom vanity with sink 36 inch",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 2,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 15
+      },
+      {
+        "term": "bathroom vanity light black",
+        "keyword": "bathroom vanity light black",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 16
+      },
+      {
+        "term": "bathroom vanity sink",
+        "keyword": "bathroom vanity sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 17
+      },
+      {
+        "term": "bathroom vanity with sink 24 inch",
+        "keyword": "bathroom vanity with sink 24 inch",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 18
+      },
+      {
+        "term": "bathroom vanity with sink 30",
+        "keyword": "bathroom vanity with sink 30",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 19
+      },
+      {
+        "term": "double sink bathroom vanity",
+        "keyword": "double sink bathroom vanity",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 3,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 20
+      },
+      {
+        "term": "bathroom vanity light bar",
+        "keyword": "bathroom vanity light bar",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 21
+      },
+      {
+        "term": "bathroom vanity organizer",
+        "keyword": "bathroom vanity organizer",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 22
+      },
+      {
+        "term": "bathroom vanity with sink 48",
+        "keyword": "bathroom vanity with sink 48",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "base",
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 23
+      },
+      {
+        "term": "bathroom vanity with sink 48 inch",
+        "keyword": "bathroom vanity with sink 48 inch",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 24
+      },
+      {
+        "term": "double sink bathroom vanity 72",
+        "keyword": "double sink bathroom vanity 72",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 4,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 25
+      },
+      {
+        "term": "60 bathroom vanity double sink",
+        "keyword": "60 bathroom vanity double sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 5,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 26
+      },
+      {
+        "term": "bathroom vanity light gold",
+        "keyword": "bathroom vanity light gold",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 5,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 27
+      },
+      {
+        "term": "bathroom vanity lights over mirror",
+        "keyword": "bathroom vanity lights over mirror",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 5,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 28
+      },
+      {
+        "term": "bathroom vanity with sink 42 inch",
+        "keyword": "bathroom vanity with sink 42 inch",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 5,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 29
+      },
+      {
+        "term": "48 inch bathroom vanity with double sink",
+        "keyword": "48 inch bathroom vanity with double sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 6,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 30
+      },
+      {
+        "term": "bathroom vanity tray",
+        "keyword": "bathroom vanity tray",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 6,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 31
+      },
+      {
+        "term": "izorro bathroom vanity light fixture",
+        "keyword": "izorro bathroom vanity light fixture",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 6,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 32
+      },
+      {
+        "term": "3 light bathroom vanity light",
+        "keyword": "3 light bathroom vanity light",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 7,
+        "depths": [
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 33
+      },
+      {
+        "term": "bathroom vanity light cover",
+        "keyword": "bathroom vanity light cover",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 7,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 34
+      },
+      {
+        "term": "double sink bathroom vanity 60",
+        "keyword": "double sink bathroom vanity 60",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 7,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 35
+      },
+      {
+        "term": "36 inch bathroom vanity with sink",
+        "keyword": "36 inch bathroom vanity with sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 36
+      },
+      {
+        "term": "72 in. double sink bathroom vanity",
+        "keyword": "72 in. double sink bathroom vanity",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 37
+      },
+      {
+        "term": "bathroom vanity light fixture",
+        "keyword": "bathroom vanity light fixture",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "base"
+        ],
+        "contains_keyword": true,
+        "rank": 38
+      },
+      {
+        "term": "bathroom vanity with sink traditional",
+        "keyword": "bathroom vanity with sink traditional",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 39
+      },
+      {
+        "term": "floating bathroom vanity",
+        "keyword": "floating bathroom vanity",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "base"
+        ],
+        "contains_keyword": true,
+        "rank": 40
+      },
+      {
+        "term": "led bathroom vanity light fixtures",
+        "keyword": "led bathroom vanity light fixtures",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 41
+      },
+      {
+        "term": "small bathroom vanity with sink",
+        "keyword": "small bathroom vanity with sink",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 8,
+        "depths": [
+          "base",
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 42
+      },
+      {
+        "term": "48 inch bathroom vanity with sink",
+        "keyword": "48 inch bathroom vanity with sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 9,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 43
+      },
+      {
+        "term": "60 double sink bathroom vanity",
+        "keyword": "60 double sink bathroom vanity",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 9,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 44
+      },
+      {
+        "term": "bathroom vanity light led",
+        "keyword": "bathroom vanity light led",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 9,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 45
+      },
+      {
+        "term": "bathroom vanity with sink 42 inches wide",
+        "keyword": "bathroom vanity with sink 42 inches wide",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 9,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 46
+      },
+      {
+        "term": "30 inch bathroom vanity with sink",
+        "keyword": "30 inch bathroom vanity with sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 10,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 47
+      },
+      {
+        "term": "bathroom vanity light chrome",
+        "keyword": "bathroom vanity light chrome",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 10,
+        "depths": [
+          "long_tail"
+        ],
+        "contains_keyword": true,
+        "rank": 48
+      },
+      {
+        "term": "bathroom vanity mirrors for over sink",
+        "keyword": "bathroom vanity mirrors for over sink",
+        "providers": [
+          "amazon"
+        ],
+        "provider_count": 1,
+        "best_rank": 10,
+        "depths": [
+          "next_word"
+        ],
+        "contains_keyword": true,
+        "rank": 49
+      },
+      {
+        "term": "bathroom vanity without sink",
+        "keyword": "bathroom vanity without sink",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 10,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 50
+      },
+      {
+        "term": "double sink bathroom vanity 72 in",
+        "keyword": "double sink bathroom vanity 72 in",
+        "providers": [
+          "ebay"
+        ],
+        "provider_count": 1,
+        "best_rank": 10,
+        "depths": [
+          "letter"
+        ],
+        "contains_keyword": true,
+        "rank": 51
+      }
+    ],
+    "seconds": 6.4,
+    "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
+  },
+  "quality_summary": {
+    "unique_records": 38,
+    "rejected_records": {
+      "wrong_platform_domain": 0,
+      "irrelevant": 884,
+      "duplicate": 0,
+      "invalid": 0,
+      "outside_period": 0,
+      "over_18": 8,
+      "promo_or_deal": 7
+    },
+    "platform_domain_verified": true,
+    "limitations": [
+      "Reddit results come from the public Arctic Shift archive API (real post text). Other platforms depend on what public indexes expose; You.com MCP and Bing RSS are low-volume fallbacks.",
+      "Search snippets do not establish author identity, purchase history, or genuine product experience.",
+      "Missing publication dates are marked unverified; the search-engine after filter is not independent date verification.",
+      "No retailer/manufacturer pages are substituted when social-platform results are unavailable."
+    ]
+  },
+  "method": "Reddit public archive API and YouTube Data API v3 (when YOUTUBE_API_KEY is set) or public YouTube search page; Tavily (when TAVILY_API_KEY is set) and Google HTML are public search-index fallbacks; strict platform-native URL/path validation; index dates and relative YouTube dates remain estimated; undated records are excluded from verified trend windows; cache disabled by default; autocomplete is a separate search-intent layer.",
+  "freshness_policy": {
+    "generated_at": "2026-12-16T03:29:47Z",
+    "cache_enabled": false,
+    "undated_excluded_from_time_windows": true,
+    "estimated_dates_excluded_from_verified_growth": true,
+    "published_at_format": "ISO-8601 UTC or empty string",
+    "configured_optional_adapters": {
+      "tavily": false,
+      "youtube_data_api_v3": false,
+      "you_com_mcp": false
+    }
+  },
+  "trend_summary": {
+    "file": "output/workbench/latest_consumer_trends.json",
+    "history_file": "output/consumer/trend_history/bathroom-vanity.json",
+    "lifecycle": {
+      "stage": "insufficient_history",
+      "label": "观察中",
+      "available": false,
+      "observations": 1,
+      "note": "至少需要 3 次不同日期的同关键词、同周期任务。"
+    },
+    "seasonality": {
+      "available": false,
+      "status": "insufficient_historical_coverage",
+      "label": "季节性待验证",
+      "history_span_days": 0,
+      "observed_years": [
+        2026
+      ],
+      "comparable_months": [],
+      "note": "只有至少跨年且相同月份存在可比采样，才确认季节性。"
+    }
+  }
+}

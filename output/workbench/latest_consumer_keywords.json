@@ -2,46 +2,40 @@
   {
     "keyword": "bathroom vanity",
     "normalized_keyword": "bathroom vanity",
-    "evidence_count": 18,
+    "evidence_count": 15,
     "evidence_ids": [
       "9850d395ee7775c84dc0",
-      "30e8d8a8b38d74e47d62",
-      "f1b42b388801ab3de0df",
-      "9cec409b3eb912cee50a",
-      "2a3ce58064ab4a39365a",
       "92b5623c5e0227de1ee5",
-      "d209a40c261e2b5c19d1",
-      "3a6ebcce4287ba8d5b6f",
-      "3bb93b4bcbffe2763344",
-      "443533143324f8557ee2",
-      "ba700edf076ad0ba3aab",
       "7e62e5905b9d9d3641f0",
-      "89bc598a9b23d563f172",
+      "3a6ebcce4287ba8d5b6f",
       "69daa5ef9927fe868ca6",
-      "0394b8540086dbe846f3",
-      "aeb76208e1905213e67e",
-      "e039a32d115f6de7b41c",
-      "2ea01a02358ad660cddd"
+      "2a3ce58064ab4a39365a",
+      "3bb93b4bcbffe2763344",
+      "9cec409b3eb912cee50a",
+      "30e8d8a8b38d74e47d62",
+      "d209a40c261e2b5c19d1",
+      "f1b42b388801ab3de0df",
+      "443533143324f8557ee2",
+      "2ea01a02358ad660cddd",
+      "89bc598a9b23d563f172",
+      "0dfb14f0af472c597869"
     ],
     "urls": [
       "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=lmo0wlw26qs",
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-      "https://www.youtube.com/watch?v=IxoojA0TgTo",
       "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=690tTr43aaU",
+      "https://www.youtube.com/watch?v=_b4rgp3Qbpc",
       "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=Pj5ffCqvwvA",
-      "https://www.youtube.com/watch?v=CigGD6nC2cU",
-      "https://www.youtube.com/watch?v=DlQMugGcvik",
-      "https://www.youtube.com/watch?v=argEX3zW6I8"
+      "https://www.youtube.com/watch?v=A3-t88-Ps6U",
+      "https://www.youtube.com/watch?v=GwUbxQtfABw",
+      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+      "https://www.youtube.com/watch?v=lmo0wlw26qs",
+      "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+      "https://www.youtube.com/watch?v=argEX3zW6I8",
+      "https://www.youtube.com/watch?v=690tTr43aaU",
+      "https://www.youtube.com/watch?v=umWCBvQBHVo"
     ],
     "platforms": [
       "reddit",
@@ -49,11 +43,11 @@
     ],
     "examples": [
       "Choosing a marble slab",
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "This Bathroom Vanity Hides a Huge Secret"
+      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
     ],
     "category": "use_case_or_scenario",
-    "count": 18,
+    "count": 15,
     "platform_count": 2,
     "signal_strength": "cross_platform_evidence"
   },
@@ -83,128 +77,29 @@
     "signal_strength": "cross_platform_evidence"
   },
   {
-    "keyword": "home depot",
-    "normalized_keyword": "home depot",
-    "evidence_count": 6,
+    "keyword": "feel like",
+    "normalized_keyword": "feel like",
+    "evidence_count": 3,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "92b5623c5e0227de1ee5",
-      "d209a40c261e2b5c19d1",
-      "3bb93b4bcbffe2763344",
-      "89bc598a9b23d563f172",
-      "4d45dfa5de510fa4fb6a"
+      "fd4847be92fd57a18868",
+      "6a812abc96121bd0a819",
+      "770ab9aebec7e12d44eb"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=690tTr43aaU",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1yghc8k/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
     ],
     "platforms": [
-      "youtube"
+      "reddit"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-      "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot"
+      "Need some help with bathroom renovation",
+      "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+      "Hoping for MCM bathroom ideas"
     ],
     "category": "product_or_need_phrase",
-    "count": 6,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "decorators collection",
-    "normalized_keyword": "decorators collection",
-    "evidence_count": 5,
-    "evidence_ids": [
-      "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "3bb93b4bcbffe2763344",
-      "89bc598a9b23d563f172",
-      "4d45dfa5de510fa4fb6a"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=690tTr43aaU",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot"
-    ],
-    "category": "product_or_need_phrase",
-    "count": 5,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "home decorators",
-    "normalized_keyword": "home decorators",
-    "evidence_count": 5,
-    "evidence_ids": [
-      "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "3bb93b4bcbffe2763344",
-      "89bc598a9b23d563f172",
-      "4d45dfa5de510fa4fb6a"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=690tTr43aaU",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot"
-    ],
-    "category": "product_or_need_phrase",
-    "count": 5,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "home decorators collection",
-    "normalized_keyword": "home decorators collection",
-    "evidence_count": 5,
-    "evidence_ids": [
-      "9cec409b3eb912cee50a",
-      "d209a40c261e2b5c19d1",
-      "3bb93b4bcbffe2763344",
-      "89bc598a9b23d563f172",
-      "4d45dfa5de510fa4fb6a"
-    ],
-    "urls": [
-      "https://www.youtube.com/watch?v=HGmnwvbuJ8k",
-      "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
-      "https://www.youtube.com/watch?v=690tTr43aaU",
-      "https://www.youtube.com/watch?v=hzjZXwGMAHo"
-    ],
-    "platforms": [
-      "youtube"
-    ],
-    "examples": [
-      "Home Decorators Collection Ridge Bathroom Vanity | 30-Inch White with Pulsar Top – 5 Sizes Available",
-      "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
-      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot"
-    ],
-    "category": "product_or_need_phrase",
-    "count": 5,
+    "count": 3,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
   },
@@ -236,82 +131,28 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "interior design",
-    "normalized_keyword": "interior design",
+    "keyword": "main bathroom",
+    "normalized_keyword": "main bathroom",
     "evidence_count": 3,
     "evidence_ids": [
-      "fb67d7af3ee2fb780873",
       "b04fd1f3685a4092c5cc",
-      "35802b35e14251b63780"
+      "6a812abc96121bd0a819",
+      "770ab9aebec7e12d44eb"
     ],
     "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
       "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/",
-      "https://www.reddit.com/r/interiordecorating/comments/1ylpygv/"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
     ],
     "platforms": [
       "reddit"
     ],
     "examples": [
-      "Help with matching baseboard color & sheen?",
       "Early 2000s Bathroom Tile",
-      "Before & After: Bathroom Remodel, self-designed."
+      "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+      "Hoping for MCM bathroom ideas"
     ],
-    "category": "product_or_need_phrase",
-    "count": 3,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "love to hear",
-    "normalized_keyword": "love to hear",
-    "evidence_count": 3,
-    "evidence_ids": [
-      "70edf40cbd376326fead",
-      "64cc73276cf0ff729d22",
-      "11a7251dae29d4b16728"
-    ],
-    "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
-    ],
-    "platforms": [
-      "reddit"
-    ],
-    "examples": [
-      "Third finished bathroom in our new build! 💙",
-      "My second bathroom, a bit of pink and sage 🌸",
-      "A little botanical bathroom 🌿 | New build"
-    ],
-    "category": "product_or_need_phrase",
-    "count": 3,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "need help",
-    "normalized_keyword": "need help",
-    "evidence_count": 3,
-    "evidence_ids": [
-      "2aeae9eb15b7db6a820a",
-      "88b0b15b17d7415097f0",
-      "00bee7e55b67238e013e"
-    ],
-    "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
-      "https://www.reddit.com/r/DesignMyRoom/comments/1yl3r88/",
-      "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/"
-    ],
-    "platforms": [
-      "reddit"
-    ],
-    "examples": [
-      "Bathroom paint color help",
-      "Need help finishing first floor powder room",
-      "Bathroom not what I wanted - what would you do with this?"
-    ],
-    "category": "product_or_need_phrase",
+    "category": "use_case_or_scenario",
     "count": 3,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
@@ -340,6 +181,57 @@
     ],
     "category": "product_or_need_phrase",
     "count": 3,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "shower insert",
+    "normalized_keyword": "shower insert",
+    "evidence_count": 3,
+    "evidence_ids": [
+      "3cbf82f8889b0378f69e",
+      "770ab9aebec7e12d44eb",
+      "6e2bded5df60b0e91486"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/",
+      "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "Bathroom Update, success",
+      "Hoping for MCM bathroom ideas",
+      "Bathroom Paint Color?"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 3,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "another vanity",
+    "normalized_keyword": "another vanity",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
   },
@@ -420,19 +312,19 @@
     "normalized_keyword": "bathroom vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -560,23 +452,167 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "don t know",
-    "normalized_keyword": "don t know",
+    "keyword": "closet large",
+    "normalized_keyword": "closet large",
     "evidence_count": 2,
     "evidence_ids": [
-      "9850d395ee7775c84dc0",
-      "1f7309c4520a235862b4"
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
     ],
     "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1ycxpix/",
-      "https://www.reddit.com/r/interiordecorating/comments/1xzgsts/"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
     ],
     "platforms": [
       "reddit"
     ],
     "examples": [
-      "Choosing a marble slab",
-      "Very small bathroom"
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "closet large stand-up",
+    "normalized_keyword": "closet large stand-up",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "closet large stand-up shower",
+    "normalized_keyword": "closet large stand-up shower",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "custom closet",
+    "normalized_keyword": "custom closet",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "custom closet large",
+    "normalized_keyword": "custom closet large",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "custom closet large stand-up",
+    "normalized_keyword": "custom closet large stand-up",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "empty corner",
+    "normalized_keyword": "empty corner",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -632,23 +668,23 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "glacier bay",
-    "normalized_keyword": "glacier bay",
+    "keyword": "flooring-to-ceiling cabinetry",
+    "normalized_keyword": "flooring-to-ceiling cabinetry",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "92b5623c5e0227de1ee5"
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=9bkJ6qFRF2Y"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
     ],
     "platforms": [
-      "youtube"
+      "reddit"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot"
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -675,30 +711,6 @@
       "Need help finishing first floor powder room"
     ],
     "category": "use_case_or_scenario",
-    "count": 2,
-    "platform_count": 1,
-    "signal_strength": "repeated_evidence"
-  },
-  {
-    "keyword": "home was built",
-    "normalized_keyword": "home was built",
-    "evidence_count": 2,
-    "evidence_ids": [
-      "00bee7e55b67238e013e",
-      "6e2bded5df60b0e91486"
-    ],
-    "urls": [
-      "https://www.reddit.com/r/DesignMyRoom/comments/1ykt8ls/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
-    ],
-    "platforms": [
-      "reddit"
-    ],
-    "examples": [
-      "Bathroom not what I wanted - what would you do with this?",
-      "Bathroom Paint Color?"
-    ],
-    "category": "product_or_need_phrase",
     "count": 2,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
@@ -776,6 +788,126 @@
     "signal_strength": "repeated_evidence"
   },
   {
+    "keyword": "interior design",
+    "normalized_keyword": "interior design",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "fb67d7af3ee2fb780873",
+      "b04fd1f3685a4092c5cc"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+      "https://www.reddit.com/r/interiordecorating/comments/1y2tj1y/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "Help with matching baseboard color & sheen?",
+      "Early 2000s Bathroom Tile"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "large empty",
+    "normalized_keyword": "large empty",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "large empty corner",
+    "normalized_keyword": "large empty corner",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "large stand-up",
+    "normalized_keyword": "large stand-up",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "large stand-up shower",
+    "normalized_keyword": "large stand-up shower",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "size_or_fit",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
     "keyword": "little different",
     "normalized_keyword": "little different",
     "evidence_count": 2,
@@ -819,6 +951,30 @@
       "Bathroom Paint Color?"
     ],
     "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "master bathroom",
+    "normalized_keyword": "master bathroom",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "use_case_or_scenario",
     "count": 2,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
@@ -872,23 +1028,47 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "shower insert",
-    "normalized_keyword": "shower insert",
+    "keyword": "shower and another",
+    "normalized_keyword": "shower and another",
     "evidence_count": 2,
     "evidence_ids": [
-      "3cbf82f8889b0378f69e",
-      "6e2bded5df60b0e91486"
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
     ],
     "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1y3u05s/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
     ],
     "platforms": [
       "reddit"
     ],
     "examples": [
-      "Bathroom Update, success",
-      "Bathroom Paint Color?"
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "shower and another vanity",
+    "normalized_keyword": "shower and another vanity",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -920,23 +1100,23 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "something a little",
-    "normalized_keyword": "something a little",
+    "keyword": "stand-up shower",
+    "normalized_keyword": "stand-up shower",
     "evidence_count": 2,
     "evidence_ids": [
-      "70edf40cbd376326fead",
-      "11a7251dae29d4b16728"
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
     ],
     "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
     ],
     "platforms": [
       "reddit"
     ],
     "examples": [
-      "Third finished bathroom in our new build! 💙",
-      "A little botanical bathroom 🌿 | New build"
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -944,23 +1124,23 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "something a little different",
-    "normalized_keyword": "something a little different",
+    "keyword": "stand-up shower and another",
+    "normalized_keyword": "stand-up shower and another",
     "evidence_count": 2,
     "evidence_ids": [
-      "70edf40cbd376326fead",
-      "11a7251dae29d4b16728"
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
     ],
     "urls": [
-      "https://www.reddit.com/r/interiordecorating/comments/1xy1rbt/",
-      "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
     ],
     "platforms": [
       "reddit"
     ],
     "examples": [
-      "Third finished bathroom in our new build! 💙",
-      "A little botanical bathroom 🌿 | New build"
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -968,23 +1148,23 @@
     "signal_strength": "repeated_evidence"
   },
   {
-    "keyword": "style selections",
-    "normalized_keyword": "style selections",
+    "keyword": "tile floor",
+    "normalized_keyword": "tile floor",
     "evidence_count": 2,
     "evidence_ids": [
-      "7e62e5905b9d9d3641f0",
-      "69daa5ef9927fe868ca6"
+      "2aeae9eb15b7db6a820a",
+      "770ab9aebec7e12d44eb"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=qscjLD6stuc"
+      "https://www.reddit.com/r/interiordecorating/comments/1y2p4uj/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
     ],
     "platforms": [
-      "youtube"
+      "reddit"
     ],
     "examples": [
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+      "Bathroom paint color help",
+      "Hoping for MCM bathroom ideas"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -1020,19 +1200,19 @@
     "normalized_keyword": "vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "30e8d8a8b38d74e47d62",
-      "7e62e5905b9d9d3641f0"
+      "7e62e5905b9d9d3641f0",
+      "30e8d8a8b38d74e47d62"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -1057,6 +1237,54 @@
     "examples": [
       "My second bathroom, a bit of pink and sage 🌸",
       "A little botanical bathroom 🌿 | New build"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "wanted to make",
+    "normalized_keyword": "wanted to make",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "6a812abc96121bd0a819",
+      "770ab9aebec7e12d44eb"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1ydzjad/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y4geoa/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "I feel like my bathroom is 60% there but is not cohesive. Please help!",
+      "Hoping for MCM bathroom ideas"
+    ],
+    "category": "product_or_need_phrase",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "water closet",
+    "normalized_keyword": "water closet",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "72938f9e4d5f495ab1a2",
+      "c98db6d81b62c245bacf"
+    ],
+    "urls": [
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8wawc/",
+      "https://www.reddit.com/r/DesignMyRoom/comments/1y8w387/"
+    ],
+    "platforms": [
+      "reddit"
+    ],
+    "examples": [
+      "What to do with a master bathroom that has it all??",
+      "What to add to a master bathroom that has everything??"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
