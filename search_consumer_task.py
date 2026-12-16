@@ -374,13 +374,15 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                 rejected["irrelevant"] += 1
                 continue
             published_dt = parse_published(age)
+            relative_estimate = False
             if published_dt is None:
-                match = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\s+ago", age, re.I)
+                match = re.search(r"(\\d+)\\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\\s+ago", age, re.I)
                 if match:
                     amount, unit = int(match.group(1)), match.group(2).lower()
                     unit = {"s": "second", "m": "minute", "h": "hour", "d": "day", "w": "week", "mo": "month", "y": "year"}.get(unit, unit.rstrip("s"))
                     days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
                     published_dt = now - timedelta(days=days)
+                    relative_estimate = True
             if published_dt and published_dt < cutoff:
                 rejected["outside_period"] += 1
                 continue
@@ -391,7 +393,9 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
             if canonical:
                 rows.append({"platform": "youtube", "title": title, "url": link,
                              "canonical_url": canonical, "published_at": published_value,
-                             "published_label": age, "raw_text": description})
+                             "published_label": age,
+                             "published_date_precision": "relative_estimate" if relative_estimate else ("exact" if published_dt else "unknown"),
+                             "raw_text": description})
         samples = [row["title"][:160] for row in rows[:5]]
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
         errors.append(str(exc)[:180])

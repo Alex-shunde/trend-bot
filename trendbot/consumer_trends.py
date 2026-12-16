@@ -68,32 +68,51 @@ def _cached(item):
     return bool(item.get("cache_status") or item.get("cache_origin_task_id") or "cached_result" in (item.get("quality_flags") or []))
 def build_snapshot(payload):
     gen=_dt(payload.get("generated_at")) or datetime.now(timezone.utc)
-    period=int(payload.get("period_days") or 0);items=payload.get("items") or [];platforms={}
+    period=int(payload.get("period_days") or 0); items=payload.get("items") or []; platforms={}
     for s in payload.get("sources") or []:
         name=str(s.get("source") or "").lower()
-        if name:platforms[name]={"status":s.get("status") or "unknown","candidate_count":int(s.get("candidate_count") or 0),"live_count":0,"cached_count":0,"dated_count":0,"undated_count":0,"latest_published_at":"","errors":[s.get("note")] if s.get("note") else []}
-    wins={str(n):{"available":period>=n,"verified_live_count":0,"cached_count":0,"undated_count":0} for n in (7,30,90)}
-    live=cached=dated=undated=0
+        if name:platforms[name]={"status":s.get("status") or "unknown","candidate_count":int(s.get("candidate_count") or 0),
+            "live_count":0,"cached_count":0,"dated_count":0,"estimated_dated_count":0,"undated_count":0,
+            "latest_published_at":"","latest_estimated_published_at":"","errors":[s.get("note")] if s.get("note") else []}
+    wins={str(n):{"available":period>=n,"verified_live_count":0,"estimated_live_count":0,"cached_count":0,"undated_count":0} for n in (7,30,90)}
+    live=cached=dated=estimated=undated=0
     for item in items:
         p=str(item.get("platform") or "unknown").lower()
-        x=platforms.setdefault(p,{"status":"unknown","candidate_count":0,"live_count":0,"cached_count":0,"dated_count":0,"undated_count":0,"latest_published_at":"","errors":[]})
+        x=platforms.setdefault(p,{"status":"unknown","candidate_count":0,"live_count":0,"cached_count":0,"dated_count":0,
+            "estimated_dated_count":0,"undated_count":0,"latest_published_at":"","latest_estimated_published_at":"","errors":[]})
         isc=_cached(item)
         if isc:cached+=1;x["cached_count"]+=1
         else:live+=1;x["live_count"]+=1
         pub=_dt(item.get("published_at"))
+        precision=str(item.get("published_date_precision") or "exact").lower()
+        is_estimated=precision in ("relative_estimate","estimated","approximate")
         if pub:
-            dated+=1;x["dated_count"]+=1
-            if not x["latest_published_at"] or pub.isoformat()>x["latest_published_at"]:x["latest_published_at"]=pub.isoformat().replace("+00:00","Z")
+            if is_estimated:
+                estimated+=1;x["estimated_dated_count"]+=1
+                if not x["latest_estimated_published_at"] or pub.isoformat()>x["latest_estimated_published_at"]:
+                    x["latest_estimated_published_at"]=pub.isoformat().replace("+00:00","Z")
+            else:
+                dated+=1;x["dated_count"]+=1
+                if not x["latest_published_at"] or pub.isoformat()>x["latest_published_at"]:
+                    x["latest_published_at"]=pub.isoformat().replace("+00:00","Z")
             age=(gen-pub).total_seconds()/86400
             if 0<=age:
                 for n,w in wins.items():
-                    if period>=int(n) and age<=int(n):w["cached_count" if isc else "verified_live_count"]+=1
+                    if period>=int(n) and age<=int(n):
+                        key="estimated_live_count" if is_estimated and not isc else ("cached_count" if isc else "verified_live_count")
+                        w[key]+=1
         else:
             undated+=1;x["undated_count"]+=1
             for w in wins.values():w["undated_count"]+=1
-    return {"task_id":str(payload.get("task_id") or ""),"keyword":str(payload.get("keyword") or "").strip(),"keyword_key":" ".join(str(payload.get("keyword") or "").casefold().split()),"generated_at":gen.isoformat().replace("+00:00","Z"),"date":gen.date().isoformat(),"period_days":period,"total_items":len(items),"live_items":live,"cached_items":cached,"dated_items":dated,"undated_items":undated,"platforms":dict(sorted(platforms.items())),"windows":wins,"keyword_signals":(payload.get("keyword_signals") or [])[:160]}
+    return {"task_id":str(payload.get("task_id") or ""),"keyword":str(payload.get("keyword") or "").strip(),
+        "keyword_key":" ".join(str(payload.get("keyword") or "").casefold().split()),
+        "generated_at":gen.isoformat().replace("+00:00","Z"),"date":gen.date().isoformat(),
+        "period_days":period,"date_policy_version":"exact_only_v2","total_items":len(items),
+        "live_items":live,"cached_items":cached,"dated_items":dated,"estimated_dated_items":estimated,"undated_items":undated,
+        "platforms":dict(sorted(platforms.items())),"windows":wins,"keyword_signals":(payload.get("keyword_signals") or [])[:160]}
+
 def _lifecycle(history,current):
-    same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0)]
+    same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0) and x.get("date_policy_version")==current.get("date_policy_version")]
     bydate={x.get("date"):x for x in same};pts=sorted(bydate.values(),key=lambda x:x.get("generated_at") or "")
     if len(pts)<3:return {"stage":"insufficient_history","label":"观察中","available":False,"observations":len(pts),"note":"至少需要 3 次不同日期的同关键词、同周期任务。"}
     a,b=_dt(pts[0].get("generated_at")),_dt(pts[-1].get("generated_at"));span=(b-a).days if a and b else 0
@@ -107,7 +126,7 @@ def _lifecycle(history,current):
     return {"stage":stage,"label":label,"available":True,"observations":len(pts),"span_days":span,"window_days":int(key),"baseline_count":old,"current_count":new,"change_pct":round((new-old)/old*100,1) if old else None,"note":"按同周期、可验证发布日期的实时结果量比较；搜索索引覆盖变化仍可能影响样本。"}
 def _seasonality(history,current):
     dts=[_dt(x.get("generated_at")) for x in history];dts=[x for x in dts if x];span=(max(dts)-min(dts)).days if len(dts)>=2 else 0
-    same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0)];m={}
+    same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0) and x.get("date_policy_version")==current.get("date_policy_version")];m={}
     for x in same:
         d=_dt(x.get("generated_at"))
         if d:m.setdefault(d.month,set()).add(d.year)
