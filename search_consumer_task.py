@@ -343,6 +343,17 @@ def parse_relative_youtube_age(value: str, now: datetime | None = None) -> datet
     return (now or datetime.now(timezone.utc)) - timedelta(seconds=amount*seconds)
 
 
+def parse_youtube_published_time(value: str, now: datetime | None = None) -> tuple[datetime | None, str]:
+    """Return timestamp and precision; relative labels always remain estimates."""
+    relative = parse_relative_youtube_age(value, now=now)
+    if relative is not None:
+        return relative, "relative_estimate"
+    absolute = parse_published(value)
+    if absolute is not None:
+        return absolute, "exact"
+    return None, "unknown"
+
+
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
     url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
@@ -386,11 +397,7 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
             if not is_relevant(keyword, title, description):
                 rejected["irrelevant"] += 1
                 continue
-            published_dt = parse_published(age)
-            relative_estimate = False
-            if published_dt is None:
-                published_dt = parse_relative_youtube_age(age, now=now)
-                relative_estimate = published_dt is not None
+            published_dt, published_precision = parse_youtube_published_time(age, now=now)
             if published_dt and published_dt < cutoff:
                 rejected["outside_period"] += 1
                 continue
@@ -402,7 +409,7 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
                 rows.append({"platform": "youtube", "title": title, "url": link,
                              "canonical_url": canonical, "published_at": published_value,
                              "published_label": age,
-                             "published_date_precision": "relative_estimate" if relative_estimate else ("exact" if published_dt else "unknown"),
+                             "published_date_precision": published_precision,
                              "raw_text": description})
         samples = [row["title"][:160] for row in rows[:5]]
     except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
