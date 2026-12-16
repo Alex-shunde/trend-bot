@@ -28,8 +28,10 @@ class FakeSession:
     def __init__(self, responses):
         self.responses = list(responses)
         self.headers = {}
+        self.calls = []
 
     def get(self, url, timeout=25, **kwargs):
+        self.calls.append(url)
         if not self.responses:
             raise AssertionError("Unexpected additional HTTP request")
         item = self.responses.pop(0)
@@ -230,10 +232,14 @@ class ConsumerSearchTests(unittest.TestCase):
             {"id": "a5", "title": "Home decor from last year", "selftext": "home decor", "created_utc": recent - 90 * 86400, "subreddit": "HomeDecorating"},
         ]}
         rejected = {"wrong_platform_domain": 0, "irrelevant": 0, "duplicate": 0, "invalid": 0, "outside_period": 0}
+        cutoff = datetime.now(timezone.utc) - timedelta(days=30)
+        session = FakeSession([FakeResponse(json.dumps(payload).encode())])
         with patch.object(search.time, "sleep", return_value=None):
-            rows, stats = search.search_reddit_archive(
-                FakeSession([FakeResponse(json.dumps(payload).encode())]),
-                "home decor", datetime.now(timezone.utc) - timedelta(days=30), rejected, subs=["HomeDecorating"])
+            rows, stats = search.search_reddit_archive(session, "home decor", cutoff, rejected, subs=["HomeDecorating"])
+        from urllib.parse import parse_qs, urlparse
+        params = parse_qs(urlparse(session.calls[0]).query)
+        self.assertNotIn("sort_type", params)
+        self.assertEqual(params["after"][0], cutoff.strftime("%Y-%m-%dT%H:%M:%SZ"))
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0]["platform"], "reddit")
         self.assertIn("/r/HomeDecorating/comments/a1/", rows[0]["url"])

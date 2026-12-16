@@ -3,6 +3,20 @@ import json, os, tempfile, unittest
 from datetime import datetime, timedelta, timezone
 from trendbot.consumer_trends import clean_keyword_signals, build_snapshot, build_trend_payload, persist_trend_payload
 class ConsumerTrendTests(unittest.TestCase):
+    def test_retailer_brand_and_filler_phrases_are_filtered(self):
+        rows=[
+            {"record_id":"1","platform":"youtube","title":"Home Decorators Collection Glacier Bay vanity",
+             "raw_text":"The Home Depot and Lowe's brands appear in this review."},
+            {"record_id":"2","platform":"reddit","title":"Bathroom vanity storage ideas",
+             "raw_text":"Need help finding narrow bathroom vanity storage with brass fixtures."},
+        ]
+        terms={x["keyword"] for x in clean_keyword_signals(rows,"bathroom vanity")}
+        self.assertNotIn("home depot",terms)
+        self.assertNotIn("glacier bay",terms)
+        self.assertNotIn("home decorators collection",terms)
+        self.assertNotIn("need help",terms)
+        self.assertIn("bathroom vanity storage",terms)
+
     def test_noise_filter_keeps_product_terms(self):
         rows=[{"record_id":"1","platform":"reddit","title":"Looking for bathroom vanity storage","raw_text":"Need a narrow bathroom vanity with more storage."},{"record_id":"2","platform":"youtube","title":"Bathroom vanity storage ideas","raw_text":"Narrow vanity storage for small bathrooms."}]
         terms={x["keyword"] for x in clean_keyword_signals(rows,"bathroom vanity")}
