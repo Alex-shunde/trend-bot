@@ -68,67 +68,112 @@ def _cached(item):
     return bool(item.get("cache_status") or item.get("cache_origin_task_id") or "cached_result" in (item.get("quality_flags") or []))
 def build_snapshot(payload):
     gen=_dt(payload.get("generated_at")) or datetime.now(timezone.utc)
-    period=int(payload.get("period_days") or 0); items=payload.get("items") or []; platforms={}
-    for s in payload.get("sources") or []:
-        name=str(s.get("source") or "").lower()
-        if name:platforms[name]={"status":s.get("status") or "unknown","candidate_count":int(s.get("candidate_count") or 0),
-            "live_count":0,"cached_count":0,"dated_count":0,"estimated_dated_count":0,"undated_count":0,
-            "latest_published_at":"","latest_estimated_published_at":"","errors":[s.get("note")] if s.get("note") else []}
-    wins={str(n):{"available":period>=n,"verified_live_count":0,"estimated_live_count":0,"cached_count":0,"undated_count":0} for n in (7,30,90)}
+    period=int(payload.get("period_days") or 0)
+    items=payload.get("items") or []
+    platforms={}
+    for source in payload.get("sources") or []:
+        name=str(source.get("source") or "").lower()
+        if name:
+            platforms[name]={
+                "status":source.get("status") or "unknown",
+                "candidate_count":int(source.get("candidate_count") or 0),
+                "live_count":0,"cached_count":0,"dated_count":0,
+                "estimated_dated_count":0,"undated_count":0,
+                "latest_published_at":"","latest_estimated_published_at":"",
+                "errors":[source.get("note")] if source.get("note") else []
+            }
+    windows={str(n):{"available":period>=n,"verified_live_count":0,
+        "estimated_live_count":0,"cached_count":0,"undated_count":0} for n in (7,30,90)}
     live=cached=dated=estimated=undated=0
     for item in items:
-        p=str(item.get("platform") or "unknown").lower()
-        x=platforms.setdefault(p,{"status":"unknown","candidate_count":0,"live_count":0,"cached_count":0,"dated_count":0,
-            "estimated_dated_count":0,"undated_count":0,"latest_published_at":"","latest_estimated_published_at":"","errors":[]})
-        isc=_cached(item)
-        if isc:cached+=1;x["cached_count"]+=1
-        else:live+=1;x["live_count"]+=1
-        pub=_dt(item.get("published_at"))
+        platform=str(item.get("platform") or "unknown").lower()
+        row=platforms.setdefault(platform,{
+            "status":"unknown","candidate_count":0,"live_count":0,"cached_count":0,
+            "dated_count":0,"estimated_dated_count":0,"undated_count":0,
+            "latest_published_at":"","latest_estimated_published_at":"","errors":[]})
+        is_cached=_cached(item)
+        if is_cached:
+            cached+=1
+            row["cached_count"]+=1
+        else:
+            live+=1
+            row["live_count"]+=1
+        published=_dt(item.get("published_at"))
         precision=str(item.get("published_date_precision") or "exact").lower()
         is_estimated=precision in ("relative_estimate","estimated","approximate")
-        if pub:
+        if published:
             if is_estimated:
-                estimated+=1;x["estimated_dated_count"]+=1
-                if not x["latest_estimated_published_at"] or pub.isoformat()>x["latest_estimated_published_at"]:
-                    x["latest_estimated_published_at"]=pub.isoformat().replace("+00:00","Z")
+                estimated+=1
+                row["estimated_dated_count"]+=1
+                latest_key="latest_estimated_published_at"
             else:
-                dated+=1;x["dated_count"]+=1
-                if not x["latest_published_at"] or pub.isoformat()>x["latest_published_at"]:
-                    x["latest_published_at"]=pub.isoformat().replace("+00:00","Z")
-            age=(gen-pub).total_seconds()/86400
+                dated+=1
+                row["dated_count"]+=1
+                latest_key="latest_published_at"
+            if not row[latest_key] or published.isoformat()>row[latest_key]:
+                row[latest_key]=published.isoformat().replace("+00:00","Z")
+            age=(gen-published).total_seconds()/86400
             if 0<=age:
-                for n,w in wins.items():
+                for n,bucket in windows.items():
                     if period>=int(n) and age<=int(n):
-                        key="estimated_live_count" if is_estimated and not isc else ("cached_count" if isc else "verified_live_count")
-                        w[key]+=1
+                        if is_cached:
+                            bucket["cached_count"]+=1
+                        elif is_estimated:
+                            bucket["estimated_live_count"]+=1
+                        else:
+                            bucket["verified_live_count"]+=1
         else:
-            undated+=1;x["undated_count"]+=1
-            for w in wins.values():w["undated_count"]+=1
-    return {"task_id":str(payload.get("task_id") or ""),"keyword":str(payload.get("keyword") or "").strip(),
-        "keyword_key":" ".join(str(payload.get("keyword") or "").casefold().split()),
-        "generated_at":gen.isoformat().replace("+00:00","Z"),"date":gen.date().isoformat(),
-        "period_days":period,"date_policy_version":"exact_only_v2","total_items":len(items),
-        "live_items":live,"cached_items":cached,"dated_items":dated,"estimated_dated_items":estimated,"undated_items":undated,
-            search_demand = payload.get("search_demand") or {}
-    search_demand_snapshot = {"generated_at": search_demand.get("generated_at") or payload.get("generated_at"),
-        "count": int(search_demand.get("count") or 0),
-        "cross_platform_count": int(search_demand.get("cross_platform_count") or 0),
-        "providers": search_demand.get("providers") or [], "terms": []}
-    seen_terms = set()
+            undated+=1
+            row["undated_count"]+=1
+            for bucket in windows.values():
+                bucket["undated_count"]+=1
+
+    search_demand=payload.get("search_demand") or {}
+    search_terms=[]
+    seen_terms=set()
     for raw in search_demand.get("terms") or []:
-        term = str(raw.get("term") or raw.get("keyword") or "").strip()
-        normalized = " ".join(re.findall(r"[a-z0-9]+", term.casefold()))
+        term=str(raw.get("term") or raw.get("keyword") or "").strip()
+        normalized=" ".join(re.findall(r"[a-z0-9]+",term.casefold()))
         if not term or not normalized or normalized in seen_terms:
             continue
         seen_terms.add(normalized)
-        search_demand_snapshot["terms"].append({"term": term, "normalized_term": normalized,
-            "providers": sorted({str(x).lower() for x in (raw.get("providers") or []) if x}),
-            "provider_count": int(raw.get("provider_count") or len(raw.get("providers") or [])),
-            "rank": int(raw.get("rank") or 0), "best_rank": int(raw.get("best_rank") or raw.get("rank") or 0),
-            "depths": list(raw.get("depths") or [])})
-    search_demand_snapshot["terms"].sort(key=lambda x: (x["rank"] or 999999, -x["provider_count"], x["term"].casefold()))
-    search_demand_snapshot["terms"] = search_demand_snapshot["terms"][:200]
-"platforms":dict(sorted(platforms.items())),"windows":wins,"search_demand":search_demand_snapshot,"keyword_signals":(payload.get("keyword_signals") or [])[:160]}
+        search_terms.append({
+            "term":term,
+            "normalized_term":normalized,
+            "providers":sorted({str(x).lower() for x in (raw.get("providers") or []) if x}),
+            "provider_count":int(raw.get("provider_count") or len(raw.get("providers") or [])),
+            "rank":int(raw.get("rank") or 0),
+            "best_rank":int(raw.get("best_rank") or raw.get("rank") or 0),
+            "depths":list(raw.get("depths") or [])
+        })
+    search_terms.sort(key=lambda x:(x["rank"] or 999999,-x["provider_count"],x["term"].casefold()))
+    search_demand_snapshot={
+        "generated_at":search_demand.get("generated_at") or payload.get("generated_at"),
+        "count":int(search_demand.get("count") or 0),
+        "cross_platform_count":int(search_demand.get("cross_platform_count") or 0),
+        "providers":search_demand.get("providers") or [],
+        "terms":search_terms[:200]
+    }
+    return {
+        "task_id":str(payload.get("task_id") or ""),
+        "keyword":str(payload.get("keyword") or "").strip(),
+        "keyword_key":" ".join(str(payload.get("keyword") or "").casefold().split()),
+        "generated_at":gen.isoformat().replace("+00:00","Z"),
+        "date":gen.date().isoformat(),
+        "period_days":period,
+        "date_policy_version":"exact_only_v2",
+        "total_items":len(items),
+        "live_items":live,
+        "cached_items":cached,
+        "dated_items":dated,
+        "estimated_dated_items":estimated,
+        "undated_items":undated,
+        "platforms":dict(sorted(platforms.items())),
+        "windows":windows,
+        "search_demand":search_demand_snapshot,
+        "keyword_signals":(payload.get("keyword_signals") or [])[:160]
+    }
+
 
 def _lifecycle(history,current):
     same=[x for x in history if int(x.get("period_days") or 0)==int(current.get("period_days") or 0) and x.get("date_policy_version")==current.get("date_policy_version")]
