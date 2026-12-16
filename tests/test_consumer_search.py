@@ -251,7 +251,7 @@ class ConsumerSearchTests(unittest.TestCase):
             try:
                 os.chdir(root)
                 with patch.dict(os.environ, {"SEARCH_KEYWORD": "home decor", "SEARCH_PLATFORM": "all", "SEARCH_PERIOD_DAYS": "30", "SEARCH_TASK_ID": "12345"}, clear=False):
-                    with patch.object(search.requests, "Session", return_value=FakeSession([empty] * 40)):
+                    with patch.object(search.requests, "Session", return_value=FakeSession([empty] * 120)):
                         with patch.object(search.YouComMCPClient, "initialize", return_value=None):
                             with patch.object(search.YouComMCPClient, "search", return_value=([], {"candidate_count": 0, "errors": [], "request_samples": []})):
                                 with patch.object(search.suggest_channel, "collect", return_value={"keyword": "home decor", "count": 0, "terms": [], "providers": []}):

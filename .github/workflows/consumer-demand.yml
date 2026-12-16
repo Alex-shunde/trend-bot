@@ -8,6 +8,8 @@ on:
       - ".github/workflows/consumer-demand.yml"
       - "tests/test_consumer_search.py"
       - "trendbot/suggest.py"
+      - "trendbot/consumer_trends.py"
+      - "tests/test_consumer_trends.py"
   workflow_dispatch:
     inputs:
       keyword:
@@ -62,12 +64,13 @@ jobs:
           SEARCH_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
           SEARCH_PERIOD_DAYS: ${{ github.event.inputs.period || '30' }}
           SEARCH_TASK_ID: ${{ github.run_id }}
+          SEARCH_ALLOW_CACHE: "false"
         run: python search_consumer_task.py
       - name: Commit task result
         run: |
           git config user.name "trend-bot"
           git config user.email "trend-bot@users.noreply.github.com"
-          git add output/consumer/tasks output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json
+          git add output/consumer/tasks output/consumer/trend_history output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json
           if git diff --staged --quiet; then
             echo "No changes"
           else
@@ -100,3 +103,4 @@ jobs:
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/consumer/latest_task.json" -o /dev/null
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_keywords.json" -o /dev/null
           curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_search_demand.json" -o /dev/null
+          curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/latest_consumer_trends.json" -o /dev/null
