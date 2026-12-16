@@ -354,6 +354,14 @@ def parse_youtube_published_time(value: str, now: datetime | None = None) -> tup
     return None, "unknown"
 
 
+def preserve_publication_precision(candidate: dict, record: dict) -> dict:
+    """Carry source date precision metadata through the unified consumer record."""
+    for key in ("published_date_precision", "published_label"):
+        if candidate.get(key):
+            record[key] = candidate[key]
+    return record
+
+
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
     url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
@@ -1026,6 +1034,7 @@ def run() -> dict:
                 "rights_basis": meta.get("rights_basis", "public_search_index_snippet"),
                 "note": meta.get("note", "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。"),
             }
+            preserve_publication_precision(candidate, record)
             for extra_key in ("subreddit", "author", "source_provider"):
                 if meta.get(extra_key):
                     record[extra_key] = meta[extra_key]

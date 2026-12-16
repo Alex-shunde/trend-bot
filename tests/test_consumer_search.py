@@ -53,6 +53,14 @@ class ConsumerSearchTests(unittest.TestCase):
         self.assertEqual(parsed, now - search.timedelta(days=14))
         self.assertIsNone(search.parse_relative_youtube_age("Published on Dec 12, 2026", now=now))
 
+    def test_publication_precision_survives_unified_record_normalization(self):
+        candidate = {"published_date_precision": "relative_estimate", "published_label": "3 days ago"}
+        record = search.preserve_publication_precision(candidate, {"platform": "youtube"})
+        self.assertEqual(record["published_date_precision"], "relative_estimate")
+        self.assertEqual(record["published_label"], "3 days ago")
+        empty = search.preserve_publication_precision({}, {"platform": "reddit"})
+        self.assertNotIn("published_date_precision", empty)
+
     def test_relative_youtube_dates_never_become_exact(self):
         now = search.datetime(2026, 12, 16, 3, 0, tzinfo=search.timezone.utc)
         parsed, precision = search.parse_youtube_published_time("3 days ago", now=now)
