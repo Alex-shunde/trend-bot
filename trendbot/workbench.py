@@ -16,6 +16,8 @@ import json
 import os
 import time
 
+from . import rising_radar
+
 KEYWORD_SOURCES = {"Etsy", "TikTok Shop 美区榜"}
 
 
@@ -262,5 +264,13 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
             "total": merged_items,
         }
         dump("latest_rank.json", rank)
+        # 存一份当天快照并和基线对比，生成「升温榜」（新上榜 / 名次跃升 / 升温词）
+        try:
+            rising_radar.write_rising(target, rank)
+            rising_path = os.path.join(target, "latest_rising_radar.json")
+            if rising_path not in paths:
+                paths.append(rising_path)
+        except Exception as exc:  # 升温榜只是附加层，失败不拖垮主流程
+            print("  [warn] 升温榜生成失败：{}: {}".format(type(exc).__name__, exc))
 
     return paths, len(keywords), len(news)

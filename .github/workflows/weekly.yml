@@ -93,7 +93,7 @@ jobs:
 
       - name: 校验产出
         run: |
-          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json output/consumer/latest_consumer_meta.json output/workbench/latest_consumer_keywords.json; do
+          for f in output/workbench/latest_keywords.json output/workbench/latest_news.json output/workbench/latest_meta.json output/workbench/latest_rank.json output/workbench/latest_rising_radar.json output/consumer/latest_consumer_meta.json output/workbench/latest_consumer_keywords.json; do
             test -s "$f" || { echo "缺少产出：$f"; exit 1; }
           done
           python - <<'PY'
@@ -105,6 +105,10 @@ jobs:
           print("数据源：" + ", ".join(f"{s['name']}={s['status']}({s['count']})" for s in meta["sources"]))
           rank = json.load(open("output/workbench/latest_rank.json", encoding="utf-8"))
           print(f"榜单 {len(rank['boards'])} 个 / {rank.get('total', 0)} 条商品")
+          rising = json.load(open("output/workbench/latest_rising_radar.json", encoding="utf-8"))
+          s = rising.get("summary", {})
+          print(f"升温榜 对比 {rising.get('previous_updated') or '无'} -> {rising.get('current_updated')}："
+                f"新上榜 {s.get('new_entries', 0)} / 跃升 {s.get('risers', 0)} / 升温词 {s.get('rising_keywords', 0)}")
           PY
 
       - name: 把结果提交回仓库
@@ -116,8 +120,20 @@ jobs:
             echo "本周无变化，跳过提交"
           else
             git commit -m "trend snapshot $(date -u +%Y-%m-%d)"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              if git pull --rebase origin main; then
+                if git push; then echo "pushed on attempt $attempt"; exit 0; fi
+              else
+                # 并发运行改过同一批 output 文件：冲突时以本次运行结果为准
+                git checkout --theirs -- output 2>/dev/null || true
+                git add -A output 2>/dev/null || true
+                GIT_EDITOR=true git rebase --continue || git rebase --abort || true
+              fi
+              echo "Push race on attempt $attempt; retrying"
+              sleep 3
+            done
+            exit 1
           fi
 
       # jsDelivr 对分支引用有缓存（最久 12 小时），主动请求清一次，让镜像尽快拿到新数据
@@ -125,7 +141,7 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          for f in latest_keywords.json latest_news.json latest_meta.json latest_rank.json latest_consumer_keywords.json; do
+          for f in latest_keywords.json latest_news.json latest_meta.json latest_rank.json latest_rising_radar.json latest_consumer_keywords.json; do
             curl -s --max-time 20 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/output/workbench/$f" -o /dev/null && echo "purge $f ok" || echo "purge $f 失败（不影响）"
           done
 
