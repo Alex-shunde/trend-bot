@@ -8,6 +8,8 @@ from unittest.mock import patch
 
 import search_consumer_task as search
 
+    # Relative YouTube timestamps are approximate, never exact publication dates.
+
 
 class FakeResponse:
     def __init__(self, content, url=""):
@@ -45,6 +47,12 @@ def rss(items):
 
 
 class ConsumerSearchTests(unittest.TestCase):
+    def test_relative_youtube_age_parser(self):
+        now = search.datetime(2026, 12, 16, 3, 0, tzinfo=search.timezone.utc)
+        parsed = search.parse_relative_youtube_age("2 weeks ago", now=now)
+        self.assertEqual(parsed, now - search.timedelta(days=14))
+        self.assertIsNone(search.parse_relative_youtube_age("Published on Dec 12, 2026", now=now))
+
     def test_google_html_parser_extracts_organic_results(self):
         response = FakeResponse(b'<html><a href="https://www.reddit.com/r/a"><h3>Bathroom vanity ideas</h3></a></html>')
         rows = search.parse_google_results(response)

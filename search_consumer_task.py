@@ -330,6 +330,19 @@ def parse_search_results(response) -> list[dict]:
     return [{**row, "published": ""} for row in parser.items if row.get("title") and row.get("link")]
 
 
+def parse_relative_youtube_age(value: str, now: datetime | None = None) -> datetime | None:
+    """Return an explicitly approximate timestamp for labels such as '2 weeks ago'."""
+    match = re.search(r"(\d+)\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\s+ago", str(value or ""), re.I)
+    if not match:
+        return None
+    amount, unit = int(match.group(1)), match.group(2).lower()
+    unit = {"s":"second","m":"minute","h":"hour","d":"day","w":"week","mo":"month","y":"year"}.get(unit, unit.rstrip("s"))
+    seconds = {"second":1,"minute":60,"hour":3600,"day":86400,"week":604800,"month":2592000,"year":31536000}.get(unit)
+    if seconds is None:
+        return None
+    return (now or datetime.now(timezone.utc)) - timedelta(seconds=amount*seconds)
+
+
 def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, rejected: dict) -> tuple[list[dict], dict]:
     """Read public YouTube search-page video cards; no API key or login is used."""
     url = "https://www.youtube.com/results?" + urlencode({"search_query": keyword, "sp": "EgIIBA=="})
@@ -376,13 +389,8 @@ def search_youtube(session: requests.Session, keyword: str, cutoff: datetime, re
             published_dt = parse_published(age)
             relative_estimate = False
             if published_dt is None:
-                match = re.search(r"(\\d+)\\s*(seconds?|minutes?|hours?|days?|weeks?|months?|years?|s|m|h|d|w|mo|y)\\s+ago", age, re.I)
-                if match:
-                    amount, unit = int(match.group(1)), match.group(2).lower()
-                    unit = {"s": "second", "m": "minute", "h": "hour", "d": "day", "w": "week", "mo": "month", "y": "year"}.get(unit, unit.rstrip("s"))
-                    days = {"second": 0, "minute": 0, "hour": 0, "day": 1, "week": 7, "month": 30, "year": 365}[unit] * amount
-                    published_dt = now - timedelta(days=days)
-                    relative_estimate = True
+                published_dt = parse_relative_youtube_age(age, now=now)
+                relative_estimate = published_dt is not None
             if published_dt and published_dt < cutoff:
                 rejected["outside_period"] += 1
                 continue
