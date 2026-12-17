@@ -1,0 +1,6186 @@
+{
+  "keyword": "bathroom",
+  "updated_at": "2026-12-17T05:58:10Z",
+  "snapshots": [
+    {
+      "task_id": "49987548186",
+      "keyword": "bathroom",
+      "keyword_key": "bathroom",
+      "generated_at": "2026-12-17T05:58:10Z",
+      "date": "2026-12-17",
+      "period_days": 30,
+      "date_policy_version": "exact_only_v2",
+      "total_items": 138,
+      "live_items": 138,
+      "cached_items": 0,
+      "dated_items": 133,
+      "estimated_dated_items": 5,
+      "undated_items": 0,
+      "platforms": {
+        "facebook": {
+          "status": "无合格结果",
+          "candidate_count": 0,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "facebook.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "本平台没有取得合格公开内容；这不代表市场没有需求。"
+          ]
+        },
+        "instagram": {
+          "status": "搜索源受限",
+          "candidate_count": 20,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "google",
+              "status": "blocked_or_failed",
+              "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag",
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "google/instagram.com: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag"
+          ]
+        },
+        "pinterest": {
+          "status": "搜索源受限",
+          "candidate_count": 0,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "blocked_or_failed",
+              "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinter",
+              "query_domain": "pinterest.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "google/pinterest.com: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinter"
+          ]
+        },
+        "reddit": {
+          "status": "部分结果",
+          "candidate_count": 1586,
+          "collection_mode": "public_archive",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "reddit.com"
+            },
+            {
+              "provider": "arctic_shift_archive",
+              "status": "success",
+              "count": 133,
+              "collection_mode": "native_public_archive"
+            }
+          ],
+          "native_count": 133,
+          "search_index_count": 0,
+          "exact_date_count": 133,
+          "estimated_date_count": 0,
+          "live_count": 133,
+          "cached_count": 0,
+          "dated_count": 133,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "2026-12-17T03:42:38Z",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "InteriorDecorating: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; DesignMyRoom: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; CozyPlaces: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea; AmateurRoomPorn: 422 Client Error: Unprocessable Entity for url: https://arctic-shift.photon-reddit.com/api/posts/sea"
+          ]
+        },
+        "tiktok": {
+          "status": "无合格结果",
+          "candidate_count": 10,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "本平台没有取得合格公开内容；这不代表市场没有需求。"
+          ]
+        },
+        "youtube": {
+          "status": "成功",
+          "candidate_count": 5,
+          "collection_mode": "public_page",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "youtube.com"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "youtu.be"
+            },
+            {
+              "provider": "youtube_public_search_page",
+              "status": "success",
+              "count": 5,
+              "collection_mode": "native_public_page"
+            }
+          ],
+          "native_count": 5,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 5,
+          "live_count": 5,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 5,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "2026-12-16T05:58:04Z",
+          "errors": [
+            "结果通过平台域名与内容路径校验；搜索索引发现不等于平台原生 API。"
+          ]
+        }
+      },
+      "windows": {
+        "7": {
+          "available": true,
+          "verified_live_count": 43,
+          "estimated_live_count": 4,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "30": {
+          "available": true,
+          "verified_live_count": 133,
+          "estimated_live_count": 5,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "90": {
+          "available": false,
+          "verified_live_count": 0,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        }
+      },
+      "search_demand": {
+        "generated_at": "2026-12-17T05:58:10Z",
+        "count": 128,
+        "cross_platform_count": 11,
+        "providers": [
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom",
+            "depth": "base"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom ",
+            "depth": "next_word"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom rugs ",
+            "depth": "long_tail"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom decor ",
+            "depth": "long_tail"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom",
+            "depth": "base"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom s",
+            "depth": "letter"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom w",
+            "depth": "letter"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom d",
+            "depth": "letter"
+          },
+          {
+            "key": "bing",
+            "label": "Bing 搜索框",
+            "status": "成功",
+            "count": 25,
+            "error": "",
+            "prefix": "bathroom",
+            "depth": "base"
+          },
+          {
+            "key": "bing",
+            "label": "Bing 搜索框",
+            "status": "成功",
+            "count": 21,
+            "error": "",
+            "prefix": "bathroom s",
+            "depth": "letter"
+          },
+          {
+            "key": "bing",
+            "label": "Bing 搜索框",
+            "status": "成功",
+            "count": 15,
+            "error": "",
+            "prefix": "bathroom w",
+            "depth": "letter"
+          },
+          {
+            "key": "bing",
+            "label": "Bing 搜索框",
+            "status": "成功",
+            "count": 16,
+            "error": "",
+            "prefix": "bathroom d",
+            "depth": "letter"
+          }
+        ],
+        "terms": [
+          {
+            "term": "bathroom decor",
+            "normalized_term": "bathroom decor",
+            "providers": [
+              "amazon",
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 3,
+            "rank": 1,
+            "best_rank": 1,
+            "depths": [
+              "base",
+              "next_word",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom rugs",
+            "normalized_term": "bathroom rugs",
+            "providers": [
+              "amazon",
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 3,
+            "rank": 2,
+            "best_rank": 1,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom accessories",
+            "normalized_term": "bathroom accessories",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 3,
+            "best_rank": 2,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom decor wall art",
+            "normalized_term": "bathroom decor wall art",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 4,
+            "best_rank": 2,
+            "depths": [
+              "long_tail",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall art",
+            "normalized_term": "bathroom wall art",
+            "providers": [
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 5,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom storage cabinet",
+            "normalized_term": "bathroom storage cabinet",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 6,
+            "best_rank": 3,
+            "depths": [
+              "base",
+              "next_word",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink",
+            "normalized_term": "bathroom vanity with sink",
+            "providers": [
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 7,
+            "best_rank": 3,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom wall decor",
+            "normalized_term": "bathroom wall decor",
+            "providers": [
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 8,
+            "best_rank": 3,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom storage",
+            "normalized_term": "bathroom storage",
+            "providers": [
+              "amazon",
+              "bing"
+            ],
+            "provider_count": 2,
+            "rank": 9,
+            "best_rank": 4,
+            "depths": [
+              "base",
+              "next_word",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom window curtains",
+            "normalized_term": "bathroom window curtains",
+            "providers": [
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 10,
+            "best_rank": 4,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink stopper",
+            "normalized_term": "bathroom sink stopper",
+            "providers": [
+              "bing",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 11,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom decor and accessories",
+            "normalized_term": "bathroom decor and accessories",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 12,
+            "best_rank": 1,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom faucet",
+            "normalized_term": "bathroom faucet",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 13,
+            "best_rank": 1,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom rugs sets 2 piece",
+            "normalized_term": "bathroom rugs sets 2 piece",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 14,
+            "best_rank": 1,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom signs",
+            "normalized_term": "bathroom signs",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 15,
+            "best_rank": 1,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink",
+            "normalized_term": "bathroom sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 16,
+            "best_rank": 1,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity",
+            "normalized_term": "bathroom vanity",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 17,
+            "best_rank": 1,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom wall cabinet",
+            "normalized_term": "bathroom wall cabinet",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 18,
+            "best_rank": 1,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wallpaper",
+            "normalized_term": "bathroom wallpaper",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 19,
+            "best_rank": 1,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom decor wall",
+            "normalized_term": "bathroom decor wall",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 20,
+            "best_rank": 2,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom designs",
+            "normalized_term": "bathroom designs",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 21,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodeling",
+            "normalized_term": "bathroom remodeling",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 22,
+            "best_rank": 2,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom rugs sets 3 piece",
+            "normalized_term": "bathroom rugs sets 3 piece",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 23,
+            "best_rank": 2,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom scale",
+            "normalized_term": "bathroom scale",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 24,
+            "best_rank": 2,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom scales",
+            "normalized_term": "bathroom scales",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 25,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall panels",
+            "normalized_term": "bathroom wall panels",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 26,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom decor sets",
+            "normalized_term": "bathroom decor sets",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 27,
+            "best_rank": 3,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decorating ideas",
+            "normalized_term": "bathroom decorating ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 28,
+            "best_rank": 3,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom door knob",
+            "normalized_term": "bathroom door knob",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 29,
+            "best_rank": 3,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom rugs non slip washable",
+            "normalized_term": "bathroom rugs non slip washable",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 30,
+            "best_rank": 3,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom sinks",
+            "normalized_term": "bathroom sinks",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 31,
+            "best_rank": 3,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom trash can",
+            "normalized_term": "bathroom trash can",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 32,
+            "best_rank": 3,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "towel warmers for bathroom",
+            "normalized_term": "towel warmers for bathroom",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 33,
+            "best_rank": 3,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom design ideas",
+            "normalized_term": "bathroom design ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 34,
+            "best_rank": 4,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom door",
+            "normalized_term": "bathroom door",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 35,
+            "best_rank": 4,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom rugs set",
+            "normalized_term": "bathroom rugs set",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 36,
+            "best_rank": 4,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom sink faucet",
+            "normalized_term": "bathroom sink faucet",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 37,
+            "best_rank": 4,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "christmas bathroom decor set",
+            "normalized_term": "christmas bathroom decor set",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 38,
+            "best_rank": 4,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom door sign",
+            "normalized_term": "bathroom door sign",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 39,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom doors",
+            "normalized_term": "bathroom doors",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 40,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom exhaust fan",
+            "normalized_term": "bathroom exhaust fan",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 41,
+            "best_rank": 5,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom faucets",
+            "normalized_term": "bathroom faucets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 42,
+            "best_rank": 5,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom rugs small bathroom",
+            "normalized_term": "bathroom rugs small bathroom",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 43,
+            "best_rank": 5,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom stall",
+            "normalized_term": "bathroom stall",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 44,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall ideas",
+            "normalized_term": "bathroom wall ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 45,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall light",
+            "normalized_term": "bathroom wall light",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 46,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bamboo bathroom rugs and mats",
+            "normalized_term": "bamboo bathroom rugs and mats",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 47,
+            "best_rank": 6,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom accessories set",
+            "normalized_term": "bathroom accessories set",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 48,
+            "best_rank": 6,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom dimensions",
+            "normalized_term": "bathroom dimensions",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 49,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom door lock",
+            "normalized_term": "bathroom door lock",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 50,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom mirrors",
+            "normalized_term": "bathroom mirrors",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 51,
+            "best_rank": 6,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom organizers and storage",
+            "normalized_term": "bathroom organizers and storage",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 52,
+            "best_rank": 6,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom shelves",
+            "normalized_term": "bathroom shelves",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 53,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink drain strainer",
+            "normalized_term": "bathroom sink drain strainer",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 54,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall cabinets",
+            "normalized_term": "bathroom wall cabinets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 55,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall shelf",
+            "normalized_term": "bathroom wall shelf",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 56,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "half bathroom decor and accessories",
+            "normalized_term": "half bathroom decor and accessories",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 57,
+            "best_rank": 6,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decor for counters",
+            "normalized_term": "bathroom decor for counters",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 58,
+            "best_rank": 7,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decorative accessories",
+            "normalized_term": "bathroom decorative accessories",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 59,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom design tool",
+            "normalized_term": "bathroom design tool",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 60,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom ideas",
+            "normalized_term": "bathroom ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 61,
+            "best_rank": 7,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom light fixture",
+            "normalized_term": "bathroom light fixture",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 62,
+            "best_rank": 7,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom rugs washable",
+            "normalized_term": "bathroom rugs washable",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 63,
+            "best_rank": 7,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom set",
+            "normalized_term": "bathroom set",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 64,
+            "best_rank": 7,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom sets",
+            "normalized_term": "bathroom sets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 65,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom shelf over toilet",
+            "normalized_term": "bathroom shelf over toilet",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 66,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom waste basket",
+            "normalized_term": "bathroom waste basket",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 67,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom decor christmas",
+            "normalized_term": "bathroom decor christmas",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 68,
+            "best_rank": 8,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decor wall art framed",
+            "normalized_term": "bathroom decor wall art framed",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 69,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom designs 2026",
+            "normalized_term": "bathroom designs 2026",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 70,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom organizer",
+            "normalized_term": "bathroom organizer",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 71,
+            "best_rank": 8,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom sconces",
+            "normalized_term": "bathroom sconces",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 72,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom set rugs and shower curtain",
+            "normalized_term": "bathroom set rugs and shower curtain",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 73,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall heater",
+            "normalized_term": "bathroom wall heater",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 74,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom windows",
+            "normalized_term": "bathroom windows",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 75,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "thin bathroom rugs fit under door",
+            "normalized_term": "thin bathroom rugs fit under door",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 76,
+            "best_rank": 8,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decor for shelves",
+            "normalized_term": "bathroom decor for shelves",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 77,
+            "best_rank": 9,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom dehumidifier",
+            "normalized_term": "bathroom dehumidifier",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 78,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom drop in oval sink",
+            "normalized_term": "bathroom drop in oval sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 79,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom scale digital",
+            "normalized_term": "bathroom scale digital",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 80,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink faucets",
+            "normalized_term": "bathroom sink faucets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 81,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom tile",
+            "normalized_term": "bathroom tile",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 82,
+            "best_rank": 9,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom wall clock",
+            "normalized_term": "bathroom wall clock",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 83,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall sconces",
+            "normalized_term": "bathroom wall sconces",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 84,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "long bathroom rugs runner",
+            "normalized_term": "long bathroom rugs runner",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 85,
+            "best_rank": 9,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decor pink",
+            "normalized_term": "bathroom decor pink",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 86,
+            "best_rank": 10,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom decor wall art pictures",
+            "normalized_term": "bathroom decor wall art pictures",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 87,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom dwg",
+            "normalized_term": "bathroom dwg",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 88,
+            "best_rank": 10,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom faucet 3 hole",
+            "normalized_term": "bathroom faucet 3 hole",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 89,
+            "best_rank": 10,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom mat",
+            "normalized_term": "bathroom mat",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 90,
+            "best_rank": 10,
+            "depths": [
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom rugs christmas",
+            "normalized_term": "bathroom rugs christmas",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 91,
+            "best_rank": 10,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom sink drain",
+            "normalized_term": "bathroom sink drain",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 92,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink faucet 3 hole",
+            "normalized_term": "bathroom sink faucet 3 hole",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 93,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall sconces lights",
+            "normalized_term": "bathroom wall sconces lights",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 94,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall tile",
+            "normalized_term": "bathroom wall tile",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 95,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom cabinets",
+            "normalized_term": "bathroom cabinets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 96,
+            "best_rank": 11,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom drawer organizers",
+            "normalized_term": "bathroom drawer organizers",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 97,
+            "best_rank": 11,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom storage cabinets",
+            "normalized_term": "bathroom storage cabinets",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 98,
+            "best_rank": 11,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wallpaper ideas",
+            "normalized_term": "bathroom wallpaper ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 99,
+            "best_rank": 11,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom decor ideas 2026",
+            "normalized_term": "bathroom decor ideas 2026",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 100,
+            "best_rank": 12,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom exhaust fans",
+            "normalized_term": "bathroom exhaust fans",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 101,
+            "best_rank": 12,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom wall cabinets over toilet",
+            "normalized_term": "bathroom wall cabinets over toilet",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 102,
+            "best_rank": 12,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom deals",
+            "normalized_term": "bathroom deals",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 103,
+            "best_rank": 13,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodel ideas",
+            "normalized_term": "bathroom remodel ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 104,
+            "best_rank": 13,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom shower ideas",
+            "normalized_term": "bathroom shower ideas",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 105,
+            "best_rank": 13,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom ware",
+            "normalized_term": "bathroom ware",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 106,
+            "best_rank": 13,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom dryer",
+            "normalized_term": "bathroom dryer",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 107,
+            "best_rank": 14,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sign out sheet",
+            "normalized_term": "bathroom sign out sheet",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 108,
+            "best_rank": 14,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wordwall",
+            "normalized_term": "bathroom wordwall",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 109,
+            "best_rank": 14,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom door cad block",
+            "normalized_term": "bathroom door cad block",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 110,
+            "best_rank": 15,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom sink dwg",
+            "normalized_term": "bathroom sink dwg",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 111,
+            "best_rank": 15,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom wall heaters with pull cord",
+            "normalized_term": "bathroom wall heaters with pull cord",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 112,
+            "best_rank": 15,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom descaler spray",
+            "normalized_term": "bathroom descaler spray",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 113,
+            "best_rank": 16,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom light fixtures",
+            "normalized_term": "bathroom light fixtures",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 114,
+            "best_rank": 16,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom scales kmart",
+            "normalized_term": "bathroom scales kmart",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 115,
+            "best_rank": 16,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodel near me",
+            "normalized_term": "bathroom remodel near me",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 116,
+            "best_rank": 17,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom suites b&q",
+            "normalized_term": "bathroom suites b q",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 117,
+            "best_rank": 17,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodelers",
+            "normalized_term": "bathroom remodelers",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 118,
+            "best_rank": 18,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom studio",
+            "normalized_term": "bathroom studio",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 119,
+            "best_rank": 18,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom mountain",
+            "normalized_term": "bathroom mountain",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 120,
+            "best_rank": 19,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom sanitaryware",
+            "normalized_term": "bathroom sanitaryware",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 121,
+            "best_rank": 19,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom section dwg",
+            "normalized_term": "bathroom section dwg",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 122,
+            "best_rank": 20,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodeling services",
+            "normalized_term": "bathroom remodeling services",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 123,
+            "best_rank": 21,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom suites near me",
+            "normalized_term": "bathroom suites near me",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 124,
+            "best_rank": 21,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom remodel contractors",
+            "normalized_term": "bathroom remodel contractors",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 125,
+            "best_rank": 22,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom remodeling company",
+            "normalized_term": "bathroom remodeling company",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 126,
+            "best_rank": 23,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom vanities home depot",
+            "normalized_term": "bathroom vanities home depot",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 127,
+            "best_rank": 24,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom renovation contractor",
+            "normalized_term": "bathroom renovation contractor",
+            "providers": [
+              "bing"
+            ],
+            "provider_count": 1,
+            "rank": 128,
+            "best_rank": 25,
+            "depths": [
+              "base"
+            ]
+          }
+        ]
+      },
+      "keyword_signals": [
+        {
+          "keyword": "bathroom remodel",
+          "normalized_keyword": "bathroom remodel",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "35802b35e14251b63780",
+            "f997dcf4f2bd5b12c80e",
+            "617bd0490c4a80d887d9",
+            "e5b0e617e67a7f00bc05",
+            "715bed29a6e0b9853343"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ylpygv/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yh0kza/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y820ck/",
+            "https://www.youtube.com/watch?v=aRuNYMympO4"
+          ],
+          "platforms": [
+            "reddit",
+            "youtube"
+          ],
+          "examples": [
+            "Before & After: Bathroom Remodel, self-designed.",
+            "Stuck on a paint color",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 5,
+          "platform_count": 2,
+          "signal_strength": "cross_platform_evidence"
+        },
+        {
+          "keyword": "living room",
+          "normalized_keyword": "living room",
+          "evidence_count": 10,
+          "evidence_ids": [
+            "c95f96cf9370b8515e01",
+            "670d2963116673043d50",
+            "1780d0ed61e6904023e4",
+            "7466b51ec52966b6df31",
+            "31340139abd91cb0576a",
+            "e9213a338d7b1be5020d",
+            "b1460994f2b8c0237cfc",
+            "77719df0e258211fd370",
+            "c0e1701b38b759f35742",
+            "1e840c64dee53c050cc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ylegqf/",
+            "https://www.reddit.com/r/HomeDecorating/comments/1ykcwsv/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yl15ql/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhtf56/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygp5js/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yg1fus/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ydnd7y/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8gzxc/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yd4cmd/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ycbenq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me figure out this bathroom..",
+            "What’s your opinion on these ceilings and style?",
+            "Looking for help/suggestions/feedback on some ideas before I paint this place!"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 10,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom hi",
+          "normalized_keyword": "bathroom hi",
+          "evidence_count": 6,
+          "evidence_ids": [
+            "fe1c78a61643cdcdc1ee",
+            "51fb13489795308e6b22",
+            "e767245da865d3b78a5c",
+            "5eecf1216d8df06922b8",
+            "330dff379d9581c2fe8a",
+            "df85736191cca5640cc4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yltl9e/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ybfa8u/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9vdoq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9fmsm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vm4t/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ybeig9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "No idea what to do with the bathroom",
+            "Before and after of my apartment rental bathroom",
+            "What color for my bathroom?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 6,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "guest bathroom",
+          "normalized_keyword": "guest bathroom",
+          "evidence_count": 6,
+          "evidence_ids": [
+            "1445b7de367914186ea3",
+            "fac762181bcc888eafc2",
+            "31340139abd91cb0576a",
+            "4b51561a5e7e21b6731f",
+            "cf13c4f1b228275e556b",
+            "18aa2fa148bf4ad6c887"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi1wfq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygy70p/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygp5js/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ybhdoy/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb4xxd/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8q8ro/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me figure out a way to make this shelf look cute.",
+            "Builder grade bathroom",
+            "Help with entryway room"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 6,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "primary bathroom",
+          "normalized_keyword": "primary bathroom",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "05780b7db0f1efba3e57",
+            "43d8c1303d8c7fe2cbbf",
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9",
+            "deecabe60fef31e6c401"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8vv80/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stenciled Bathroom!",
+            "How would you make this small primary bathroom function better on a limited budget?",
+            "Tile dilemma"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "shower curtain",
+          "normalized_keyword": "shower curtain",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "8c3f0bb2a7bb6711b81f",
+            "cf13c4f1b228275e556b",
+            "5eecf1216d8df06922b8",
+            "d7e6a5013fdb9dd7d3fb",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yd0rug/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb4xxd/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9fmsm/",
+            "https://www.reddit.com/r/malelivingspace/comments/1ygwhta/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me pick a shower curtain and towels for this bathroom. And maybe some art for the wall?",
+            "Help with Decor",
+            "Need help figuring out what else to do with my rental bathroom."
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "small bathroom",
+          "normalized_keyword": "small bathroom",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "b8de829912e4e3bf1e9c",
+            "a84e9cc667a5f5789145",
+            "1c61c04bf162abdb4ebb",
+            "97d1451ed2a3fd1e1342",
+            "d3daad7be0ae063b5403"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yk18tm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yl9636/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yl590k/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygeczc/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y91rid/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "small bathroom table recs?",
+            "How to improve my tiny bathroom?",
+            "Does this look good together? What would you suggest"
+          ],
+          "category": "size_or_fit",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "white walls",
+          "normalized_keyword": "white walls",
+          "evidence_count": 5,
+          "evidence_ids": [
+            "f997dcf4f2bd5b12c80e",
+            "51fb13489795308e6b22",
+            "cf13c4f1b228275e556b",
+            "6e2bded5df60b0e91486",
+            "df85736191cca5640cc4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yh0kza/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ybfa8u/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb4xxd/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ybeig9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stuck on a paint color",
+            "Before and after of my apartment rental bathroom",
+            "Help with Decor"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 5,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "ai generated",
+          "normalized_keyword": "ai generated",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "dbc672b8124dbb2cf4cf",
+            "1445b7de367914186ea3",
+            "e767245da865d3b78a5c",
+            "e5b0e617e67a7f00bc05"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ymlyw1/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yi1wfq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9vdoq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y820ck/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me select bathroom tile size for above my vanity. My floors and shower will be a quiet matte creamy white",
+            "Help me figure out a way to make this shelf look cute.",
+            "What color for my bathroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom look",
+          "normalized_keyword": "bathroom look",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "c4436b521cb4279c5ccb",
+            "43d4090c145c677328ab",
+            "03656f6cd5eeecc159dc",
+            "42b4e3b1157631358df6"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ykcook/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yc6uj8/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7vqru/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y784az/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Can someone give me ideas?",
+            "Bathroom Reno- Help I’m nesting too hard",
+            "How would you make this small *master* bathroom look better on a limited budget?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom right",
+          "normalized_keyword": "bathroom right",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "e873755e81a6493947e3",
+            "d3daad7be0ae063b5403",
+            "77719df0e258211fd370",
+            "c16e11e716247dbb8832"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yc3zvq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8gzxc/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y73a07/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Design Help",
+            "need some wainscotting small bathroom advice, would love examples",
+            "decor help"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom tile",
+          "normalized_keyword": "bathroom tile",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "dbc672b8124dbb2cf4cf",
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9",
+            "9729538b4aff97f09ba8"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ymlyw1/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ylqz20/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me select bathroom tile size for above my vanity. My floors and shower will be a quiet matte creamy white",
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "color scheme",
+          "normalized_keyword": "color scheme",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1",
+            "da17bf343d1376c90ed5",
+            "42b4e3b1157631358df6"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y79fp2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y784az/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?",
+            "Need Help Updating Bathroom Decor!"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "don't really",
+          "normalized_keyword": "don't really",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "0a6c15c39e6de1d43a27",
+            "ada3ff7430a15edbbffa",
+            "c877313198ab1bd1aa4a",
+            "1e840c64dee53c050cc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yji3rr/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yi8gv2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb8qif/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ycbenq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How to decorate this bathroom?",
+            "Help! How to combine styles/aesthetics?",
+            "Please help me with ideas for our master bedroom !"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "master bathroom",
+          "normalized_keyword": "master bathroom",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "670d2963116673043d50",
+            "66b9cfc2f4bff7ae329e",
+            "5d5e037963d21f6e03e5",
+            "03656f6cd5eeecc159dc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ykcwsv/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yej0h6/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7vqru/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What’s your opinion on these ceilings and style?",
+            "How should I use this space?",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "paint color",
+          "normalized_keyword": "paint color",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "f997dcf4f2bd5b12c80e",
+            "75473ebde4bca232c6e9",
+            "8fbda2b2d4cf91c2953e",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yh0kza/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y5g7to/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stuck on a paint color",
+            "Ugly bathroom :(",
+            "Bathroom Reno"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "really want",
+          "normalized_keyword": "really want",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "2a9c8a28e074c4306b54",
+            "f997dcf4f2bd5b12c80e",
+            "fb67d7af3ee2fb780873",
+            "c877313198ab1bd1aa4a"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yl6tyy/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yh0kza/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb8qif/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Need help with color options",
+            "Stuck on a paint color",
+            "Help with matching baseboard color & sheen?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "recently moved",
+          "normalized_keyword": "recently moved",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "0a6c15c39e6de1d43a27",
+            "75473ebde4bca232c6e9",
+            "0fb8d72462ea94d558cf",
+            "77719df0e258211fd370"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yji3rr/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8m1es/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8gzxc/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How to decorate this bathroom?",
+            "Ugly bathroom :(",
+            "Help with wood walled bathroom!"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "sage green",
+          "normalized_keyword": "sage green",
+          "evidence_count": 4,
+          "evidence_ids": [
+            "e72c7d6ac74f5edd8f19",
+            "1c61c04bf162abdb4ebb",
+            "bc35c4aa421b32d0b260",
+            "64cc73276cf0ff729d22"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl8th2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yl590k/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y81maw/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "I can't stand any color that I paint my bathroom",
+            "Does this look good together? What would you suggest",
+            "Curtain color (unfinished house!)"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 4,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "apartment bathroom",
+          "normalized_keyword": "apartment bathroom",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "330dff379d9581c2fe8a",
+            "d7e6a5013fdb9dd7d3fb",
+            "df85736191cca5640cc4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vm4t/",
+            "https://www.reddit.com/r/malelivingspace/comments/1ygwhta/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ybeig9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Do you guys like this bathroom?",
+            "How can I make my bad apartment bathroom less depressing?",
+            "before and after of my rental apartment bathroom"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom decor",
+          "normalized_keyword": "bathroom decor",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "1b29232a94ce634c7bba",
+            "cbde21ebe0d5479199b1",
+            "da17bf343d1376c90ed5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yehocj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yacykz/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y79fp2/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom decor ideas?",
+            "How can I improve my bathroom decor",
+            "Need Help Updating Bathroom Decor!"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom door",
+          "normalized_keyword": "bathroom door",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "7823563bec631cc29fc4",
+            "8a6ccfed333d38c9a6a4",
+            "73c6c210a87cd20f94bc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygcxqz/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y80fsj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y6uoba/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Clashing doors",
+            "where should i put my bed?",
+            "Pls help!! Entryway suggestions"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom reno",
+          "normalized_keyword": "bathroom reno",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "43d4090c145c677328ab",
+            "d3daad7be0ae063b5403",
+            "8fbda2b2d4cf91c2953e"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yc6uj8/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y91rid/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y5g7to/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Reno- Help I’m nesting too hard",
+            "need some wainscotting small bathroom advice, would love examples",
+            "Bathroom Reno"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "because it's",
+          "normalized_keyword": "because it's",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "7823563bec631cc29fc4",
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygcxqz/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Clashing doors",
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dont know",
+          "normalized_keyword": "dont know",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "2a9c8a28e074c4306b54",
+            "564d80ccf204ee8791e1",
+            "8c183fa0e3d0c6949fdf"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yl6tyy/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ylj6o2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygtr48/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Need help with color options",
+            "Dopamine decor advice",
+            "What do I do with this wall"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first picture",
+          "normalized_keyword": "first picture",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "1780d0ed61e6904023e4",
+            "31340139abd91cb0576a",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl15ql/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygp5js/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Looking for help/suggestions/feedback on some ideas before I paint this place!",
+            "Help with entryway room",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "front door",
+          "normalized_keyword": "front door",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "31340139abd91cb0576a",
+            "e3105c946d376962f0c6",
+            "eeffe5752bdfd483571d"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygp5js/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ybv4rz/",
+            "https://www.reddit.com/r/malelivingspace/comments/1ymsyav/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with entryway room",
+            "How the heck do I lay this floor out?",
+            "First post"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "guest room",
+          "normalized_keyword": "guest room",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "7823563bec631cc29fc4",
+            "e9213a338d7b1be5020d",
+            "c55c6f94748dc7112bc7"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygcxqz/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yg1fus/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4a774/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Clashing doors",
+            "Attic Space Refresh Help",
+            "Dining Chair Dilemma"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hard time",
+          "normalized_keyword": "hard time",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "f20f0be53ab66d90dad8",
+            "ada3ff7430a15edbbffa",
+            "c5854ce9bc2ad37417f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yk1jdw/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yi8gv2/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yhaah6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "SW Persimmon bathroom with grey tile",
+            "Help! How to combine styles/aesthetics?",
+            "Layout help, how can I redesign my bedroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "interior design",
+          "normalized_keyword": "interior design",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "ffc3bb6c66b1ece55f04",
+            "35802b35e14251b63780",
+            "fb67d7af3ee2fb780873"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ymiiar/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ylpygv/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What Should You Know Before Redesigning Your Home in Phoenix, AZ?",
+            "Before & After: Bathroom Remodel, self-designed.",
+            "Help with matching baseboard color & sheen?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "last photo",
+          "normalized_keyword": "last photo",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "75473ebde4bca232c6e9",
+            "e767245da865d3b78a5c",
+            "f50b8ef044de3fcbec53"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9vdoq/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yh4g3d/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly bathroom :(",
+            "What color for my bathroom?",
+            "What wall color would work best?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "let me know",
+          "normalized_keyword": "let me know",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "fb67d7af3ee2fb780873",
+            "e767245da865d3b78a5c",
+            "330dff379d9581c2fe8a"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9vdoq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vm4t/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with matching baseboard color & sheen?",
+            "What color for my bathroom?",
+            "Do you guys like this bathroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "look better",
+          "normalized_keyword": "look better",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "a7a3376324cbabe93b8a",
+            "aba8e651ad170023944f",
+            "03656f6cd5eeecc159dc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ylo1x4/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yi7fbu/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7vqru/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Mood board for bathroom. Which towels look better?",
+            "HELP: Polished nickel + brushed gold or chrome + brushed gold in a bathroom?",
+            "How would you make this small *master* bathroom look better on a limited budget?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "look good",
+          "normalized_keyword": "look good",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "1c61c04bf162abdb4ebb",
+            "fb67d7af3ee2fb780873",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl590k/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Does this look good together? What would you suggest",
+            "Help with matching baseboard color & sheen?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "look nice",
+          "normalized_keyword": "look nice",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "75473ebde4bca232c6e9",
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly bathroom :(",
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "love suggestions",
+          "normalized_keyword": "love suggestions",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da",
+            "73c6c210a87cd20f94bc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y6uoba/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?",
+            "Pls help!! Entryway suggestions"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "major renovation",
+          "normalized_keyword": "major renovation",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "e153760056d9bfa18c5f",
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8jsqc/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How do I finish this space??",
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "make it look",
+          "normalized_keyword": "make it look",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "75473ebde4bca232c6e9",
+            "77719df0e258211fd370",
+            "42b4e3b1157631358df6"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8gzxc/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y784az/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly bathroom :(",
+            "decor help",
+            "How can I make wood paneling in my bathroom look more modern?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "natural light",
+          "normalized_keyword": "natural light",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "f20f0be53ab66d90dad8",
+            "7466b51ec52966b6df31",
+            "b1460994f2b8c0237cfc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yk1jdw/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhtf56/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ydnd7y/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "SW Persimmon bathroom with grey tile",
+            "First Living Room Redone!",
+            "How to add life to my beige apartment"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "one bathroom",
+          "normalized_keyword": "one bathroom",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "43d4090c145c677328ab",
+            "9729538b4aff97f09ba8",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yc6uj8/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ylqz20/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Reno- Help I’m nesting too hard",
+            "Crazy bathroom tile help- renter friendly",
+            "Bathroom Paint Color?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "one window",
+          "normalized_keyword": "one window",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "946f3a98a82014435d86",
+            "bd1e67cf0e7a0f78a9ed",
+            "b1460994f2b8c0237cfc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yj6ium/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygz6fp/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ydnd7y/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me paint!",
+            "What color(s)?!",
+            "How to add life to my beige apartment"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "please help",
+          "normalized_keyword": "please help",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "becd1c863f703a1c5587",
+            "c877313198ab1bd1aa4a",
+            "da17bf343d1376c90ed5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ye2itc/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb8qif/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y79fp2/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "SOS I hate my bathroom",
+            "Please help me with ideas for our master bedroom !",
+            "Need Help Updating Bathroom Decor!"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "rental bathroom",
+          "normalized_keyword": "rental bathroom",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "165810f1bb608a84037a",
+            "51fb13489795308e6b22",
+            "5eecf1216d8df06922b8"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yd20qg/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ybfa8u/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9fmsm/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly yellow tile in my rental bathroom",
+            "Before and after of my apartment rental bathroom",
+            "Need help figuring out what else to do with my rental bathroom."
+          ],
+          "category": "use_case_or_scenario",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "shower tile",
+          "normalized_keyword": "shower tile",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "a5968232b8c254f6679b",
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yenlwo/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Updates",
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "thanks in advance",
+          "normalized_keyword": "thanks in advance",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "b8de829912e4e3bf1e9c",
+            "378dd5376a8cd4f03cb5",
+            "fb67d7af3ee2fb780873"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yk18tm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ylp0z5/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "small bathroom table recs?",
+            "Help me with colors ASAP!",
+            "Help with matching baseboard color & sheen?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "things like",
+          "normalized_keyword": "things like",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1",
+            "e5b0e617e67a7f00bc05"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y820ck/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?",
+            "Bathroom remodel. Any Thoughts?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "towel rack",
+          "normalized_keyword": "towel rack",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "1445b7de367914186ea3",
+            "fac762181bcc888eafc2",
+            "e5b0e617e67a7f00bc05"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi1wfq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygy70p/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y820ck/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me figure out a way to make this shelf look cute.",
+            "Builder grade bathroom",
+            "Bathroom remodel. Any Thoughts?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "walnut vanity",
+          "normalized_keyword": "walnut vanity",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "8fbda2b2d4cf91c2953e",
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y5g7to/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Reno",
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "years ago",
+          "normalized_keyword": "years ago",
+          "evidence_count": 3,
+          "evidence_ids": [
+            "f20f0be53ab66d90dad8",
+            "35802b35e14251b63780",
+            "c877313198ab1bd1aa4a"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yk1jdw/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ylpygv/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb8qif/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "SW Persimmon bathroom with grey tile",
+            "Before & After: Bathroom Remodel, self-designed.",
+            "Please help me with ideas for our master bedroom !"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 3,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "actually use",
+          "normalized_keyword": "actually use",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "ada3ff7430a15edbbffa",
+            "7add1bd99e16ec3ae71c"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi8gv2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7422t/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help! How to combine styles/aesthetics?",
+            "Bathroom before and after"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "ai rendering",
+          "normalized_keyword": "ai rendering",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "aba8e651ad170023944f",
+            "fa58d7a13a6c230cf612"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi7fbu/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yc8ujw/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "HELP: Polished nickel + brushed gold or chrome + brushed gold in a bathroom?",
+            "Bathroom layout help"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "allowed to it's",
+          "normalized_keyword": "allowed to it's",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "allowed to it's complicated",
+          "normalized_keyword": "allowed to it's complicated",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "always lived",
+          "normalized_keyword": "always lived",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "1773aba45d3844ac834f",
+            "86463359852f4e1203a8"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/malelivingspace/comments/1ymkujy/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1y8vqgp/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "This is my entire world",
+            "First solo apartment in 10 years"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "attached images",
+          "normalized_keyword": "attached images",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e9213a338d7b1be5020d",
+            "d3daad7be0ae063b5403"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yg1fus/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y91rid/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Attic Space Refresh Help",
+            "need some wainscotting small bathroom advice, would love examples"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "awful and dirty",
+          "normalized_keyword": "awful and dirty",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "awful and dirty jetted",
+          "normalized_keyword": "awful and dirty jetted",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "back ordered",
+          "normalized_keyword": "back ordered",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "back ordered three",
+          "normalized_keyword": "back ordered three",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "back ordered three different",
+          "normalized_keyword": "back ordered three different",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "basement bathroom",
+          "normalized_keyword": "basement bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "a3e5e3e5be236b93dd35",
+            "74a91679e41e761082f4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ym9tap/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ylk06h/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Will anyone help me celebrate finally decorating my basement bathroom?",
+            "Basement bathroom refresh!! 🩷💚"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bath mat",
+          "normalized_keyword": "bath mat",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "c95f96cf9370b8515e01",
+            "d7e6a5013fdb9dd7d3fb"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ylegqf/",
+            "https://www.reddit.com/r/malelivingspace/comments/1ygwhta/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help me figure out this bathroom..",
+            "How can I make my bad apartment bathroom less depressing?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom because",
+          "normalized_keyword": "bathroom because",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "f68d6f30db36923550b6",
+            "1e840c64dee53c050cc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y61fp0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ycbenq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How to make my bathroom more cozy?",
+            "Finally all moved in"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom better",
+          "normalized_keyword": "bathroom better",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "a84e9cc667a5f5789145",
+            "b362e8ec2cd00d9a6da0"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl9636/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykq5cs/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How to improve my tiny bathroom?",
+            "Help making bathroom better"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom design",
+          "normalized_keyword": "bathroom design",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e873755e81a6493947e3",
+            "55717a9d5e9117c9512d"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yc3zvq/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y5l236/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Design Help",
+            "Which bathroom design works best"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom feels",
+          "normalized_keyword": "bathroom feels",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "cbde21ebe0d5479199b1",
+            "b362e8ec2cd00d9a6da0"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yacykz/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykq5cs/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How can I improve my bathroom decor",
+            "Help making bathroom better"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom first",
+          "normalized_keyword": "bathroom first",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7466b51ec52966b6df31",
+            "c0e1701b38b759f35742"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhtf56/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yd4cmd/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "First Living Room Redone!",
+            "my bedroom before & after"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom help",
+          "normalized_keyword": "bathroom help",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "00209e686603aaf25d33",
+            "2bf4f199b58765866940"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ybvydd/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ya5ow4/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Redecorate our church office and bathroom!",
+            "Frog bathroom help"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom hi this room",
+          "normalized_keyword": "bathroom hi this room",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "51fb13489795308e6b22",
+            "df85736191cca5640cc4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ybfa8u/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ybeig9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Before and after of my apartment rental bathroom",
+            "before and after of my rental apartment bathroom"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom i'm",
+          "normalized_keyword": "bathroom i'm",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "2a9c8a28e074c4306b54",
+            "aba8e651ad170023944f"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yl6tyy/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yi7fbu/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Need help with color options",
+            "HELP: Polished nickel + brushed gold or chrome + brushed gold in a bathroom?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom in pic",
+          "normalized_keyword": "bathroom in pic",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom needs",
+          "normalized_keyword": "bathroom needs",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "0fb8d72462ea94d558cf",
+            "293d1a6e5cb7ec59c6e6"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8m1es/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yb1k9n/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with wood walled bathroom!",
+            "Bathroom needs help"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom paint",
+          "normalized_keyword": "bathroom paint",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "879afcac546b55fbd2b5",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ycxaa8/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom paint yay or nay",
+            "Bathroom Paint Color?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom please",
+          "normalized_keyword": "bathroom please",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "1c61c04bf162abdb4ebb",
+            "2bf4f199b58765866940"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl590k/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ya5ow4/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Does this look good together? What would you suggest",
+            "Frog bathroom help"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom put",
+          "normalized_keyword": "bathroom put",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom recently",
+          "normalized_keyword": "bathroom recently",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "75473ebde4bca232c6e9",
+            "815875d854f839ec8ff5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vwe6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly bathroom :(",
+            "Green Windowless Bathroom"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom renovated",
+          "normalized_keyword": "bathroom renovated",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "90ddf2f7a1c210bf3c7e",
+            "c6dc20f92627a420e38d"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y9ai11/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1y8w55h/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What to do with the big blank wall? (CAD image from supplier - not AI)",
+            "Bathtub Tray"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom renovation",
+          "normalized_keyword": "bathroom renovation",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "cc4917d2fdaa3f30dc85",
+            "05780b7db0f1efba3e57"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1yljn2k/",
+            "https://www.reddit.com/r/HomeDecorating/comments/1yic4zg/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom renovation",
+            "Stenciled Bathroom!"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom tile and shower",
+          "normalized_keyword": "bathroom tile and shower",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "because it's back",
+          "normalized_keyword": "because it's back",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "because it's back ordered",
+          "normalized_keyword": "because it's back ordered",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bedroom living",
+          "normalized_keyword": "bedroom living",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e9213a338d7b1be5020d",
+            "1e840c64dee53c050cc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yg1fus/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ycbenq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Attic Space Refresh Help",
+            "Finally all moved in"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bedroom living room",
+          "normalized_keyword": "bedroom living room",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e9213a338d7b1be5020d",
+            "1e840c64dee53c050cc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yg1fus/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ycbenq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Attic Space Refresh Help",
+            "Finally all moved in"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bird to match",
+          "normalized_keyword": "bird to match",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "black and white",
+          "normalized_keyword": "black and white",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "f997dcf4f2bd5b12c80e",
+            "cf13c4f1b228275e556b"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yh0kza/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb4xxd/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Stuck on a paint color",
+            "Help with Decor"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "black tile",
+          "normalized_keyword": "black tile",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "165810f1bb608a84037a",
+            "bc35c4aa421b32d0b260"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yd20qg/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y81maw/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly yellow tile in my rental bathroom",
+            "Curtain color (unfinished house!)"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "brushed brass",
+          "normalized_keyword": "brushed brass",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "64cc73276cf0ff729d22",
+            "11a7251dae29d4b16728"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykxuk0/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ykqaj5/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "My second bathroom, a bit of pink and sage 🌸",
+            "A little botanical bathroom 🌿 | New build"
+          ],
+          "category": "material_or_finish",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "can't decide",
+          "normalized_keyword": "can't decide",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bd1e67cf0e7a0f78a9ed",
+            "cbabafa599e5e7da67af"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygz6fp/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7zrkj/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What color(s)?!",
+            "Mirror wave with or without white foam?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "can't see",
+          "normalized_keyword": "can't see",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "1780d0ed61e6904023e4",
+            "5dc5dd325ae8be913350"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yl15ql/",
+            "https://www.reddit.com/r/malelivingspace/comments/1yildjv/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Looking for help/suggestions/feedback on some ideas before I paint this place!",
+            "New apartment - looking for advice 27M"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "cannot afford",
+          "normalized_keyword": "cannot afford",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "aba8e651ad170023944f",
+            "03656f6cd5eeecc159dc"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi7fbu/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7vqru/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "HELP: Polished nickel + brushed gold or chrome + brushed gold in a bathroom?",
+            "How would you make this small *master* bathroom look better on a limited budget?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "cannot find",
+          "normalized_keyword": "cannot find",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "aba8e651ad170023944f",
+            "815875d854f839ec8ff5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi7fbu/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vwe6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "HELP: Polished nickel + brushed gold or chrome + brushed gold in a bathroom?",
+            "Green Windowless Bathroom"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "ceiling connected",
+          "normalized_keyword": "ceiling connected",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "changing the shower",
+          "normalized_keyword": "changing the shower",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "03656f6cd5eeecc159dc",
+            "d7e6a5013fdb9dd7d3fb"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7vqru/",
+            "https://www.reddit.com/r/malelivingspace/comments/1ygwhta/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How would you make this small *master* bathroom look better on a limited budget?",
+            "How can I make my bad apartment bathroom less depressing?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "color drench",
+          "normalized_keyword": "color drench",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bd1e67cf0e7a0f78a9ed",
+            "c16e11e716247dbb8832"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygz6fp/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y73a07/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What color(s)?!",
+            "Color drench or keep trim in problematic bathroom"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "color just different",
+          "normalized_keyword": "color just different",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "color just different shapes",
+          "normalized_keyword": "color just different shapes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "complicated so far",
+          "normalized_keyword": "complicated so far",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "complicated so far i've",
+          "normalized_keyword": "complicated so far i've",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dark brown",
+          "normalized_keyword": "dark brown",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "ada3ff7430a15edbbffa",
+            "e767245da865d3b78a5c"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi8gv2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9vdoq/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help! How to combine styles/aesthetics?",
+            "What color for my bathroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dark flooring",
+          "normalized_keyword": "dark flooring",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dark green",
+          "normalized_keyword": "dark green",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "fb67d7af3ee2fb780873",
+            "815875d854f839ec8ff5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yfm27c/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4vwe6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with matching baseboard color & sheen?",
+            "Green Windowless Bathroom"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "didn't put",
+          "normalized_keyword": "didn't put",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dies after min",
+          "normalized_keyword": "dies after min",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different shapes",
+          "normalized_keyword": "different shapes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different shapes two",
+          "normalized_keyword": "different shapes two",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different shapes two different",
+          "normalized_keyword": "different shapes two different",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different tiles",
+          "normalized_keyword": "different tiles",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different tiles but committing",
+          "normalized_keyword": "different tiles but committing",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different tiles though",
+          "normalized_keyword": "different tiles though",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "different tiles using",
+          "normalized_keyword": "different tiles using",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dining table",
+          "normalized_keyword": "dining table",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e3105c946d376962f0c6",
+            "c55c6f94748dc7112bc7"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ybv4rz/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4a774/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How the heck do I lay this floor out?",
+            "Dining Chair Dilemma"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dirty jetted",
+          "normalized_keyword": "dirty jetted",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dirty jetted tub",
+          "normalized_keyword": "dirty jetted tub",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "done the main",
+          "normalized_keyword": "done the main",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "done the main bathroom",
+          "normalized_keyword": "done the main bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "done things",
+          "normalized_keyword": "done things",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "done things like",
+          "normalized_keyword": "done things like",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "done things like moving",
+          "normalized_keyword": "done things like moving",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dramatic lol",
+          "normalized_keyword": "dramatic lol",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "51fb13489795308e6b22",
+            "df85736191cca5640cc4"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ybfa8u/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1ybeig9/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Before and after of my apartment rental bathroom",
+            "before and after of my rental apartment bathroom"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "even though",
+          "normalized_keyword": "even though",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "ada3ff7430a15edbbffa",
+            "a5968232b8c254f6679b"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yi8gv2/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yenlwo/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help! How to combine styles/aesthetics?",
+            "Bathroom Updates"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "exact tile",
+          "normalized_keyword": "exact tile",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "exact tile because",
+          "normalized_keyword": "exact tile because",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "exact tile because it's",
+          "normalized_keyword": "exact tile because it's",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "far i've",
+          "normalized_keyword": "far i've",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "far i've done",
+          "normalized_keyword": "far i've done",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "feels like",
+          "normalized_keyword": "feels like",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "b1460994f2b8c0237cfc",
+            "f68d6f30db36923550b6"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ydnd7y/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y61fp0/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How to add life to my beige apartment",
+            "How to make my bathroom more cozy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "finishing touches",
+          "normalized_keyword": "finishing touches",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "2de1dd4acfd15119377e",
+            "bc35c4aa421b32d0b260"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yf6mkn/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y81maw/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you add?",
+            "Curtain color (unfinished house!)"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first major",
+          "normalized_keyword": "first major",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first major renovation",
+          "normalized_keyword": "first major renovation",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "deecabe60fef31e6c401",
+            "5d5e037963d21f6e03e5"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w9v9/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y7w302/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ideas on remodeling this jetted tub in my bathroom",
+            "Help w/ Jetted Tub Conversion"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first photo",
+          "normalized_keyword": "first photo",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e153760056d9bfa18c5f",
+            "c0e1701b38b759f35742"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8jsqc/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yd4cmd/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How do I finish this space??",
+            "my bedroom before & after"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first post",
+          "normalized_keyword": "first post",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "eeffe5752bdfd483571d",
+            "c5854ce9bc2ad37417f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/malelivingspace/comments/1ymsyav/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yhaah6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "First post",
+            "Layout help, how can I redesign my bedroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "first time",
+          "normalized_keyword": "first time",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "fe1c78a61643cdcdc1ee",
+            "fac762181bcc888eafc2"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yltl9e/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ygy70p/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "No idea what to do with the bathroom",
+            "Builder grade bathroom"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "fixtures lighting",
+          "normalized_keyword": "fixtures lighting",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "734412a821d6b4441cbe",
+            "c877313198ab1bd1aa4a"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ydld68/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yb8qif/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Title: Started an online design and supply business. Made one sale...",
+            "Please help me with ideas for our master bedroom !"
+          ],
+          "category": "function_or_feature",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "floor tiles",
+          "normalized_keyword": "floor tiles",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "75473ebde4bca232c6e9",
+            "9669042c34d38a257f88"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygadfj/",
+            "https://www.reddit.com/r/interiordecorating/comments/1ycspzs/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Ugly bathroom :(",
+            "Peel and stick tile in a rental"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "forest theme",
+          "normalized_keyword": "forest theme",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "forest theme it's",
+          "normalized_keyword": "forest theme it's",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "four different",
+          "normalized_keyword": "four different",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "four different tiles",
+          "normalized_keyword": "four different tiles",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "four different tiles though",
+          "normalized_keyword": "four different tiles though",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7215a6670d8f69e24869",
+            "617bd0490c4a80d887d9"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fnky/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y8fku7/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Tile dilemma",
+            "Bathroom Remodel - too stuffy?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "fun color",
+          "normalized_keyword": "fun color",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "f50b8ef044de3fcbec53",
+            "6e2bded5df60b0e91486"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/femalelivingspace/comments/1yh4g3d/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yf9p6a/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What wall color would work best?",
+            "Bathroom Paint Color?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "furniture tossing",
+          "normalized_keyword": "furniture tossing",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "furniture tossing garbage",
+          "normalized_keyword": "furniture tossing garbage",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "furniture tossing garbage etc",
+          "normalized_keyword": "furniture tossing garbage etc",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "garbage etc",
+          "normalized_keyword": "garbage etc",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "going slowly",
+          "normalized_keyword": "going slowly",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "gone no one",
+          "normalized_keyword": "gone no one",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "green space",
+          "normalized_keyword": "green space",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "green space built",
+          "normalized_keyword": "green space built",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "green thumb",
+          "normalized_keyword": "green thumb",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "green tile",
+          "normalized_keyword": "green tile",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7b9e5eb6a45717edb310",
+            "c55c6f94748dc7112bc7"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/HomeDecorating/comments/1ykmrbm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4a774/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What wall color would pair well with oak (not stained yet) and green tile?",
+            "Dining Chair Dilemma"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hand held",
+          "normalized_keyword": "hand held",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hand held one",
+          "normalized_keyword": "hand held one",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hang towels",
+          "normalized_keyword": "hang towels",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "f4b6cc841f55f67d096b",
+            "d3daad7be0ae063b5403"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygs6ni/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y91rid/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Just moved in and need help with this tight bathroom setup. The rack holding the light blue towel isn't in a stud and is already falling out, so it's coming dow",
+            "need some wainscotting small bathroom advice, would love examples"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "having trouble",
+          "normalized_keyword": "having trouble",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "8fbda2b2d4cf91c2953e",
+            "c55c6f94748dc7112bc7"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1y5g7to/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y4a774/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Reno",
+            "Dining Chair Dilemma"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "held one",
+          "normalized_keyword": "held one",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "held one that dies",
+          "normalized_keyword": "held one that dies",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "bb2e8182e50dcd3c3c71",
+            "f91783a4f3cdb4e791f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yek6ju/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yek58b/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "How did I do?",
+            "How did I do?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "hello one",
+          "normalized_keyword": "hello one",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "help figuring",
+          "normalized_keyword": "help figuring",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "31340139abd91cb0576a",
+            "5eecf1216d8df06922b8"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1ygp5js/",
+            "https://www.reddit.com/r/interiordecorating/comments/1y9fmsm/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Help with entryway room",
+            "Need help figuring out what else to do with my rental bathroom."
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "help is appreciated",
+          "normalized_keyword": "help is appreciated",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "e873755e81a6493947e3",
+            "c5854ce9bc2ad37417f1"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yc3zvq/",
+            "https://www.reddit.com/r/femalelivingspace/comments/1yhaah6/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "Bathroom Design Help",
+            "Layout help, how can I redesign my bedroom?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "help picture",
+          "normalized_keyword": "help picture",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "30e66bb1b6f9a91ad5ff",
+            "6d845474e230a06008da"
+          ],
+          "urls": [
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkqrm/",
+            "https://www.reddit.com/r/interiordecorating/comments/1yhkoxn/"
+          ],
+          "platforms": [
+            "reddit"
+          ],
+          "examples": [
+            "What would you do with this space?",
+            "What would you do with this space?"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        }
+      ]
+    }
+  ]
+}

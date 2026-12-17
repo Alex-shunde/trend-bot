@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
-  "keyword": "bathroom vanity",
-  "generated_at": "2026-12-16T04:53:38Z",
-  "count": 51,
-  "cross_platform_count": 8,
+  "keyword": "bathroom",
+  "generated_at": "2026-12-17T05:58:10Z",
+  "count": 128,
+  "cross_platform_count": 11,
   "providers": [
     {
       "key": "amazon",
@@ -11,7 +11,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity",
+      "prefix": "bathroom",
       "depth": "base"
     },
     {
@@ -20,7 +20,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity ",
+      "prefix": "bathroom ",
       "depth": "next_word"
     },
     {
@@ -29,7 +29,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity with sink ",
+      "prefix": "bathroom rugs ",
       "depth": "long_tail"
     },
     {
@@ -38,7 +38,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity light ",
+      "prefix": "bathroom decor ",
       "depth": "long_tail"
     },
     {
@@ -47,7 +47,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity",
+      "prefix": "bathroom",
       "depth": "base"
     },
     {
@@ -56,7 +56,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity s",
+      "prefix": "bathroom s",
       "depth": "letter"
     },
     {
@@ -65,7 +65,7 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity w",
+      "prefix": "bathroom w",
       "depth": "letter"
     },
     {
@@ -74,28 +74,56 @@
       "status": "成功",
       "count": 10,
       "error": "",
-      "prefix": "bathroom vanity d",
+      "prefix": "bathroom d",
       "depth": "letter"
     },
     {
       "key": "bing",
       "label": "Bing 搜索框",
-      "status": "失败",
-      "count": 0,
-      "error": "HTTP 204",
-      "prefix": "bathroom vanity",
+      "status": "成功",
+      "count": 25,
+      "error": "",
+      "prefix": "bathroom",
       "depth": "base"
+    },
+    {
+      "key": "bing",
+      "label": "Bing 搜索框",
+      "status": "成功",
+      "count": 21,
+      "error": "",
+      "prefix": "bathroom s",
+      "depth": "letter"
+    },
+    {
+      "key": "bing",
+      "label": "Bing 搜索框",
+      "status": "成功",
+      "count": 15,
+      "error": "",
+      "prefix": "bathroom w",
+      "depth": "letter"
+    },
+    {
+      "key": "bing",
+      "label": "Bing 搜索框",
+      "status": "成功",
+      "count": 16,
+      "error": "",
+      "prefix": "bathroom d",
+      "depth": "letter"
     }
   ],
   "terms": [
     {
-      "term": "bathroom vanity with sink",
-      "keyword": "bathroom vanity with sink",
+      "term": "bathroom decor",
+      "keyword": "bathroom decor",
       "providers": [
         "amazon",
-        "ebay"
+        "ebay",
+        "bing"
       ],
-      "provider_count": 2,
+      "provider_count": 3,
       "best_rank": 1,
       "depths": [
         "base",
@@ -106,26 +134,25 @@
       "rank": 1
     },
     {
-      "term": "bathroom vanity with sink 30 inch",
-      "keyword": "bathroom vanity with sink 30 inch",
+      "term": "bathroom rugs",
+      "keyword": "bathroom rugs",
       "providers": [
         "amazon",
-        "ebay"
+        "ebay",
+        "bing"
       ],
-      "provider_count": 2,
+      "provider_count": 3,
       "best_rank": 1,
       "depths": [
         "base",
-        "next_word",
-        "long_tail",
-        "letter"
+        "next_word"
       ],
       "contains_keyword": true,
       "rank": 2
     },
     {
-      "term": "bathroom vanity light",
-      "keyword": "bathroom vanity light",
+      "term": "bathroom accessories",
+      "keyword": "bathroom accessories",
       "providers": [
         "amazon",
         "ebay"
@@ -140,8 +167,8 @@
       "rank": 3
     },
     {
-      "term": "bathroom vanity with sink 36",
-      "keyword": "bathroom vanity with sink 36",
+      "term": "bathroom decor wall art",
+      "keyword": "bathroom decor wall art",
       "providers": [
         "amazon",
         "ebay"
@@ -150,15 +177,29 @@
       "best_rank": 2,
       "depths": [
         "long_tail",
-        "base",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 4
     },
     {
-      "term": "bathroom vanity mirror",
-      "keyword": "bathroom vanity mirror",
+      "term": "bathroom wall art",
+      "keyword": "bathroom wall art",
+      "providers": [
+        "ebay",
+        "bing"
+      ],
+      "provider_count": 2,
+      "best_rank": 2,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 5
+    },
+    {
+      "term": "bathroom storage cabinet",
+      "keyword": "bathroom storage cabinet",
       "providers": [
         "amazon",
         "ebay"
@@ -167,97 +208,83 @@
       "best_rank": 3,
       "depths": [
         "base",
-        "next_word"
-      ],
-      "contains_keyword": true,
-      "rank": 5
-    },
-    {
-      "term": "bathroom vanity with sink 24",
-      "keyword": "bathroom vanity with sink 24",
-      "providers": [
-        "amazon",
-        "ebay"
-      ],
-      "provider_count": 2,
-      "best_rank": 5,
-      "depths": [
-        "long_tail",
-        "base",
+        "next_word",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 6
     },
     {
-      "term": "bathroom vanity with sink 60",
-      "keyword": "bathroom vanity with sink 60",
+      "term": "bathroom vanity with sink",
+      "keyword": "bathroom vanity with sink",
       "providers": [
-        "amazon",
-        "ebay"
+        "ebay",
+        "bing"
       ],
       "provider_count": 2,
-      "best_rank": 6,
+      "best_rank": 3,
       "depths": [
-        "long_tail",
-        "base",
-        "letter"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 7
     },
     {
-      "term": "bathroom vanity with sink and faucet",
-      "keyword": "bathroom vanity with sink and faucet",
+      "term": "bathroom wall decor",
+      "keyword": "bathroom wall decor",
       "providers": [
-        "amazon",
-        "ebay"
+        "ebay",
+        "bing"
       ],
       "provider_count": 2,
-      "best_rank": 7,
+      "best_rank": 3,
       "depths": [
-        "long_tail",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 8
     },
     {
-      "term": "72 inch double sink bathroom vanity",
-      "keyword": "72 inch double sink bathroom vanity",
+      "term": "bathroom storage",
+      "keyword": "bathroom storage",
       "providers": [
-        "ebay"
+        "amazon",
+        "bing"
       ],
-      "provider_count": 1,
-      "best_rank": 1,
+      "provider_count": 2,
+      "best_rank": 4,
       "depths": [
+        "base",
+        "next_word",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 9
     },
     {
-      "term": "bathroom vanity light bulbs",
-      "keyword": "bathroom vanity light bulbs",
+      "term": "bathroom window curtains",
+      "keyword": "bathroom window curtains",
       "providers": [
-        "amazon"
+        "ebay",
+        "bing"
       ],
-      "provider_count": 1,
-      "best_rank": 1,
+      "provider_count": 2,
+      "best_rank": 4,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 10
     },
     {
-      "term": "bathroom vanity sink cabinet sets",
-      "keyword": "bathroom vanity sink cabinet sets",
+      "term": "bathroom sink stopper",
+      "keyword": "bathroom sink stopper",
       "providers": [
-        "ebay"
+        "ebay",
+        "bing"
       ],
-      "provider_count": 1,
-      "best_rank": 1,
+      "provider_count": 2,
+      "best_rank": 5,
       "depths": [
         "letter"
       ],
@@ -265,111 +292,111 @@
       "rank": 11
     },
     {
-      "term": "60 inch double sink bathroom vanity",
-      "keyword": "60 inch double sink bathroom vanity",
+      "term": "bathroom decor and accessories",
+      "keyword": "bathroom decor and accessories",
       "providers": [
-        "ebay"
+        "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 2,
+      "best_rank": 1,
       "depths": [
-        "letter"
+        "long_tail"
       ],
       "contains_keyword": true,
       "rank": 12
     },
     {
-      "term": "bathroom vanity light fixtures",
-      "keyword": "bathroom vanity light fixtures",
+      "term": "bathroom faucet",
+      "keyword": "bathroom faucet",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 2,
+      "best_rank": 1,
       "depths": [
-        "long_tail"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 13
     },
     {
-      "term": "bathroom vanity solid wood",
-      "keyword": "bathroom vanity solid wood",
+      "term": "bathroom rugs sets 2 piece",
+      "keyword": "bathroom rugs sets 2 piece",
       "providers": [
-        "ebay"
+        "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 2,
+      "best_rank": 1,
       "depths": [
-        "letter"
+        "long_tail"
       ],
       "contains_keyword": true,
       "rank": 14
     },
     {
-      "term": "bathroom vanity with sink 36 inch",
-      "keyword": "bathroom vanity with sink 36 inch",
+      "term": "bathroom signs",
+      "keyword": "bathroom signs",
       "providers": [
-        "amazon"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 2,
+      "best_rank": 1,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 15
     },
     {
-      "term": "bathroom vanity light black",
-      "keyword": "bathroom vanity light black",
+      "term": "bathroom sink",
+      "keyword": "bathroom sink",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 3,
+      "best_rank": 1,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 16
     },
     {
-      "term": "bathroom vanity sink",
-      "keyword": "bathroom vanity sink",
+      "term": "bathroom vanity",
+      "keyword": "bathroom vanity",
       "providers": [
-        "ebay"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 3,
+      "best_rank": 1,
       "depths": [
-        "letter"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 17
     },
     {
-      "term": "bathroom vanity with sink 24 inch",
-      "keyword": "bathroom vanity with sink 24 inch",
+      "term": "bathroom wall cabinet",
+      "keyword": "bathroom wall cabinet",
       "providers": [
-        "amazon"
+        "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 3,
+      "best_rank": 1,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 18
     },
     {
-      "term": "bathroom vanity with sink 30",
-      "keyword": "bathroom vanity with sink 30",
+      "term": "bathroom wallpaper",
+      "keyword": "bathroom wallpaper",
       "providers": [
-        "ebay"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 3,
+      "best_rank": 1,
       "depths": [
         "base",
         "letter"
@@ -378,8 +405,135 @@
       "rank": 19
     },
     {
-      "term": "double sink bathroom vanity",
-      "keyword": "double sink bathroom vanity",
+      "term": "bathroom decor wall",
+      "keyword": "bathroom decor wall",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 20
+    },
+    {
+      "term": "bathroom designs",
+      "keyword": "bathroom designs",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 21
+    },
+    {
+      "term": "bathroom remodeling",
+      "keyword": "bathroom remodeling",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 22
+    },
+    {
+      "term": "bathroom rugs sets 3 piece",
+      "keyword": "bathroom rugs sets 3 piece",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 23
+    },
+    {
+      "term": "bathroom scale",
+      "keyword": "bathroom scale",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "base",
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 24
+    },
+    {
+      "term": "bathroom scales",
+      "keyword": "bathroom scales",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 25
+    },
+    {
+      "term": "bathroom wall panels",
+      "keyword": "bathroom wall panels",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 2,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 26
+    },
+    {
+      "term": "bathroom decor sets",
+      "keyword": "bathroom decor sets",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 3,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 27
+    },
+    {
+      "term": "bathroom decorating ideas",
+      "keyword": "bathroom decorating ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 3,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 28
+    },
+    {
+      "term": "bathroom door knob",
+      "keyword": "bathroom door knob",
       "providers": [
         "ebay"
       ],
@@ -389,216 +543,88 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 20
-    },
-    {
-      "term": "bathroom vanity light bar",
-      "keyword": "bathroom vanity light bar",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 21
-    },
-    {
-      "term": "bathroom vanity organizer",
-      "keyword": "bathroom vanity organizer",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "base",
-        "next_word"
-      ],
-      "contains_keyword": true,
-      "rank": 22
-    },
-    {
-      "term": "bathroom vanity with sink 48",
-      "keyword": "bathroom vanity with sink 48",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "base",
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 23
-    },
-    {
-      "term": "bathroom vanity with sink 48 inch",
-      "keyword": "bathroom vanity with sink 48 inch",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 24
-    },
-    {
-      "term": "double sink bathroom vanity 72",
-      "keyword": "double sink bathroom vanity 72",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 4,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 25
-    },
-    {
-      "term": "60 bathroom vanity double sink",
-      "keyword": "60 bathroom vanity double sink",
-      "providers": [
-        "ebay"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "letter"
-      ],
-      "contains_keyword": true,
-      "rank": 26
-    },
-    {
-      "term": "bathroom vanity light gold",
-      "keyword": "bathroom vanity light gold",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 27
-    },
-    {
-      "term": "bathroom vanity lights over mirror",
-      "keyword": "bathroom vanity lights over mirror",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "base",
-        "next_word"
-      ],
-      "contains_keyword": true,
-      "rank": 28
-    },
-    {
-      "term": "bathroom vanity with sink 42 inch",
-      "keyword": "bathroom vanity with sink 42 inch",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 5,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
       "rank": 29
     },
     {
-      "term": "48 inch bathroom vanity with double sink",
-      "keyword": "48 inch bathroom vanity with double sink",
+      "term": "bathroom rugs non slip washable",
+      "keyword": "bathroom rugs non slip washable",
       "providers": [
-        "ebay"
+        "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 3,
       "depths": [
-        "letter"
+        "long_tail"
       ],
       "contains_keyword": true,
       "rank": 30
     },
     {
-      "term": "bathroom vanity tray",
-      "keyword": "bathroom vanity tray",
+      "term": "bathroom sinks",
+      "keyword": "bathroom sinks",
       "providers": [
-        "amazon"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 3,
       "depths": [
         "base",
-        "next_word"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 31
     },
     {
-      "term": "izorro bathroom vanity light fixture",
-      "keyword": "izorro bathroom vanity light fixture",
+      "term": "bathroom trash can",
+      "keyword": "bathroom trash can",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 6,
+      "best_rank": 3,
       "depths": [
-        "long_tail"
+        "base",
+        "next_word"
       ],
       "contains_keyword": true,
       "rank": 32
     },
     {
-      "term": "3 light bathroom vanity light",
-      "keyword": "3 light bathroom vanity light",
+      "term": "towel warmers for bathroom",
+      "keyword": "towel warmers for bathroom",
       "providers": [
         "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 7,
+      "best_rank": 3,
       "depths": [
-        "next_word"
+        "base"
       ],
       "contains_keyword": true,
       "rank": 33
     },
     {
-      "term": "bathroom vanity light cover",
-      "keyword": "bathroom vanity light cover",
+      "term": "bathroom design ideas",
+      "keyword": "bathroom design ideas",
       "providers": [
-        "amazon"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 7,
+      "best_rank": 4,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
       "rank": 34
     },
     {
-      "term": "double sink bathroom vanity 60",
-      "keyword": "double sink bathroom vanity 60",
+      "term": "bathroom door",
+      "keyword": "bathroom door",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 7,
+      "best_rank": 4,
       "depths": [
         "letter"
       ],
@@ -606,92 +632,501 @@
       "rank": 35
     },
     {
-      "term": "36 inch bathroom vanity with sink",
-      "keyword": "36 inch bathroom vanity with sink",
+      "term": "bathroom rugs set",
+      "keyword": "bathroom rugs set",
       "providers": [
-        "ebay"
+        "amazon"
       ],
       "provider_count": 1,
-      "best_rank": 8,
+      "best_rank": 4,
       "depths": [
-        "letter"
+        "long_tail"
       ],
       "contains_keyword": true,
       "rank": 36
     },
     {
-      "term": "72 in. double sink bathroom vanity",
-      "keyword": "72 in. double sink bathroom vanity",
+      "term": "bathroom sink faucet",
+      "keyword": "bathroom sink faucet",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 8,
+      "best_rank": 4,
       "depths": [
+        "base",
         "letter"
       ],
       "contains_keyword": true,
       "rank": 37
     },
     {
-      "term": "bathroom vanity light fixture",
-      "keyword": "bathroom vanity light fixture",
+      "term": "christmas bathroom decor set",
+      "keyword": "christmas bathroom decor set",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 4,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 38
+    },
+    {
+      "term": "bathroom door sign",
+      "keyword": "bathroom door sign",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 39
+    },
+    {
+      "term": "bathroom doors",
+      "keyword": "bathroom doors",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 40
+    },
+    {
+      "term": "bathroom exhaust fan",
+      "keyword": "bathroom exhaust fan",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 41
+    },
+    {
+      "term": "bathroom faucets",
+      "keyword": "bathroom faucets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 42
+    },
+    {
+      "term": "bathroom rugs small bathroom",
+      "keyword": "bathroom rugs small bathroom",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 43
+    },
+    {
+      "term": "bathroom stall",
+      "keyword": "bathroom stall",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 44
+    },
+    {
+      "term": "bathroom wall ideas",
+      "keyword": "bathroom wall ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 45
+    },
+    {
+      "term": "bathroom wall light",
+      "keyword": "bathroom wall light",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 5,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 46
+    },
+    {
+      "term": "bamboo bathroom rugs and mats",
+      "keyword": "bamboo bathroom rugs and mats",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 47
+    },
+    {
+      "term": "bathroom accessories set",
+      "keyword": "bathroom accessories set",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 48
+    },
+    {
+      "term": "bathroom dimensions",
+      "keyword": "bathroom dimensions",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 49
+    },
+    {
+      "term": "bathroom door lock",
+      "keyword": "bathroom door lock",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 50
+    },
+    {
+      "term": "bathroom mirrors",
+      "keyword": "bathroom mirrors",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 51
+    },
+    {
+      "term": "bathroom organizers and storage",
+      "keyword": "bathroom organizers and storage",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "base",
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 52
+    },
+    {
+      "term": "bathroom shelves",
+      "keyword": "bathroom shelves",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 53
+    },
+    {
+      "term": "bathroom sink drain strainer",
+      "keyword": "bathroom sink drain strainer",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 54
+    },
+    {
+      "term": "bathroom wall cabinets",
+      "keyword": "bathroom wall cabinets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 55
+    },
+    {
+      "term": "bathroom wall shelf",
+      "keyword": "bathroom wall shelf",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 56
+    },
+    {
+      "term": "half bathroom decor and accessories",
+      "keyword": "half bathroom decor and accessories",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 6,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 57
+    },
+    {
+      "term": "bathroom decor for counters",
+      "keyword": "bathroom decor for counters",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 58
+    },
+    {
+      "term": "bathroom decorative accessories",
+      "keyword": "bathroom decorative accessories",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 59
+    },
+    {
+      "term": "bathroom design tool",
+      "keyword": "bathroom design tool",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 60
+    },
+    {
+      "term": "bathroom ideas",
+      "keyword": "bathroom ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 61
+    },
+    {
+      "term": "bathroom light fixture",
+      "keyword": "bathroom light fixture",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 62
+    },
+    {
+      "term": "bathroom rugs washable",
+      "keyword": "bathroom rugs washable",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 63
+    },
+    {
+      "term": "bathroom set",
+      "keyword": "bathroom set",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "base",
+        "next_word"
+      ],
+      "contains_keyword": true,
+      "rank": 64
+    },
+    {
+      "term": "bathroom sets",
+      "keyword": "bathroom sets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 65
+    },
+    {
+      "term": "bathroom shelf over toilet",
+      "keyword": "bathroom shelf over toilet",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 66
+    },
+    {
+      "term": "bathroom waste basket",
+      "keyword": "bathroom waste basket",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 7,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 67
+    },
+    {
+      "term": "bathroom decor christmas",
+      "keyword": "bathroom decor christmas",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 68
+    },
+    {
+      "term": "bathroom decor wall art framed",
+      "keyword": "bathroom decor wall art framed",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
       "best_rank": 8,
       "depths": [
-        "base"
+        "letter"
       ],
       "contains_keyword": true,
-      "rank": 38
+      "rank": 69
     },
     {
-      "term": "bathroom vanity with sink traditional",
-      "keyword": "bathroom vanity with sink traditional",
+      "term": "bathroom designs 2026",
+      "keyword": "bathroom designs 2026",
       "providers": [
-        "amazon"
+        "bing"
       ],
       "provider_count": 1,
       "best_rank": 8,
       "depths": [
-        "long_tail"
+        "letter"
       ],
       "contains_keyword": true,
-      "rank": 39
+      "rank": 70
     },
     {
-      "term": "floating bathroom vanity",
-      "keyword": "floating bathroom vanity",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "base"
-      ],
-      "contains_keyword": true,
-      "rank": 40
-    },
-    {
-      "term": "led bathroom vanity light fixtures",
-      "keyword": "led bathroom vanity light fixtures",
-      "providers": [
-        "amazon"
-      ],
-      "provider_count": 1,
-      "best_rank": 8,
-      "depths": [
-        "long_tail"
-      ],
-      "contains_keyword": true,
-      "rank": 41
-    },
-    {
-      "term": "small bathroom vanity with sink",
-      "keyword": "small bathroom vanity with sink",
+      "term": "bathroom organizer",
+      "keyword": "bathroom organizer",
       "providers": [
         "amazon"
       ],
@@ -702,39 +1137,81 @@
         "next_word"
       ],
       "contains_keyword": true,
-      "rank": 42
+      "rank": 71
     },
     {
-      "term": "48 inch bathroom vanity with sink",
-      "keyword": "48 inch bathroom vanity with sink",
+      "term": "bathroom sconces",
+      "keyword": "bathroom sconces",
       "providers": [
-        "ebay"
+        "bing"
       ],
       "provider_count": 1,
-      "best_rank": 9,
+      "best_rank": 8,
       "depths": [
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 43
+      "rank": 72
     },
     {
-      "term": "60 double sink bathroom vanity",
-      "keyword": "60 double sink bathroom vanity",
+      "term": "bathroom set rugs and shower curtain",
+      "keyword": "bathroom set rugs and shower curtain",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 9,
+      "best_rank": 8,
       "depths": [
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 44
+      "rank": 73
     },
     {
-      "term": "bathroom vanity light led",
-      "keyword": "bathroom vanity light led",
+      "term": "bathroom wall heater",
+      "keyword": "bathroom wall heater",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 74
+    },
+    {
+      "term": "bathroom windows",
+      "keyword": "bathroom windows",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 75
+    },
+    {
+      "term": "thin bathroom rugs fit under door",
+      "keyword": "thin bathroom rugs fit under door",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 8,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 76
+    },
+    {
+      "term": "bathroom decor for shelves",
+      "keyword": "bathroom decor for shelves",
       "providers": [
         "amazon"
       ],
@@ -744,11 +1221,25 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 45
+      "rank": 77
     },
     {
-      "term": "bathroom vanity with sink 42 inches wide",
-      "keyword": "bathroom vanity with sink 42 inches wide",
+      "term": "bathroom dehumidifier",
+      "keyword": "bathroom dehumidifier",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 78
+    },
+    {
+      "term": "bathroom drop in oval sink",
+      "keyword": "bathroom drop in oval sink",
       "providers": [
         "ebay"
       ],
@@ -758,25 +1249,95 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 46
+      "rank": 79
     },
     {
-      "term": "30 inch bathroom vanity with sink",
-      "keyword": "30 inch bathroom vanity with sink",
+      "term": "bathroom scale digital",
+      "keyword": "bathroom scale digital",
       "providers": [
         "ebay"
       ],
       "provider_count": 1,
-      "best_rank": 10,
+      "best_rank": 9,
       "depths": [
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 47
+      "rank": 80
     },
     {
-      "term": "bathroom vanity light chrome",
-      "keyword": "bathroom vanity light chrome",
+      "term": "bathroom sink faucets",
+      "keyword": "bathroom sink faucets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 81
+    },
+    {
+      "term": "bathroom tile",
+      "keyword": "bathroom tile",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 82
+    },
+    {
+      "term": "bathroom wall clock",
+      "keyword": "bathroom wall clock",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 83
+    },
+    {
+      "term": "bathroom wall sconces",
+      "keyword": "bathroom wall sconces",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 84
+    },
+    {
+      "term": "long bathroom rugs runner",
+      "keyword": "long bathroom rugs runner",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 9,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 85
+    },
+    {
+      "term": "bathroom decor pink",
+      "keyword": "bathroom decor pink",
       "providers": [
         "amazon"
       ],
@@ -786,11 +1347,54 @@
         "long_tail"
       ],
       "contains_keyword": true,
-      "rank": 48
+      "rank": 86
     },
     {
-      "term": "bathroom vanity mirrors for over sink",
-      "keyword": "bathroom vanity mirrors for over sink",
+      "term": "bathroom decor wall art pictures",
+      "keyword": "bathroom decor wall art pictures",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 87
+    },
+    {
+      "term": "bathroom dwg",
+      "keyword": "bathroom dwg",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "base",
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 88
+    },
+    {
+      "term": "bathroom faucet 3 hole",
+      "keyword": "bathroom faucet 3 hole",
+      "providers": [
+        "ebay"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 89
+    },
+    {
+      "term": "bathroom mat",
+      "keyword": "bathroom mat",
       "providers": [
         "amazon"
       ],
@@ -800,11 +1404,39 @@
         "next_word"
       ],
       "contains_keyword": true,
-      "rank": 49
+      "rank": 90
     },
     {
-      "term": "bathroom vanity without sink",
-      "keyword": "bathroom vanity without sink",
+      "term": "bathroom rugs christmas",
+      "keyword": "bathroom rugs christmas",
+      "providers": [
+        "amazon"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "long_tail"
+      ],
+      "contains_keyword": true,
+      "rank": 91
+    },
+    {
+      "term": "bathroom sink drain",
+      "keyword": "bathroom sink drain",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 92
+    },
+    {
+      "term": "bathroom sink faucet 3 hole",
+      "keyword": "bathroom sink faucet 3 hole",
       "providers": [
         "ebay"
       ],
@@ -814,11 +1446,11 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 50
+      "rank": 93
     },
     {
-      "term": "double sink bathroom vanity 72 in",
-      "keyword": "double sink bathroom vanity 72 in",
+      "term": "bathroom wall sconces lights",
+      "keyword": "bathroom wall sconces lights",
       "providers": [
         "ebay"
       ],
@@ -828,9 +1460,485 @@
         "letter"
       ],
       "contains_keyword": true,
-      "rank": 51
+      "rank": 94
+    },
+    {
+      "term": "bathroom wall tile",
+      "keyword": "bathroom wall tile",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 10,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 95
+    },
+    {
+      "term": "bathroom cabinets",
+      "keyword": "bathroom cabinets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 11,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 96
+    },
+    {
+      "term": "bathroom drawer organizers",
+      "keyword": "bathroom drawer organizers",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 11,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 97
+    },
+    {
+      "term": "bathroom storage cabinets",
+      "keyword": "bathroom storage cabinets",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 11,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 98
+    },
+    {
+      "term": "bathroom wallpaper ideas",
+      "keyword": "bathroom wallpaper ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 11,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 99
+    },
+    {
+      "term": "bathroom decor ideas 2026",
+      "keyword": "bathroom decor ideas 2026",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 12,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 100
+    },
+    {
+      "term": "bathroom exhaust fans",
+      "keyword": "bathroom exhaust fans",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 12,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 101
+    },
+    {
+      "term": "bathroom wall cabinets over toilet",
+      "keyword": "bathroom wall cabinets over toilet",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 12,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 102
+    },
+    {
+      "term": "bathroom deals",
+      "keyword": "bathroom deals",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 13,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 103
+    },
+    {
+      "term": "bathroom remodel ideas",
+      "keyword": "bathroom remodel ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 13,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 104
+    },
+    {
+      "term": "bathroom shower ideas",
+      "keyword": "bathroom shower ideas",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 13,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 105
+    },
+    {
+      "term": "bathroom ware",
+      "keyword": "bathroom ware",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 13,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 106
+    },
+    {
+      "term": "bathroom dryer",
+      "keyword": "bathroom dryer",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 14,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 107
+    },
+    {
+      "term": "bathroom sign out sheet",
+      "keyword": "bathroom sign out sheet",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 14,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 108
+    },
+    {
+      "term": "bathroom wordwall",
+      "keyword": "bathroom wordwall",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 14,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 109
+    },
+    {
+      "term": "bathroom door cad block",
+      "keyword": "bathroom door cad block",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 15,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 110
+    },
+    {
+      "term": "bathroom sink dwg",
+      "keyword": "bathroom sink dwg",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 15,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 111
+    },
+    {
+      "term": "bathroom wall heaters with pull cord",
+      "keyword": "bathroom wall heaters with pull cord",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 15,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 112
+    },
+    {
+      "term": "bathroom descaler spray",
+      "keyword": "bathroom descaler spray",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 16,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 113
+    },
+    {
+      "term": "bathroom light fixtures",
+      "keyword": "bathroom light fixtures",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 16,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 114
+    },
+    {
+      "term": "bathroom scales kmart",
+      "keyword": "bathroom scales kmart",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 16,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 115
+    },
+    {
+      "term": "bathroom remodel near me",
+      "keyword": "bathroom remodel near me",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 17,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 116
+    },
+    {
+      "term": "bathroom suites b&q",
+      "keyword": "bathroom suites b&q",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 17,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 117
+    },
+    {
+      "term": "bathroom remodelers",
+      "keyword": "bathroom remodelers",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 18,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 118
+    },
+    {
+      "term": "bathroom studio",
+      "keyword": "bathroom studio",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 18,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 119
+    },
+    {
+      "term": "bathroom mountain",
+      "keyword": "bathroom mountain",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 19,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 120
+    },
+    {
+      "term": "bathroom sanitaryware",
+      "keyword": "bathroom sanitaryware",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 19,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 121
+    },
+    {
+      "term": "bathroom section dwg",
+      "keyword": "bathroom section dwg",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 20,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 122
+    },
+    {
+      "term": "bathroom remodeling services",
+      "keyword": "bathroom remodeling services",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 21,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 123
+    },
+    {
+      "term": "bathroom suites near me",
+      "keyword": "bathroom suites near me",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 21,
+      "depths": [
+        "letter"
+      ],
+      "contains_keyword": true,
+      "rank": 124
+    },
+    {
+      "term": "bathroom remodel contractors",
+      "keyword": "bathroom remodel contractors",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 22,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 125
+    },
+    {
+      "term": "bathroom remodeling company",
+      "keyword": "bathroom remodeling company",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 23,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 126
+    },
+    {
+      "term": "bathroom vanities home depot",
+      "keyword": "bathroom vanities home depot",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 24,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 127
+    },
+    {
+      "term": "bathroom renovation contractor",
+      "keyword": "bathroom renovation contractor",
+      "providers": [
+        "bing"
+      ],
+      "provider_count": 1,
+      "best_rank": 25,
+      "depths": [
+        "base"
+      ],
+      "contains_keyword": true,
+      "rank": 128
     }
   ],
-  "seconds": 5.4,
+  "seconds": 4.4,
   "method": "Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。"
 }
