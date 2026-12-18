@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T11:42:54+0800",
-  "current_updated": "2026-12-18 11:42",
+  "generated_at": "2026-12-18T11:48:31+0800",
+  "current_updated": "2026-12-18 11:48",
   "previous_updated": "2026-12-07 14:24",
   "previous_date": "20261207",
   "gap_days": 10,
@@ -1228,7 +1228,7 @@
           "rank": 16,
           "title": "Dandy's World (2024) - Group Wall Poster, 34L\" x 22.4W\", Unframed Version",
           "asin": "B0HS8P8GWG",
-          "price": "$9.99",
+          "price": "",
           "rating": "3.0",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HS8P8GWG"
@@ -1453,7 +1453,7 @@
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
           "asin": "B0HM1RZ7S9",
-          "price": "$9.99",
+          "price": "",
           "rating": "4.6",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HM1RZ7S9",
@@ -1464,7 +1464,7 @@
           "rank": 1,
           "title": "Dandy's World (2024) - Group Wall Poster, 34L\" x 22.4W\", Unframed Version",
           "asin": "B0HS8P8GWG",
-          "price": "$9.99",
+          "price": "",
           "rating": "3.0",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HS8P8GWG",
@@ -1475,7 +1475,7 @@
           "rank": 8,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster & Mount Bundle",
           "asin": "B0HRLCQK7Q",
-          "price": "$11.99",
+          "price": "",
           "rating": "4.5",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HRLCQK7Q",
@@ -2120,7 +2120,7 @@
   "social": {
     "schema_version": "1.0",
     "source": "youtube",
-    "generated_at": "2026-12-18T11:43:17+0800",
+    "generated_at": "2026-12-18T11:48:52+0800",
     "window_days": 30,
     "recent_days": 7,
     "prev_days": 14,
@@ -2143,14 +2143,223 @@
     ],
     "stats": {
       "queries_total": 15,
-      "queries_ok": 0,
-      "videos_scanned": 0,
-      "recent": 0,
-      "prev": 0,
-      "keywords": 0
+      "queries_ok": 11,
+      "videos_scanned": 57,
+      "recent": 16,
+      "prev": 9,
+      "keywords": 4
     },
-    "keywords": [],
-    "videos": [],
+    "keywords": [
+      {
+        "term": "gadgets",
+        "now": 3,
+        "prev": 0,
+        "delta": 3,
+        "lift": 4.0,
+        "queries": [
+          "amazon kitchen gadgets",
+          "viral amazon products"
+        ],
+        "examples": [
+          "100 Amazon Kitchen Gadgets Everyone Is Buying",
+          "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget"
+        ],
+        "views": 69115
+      },
+      {
+        "term": "actually",
+        "now": 5,
+        "prev": 2,
+        "delta": 3,
+        "lift": 2.0,
+        "queries": [
+          "home organization ideas",
+          "viral amazon products",
+          "amazon gift ideas home"
+        ],
+        "examples": [
+          "Small Home Storage hacks that actually work | Organize with me",
+          "5 Viral Amazon Skincare Products Wasting Your Money (And the Swap That Actually Works)"
+        ],
+        "views": 126806
+      },
+      {
+        "term": "last minute",
+        "now": 3,
+        "prev": 1,
+        "delta": 2,
+        "lift": 2.0,
+        "queries": [
+          "amazon gift ideas home"
+        ],
+        "examples": [
+          "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
+          "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!"
+        ],
+        "views": 139815
+      },
+      {
+        "term": "minute",
+        "now": 3,
+        "prev": 1,
+        "delta": 2,
+        "lift": 2.0,
+        "queries": [
+          "amazon gift ideas home"
+        ],
+        "examples": [
+          "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
+          "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!"
+        ],
+        "views": 139815
+      }
+    ],
+    "videos": [
+      {
+        "title": "2027 Interior Design Trends I Am NOT Excited About 🚫",
+        "url": "https://www.youtube.com/watch?v=7CsWbSQ5jlU",
+        "published": "5d ago",
+        "age_days": 5.0,
+        "views": 327374,
+        "channel": "Nick Lewis",
+        "query": "home decor trends"
+      },
+      {
+        "title": "20 IKEA HACKS to transform your home (full tutorials + materials list)",
+        "url": "https://www.youtube.com/watch?v=bzVwFaJBdjg",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 195972,
+        "channel": "cloudyhills",
+        "query": "ikea hacks home"
+      },
+      {
+        "title": "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
+        "url": "https://www.youtube.com/watch?v=_bCsGvXNiAg",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 117215,
+        "channel": "Shea Whitney",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "11 Small Tricks for a More Put-Together Home | Home Organization & Decor Ideas | Home Gupshup",
+        "url": "https://www.youtube.com/watch?v=VQ4F1oBTiTY",
+        "published": "6d ago",
+        "age_days": 6.0,
+        "views": 113230,
+        "channel": "Home Gupshup",
+        "query": "home organization ideas"
+      },
+      {
+        "title": "We Tested 30 Viral Amazon Car Gadgets",
+        "url": "https://www.youtube.com/watch?v=O4eI5KEuOh8",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 66485,
+        "channel": "Performance On Wheels",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "Small Home Storage hacks that actually work | Organize with me",
+        "url": "https://www.youtube.com/watch?v=H_tmcrR42cc",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 60420,
+        "channel": "Karrie Lynn",
+        "query": "home organization ideas"
+      },
+      {
+        "title": "My 25 BEST Amazon Finds of 2026 (I’d Buy These Again!)",
+        "url": "https://www.youtube.com/watch?v=fnU0KpGevVw",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 33251,
+        "channel": "Stephanie Marie",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "35 Amazon Christmas Gifts for Seniors That Actually Works (UPTO 75% OFF)",
+        "url": "https://www.youtube.com/watch?v=1utBSee58w8",
+        "published": "5d ago",
+        "age_days": 5.0,
+        "views": 27593,
+        "channel": "Hold That Cart and 3 more",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "Why Everyone's Obsessed With These 30+ Amazon Finds Right Now",
+        "url": "https://www.youtube.com/watch?v=tiGJL42rS9s",
+        "published": "5d ago",
+        "age_days": 5.0,
+        "views": 25151,
+        "channel": "TikTokMadeMeBroke",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "An Amazon Haul with NO Gift Ideas!! Just GOOD Stuff!",
+        "url": "https://www.youtube.com/watch?v=f_CNiPM23zE",
+        "published": "14h ago",
+        "age_days": 0.5833333333333333,
+        "views": 20845,
+        "channel": "Marnie Goldberg",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "5 Viral Amazon Skincare Products Wasting Your Money (And the Swap That Actually Works)",
+        "url": "https://www.youtube.com/watch?v=Q6BvE4urWXU",
+        "published": "6d ago",
+        "age_days": 6.0,
+        "views": 16193,
+        "channel": "Dr. Vanita Rattan ",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "20 of the Best Last Minute Gift Ideas from Amazon They'll Actually Use!",
+        "url": "https://www.youtube.com/watch?v=w-06JwMveKs",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 13775,
+        "channel": "Jill Comes Clean",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!",
+        "url": "https://www.youtube.com/watch?v=Cy8pbUP2h_0",
+        "published": "4d ago",
+        "age_days": 4.0,
+        "views": 8825,
+        "channel": "Style with Cathy ",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "100 Amazon Kitchen Gadgets Everyone Is Buying",
+        "url": "https://www.youtube.com/watch?v=_Z6ODU3ExOo",
+        "published": "14h ago",
+        "age_days": 0.5833333333333333,
+        "views": 1957,
+        "channel": "Fix Home",
+        "query": "amazon kitchen gadgets"
+      },
+      {
+        "title": "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget",
+        "url": "https://www.youtube.com/watch?v=_uKi1Xo7hQs",
+        "published": "23h ago",
+        "age_days": 0.9583333333333333,
+        "views": 673,
+        "channel": "Ahmad Home Gadget",
+        "query": "amazon kitchen gadgets"
+      },
+      {
+        "title": "I Bought 100 BANNED Amazon Products! Some of These Are INSANE!",
+        "url": "https://www.youtube.com/watch?v=DoHdCinIzrw",
+        "published": "13h ago",
+        "age_days": 0.5416666666666666,
+        "views": 557,
+        "channel": "KFoltyn Vlog TV",
+        "query": "viral amazon products"
+      }
+    ],
     "errors": []
   }
 }

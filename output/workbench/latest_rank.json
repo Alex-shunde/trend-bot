@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 11:42",
-  "generated_at": "2026-12-18T11:42:52+0800",
+  "updated": "2026-12-18 11:48",
+  "generated_at": "2026-12-18T11:48:28+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -773,7 +773,7 @@
           "title": "Handy Laundry Folding Step Stool 9 Inch, Black, Non-Slip Holds 300 lbs | 9 Inch, Black, Foldable Collapsible Step Stool, Non-Slip, Holds 300 lbs, Kitchen Bathroom Bedroom, Adults",
           "price": "",
           "rating": "4.7",
-          "reviews": "85,423",
+          "reviews": "85,422",
           "asin": "B014WOXB6O",
           "url": "https://www.amazon.com/dp/B014WOXB6O"
         },
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -1128,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -1408,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:47",
       "items": [
         {
           "rank": 1,
@@ -1688,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
@@ -1968,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
@@ -2248,7 +2248,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
@@ -2453,7 +2453,7 @@
           "title": "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)",
           "price": "",
           "rating": "4.4",
-          "reviews": "19,335",
+          "reviews": "19,334",
           "asin": "B07NYQ6ML7",
           "url": "https://www.amazon.com/dp/B07NYQ6ML7"
         },
@@ -2528,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
@@ -2733,7 +2733,7 @@
           "title": "Greenloom 21 PCS Khaki Mixing Bowls with Lids Set, Stainless Steel Bowls | Size 4.5, 4, 3.5, 2.1, 1.5, 1.1 QT for Mixing, Kitchen Bowls with Non-Slip Silicone Base and Grater Attac",
           "price": "",
           "rating": "4.6",
-          "reviews": "355",
+          "reviews": "356",
           "asin": "B0HP94BYMB",
           "url": "https://www.amazon.com/dp/B0HP94BYMB"
         },
@@ -2808,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
@@ -2923,7 +2923,7 @@
           "title": "WEGA Custom Canvas Prints with Your Photos (11X14 Framed) Upload Your Image/Photo Customized Personalized Photo Gifts to Canvas,Wall Art Canvas Print Christmas for Pets Family Baby",
           "price": "",
           "rating": "4.5",
-          "reviews": "1,083",
+          "reviews": "1,084",
           "asin": "B0DMT7D98K",
           "url": "https://www.amazon.com/dp/B0DMT7D98K"
         },
@@ -2948,7 +2948,7 @@
         {
           "rank": 16,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "$9.99",
+          "price": "",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3088,12 +3088,12 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:42",
+      "fetchedAt": "2026-12-18 11:48",
       "items": [
         {
           "rank": 1,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "$9.99",
+          "price": "",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3156,7 +3156,7 @@
         {
           "rank": 8,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster &amp; Mount Bundle",
-          "price": "$11.99",
+          "price": "",
           "rating": "4.5",
           "reviews": "",
           "asin": "B0HRLCQK7Q",
@@ -3219,7 +3219,7 @@
         {
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "$9.99",
+          "price": "",
           "rating": "4.6",
           "reviews": "",
           "asin": "B0HM1RZ7S9",
@@ -3309,7 +3309,7 @@
         {
           "rank": 25,
           "title": "Trends International Chiikawa - Chiikawa, Hachiware, Usagi Selfie Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "$9.99",
+          "price": "",
           "rating": "",
           "reviews": "",
           "asin": "B0HRKZCV9K",
