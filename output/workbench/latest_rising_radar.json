@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T11:48:31+0800",
-  "current_updated": "2026-12-18 11:48",
+  "generated_at": "2026-12-18T11:52:20+0800",
+  "current_updated": "2026-12-18 11:52",
   "previous_updated": "2026-12-07 14:24",
   "previous_date": "20261207",
   "gap_days": 10,
@@ -2120,109 +2120,105 @@
   "social": {
     "schema_version": "1.0",
     "source": "youtube",
-    "generated_at": "2026-12-18T11:48:52+0800",
+    "generated_at": "2026-12-18T11:52:54+0800",
     "window_days": 30,
-    "recent_days": 7,
-    "prev_days": 14,
+    "recent_days": 14,
+    "prev_days": 28,
     "queries": [
       "amazon home decor finds",
       "amazon home finds",
+      "amazon home must haves",
       "amazon kitchen gadgets",
+      "amazon kitchen finds",
       "amazon bedroom decor",
       "amazon bathroom decor",
       "amazon wall decor",
+      "amazon furniture finds",
+      "amazon new arrivals home",
+      "amazon home upgrades",
       "home decor trends",
+      "home decor on a budget",
       "cozy living room ideas",
       "small apartment organization",
       "home organization ideas",
+      "amazon organizing hacks",
+      "amazon cleaning gadgets",
+      "small space hacks",
       "tiktok made me buy it home",
       "viral amazon products",
-      "amazon must haves home",
+      "amazon gift ideas home",
       "ikea hacks home",
-      "amazon gift ideas home"
+      "target home finds",
+      "walmart home finds"
     ],
     "stats": {
-      "queries_total": 15,
-      "queries_ok": 11,
-      "videos_scanned": 57,
-      "recent": 16,
-      "prev": 9,
-      "keywords": 4
+      "queries_total": 25,
+      "queries_ok": 19,
+      "videos_scanned": 76,
+      "recent": 28,
+      "prev": 10,
+      "keywords": 3
     },
     "keywords": [
       {
-        "term": "gadgets",
-        "now": 3,
+        "term": "instantly",
+        "now": 4,
         "prev": 0,
-        "delta": 3,
-        "lift": 4.0,
+        "delta": 4,
+        "lift": 5.0,
         "queries": [
-          "amazon kitchen gadgets",
-          "viral amazon products"
+          "amazon home finds",
+          "amazon new arrivals home",
+          "amazon home upgrades",
+          "walmart home finds"
         ],
         "examples": [
-          "100 Amazon Kitchen Gadgets Everyone Is Buying",
-          "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget"
+          "45 Amazon Home Finds That Instantly Upgrade Your Home Under $20",
+          "45 Amazon Home Finds That Instantly Upgrade Your Home Under $20"
         ],
-        "views": 69115
-      },
-      {
-        "term": "actually",
-        "now": 5,
-        "prev": 2,
-        "delta": 3,
-        "lift": 2.0,
-        "queries": [
-          "home organization ideas",
-          "viral amazon products",
-          "amazon gift ideas home"
-        ],
-        "examples": [
-          "Small Home Storage hacks that actually work | Organize with me",
-          "5 Viral Amazon Skincare Products Wasting Your Money (And the Swap That Actually Works)"
-        ],
-        "views": 126806
+        "views": 45529
       },
       {
         "term": "last minute",
-        "now": 3,
-        "prev": 1,
-        "delta": 2,
-        "lift": 2.0,
+        "now": 4,
+        "prev": 0,
+        "delta": 4,
+        "lift": 5.0,
         "queries": [
           "amazon gift ideas home"
         ],
         "examples": [
-          "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
-          "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!"
+          "Not Your Average Amazon Gift Guide! Last Minute Gifts They'll Actually Love 🎁",
+          "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!"
         ],
-        "views": 139815
+        "views": 203700
       },
       {
-        "term": "minute",
-        "now": 3,
-        "prev": 1,
-        "delta": 2,
-        "lift": 2.0,
+        "term": "walmart",
+        "now": 4,
+        "prev": 0,
+        "delta": 4,
+        "lift": 5.0,
         "queries": [
-          "amazon gift ideas home"
+          "amazon gift ideas home",
+          "walmart home finds"
         ],
         "examples": [
-          "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
-          "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!"
+          "THESE Amazon & Walmart Prices Just CRASHED — 50 Gift Ideas UNDER $30",
+          "Walmart Home Decor Is Beating Designer Stores Right Now. Here's Proof 👀"
         ],
-        "views": 139815
+        "views": 196127
       }
     ],
     "videos": [
       {
-        "title": "2027 Interior Design Trends I Am NOT Excited About 🚫",
-        "url": "https://www.youtube.com/watch?v=7CsWbSQ5jlU",
-        "published": "5d ago",
-        "age_days": 5.0,
-        "views": 327374,
-        "channel": "Nick Lewis",
-        "query": "home decor trends"
+        "title": "HOME ORGANIZATION IDEAS!!😍 CLEAN & ORGANIZE WITH ME | DECLUTTERING AND ORGANIZING MOTIVATION",
+        "url": "https://www.youtube.com/watch?v=sS6yLopOsio",
+        "published": "9d ago",
+        "age_days": 9.0,
+        "views": 376335,
+        "channel": "Hannah's Happy Home",
+        "query": "home organization ideas"
       },
       {
         "title": "20 IKEA HACKS to transform your home (full tutorials + materials list)",
@@ -2234,11 +2230,29 @@
         "query": "ikea hacks home"
       },
       {
+        "title": "SMALL SPACE HACKS | Inside a 600-Square-Foot New York City Apartment for a Family of Five",
+        "url": "https://www.youtube.com/watch?v=tb1VjBUNz0I",
+        "published": "7d ago",
+        "age_days": 7.0,
+        "views": 147949,
+        "channel": "Homeworthy Small Spaces",
+        "query": "small space hacks"
+      },
+      {
+        "title": "THESE Amazon & Walmart Prices Just CRASHED — 50 Gift Ideas UNDER $30",
+        "url": "https://www.youtube.com/watch?v=OVyr6t9AEFQ",
+        "published": "13d ago",
+        "age_days": 13.0,
+        "views": 140936,
+        "channel": "Rossen Reports",
+        "query": "amazon gift ideas home"
+      },
+      {
         "title": "23 Best-Selling *LAST MINUTE* Amazon Gift Ideas!",
         "url": "https://www.youtube.com/watch?v=_bCsGvXNiAg",
         "published": "4d ago",
         "age_days": 4.0,
-        "views": 117215,
+        "views": 117248,
         "channel": "Shea Whitney",
         "query": "amazon gift ideas home"
       },
@@ -2247,36 +2261,72 @@
         "url": "https://www.youtube.com/watch?v=VQ4F1oBTiTY",
         "published": "6d ago",
         "age_days": 6.0,
-        "views": 113230,
+        "views": 113245,
         "channel": "Home Gupshup",
         "query": "home organization ideas"
       },
       {
-        "title": "We Tested 30 Viral Amazon Car Gadgets",
-        "url": "https://www.youtube.com/watch?v=O4eI5KEuOh8",
-        "published": "4d ago",
-        "age_days": 4.0,
-        "views": 66485,
-        "channel": "Performance On Wheels",
-        "query": "viral amazon products"
+        "title": "ULTIMATE Amazon Gift Guide 2026 🎁 50+ GIFT IDEAS For Everyone on Your List!",
+        "url": "https://www.youtube.com/watch?v=dXrR08EVRcg",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 80521,
+        "channel": "Til Vacuum Do Us Part",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "Interior Design & Style Are Changing in 2027 (It’s Already Begun)",
+        "url": "https://www.youtube.com/watch?v=C_vUKZLHNIg",
+        "published": "12d ago",
+        "age_days": 12.0,
+        "views": 79111,
+        "channel": "Lana Mari Gregan",
+        "query": "home decor trends"
+      },
+      {
+        "title": "Not Your Average Amazon Gift Guide! Last Minute Gifts They'll Actually Love 🎁",
+        "url": "https://www.youtube.com/watch?v=gBz1q5Yz_fc",
+        "published": "8d ago",
+        "age_days": 8.0,
+        "views": 63852,
+        "channel": "Dana Berez",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "Amazon New Arrivals That Have NO Business Looking This Good 😱",
+        "url": "https://www.youtube.com/watch?v=Vxdpm3wb0MM",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 60746,
+        "channel": "Dana Berez",
+        "query": "amazon new arrivals home"
       },
       {
         "title": "Small Home Storage hacks that actually work | Organize with me",
         "url": "https://www.youtube.com/watch?v=H_tmcrR42cc",
         "published": "4d ago",
         "age_days": 4.0,
-        "views": 60420,
+        "views": 60454,
         "channel": "Karrie Lynn",
         "query": "home organization ideas"
       },
       {
-        "title": "My 25 BEST Amazon Finds of 2026 (I’d Buy These Again!)",
-        "url": "https://www.youtube.com/watch?v=fnU0KpGevVw",
+        "title": "2027 HOME TRENDS... a new ERA in DESIGN has begun! (YAY!!)",
+        "url": "https://www.youtube.com/watch?v=0a3VdUiZzQk",
         "published": "4d ago",
         "age_days": 4.0,
-        "views": 33251,
-        "channel": "Stephanie Marie",
-        "query": "viral amazon products"
+        "views": 55940,
+        "channel": "House of Valentina",
+        "query": "home decor trends"
+      },
+      {
+        "title": "Walmart Home Decor Is Beating Designer Stores Right Now. Here's Proof 👀",
+        "url": "https://www.youtube.com/watch?v=yyz-8SDv1fA",
+        "published": "10d ago",
+        "age_days": 10.0,
+        "views": 32442,
+        "channel": "Kiva Brent",
+        "query": "walmart home finds"
       },
       {
         "title": "35 Amazon Christmas Gifts for Seniors That Actually Works (UPTO 75% OFF)",
@@ -2288,15 +2338,6 @@
         "query": "amazon gift ideas home"
       },
       {
-        "title": "Why Everyone's Obsessed With These 30+ Amazon Finds Right Now",
-        "url": "https://www.youtube.com/watch?v=tiGJL42rS9s",
-        "published": "5d ago",
-        "age_days": 5.0,
-        "views": 25151,
-        "channel": "TikTokMadeMeBroke",
-        "query": "viral amazon products"
-      },
-      {
         "title": "An Amazon Haul with NO Gift Ideas!! Just GOOD Stuff!",
         "url": "https://www.youtube.com/watch?v=f_CNiPM23zE",
         "published": "14h ago",
@@ -2306,13 +2347,49 @@
         "query": "amazon gift ideas home"
       },
       {
-        "title": "5 Viral Amazon Skincare Products Wasting Your Money (And the Swap That Actually Works)",
-        "url": "https://www.youtube.com/watch?v=Q6BvE4urWXU",
-        "published": "6d ago",
-        "age_days": 6.0,
-        "views": 16193,
-        "channel": "Dr. Vanita Rattan ",
-        "query": "viral amazon products"
+        "title": "9 Walmart Winter Home Finds That Look Like Pottery Barn (And 3 to Skip)",
+        "url": "https://www.youtube.com/watch?v=9f5UoTH_w84",
+        "published": "7d ago",
+        "age_days": 7.0,
+        "views": 20549,
+        "channel": "Vivians House Hacks",
+        "query": "walmart home finds"
+      },
+      {
+        "title": "Home Decor Trends Going Out of Style in 2027",
+        "url": "https://www.youtube.com/watch?v=Q7Qt-ONeSKc",
+        "published": "5d ago",
+        "age_days": 5.0,
+        "views": 16221,
+        "channel": "Welsh Design Studio",
+        "query": "home decor trends"
+      },
+      {
+        "title": "45 Amazon Home Finds That Instantly Upgrade Your Home Under $20",
+        "url": "https://www.youtube.com/watch?v=Xojq_2zOkHU",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 14443,
+        "channel": "Techfusion",
+        "query": "amazon home finds"
+      },
+      {
+        "title": "45 Amazon Home Finds That Instantly Upgrade Your Home Under $20",
+        "url": "https://www.youtube.com/watch?v=Xojq_2zOkHU",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 14443,
+        "channel": "Techfusion",
+        "query": "amazon new arrivals home"
+      },
+      {
+        "title": "45 Amazon Home Finds That Instantly Upgrade Your Home Under $20",
+        "url": "https://www.youtube.com/watch?v=Xojq_2zOkHU",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 14443,
+        "channel": "Techfusion",
+        "query": "amazon home upgrades"
       },
       {
         "title": "20 of the Best Last Minute Gift Ideas from Amazon They'll Actually Use!",
@@ -2324,6 +2401,15 @@
         "query": "amazon gift ideas home"
       },
       {
+        "title": "25 COZY Amazon Home Finds Under $50 That Look Designer-Made (Furniture Deals)",
+        "url": "https://www.youtube.com/watch?v=OZ2WurG2Nj4",
+        "published": "2w ago",
+        "age_days": 14.0,
+        "views": 12359,
+        "channel": "Techfusion",
+        "query": "amazon furniture finds"
+      },
+      {
         "title": "15 Last-Minute Amazon Gifts Under $30 They'll Actually Use!",
         "url": "https://www.youtube.com/watch?v=Cy8pbUP2h_0",
         "published": "4d ago",
@@ -2333,31 +2419,13 @@
         "query": "amazon gift ideas home"
       },
       {
-        "title": "100 Amazon Kitchen Gadgets Everyone Is Buying",
-        "url": "https://www.youtube.com/watch?v=_Z6ODU3ExOo",
-        "published": "14h ago",
-        "age_days": 0.5833333333333333,
-        "views": 1957,
-        "channel": "Fix Home",
-        "query": "amazon kitchen gadgets"
-      },
-      {
-        "title": "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget",
-        "url": "https://www.youtube.com/watch?v=_uKi1Xo7hQs",
-        "published": "23h ago",
-        "age_days": 0.9583333333333333,
-        "views": 673,
-        "channel": "Ahmad Home Gadget",
-        "query": "amazon kitchen gadgets"
-      },
-      {
-        "title": "I Bought 100 BANNED Amazon Products! Some of These Are INSANE!",
-        "url": "https://www.youtube.com/watch?v=DoHdCinIzrw",
-        "published": "13h ago",
-        "age_days": 0.5416666666666666,
-        "views": 557,
-        "channel": "KFoltyn Vlog TV",
-        "query": "viral amazon products"
+        "title": "Room Makeover Prep | Target Home Decor Shopping",
+        "url": "https://www.youtube.com/watch?v=ELszyOO5pfI",
+        "published": "1d ago",
+        "age_days": 1.0,
+        "views": 4655,
+        "channel": "AtHomeWithJuJu",
+        "query": "target home finds"
       }
     ],
     "errors": []
