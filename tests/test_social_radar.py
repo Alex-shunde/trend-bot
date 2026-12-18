@@ -1,0 +1,163 @@
+# -*- coding: utf-8 -*-
+"""社媒（YouTube）升温词单元测试：不联网，用假搜索页与假数据。"""
+
+import json
+import os
+import shutil
+import sys
+import tempfile
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+from trendbot import social_radar
+
+
+def _video(vid, title, age_days, views=1000, query="q"):
+    label = "%d days ago" % int(age_days) if age_days >= 1 else "%d hours ago" % int(age_days * 24)
+    return {"id": vid, "title": title, "age_label": label, "age_days": age_days,
+            "views": views, "channel": "c", "query": query}
+
+
+def _fake_page(videos):
+    """拼一份最小 YouTube 搜索页：ytInitialData 里塞 videoRenderer。"""
+    items = []
+    for v in videos:
+        items.append({"videoRenderer": {
+            "videoId": v["id"],
+            "title": {"runs": [{"text": v["title"]}]},
+            "publishedTimeText": {"simpleText": v["age_label"]},
+            "viewCountText": {"simpleText": "%s views" % v["views"]},
+            "ownerText": {"runs": [{"text": v["channel"]}]},
+        }})
+    payload = {"contents": {"twoColumnSearchResultsRenderer": {"primaryContents": {
+        "sectionListRenderer": {"contents": [{"itemSectionRenderer": {"contents": items}}]}}}}}
+    return "<html><script>var ytInitialData = %s;</script></html>" % json.dumps(payload)
+
+
+class SocialRadarTests(unittest.TestCase):
+    def test_parse_age_days(self):
+        self.assertEqual(social_radar.parse_age_days("3 days ago"), 3)
+        self.assertEqual(social_radar.parse_age_days("2 weeks ago"), 14)
+        self.assertEqual(social_radar.parse_age_days("Streamed 2 days ago"), 2)
+        self.assertEqual(social_radar.parse_age_days("12 hours ago"), 0.5)
+        self.assertAlmostEqual(social_radar.parse_age_days("1 month ago"), 30)
+        self.assertIsNone(social_radar.parse_age_days(""))
+        self.assertIsNone(social_radar.parse_age_days("Live now"))
+
+    def test_parse_views(self):
+        self.assertEqual(social_radar.parse_views("1.2M views"), 1200000)
+        self.assertEqual(social_radar.parse_views("12K views"), 12000)
+        self.assertEqual(social_radar.parse_views("1,234 views"), 1234)
+        self.assertEqual(social_radar.parse_views("No views"), 0)
+        self.assertIsNone(social_radar.parse_views(""))
+        self.assertIsNone(social_radar.parse_views("watching now"))
+
+    def test_extract_videos_from_search_page(self):
+        page = _fake_page([
+            _video("abc123", "Candle Warmer Lamp Setup", 2, 5600),
+            _video("def456", "Amazon Home Finds Cozy", 9, 700),
+            _video("abc123", "duplicate id", 1, 1),
+        ])
+        rows = social_radar.extract_videos(page)
+        self.assertEqual([r["id"] for r in rows], ["abc123", "def456"])
+        self.assertEqual(rows[0]["title"], "Candle Warmer Lamp Setup")
+        self.assertEqual(rows[0]["age_days"], 2)
+        self.assertEqual(rows[0]["views"], 5600)
+        self.assertEqual(rows[0]["channel"], "c")
+        self.assertEqual(rows[1]["age_days"], 9)
+        self.assertEqual(social_radar.extract_videos("<html>no data</html>"), [])
+
+    def test_rising_keywords_thresholds(self):
+        videos = [
+            _video("1", "Candle Warmer Lamp Review", 2, 100),
+            _video("2", "Candle Warmer Lamp Setup", 5, 200),
+            _video("3", "Best Candle Warmer Lamp", 6, 300),
+            # 固定出现的平台词不应进结果
+            _video("4", "Amazon Home Finds Ideas", 1, 100),
+            _video("5", "Amazon Home Finds Ideas", 2, 100),
+            _video("6", "Amazon Home Finds Ideas", 3, 100),
+            _video("7", "Amazon Home Finds Ideas", 9, 100),
+            _video("8", "Amazon Home Finds Ideas", 10, 100),
+            _video("9", "Amazon Home Finds Ideas", 11, 100),
+            # 之前多现在少：不算升温
+            _video("10", "Satin Pillowcase", 9, 100),
+            _video("11", "Satin Pillowcase Two", 10, 100),
+            _video("12", "Satin Pillowcase Three", 11, 100),
+            _video("13", "Satin Pillowcase Four", 12, 100),
+            _video("14", "Satin Pillowcase Five", 5, 100),
+            # 超过 14 天的旧视频不参与
+            _video("15", "Bean Bag Chair", 20, 100),
+        ]
+        rows = social_radar.rising_keywords(videos)
+        terms = {r["term"]: r for r in rows}
+        self.assertIn("candle warmer lamp", terms)
+        self.assertEqual(terms["candle warmer lamp"]["now"], 3)
+        self.assertEqual(terms["candle warmer lamp"]["prev"], 0)
+        self.assertGreaterEqual(terms["candle warmer lamp"]["lift"], 1.6)
+        self.assertNotIn("amazon", terms)
+        self.assertNotIn("bean bag chair", terms)
+        # 固定词 lift=1 不过阈值
+        self.assertNotIn("amazon home finds ideas", terms)
+
+    def test_collect_handles_single_query_failure(self):
+        pages = {
+            social_radar.search_url("q1"): _fake_page([
+                _video("a1", "Mini Projector Review", 1, 500, "q1"),
+                _video("a2", "Mini Projector Setup", 2, 600, "q1"),
+                _video("a3", "Mini Projector Cheap", 4, 700, "q1"),
+            ]),
+        }
+        calls = []
+
+        def fake_fetch(url):
+            calls.append(url)
+            if "q2" in url:
+                raise RuntimeError("blocked")
+            return pages[url]
+
+        data = social_radar.collect(["q1", "q2"], fetcher=fake_fetch, sleep=0)
+        self.assertEqual(len(calls), 2)
+        self.assertEqual(data["stats"]["queries_ok"], 1)
+        self.assertEqual(data["stats"]["videos_scanned"], 3)
+        self.assertEqual(len(data["errors"]), 1)
+        self.assertIn("blocked", data["errors"][0])
+        terms = {k["term"] for k in data["keywords"]}
+        self.assertIn("projector", terms)
+        self.assertEqual(len(data["videos"]), 3)
+        self.assertEqual(data["videos"][0]["views"], 700)
+
+    def test_attach_writes_social_into_rising_payload(self):
+        work = tempfile.mkdtemp()
+        try:
+            target = os.path.join(work, "workbench")
+            os.makedirs(target)
+            rising = {"schema_version": "1.0", "compared": True, "boards": [], "keywords": []}
+            with open(os.path.join(target, "latest_rising_radar.json"), "w", encoding="utf-8") as fh:
+                json.dump(rising, fh)
+            page = _fake_page([
+                _video("a1", "Cloud Couch Review", 1, 500, "amazon home finds"),
+                _video("a2", "Cloud Couch Setup", 2, 600, "amazon home finds"),
+                _video("a3", "Cloud Couch Cheap", 3, 700, "amazon home finds"),
+            ])
+            payload = dict(rising)
+            social_radar.attach(target, payload, config={"enabled": True, "queries": ["amazon home finds"]},
+                                fetcher=lambda url: page, sleep=0)
+            with open(os.path.join(target, "latest_rising_radar.json"), encoding="utf-8") as fh:
+                saved = json.load(fh)
+            self.assertIn("social", saved)
+            self.assertEqual(saved["social"]["source"], "youtube")
+            terms = {k["term"] for k in saved["social"]["keywords"]}
+            self.assertIn("cloud couch", terms)
+            self.assertEqual(saved["compared"], True)
+        finally:
+            shutil.rmtree(work, ignore_errors=True)
+
+    def test_attach_skips_when_disabled(self):
+        payload = {"schema_version": "1.0", "boards": [], "keywords": []}
+        out = social_radar.attach(tempfile.gettempdir(), payload, config={"enabled": False})
+        self.assertNotIn("social", out)
+
+
+if __name__ == "__main__":
+    unittest.main()

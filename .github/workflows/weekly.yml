@@ -111,6 +111,11 @@ jobs:
           s = rising.get("summary", {})
           print(f"升温榜 对比 {rising.get('previous_updated') or '无'} -> {rising.get('current_updated')}："
                 f"新上榜 {s.get('new_entries', 0)} / 跃升 {s.get('risers', 0)} / 升温词 {s.get('rising_keywords', 0)}")
+          soc = rising.get("social") or {}
+          ss = soc.get("stats") or {}
+          print(f"社媒升温词（{soc.get('source', '无')}）：视频 {ss.get('videos_scanned', 0)} 条"
+                f"（近7天 {ss.get('recent', 0)} / 前7天 {ss.get('prev', 0)}），"
+                f"升温词 {ss.get('keywords', 0)} 个，错误 {len(soc.get('errors') or [])} 个")
           PY
 
       - name: 把结果提交回仓库

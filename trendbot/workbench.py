@@ -16,7 +16,7 @@ import json
 import os
 import time
 
-from . import rising_radar
+from . import rising_radar, social_radar
 
 KEYWORD_SOURCES = {"Etsy", "TikTok Shop 美区榜"}
 
@@ -195,7 +195,8 @@ def _count_by(rows, field):
 
 
 def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
-           extra_keywords=None, extra_news=None, charts=None, media_news=None):
+           extra_keywords=None, extra_news=None, charts=None, media_news=None,
+           social_config=None):
     """写出交接文件：给工作台吃的数据包 + 一份运行说明。
 
     media_news：跨境资讯源（雨果网 / 亿邦动力 / AMZ123 / Amazon 公告）的条目。
@@ -266,11 +267,22 @@ def export(etsy_results, shop_rows, tiktok_rows, logs, out_dir,
         dump("latest_rank.json", rank)
         # 存一份当天快照并和基线对比，生成「升温榜」（新上榜 / 名次跃升 / 升温词）
         try:
-            rising_radar.write_rising(target, rank)
+            payload = rising_radar.write_rising(target, rank)
             rising_path = os.path.join(target, "latest_rising_radar.json")
             if rising_path not in paths:
                 paths.append(rising_path)
         except Exception as exc:  # 升温榜只是附加层，失败不拖垮主流程
             print("  [warn] 升温榜生成失败：{}: {}".format(type(exc).__name__, exc))
+            payload = None
+        # 社媒升温词（YouTube 免 Key）：抓不到不影响 Amazon 升温榜
+        if payload is not None:
+            try:
+                social_radar.attach(target, payload, config=social_config)
+                st = (payload.get("social") or {}).get("stats") or {}
+                print("  [social] YouTube 视频 {} 条（近7天 {} / 前7天 {}），升温词 {} 个".format(
+                    st.get("videos_scanned", 0), st.get("recent", 0),
+                    st.get("prev", 0), st.get("keywords", 0)))
+            except Exception as exc:  # noqa: BLE001
+                print("  [warn] 社媒升温词生成失败：{}: {}".format(type(exc).__name__, exc))
 
     return paths, len(keywords), len(news)

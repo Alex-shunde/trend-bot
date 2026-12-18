@@ -99,3 +99,26 @@ rising:
 # ---------- 消费者需求雷达（零付费人工导入）----------
 consumer:
   enabled: true             # 读取 data/consumer_inbox.csv；不需要平台 API 或付费服务
+
+# ---------- 社媒升温词（YouTube，免 Key）----------
+# 按上传时间抓每个查询词的最近 30 天视频，比较「近 7 天 vs 前 7 天」标题词组出现次数，
+# 结果并进 latest_rising_radar.json 的 social 字段，工作台升温榜里显示「YouTube 升温词」。
+# 思路借鉴 last30days 的 keyless YouTube 通道；查询词按你的类目（家居/厨房/卧室/墙饰/收纳）配。
+social_radar:
+  enabled: true
+  queries:
+    - "amazon home decor finds"
+    - "amazon home finds"
+    - "amazon kitchen gadgets"
+    - "amazon bedroom decor"
+    - "amazon bathroom decor"
+    - "amazon wall decor"
+    - "home decor trends"
+    - "cozy living room ideas"
+    - "small apartment organization"
+    - "home organization ideas"
+    - "tiktok made me buy it home"
+    - "viral amazon products"
+    - "amazon must haves home"
+    - "ikea hacks home"
+    - "amazon gift ideas home"

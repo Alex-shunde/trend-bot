@@ -19,3 +19,5 @@ jobs:
         run: pip install requests yt-dlp
       - name: Probe
         run: python probe_channels.py
+      - name: Social radar dry-run (YouTube keyless)
+        run: python -m trendbot.social_radar --queries "amazon home decor finds,amazon kitchen gadgets,home decor trends"

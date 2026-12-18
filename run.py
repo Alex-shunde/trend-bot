@@ -257,7 +257,7 @@ def main():
     wb_paths, kw_count, news_count = workbench.export(
         etsy_results, shop_rows, tiktok_rows, logs, args.out,
         extra_keywords=extra_keywords, extra_news=extra_news, charts=charts,
-        media_news=media_news)
+        media_news=media_news, social_config=cfg.get("social_radar"))
 
     if etsy_results or tiktok_rows or shop_rows:
         report.save_snapshot(snapshot_dir, {
