@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-16T11:50:47+0800",
-  "date": "2026-12-16",
+  "generated_at": "2026-12-18T11:39:39+0800",
+  "date": "2026-12-18",
   "counts": {
-    "keywords": 196,
+    "keywords": 197,
     "news": 60,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
-    "charts": 11
+    "charts": 12
   },
   "keywords_by_source": {
     "Etsy": 20,
-    "Exploding Topics": 35,
+    "Exploding Topics": 36,
     "Pinterest Predicts 2026": 141
   },
   "news_by_source": {
-    "雨果网": 12,
     "知无不言": 12,
+    "雨果网": 12,
     "亿邦动力": 12,
-    "AMZ123 早报": 11,
-    "AMZ123": 11,
+    "AMZ123 早报": 10,
+    "AMZ123": 12,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
   },
@@ -49,14 +49,14 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 330,
-      "note": "新品榜 · 墙面装饰：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
+      "count": 360,
+      "note": "12 个榜 × 前 30 名"
     },
     {
       "name": "Exploding Topics",
       "status": "成功",
-      "count": 35,
-      "note": "起量词 35 个（类目 home，已剔除非商品词）"
+      "count": 36,
+      "note": "起量词 36 个（类目 home，已剔除非商品词）"
     },
     {
       "name": "NRF 假日调查",
@@ -98,7 +98,7 @@
       "name": "知无不言",
       "status": "成功",
       "count": 12,
-      "note": "社区首页 12 条（其中出口美国相关 5 条）"
+      "note": "社区首页 12 条（其中出口美国相关 3 条）"
     },
     {
       "name": "Amazon 卖家公告",
