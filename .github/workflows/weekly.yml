@@ -13,8 +13,6 @@ on:
       - "search_consumer_task.py"
       - ".github/workflows/consumer-demand.yml"
       - "tests/test_consumer_search.py"
-      - ".github/workflows/probe-channels.yml"
-      - "probe_channels.py"
   schedule:
     - cron: "0 0 * * 1"
   workflow_dispatch:

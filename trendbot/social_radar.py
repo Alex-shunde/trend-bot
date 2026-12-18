@@ -79,6 +79,10 @@ stop starts start keep keeps getting gets got went going come comes came take ta
 didnt doesnt dont wont cant isnt arent wasnt werent im ive id ill youre youve theyre
 everyday daily simple simply ultimate complete full guide tips tip tricks trick hacks walmart target ikea costco
 hack ways way list watch watching video videos shorts short reel reels viral trending
+buy buys buying bought purchase purchases worth affordable expensive price prices cost costs deal deals sale sales
+shop shopping store stores everyone everybody everything anything something wish sooner like unlike
+before after during while until since glowing glow elevate elevated upgrade upgrades reset hosting
+essentials beautiful pretty cute gorgeous stunning collection collections
 """.split())
 
 _STOPWORDS = set(rising_radar.STOPWORDS) | EXTRA_STOPWORDS
