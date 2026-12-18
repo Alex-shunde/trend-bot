@@ -80,32 +80,45 @@ class SocialRadarTests(unittest.TestCase):
             _video("1", "Candle Warmer Lamp Review", 2, 100),
             _video("2", "Candle Warmer Lamp Setup", 5, 200),
             _video("3", "Best Candle Warmer Lamp", 6, 300),
+            _video("4", "Candle Warmer Lamp Cheap", 12, 50),
             # 固定出现的平台词不应进结果
-            _video("4", "Amazon Home Finds Ideas", 1, 100),
-            _video("5", "Amazon Home Finds Ideas", 2, 100),
-            _video("6", "Amazon Home Finds Ideas", 3, 100),
-            _video("7", "Amazon Home Finds Ideas", 9, 100),
-            _video("8", "Amazon Home Finds Ideas", 10, 100),
-            _video("9", "Amazon Home Finds Ideas", 11, 100),
+            _video("5", "Amazon Home Finds Ideas", 1, 100),
+            _video("6", "Amazon Home Finds Ideas", 2, 100),
+            _video("7", "Amazon Home Finds Ideas", 3, 100),
+            _video("8", "Amazon Home Finds Ideas", 12, 100),
+            _video("9", "Amazon Home Finds Ideas", 16, 100),
+            _video("10", "Amazon Home Finds Ideas", 17, 100),
+            _video("11", "Amazon Home Finds Ideas", 18, 100),
+            _video("12", "Amazon Home Finds Ideas", 20, 100),
             # 之前多现在少：不算升温
-            _video("10", "Satin Pillowcase", 9, 100),
-            _video("11", "Satin Pillowcase Two", 10, 100),
-            _video("12", "Satin Pillowcase Three", 11, 100),
-            _video("13", "Satin Pillowcase Four", 12, 100),
-            _video("14", "Satin Pillowcase Five", 5, 100),
-            # 超过 14 天的旧视频不参与
-            _video("15", "Bean Bag Chair", 20, 100),
+            _video("13", "Satin Pillowcase", 16, 100),
+            _video("14", "Satin Pillowcase Two", 17, 100),
+            _video("15", "Satin Pillowcase Three", 18, 100),
+            _video("16", "Satin Pillowcase Four", 19, 100),
+            _video("17", "Satin Pillowcase Five", 20, 100),
+            _video("18", "Satin Pillowcase Six", 5, 100),
+            # 长词组覆盖的单词只留词组
+            _video("19", "Last Minute Gift", 1, 100),
+            _video("20", "Last Minute Gift Two", 2, 100),
+            _video("21", "Last Minute Gift Three", 3, 100),
+            _video("22", "Last Minute Gift Four", 4, 100),
+            # 超过 28 天的旧视频不参与
+            _video("23", "Bean Bag Chair", 29, 100),
         ]
         rows = social_radar.rising_keywords(videos)
         terms = {r["term"]: r for r in rows}
         self.assertIn("candle warmer lamp", terms)
-        self.assertEqual(terms["candle warmer lamp"]["now"], 3)
+        self.assertEqual(terms["candle warmer lamp"]["now"], 4)
         self.assertEqual(terms["candle warmer lamp"]["prev"], 0)
         self.assertGreaterEqual(terms["candle warmer lamp"]["lift"], 1.6)
         self.assertNotIn("amazon", terms)
         self.assertNotIn("bean bag chair", terms)
-        # 固定词 lift=1 不过阈值
         self.assertNotIn("amazon home finds ideas", terms)
+        self.assertIn("last minute", terms)
+        self.assertNotIn("minute", terms)
+        # 被 3 词词组覆盖的 2 词片段不重复列出
+        self.assertNotIn("candle warmer", terms)
+        self.assertNotIn("warmer lamp", terms)
 
     def test_collect_handles_single_query_failure(self):
         pages = {
@@ -113,6 +126,7 @@ class SocialRadarTests(unittest.TestCase):
                 _video("a1", "Mini Projector Review", 1, 500, "q1"),
                 _video("a2", "Mini Projector Setup", 2, 600, "q1"),
                 _video("a3", "Mini Projector Cheap", 4, 700, "q1"),
+                _video("a4", "Mini Projector Setup Easy", 6, 800, "q1"),
             ]),
         }
         calls = []
@@ -126,13 +140,13 @@ class SocialRadarTests(unittest.TestCase):
         data = social_radar.collect(["q1", "q2"], fetcher=fake_fetch, sleep=0)
         self.assertEqual(len(calls), 2)
         self.assertEqual(data["stats"]["queries_ok"], 1)
-        self.assertEqual(data["stats"]["videos_scanned"], 3)
+        self.assertEqual(data["stats"]["videos_scanned"], 4)
         self.assertEqual(len(data["errors"]), 1)
         self.assertIn("blocked", data["errors"][0])
         terms = {k["term"] for k in data["keywords"]}
         self.assertIn("projector", terms)
-        self.assertEqual(len(data["videos"]), 3)
-        self.assertEqual(data["videos"][0]["views"], 700)
+        self.assertEqual(len(data["videos"]), 4)
+        self.assertEqual(data["videos"][0]["views"], 800)
 
     def test_attach_writes_social_into_rising_payload(self):
         work = tempfile.mkdtemp()
@@ -146,6 +160,7 @@ class SocialRadarTests(unittest.TestCase):
                 _video("a1", "Cloud Couch Review", 1, 500, "amazon home finds"),
                 _video("a2", "Cloud Couch Setup", 2, 600, "amazon home finds"),
                 _video("a3", "Cloud Couch Cheap", 3, 700, "amazon home finds"),
+                _video("a4", "Cloud Couch Cozy", 5, 800, "amazon home finds"),
             ])
             payload = dict(rising)
             social_radar.attach(target, payload, config={"enabled": True, "queries": ["amazon home finds"]},
