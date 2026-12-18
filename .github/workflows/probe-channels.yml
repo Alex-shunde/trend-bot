@@ -25,7 +25,7 @@ jobs:
       - name: YouTube parse debug
         run: |
           python - <<'PY'
-          import requests
+          import requests, json
           from trendbot import social_radar
           headers = {
               "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36",
@@ -44,7 +44,8 @@ jobs:
                     "consent", "consent" in html.lower()[:4000],
                     "title", (html[html.find("<title>"):html.find("</title>")+8] or "")[:120])
               print("  sample:", [v["title"][:50] for v in vids[:3]])
-              if not vids:
-                  i = html.find("ytInitialData")
-                  print("  ctx:", repr(html[i:i+300]) if i >= 0 else "no ytd")
+              if vids:
+                  print("  first:", json.dumps(vids[0], ensure_ascii=False)[:400])
+                  print("  ages:", [v.get("age_days") for v in vids[:8]])
+                  print("  labels:", [v.get("age_label") for v in vids[:8]])
           PY
