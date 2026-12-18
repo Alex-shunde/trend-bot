@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
-"""YouTube 社媒升温词：免 Key 抓「按发布时间排序」的搜索结果，对比近 14 天 vs 前 14 天。
+"""YouTube 社媒升温词：免 Key 抓「按发布时间排序」的搜索结果，对比「本周内」近 3 天 vs 前 4 天。
 
 思路借鉴 last30days（mvanhorn/last30days-skill）的 keyless YouTube 通道 +
 「近期 vs 前期」窗口对比，但不引入它的引擎依赖，只抓工作台需要的结构化数据：
-  - 每个查询词抓 YouTube 搜索页（sp=CAI%3D 按上传时间排序），解析 ytInitialData 里的 videoRenderer；
+  - 每个查询词抓 YouTube 搜索页「本周」筛选（sp=EgIIAw%3D%3D），解析 ytInitialData 里的 videoRenderer；
+    实测该筛选拿到的都是 7 天内的新视频（默认排序/上传时间排序混着几个月前的旧视频）；
   - 取标题、发布时间（相对时间 → 天数）、播放量、频道；
-  - 只保留 30 天内的视频；近 14 天为「现在」，第 15-28 天为「之前」；
+  - 只保留 7 天内的视频；近 3 天为「现在」，第 3-7 天为「之前」；
   - 从标题抽 1~3 词词组，统计出现在多少个视频标题里，按 现在/之前 的 lift 找升温词。
 
 结果写到 latest_rising_radar.json 的 social 字段（与 Amazon 升温榜同文件，工作台只多读一个字段）。
@@ -25,10 +26,10 @@ from . import rising_radar
 
 SCHEMA_VERSION = "1.0"
 SOURCE = "youtube"
-WINDOW_DAYS = 30          # 只扫描最近 30 天上传的视频
-RECENT_DAYS = 14          # 「现在」窗口：最近 14 天
-PREV_DAYS = 28            # 「之前」窗口：第 15~28 天（等长窗口对比）
-KEYWORD_MIN_NOW = 4       # 近 14 天至少出现在 4 个视频标题里
+WINDOW_DAYS = 7           # 只扫描最近 7 天上传的视频（YouTube「本周」筛选）
+RECENT_DAYS = 3           # 「现在」窗口：最近 3 天
+PREV_DAYS = 7             # 「之前」窗口：第 3~7 天
+KEYWORD_MIN_NOW = 3       # 近 3 天至少出现在 3 个视频标题里
 KEYWORD_MIN_LIFT = 1.6    # (now+1)/(prev+1) 至少 1.6 倍
 KEYWORD_MIN_DELTA = 2     # 绝对增量至少 2
 KEYWORD_LIMIT = 40
@@ -71,12 +72,12 @@ review reviews must haves haves product products thing things stuff makeover dec
 decorating decoration decorations home house room rooms apartment aesthetic style design
 interior inspo inspiration modern cozy living bedroom kitchen bathroom organization
 organizing top easy cheap budget best new vs ft feat featuring official
-actually really literally honestly finally probably basically definitely absolutely
+actually really literally honestly finally probably basically definitely absolutely instantly
 tried tested testing using used found find looking looks look want wants wanted need
 needs needed love loves loved favorite favourites favorite amazing insane genius perfect
 stop starts start keep keeps getting gets got went going come comes came take takes
 didnt doesnt dont wont cant isnt arent wasnt werent im ive id ill youre youve theyre
-everyday daily simple simply ultimate complete full guide tips tip tricks trick hacks
+everyday daily simple simply ultimate complete full guide tips tip tricks trick hacks walmart target ikea costco
 hack ways way list watch watching video videos shorts short reel reels viral trending
 """.split())
 
@@ -208,8 +209,8 @@ def extract_videos(page_html):
 
 
 def search_url(query):
-    # sp=CAI%3D：按上传时间排序
-    return "https://www.youtube.com/results?" + urlencode({"search_query": query, "sp": "CAI%3D"})
+    # sp=EgIIAw==：YouTube「本周」筛选（urlencode 会编码成 EgIIAw%3D%3D）
+    return "https://www.youtube.com/results?" + urlencode({"search_query": query, "sp": "EgIIAw=="})
 
 
 def _http_get(url, timeout=PAGE_TIMEOUT):
