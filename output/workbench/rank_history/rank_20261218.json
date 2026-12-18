@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 11:39",
-  "generated_at": "2026-12-18T11:39:39+0800",
+  "updated": "2026-12-18 11:42",
+  "generated_at": "2026-12-18T11:42:52+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-18 11:38",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -24,7 +24,7 @@
           "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulat",
           "price": "",
           "rating": "4.6",
-          "reviews": "151,248",
+          "reviews": "151,247",
           "asin": "B0BZYCJK89",
           "url": "https://www.amazon.com/dp/B0BZYCJK89"
         },
@@ -33,7 +33,7 @@
           "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gi",
           "price": "",
           "rating": "4.6",
-          "reviews": "13,174",
+          "reviews": "13,175",
           "asin": "B0CTJGJL2T",
           "url": "https://www.amazon.com/dp/B0CTJGJL2T"
         },
@@ -42,7 +42,7 @@
           "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
           "price": "",
           "rating": "4.6",
-          "reviews": "17,310",
+          "reviews": "17,311",
           "asin": "B0DF472VMZ",
           "url": "https://www.amazon.com/dp/B0DF472VMZ"
         },
@@ -51,7 +51,7 @@
           "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick&#x27;d | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-fre",
           "price": "",
           "rating": "4.6",
-          "reviews": "22,873",
+          "reviews": "22,874",
           "asin": "B0H4WB5B3G",
           "url": "https://www.amazon.com/dp/B0H4WB5B3G"
         },
@@ -105,7 +105,7 @@
           "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
           "price": "",
           "rating": "4.5",
-          "reviews": "48,137",
+          "reviews": "48,138",
           "asin": "B0BFC7WQ6R",
           "url": "https://www.amazon.com/dp/B0BFC7WQ6R"
         },
@@ -177,7 +177,7 @@
           "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill &amp; Clean, Quiet Cool Mist Air Humidifier for Home Baby Nursery &amp; Plants, Auto Shut-off",
           "price": "",
           "rating": "4.4",
-          "reviews": "60,868",
+          "reviews": "60,867",
           "asin": "B0C2C9NHZW",
           "url": "https://www.amazon.com/dp/B0C2C9NHZW"
         },
@@ -222,7 +222,7 @@
           "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case White | Silky Pillowcase for Hair and Skin, Decorative Covers, Room Decor, Gift for Women Men, Christmas Stock",
           "price": "",
           "rating": "4.5",
-          "reviews": "324,744",
+          "reviews": "324,743",
           "asin": "B07H23HFGZ",
           "url": "https://www.amazon.com/dp/B07H23HFGZ"
         },
@@ -276,7 +276,7 @@
           "title": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler w/MagSlider Lid",
           "price": "",
           "rating": "4.8",
-          "reviews": "184,803",
+          "reviews": "184,804",
           "asin": "B0G67239QQ",
           "url": "https://www.amazon.com/dp/B0G67239QQ"
         }
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-18 11:38",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -349,7 +349,7 @@
           "title": "Ninja Pod and Grounds Coffee Maker, Amazon Exclusive Bone &amp; Champagne | Brews, Compact Design, Built-in Milk Frother, 56 Ounces Reservoir, 6 Ounces Cup to 24 Ounces Mug Sizes, ",
           "price": "",
           "rating": "4.3",
-          "reviews": "11,635",
+          "reviews": "11,636",
           "asin": "B0H8B9F9MT",
           "url": "https://www.amazon.com/dp/B0H8B9F9MT"
         },
@@ -430,7 +430,7 @@
           "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
           "price": "",
           "rating": "4.5",
-          "reviews": "2,369",
+          "reviews": "2,368",
           "asin": "B0HKMQBFWY",
           "url": "https://www.amazon.com/dp/B0HKMQBFWY"
         },
@@ -492,8 +492,8 @@
           "rank": 23,
           "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
           "price": "",
-          "rating": "4.5",
-          "reviews": "94",
+          "rating": "4.4",
+          "reviews": "95",
           "asin": "B0HLDZDFB5",
           "url": "https://www.amazon.com/dp/B0HLDZDFB5"
         },
@@ -547,7 +547,7 @@
           "title": "7 Inch Mini Desk Goose Outfits, New Years Desk Goose Clothes Accessories | New Years Decor for Desktop Goose Statues Garden Yard Office and Home Table, Happy New Year&#x27;s Party ",
           "price": "",
           "rating": "4.8",
-          "reviews": "420",
+          "reviews": "421",
           "asin": "B0HQZ1SR2T",
           "url": "https://www.amazon.com/dp/B0HQZ1SR2T"
         },
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -629,7 +629,7 @@
           "title": "NEW JETO Metal Bed Frame,Queen Size Bed Frame with Storage Space,14 Inch | Heavy Duty Sturdy Mattress Foundation,Easy Assembly,No Box Spring Needed, Black",
           "price": "",
           "rating": "4.6",
-          "reviews": "37,153",
+          "reviews": "37,152",
           "asin": "B0B8VQLN6Y",
           "url": "https://www.amazon.com/dp/B0B8VQLN6Y"
         },
@@ -665,7 +665,7 @@
           "title": "Pipishell Full Motion TV Wall Mount for Echo Show 21/15 and 13-43 Inch Flat Curved Screen TVs &amp; Monitors, Max VESA 200x200mm up to 44lbs, TV Mount Wall Bracket with Rotation Sw",
           "price": "",
           "rating": "4.6",
-          "reviews": "176,745",
+          "reviews": "176,744",
           "asin": "B07SHFPD8S",
           "url": "https://www.amazon.com/dp/B07SHFPD8S"
         },
@@ -674,7 +674,7 @@
           "title": "Kitsure Shoe Rack - Non-Woven Shoe Rack Shelf, 27.5&quot; Wide - 3 Tier, Black | Shoe Organizer for Closet, Entryway, Garage, Stackable Shoe Shelves, college dorm&amp;apartment ess",
           "price": "",
           "rating": "4.3",
-          "reviews": "19,043",
+          "reviews": "19,042",
           "asin": "B0CNGTZ3B5",
           "url": "https://www.amazon.com/dp/B0CNGTZ3B5"
         },
@@ -683,7 +683,7 @@
           "title": "Mounting Dream Full Motion TV Wall Mount for 32-70 Inch TVs up to 110lbs | Mount Bracket with Swivel and Tilt, TV Bracket with Articulating Dual Arms, Fits 16” Studs, Max VESA 400X",
           "price": "",
           "rating": "4.8",
-          "reviews": "98,949",
+          "reviews": "98,948",
           "asin": "B00SFSU53G",
           "url": "https://www.amazon.com/dp/B00SFSU53G"
         },
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -1128,14 +1128,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
           "title": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gi",
           "price": "",
           "rating": "4.6",
-          "reviews": "13,174",
+          "reviews": "13,175",
           "asin": "B0CTJGJL2T",
           "url": "https://www.amazon.com/dp/B0CTJGJL2T"
         },
@@ -1153,7 +1153,7 @@
           "title": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
           "price": "",
           "rating": "4.5",
-          "reviews": "48,137",
+          "reviews": "48,138",
           "asin": "B0BFC7WQ6R",
           "url": "https://www.amazon.com/dp/B0BFC7WQ6R"
         },
@@ -1207,7 +1207,7 @@
           "title": "60 Positive Pickle Cards Jar, Stocking Stuffers, White Elephant Gifts, Birthday Gifts For Women, Teens, Adults, Christmas Gift For Women Mom, Teen Girl Gift Trendy Stuff",
           "price": "",
           "rating": "4.6",
-          "reviews": "2,130",
+          "reviews": "2,131",
           "asin": "B0DTQ34TKQ",
           "url": "https://www.amazon.com/dp/B0DTQ34TKQ"
         },
@@ -1252,7 +1252,7 @@
           "title": "Utopia Bedding 18x18 Pillow Inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for Bed, Sofa &amp; Couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,789",
+          "reviews": "220,790",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1270,7 +1270,7 @@
           "title": "GORILLA GRIP Bathroom Rug, Strong Rubber Grip Backing, Oeko-TEX Certified | HuffPost 2026 Shopping Awards Winner, 3.8M Sold, Absorbent Chenille Bathmat, Bath Rug Mat, Bathroom Mats",
           "price": "",
           "rating": "4.3",
-          "reviews": "95,548",
+          "reviews": "95,547",
           "asin": "B07FPQZG6V",
           "url": "https://www.amazon.com/dp/B07FPQZG6V"
         },
@@ -1297,7 +1297,7 @@
           "title": "Personalized Christmas Ornaments, Custom Photo Ornament 2026 | Made in New Jersey, Ships Fast, Family Pet Baby’s First Xmas Keepsake, Holiday Tree Decor",
           "price": "",
           "rating": "4.4",
-          "reviews": "5,297",
+          "reviews": "5,299",
           "asin": "B0G3Y8CHWF",
           "url": "https://www.amazon.com/dp/B0G3Y8CHWF"
         },
@@ -1315,7 +1315,7 @@
           "title": "Utopia Bedding Throw Pillows, Decorative 18x18 Pillow Inserts, Set of 4 | Down Alternative Pillow Insert with Plush Fluffy Fill for beds Sofas couches and Chairs. Suitable for Indo",
           "price": "",
           "rating": "4.6",
-          "reviews": "129,908",
+          "reviews": "129,909",
           "asin": "B0714K41PB",
           "url": "https://www.amazon.com/dp/B0714K41PB"
         },
@@ -1408,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -1477,8 +1477,8 @@
           "rank": 8,
           "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
           "price": "",
-          "rating": "4.5",
-          "reviews": "94",
+          "rating": "4.4",
+          "reviews": "95",
           "asin": "B0HLDZDFB5",
           "url": "https://www.amazon.com/dp/B0HLDZDFB5"
         },
@@ -1487,7 +1487,7 @@
           "title": "7 Inch Mini Desk Goose Outfits, New Years Desk Goose Clothes Accessories | New Years Decor for Desktop Goose Statues Garden Yard Office and Home Table, Happy New Year&#x27;s Party ",
           "price": "",
           "rating": "4.8",
-          "reviews": "420",
+          "reviews": "421",
           "asin": "B0HQZ1SR2T",
           "url": "https://www.amazon.com/dp/B0HQZ1SR2T"
         },
@@ -1688,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -1749,7 +1749,7 @@
           "title": "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case White | Silky Pillowcase for Hair and Skin, Decorative Covers, Room Decor, Gift for Women Men, Christmas Stock",
           "price": "",
           "rating": "4.5",
-          "reviews": "324,744",
+          "reviews": "324,743",
           "asin": "B07H23HFGZ",
           "url": "https://www.amazon.com/dp/B07H23HFGZ"
         },
@@ -1848,7 +1848,7 @@
           "title": "Utopia Bedding 18x18 Pillow Inserts, White Throw Pillows for Couch, 2 Pack | 100% Virgin Filling, Indoor Cushion Inserts for Bed, Sofa &amp; Couch, Extra Filled, Supportive &amp; F",
           "price": "",
           "rating": "4.6",
-          "reviews": "220,789",
+          "reviews": "220,790",
           "asin": "B01NBNDC1T",
           "url": "https://www.amazon.com/dp/B01NBNDC1T"
         },
@@ -1911,7 +1911,7 @@
           "title": "CozyLux Queen Comforter Set 88&quot;x88&quot; Dark Grey - 7 Piece Bed in a Bag | Fits Mattresses up to 14in, Sheets &amp; Shams Included, OEKO-TEX Certified, 240GSM All-Season Fill",
           "price": "",
           "rating": "4.5",
-          "reviews": "31,060",
+          "reviews": "31,061",
           "asin": "B08CRJYM55",
           "url": "https://www.amazon.com/dp/B08CRJYM55"
         },
@@ -1968,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -2074,7 +2074,7 @@
           "title": "22&quot; XL Reading Pillow Sitting in Bed,Back Support &amp; Armrests (Blue &amp; White) | Oeko-TEX,Back Rest &amp; Lumbar Support Pillows, Bed Rest Chair Cushion,Reclining,Gaming,",
           "price": "",
           "rating": "4.3",
-          "reviews": "1,238",
+          "reviews": "1,239",
           "asin": "B0HC6C4YJY",
           "url": "https://www.amazon.com/dp/B0HC6C4YJY"
         },
@@ -2083,7 +2083,7 @@
           "title": "Wellfeel Heated Electric Blanket Twin-62&quot;x84&quot; Heating Throw Blanket | Fast Heating with 10 Heating Levels Over-Heated Protection 8 Hours Auto Off Soft Flannel Warm Winter",
           "price": "",
           "rating": "4.8",
-          "reviews": "35",
+          "reviews": "36",
           "asin": "B0HN5DLXMZ",
           "url": "https://www.amazon.com/dp/B0HN5DLXMZ"
         },
@@ -2248,14 +2248,14 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
           "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulat",
           "price": "",
           "rating": "4.6",
-          "reviews": "151,248",
+          "reviews": "151,247",
           "asin": "B0BZYCJK89",
           "url": "https://www.amazon.com/dp/B0BZYCJK89"
         },
@@ -2300,7 +2300,7 @@
           "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
           "price": "",
           "rating": "4.6",
-          "reviews": "17,310",
+          "reviews": "17,311",
           "asin": "B0DF472VMZ",
           "url": "https://www.amazon.com/dp/B0DF472VMZ"
         },
@@ -2327,7 +2327,7 @@
           "title": "Owala FreeSip Sway Stainless Steel Water Bottle 30 oz Foggy Tide | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insula",
           "price": "",
           "rating": "4.6",
-          "reviews": "15,846",
+          "reviews": "15,845",
           "asin": "B0FJZDV6BH",
           "url": "https://www.amazon.com/dp/B0FJZDV6BH"
         },
@@ -2435,7 +2435,7 @@
           "title": "Bounty Paper Napkins, White, 200 Count, Packaging may vary",
           "price": "",
           "rating": "4.8",
-          "reviews": "44,263",
+          "reviews": "44,262",
           "asin": "B000VCFB0G",
           "url": "https://www.amazon.com/dp/B000VCFB0G"
         },
@@ -2444,7 +2444,7 @@
           "title": "Sparkle Pick-A-Size Paper Towels, 2-Ply, 6 Double Rolls, 660 Sheets | Strong, absorbent kitchen paper towels for wiping spills and quick cleanups, kitchen towels for everyday clean",
           "price": "",
           "rating": "4.7",
-          "reviews": "58,144",
+          "reviews": "58,145",
           "asin": "B09NW92T8Q",
           "url": "https://www.amazon.com/dp/B09NW92T8Q"
         },
@@ -2516,7 +2516,7 @@
           "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | Twist On Lid and Flip Up Straw | Leak Resistant Water Bottle | Insulated Stainless Steel | BPA-Free",
           "price": "",
           "rating": "4.7",
-          "reviews": "21,285",
+          "reviews": "21,287",
           "asin": "B0DR9PMK1W",
           "url": "https://www.amazon.com/dp/B0DR9PMK1W"
         }
@@ -2528,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -2616,7 +2616,7 @@
           "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
           "price": "",
           "rating": "4.5",
-          "reviews": "2,369",
+          "reviews": "2,368",
           "asin": "B0HKMQBFWY",
           "url": "https://www.amazon.com/dp/B0HKMQBFWY"
         },
@@ -2808,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
@@ -2869,7 +2869,7 @@
           "title": "LeBron James Basketball Canvas Wall Art, Sports Player Poster, 8x10 Inch | Abstract splash ink athletic artwork, motivational sports wall decor for teen boys room, bedroom, living ",
           "price": "",
           "rating": "4.9",
-          "reviews": "79",
+          "reviews": "80",
           "asin": "B0HBQ2R4GY",
           "url": "https://www.amazon.com/dp/B0HBQ2R4GY"
         },
@@ -2948,7 +2948,7 @@
         {
           "rank": 16,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3067,7 +3067,7 @@
           "title": "Custom Canvas Prints with Your Photos - Personalized Pictures Print, Customized Photo Gifts, Wall Art Poster Canvas Printing for Wedding, Family, Baby, Pets, Home Office Decor, Wra",
           "price": "",
           "rating": "4.5",
-          "reviews": "868",
+          "reviews": "869",
           "asin": "B0F9YFJB5R",
           "url": "https://www.amazon.com/dp/B0F9YFJB5R"
         },
@@ -3088,12 +3088,12 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:39",
+      "fetchedAt": "2026-12-18 11:42",
       "items": [
         {
           "rank": 1,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3156,7 +3156,7 @@
         {
           "rank": 8,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster &amp; Mount Bundle",
-          "price": "",
+          "price": "$11.99",
           "rating": "4.5",
           "reviews": "",
           "asin": "B0HRLCQK7Q",
@@ -3219,7 +3219,7 @@
         {
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "4.6",
           "reviews": "",
           "asin": "B0HM1RZ7S9",
@@ -3309,7 +3309,7 @@
         {
           "rank": 25,
           "title": "Trends International Chiikawa - Chiikawa, Hachiware, Usagi Selfie Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "",
           "reviews": "",
           "asin": "B0HRKZCV9K",

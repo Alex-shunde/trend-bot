@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T11:39:41+0800",
-  "current_updated": "2026-12-18 11:39",
+  "generated_at": "2026-12-18T11:42:54+0800",
+  "current_updated": "2026-12-18 11:42",
   "previous_updated": "2026-12-07 14:24",
   "previous_date": "20261207",
   "gap_days": 10,
@@ -98,7 +98,7 @@
           "asin": "B0CTJGJL2T",
           "price": "",
           "rating": "4.6",
-          "reviews": "13,174",
+          "reviews": "13,175",
           "url": "https://www.amazon.com/dp/B0CTJGJL2T",
           "prev_rank": 17,
           "delta": 14
@@ -109,7 +109,7 @@
           "asin": "B0BFC7WQ6R",
           "price": "",
           "rating": "4.5",
-          "reviews": "48,137",
+          "reviews": "48,138",
           "url": "https://www.amazon.com/dp/B0BFC7WQ6R",
           "prev_rank": 25,
           "delta": 14
@@ -207,7 +207,7 @@
           "asin": "B0H8B9F9MT",
           "price": "",
           "rating": "4.3",
-          "reviews": "11,635",
+          "reviews": "11,636",
           "url": "https://www.amazon.com/dp/B0H8B9F9MT"
         },
         {
@@ -509,7 +509,7 @@
           "asin": "B0G3Y8CHWF",
           "price": "",
           "rating": "4.4",
-          "reviews": "5,297",
+          "reviews": "5,299",
           "url": "https://www.amazon.com/dp/B0G3Y8CHWF"
         },
         {
@@ -587,7 +587,7 @@
           "asin": "B0DTQ34TKQ",
           "price": "",
           "rating": "4.6",
-          "reviews": "2,130",
+          "reviews": "2,131",
           "url": "https://www.amazon.com/dp/B0DTQ34TKQ",
           "prev_rank": 16,
           "delta": 7
@@ -620,7 +620,7 @@
           "asin": "B07FPQZG6V",
           "price": "",
           "rating": "4.3",
-          "reviews": "95,548",
+          "reviews": "95,547",
           "url": "https://www.amazon.com/dp/B07FPQZG6V",
           "prev_rank": 22,
           "delta": 6
@@ -648,8 +648,8 @@
           "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
           "asin": "B0HLDZDFB5",
           "price": "",
-          "rating": "4.5",
-          "reviews": "94",
+          "rating": "4.4",
+          "reviews": "95",
           "url": "https://www.amazon.com/dp/B0HLDZDFB5"
         },
         {
@@ -658,7 +658,7 @@
           "asin": "B0HQZ1SR2T",
           "price": "",
           "rating": "4.8",
-          "reviews": "420",
+          "reviews": "421",
           "url": "https://www.amazon.com/dp/B0HQZ1SR2T"
         },
         {
@@ -870,7 +870,7 @@
           "asin": "B08CRJYM55",
           "price": "",
           "rating": "4.5",
-          "reviews": "31,060",
+          "reviews": "31,061",
           "url": "https://www.amazon.com/dp/B08CRJYM55"
         }
       ],
@@ -953,7 +953,7 @@
           "asin": "B0HC6C4YJY",
           "price": "",
           "rating": "4.3",
-          "reviews": "1,238",
+          "reviews": "1,239",
           "url": "https://www.amazon.com/dp/B0HC6C4YJY"
         },
         {
@@ -962,7 +962,7 @@
           "asin": "B0HN5DLXMZ",
           "price": "",
           "rating": "4.8",
-          "reviews": "35",
+          "reviews": "36",
           "url": "https://www.amazon.com/dp/B0HN5DLXMZ"
         }
       ],
@@ -1069,7 +1069,7 @@
           "asin": "B0DR9PMK1W",
           "price": "",
           "rating": "4.7",
-          "reviews": "21,285",
+          "reviews": "21,287",
           "url": "https://www.amazon.com/dp/B0DR9PMK1W"
         }
       ],
@@ -1091,7 +1091,7 @@
           "asin": "B0DF472VMZ",
           "price": "",
           "rating": "4.6",
-          "reviews": "17,310",
+          "reviews": "17,311",
           "url": "https://www.amazon.com/dp/B0DF472VMZ",
           "prev_rank": 14,
           "delta": 8
@@ -1129,7 +1129,7 @@
           "asin": "B0HKMQBFWY",
           "price": "",
           "rating": "4.5",
-          "reviews": "2,369",
+          "reviews": "2,368",
           "url": "https://www.amazon.com/dp/B0HKMQBFWY"
         },
         {
@@ -1228,7 +1228,7 @@
           "rank": 16,
           "title": "Dandy's World (2024) - Group Wall Poster, 34L\" x 22.4W\", Unframed Version",
           "asin": "B0HS8P8GWG",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HS8P8GWG"
@@ -1308,7 +1308,7 @@
           "asin": "B0HBQ2R4GY",
           "price": "",
           "rating": "4.9",
-          "reviews": "79",
+          "reviews": "80",
           "url": "https://www.amazon.com/dp/B0HBQ2R4GY",
           "prev_rank": 13,
           "delta": 6
@@ -1453,7 +1453,7 @@
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
           "asin": "B0HM1RZ7S9",
-          "price": "",
+          "price": "$9.99",
           "rating": "4.6",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HM1RZ7S9",
@@ -1464,7 +1464,7 @@
           "rank": 1,
           "title": "Dandy's World (2024) - Group Wall Poster, 34L\" x 22.4W\", Unframed Version",
           "asin": "B0HS8P8GWG",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HS8P8GWG",
@@ -1475,7 +1475,7 @@
           "rank": 8,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster & Mount Bundle",
           "asin": "B0HRLCQK7Q",
-          "price": "",
+          "price": "$11.99",
           "rating": "4.5",
           "reviews": "",
           "url": "https://www.amazon.com/dp/B0HRLCQK7Q",
@@ -2116,5 +2116,41 @@
         "Trends International Marvel Avengers: Doomsday (2026) - Stained Glass Doom Wall Poster, 34L x 22"
       ]
     }
-  ]
+  ],
+  "social": {
+    "schema_version": "1.0",
+    "source": "youtube",
+    "generated_at": "2026-12-18T11:43:17+0800",
+    "window_days": 30,
+    "recent_days": 7,
+    "prev_days": 14,
+    "queries": [
+      "amazon home decor finds",
+      "amazon home finds",
+      "amazon kitchen gadgets",
+      "amazon bedroom decor",
+      "amazon bathroom decor",
+      "amazon wall decor",
+      "home decor trends",
+      "cozy living room ideas",
+      "small apartment organization",
+      "home organization ideas",
+      "tiktok made me buy it home",
+      "viral amazon products",
+      "amazon must haves home",
+      "ikea hacks home",
+      "amazon gift ideas home"
+    ],
+    "stats": {
+      "queries_total": 15,
+      "queries_ok": 0,
+      "videos_scanned": 0,
+      "recent": 0,
+      "prev": 0,
+      "keywords": 0
+    },
+    "keywords": [],
+    "videos": [],
+    "errors": []
+  }
 }
