@@ -65,8 +65,10 @@ organizing top easy cheap budget best new vs ft feat featuring official
 
 _STOPWORDS = set(rising_radar.STOPWORDS) | EXTRA_STOPWORDS
 _TOKEN_RE = re.compile(r"[^a-z0-9]+")
+# YouTube 搜索页给的是缩写：'3d ago' / '2w ago' / '4mo ago' / '9h ago' / '2y ago'
 _AGE_RE = re.compile(
-    r"(\d+(?:\.\d+)?)\s*(second|minute|hour|day|week|month|year)s?\s+ago", re.I)
+    r"(\d+(?:\.\d+)?)\s*(seconds?|secs?|minutes?|mins?|hours?|hrs?|days?|weeks?|wks?|"
+    r"months?|mos?|mo|years?|yrs?|s|m|h|d|w|y)\s+ago", re.I)
 _VIEW_RE = re.compile(r"([\d.,]+)\s*([kmb]?)\s*views?", re.I)
 
 _AGE_FACTOR = {
@@ -79,13 +81,33 @@ def _now_utc():
     return datetime.now(timezone.utc)
 
 
+def _age_unit_key(raw):
+    unit = str(raw or "").lower()
+    if unit.startswith("s"):
+        return "second"
+    if unit in ("mo", "mos", "month", "months"):
+        return "month"
+    if unit.startswith("m"):
+        return "minute"
+    if unit.startswith("h"):
+        return "hour"
+    if unit.startswith("d"):
+        return "day"
+    if unit.startswith("w"):
+        return "week"
+    if unit.startswith("y"):
+        return "year"
+    return ""
+
+
 def parse_age_days(label):
-    """把 YouTube 的相对发布时间（'3 days ago' / 'Streamed 2 weeks ago'）换成天数。"""
+    """把 YouTube 的相对发布时间换成天数：'3 days ago' / '4mo ago' / '9h ago' / '2w ago'。"""
     m = _AGE_RE.search(str(label or ""))
     if not m:
         return None
+    key = _age_unit_key(m.group(2))
     try:
-        return float(m.group(1)) * _AGE_FACTOR[m.group(2).lower()]
+        return float(m.group(1)) * _AGE_FACTOR[key]
     except (KeyError, ValueError):
         return None
 

@@ -42,6 +42,13 @@ class SocialRadarTests(unittest.TestCase):
         self.assertEqual(social_radar.parse_age_days("Streamed 2 days ago"), 2)
         self.assertEqual(social_radar.parse_age_days("12 hours ago"), 0.5)
         self.assertAlmostEqual(social_radar.parse_age_days("1 month ago"), 30)
+        # YouTube 搜索页真实格式：缩写
+        self.assertEqual(social_radar.parse_age_days("3d ago"), 3)
+        self.assertEqual(social_radar.parse_age_days("2w ago"), 14)
+        self.assertEqual(social_radar.parse_age_days("4mo ago"), 120)
+        self.assertEqual(social_radar.parse_age_days("2y ago"), 730)
+        self.assertAlmostEqual(social_radar.parse_age_days("9h ago"), 9 / 24.0)
+        self.assertAlmostEqual(social_radar.parse_age_days("30m ago"), 30 / 1440.0)
         self.assertIsNone(social_radar.parse_age_days(""))
         self.assertIsNone(social_radar.parse_age_days("Live now"))
 
