@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18 11:52",
-  "generated_at": "2026-12-18T11:52:18+0800",
+  "updated": "2026-12-18 11:57",
+  "generated_at": "2026-12-18T11:57:12+0800",
   "boards": [
     {
       "key": "bestsellers_home",
@@ -8,7 +8,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -288,7 +288,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -568,7 +568,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -848,7 +848,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063306",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -1128,7 +1128,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -1408,7 +1408,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063278",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -1688,7 +1688,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -1968,7 +1968,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/1063252",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -2248,7 +2248,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -2528,7 +2528,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/284507",
-      "fetchedAt": "2026-12-18 11:51",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -2808,7 +2808,7 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/bestsellers/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:52",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
@@ -2948,7 +2948,7 @@
         {
           "rank": 16,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3088,12 +3088,12 @@
       "platform": "amazon",
       "status": "ok",
       "url": "https://www.amazon.com/gp/new-releases/home-garden/3736081",
-      "fetchedAt": "2026-12-18 11:52",
+      "fetchedAt": "2026-12-18 11:56",
       "items": [
         {
           "rank": 1,
           "title": "Dandy&#x27;s World (2024) - Group Wall Poster, 34L&quot; x 22.4W&quot;, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "3.0",
           "reviews": "",
           "asin": "B0HS8P8GWG",
@@ -3156,7 +3156,7 @@
         {
           "rank": 8,
           "title": "Trends International Godzilla Minus Zero (2026) - One Sheet Wall Poster, 34L x 22.4W, Poster &amp; Mount Bundle",
-          "price": "",
+          "price": "$11.99",
           "rating": "4.5",
           "reviews": "",
           "asin": "B0HRLCQK7Q",
@@ -3219,7 +3219,7 @@
         {
           "rank": 15,
           "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "4.6",
           "reviews": "",
           "asin": "B0HM1RZ7S9",
@@ -3309,7 +3309,7 @@
         {
           "rank": 25,
           "title": "Trends International Chiikawa - Chiikawa, Hachiware, Usagi Selfie Wall Poster, 34L x 22.4W, Unframed Version",
-          "price": "",
+          "price": "$9.99",
           "rating": "",
           "reviews": "",
           "asin": "B0HRKZCV9K",
