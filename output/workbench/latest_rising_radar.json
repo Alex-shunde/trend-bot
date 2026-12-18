@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T12:01:10+0800",
-  "current_updated": "2026-12-18 12:01",
+  "generated_at": "2026-12-18T12:04:53+0800",
+  "current_updated": "2026-12-18 12:04",
   "previous_updated": "2026-12-07 14:24",
   "previous_date": "20261207",
   "gap_days": 10,
@@ -2120,7 +2120,7 @@
   "social": {
     "schema_version": "1.0",
     "source": "youtube",
-    "generated_at": "2026-12-18T12:01:40+0800",
+    "generated_at": "2026-12-18T12:05:26+0800",
     "window_days": 7,
     "recent_days": 3,
     "prev_days": 7,
@@ -2154,26 +2154,27 @@
     "stats": {
       "queries_total": 25,
       "queries_ok": 25,
-      "videos_scanned": 312,
-      "recent": 148,
-      "prev": 164,
-      "keywords": 14
+      "videos_scanned": 368,
+      "recent": 169,
+      "prev": 199,
+      "keywords": 12
     },
     "keywords": [
       {
         "term": "apple",
-        "now": 7,
+        "now": 6,
         "prev": 0,
-        "delta": 7,
-        "lift": 8.0,
+        "delta": 6,
+        "lift": 7.0,
         "queries": [
-          "amazon new arrivals home"
+          "amazon new arrivals home",
+          "tiktok made me buy it home"
         ],
         "examples": [
-          "One Big Reason to Buy Apple Home Collection Smart Devices",
+          "New Apple Home Collection: Why Buy Them and Why You Should Not!",
           "Apple + LG Smart Home: Worth the Price?"
         ],
-        "views": 150204
+        "views": 180529
       },
       {
         "term": "thrift",
@@ -2185,47 +2186,48 @@
           "amazon home decor finds",
           "amazon furniture finds",
           "home decor on a budget",
-          "cozy living room ideas",
           "home organization ideas",
-          "amazon organizing hacks"
-        ],
-        "examples": [
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-          "I’m OBSESSED with this thrift find! 😍 4 Stores in ONE day! Shop + Decorate!"
-        ],
-        "views": 203818
-      },
-      {
-        "term": "clearance",
-        "now": 4,
-        "prev": 0,
-        "delta": 4,
-        "lift": 5.0,
-        "queries": [
-          "amazon new arrivals home",
+          "amazon organizing hacks",
           "walmart home finds"
         ],
         "examples": [
-          "🔥D MART SPAR /Cheapest price Clearance sale!! Under ₹78/offers upto 85% off kitchen steel househ",
-          "Dmart Spar clearance sale 80%off buy1get2, new variety & useful kitchen-ware, household & organi"
+          "COME THRIFT WITH US AT GOODWILL FOR THRIFTED CHRISTMAS HOME DECOR FINDS IN HOLLY MICHIGAN!",
+          "I’m OBSESSED with this thrift find! 😍 4 Stores in ONE day! Shop + Decorate!"
         ],
-        "views": 167600
+        "views": 171332
       },
       {
-        "term": "don miss",
+        "term": "depot",
         "now": 3,
         "prev": 0,
         "delta": 3,
         "lift": 4.0,
         "queries": [
-          "amazon furniture finds",
-          "target home finds"
+          "amazon new arrivals home",
+          "amazon gift ideas home"
         ],
         "examples": [
-          "HOMEGOODS SHOP WITH ME | Gorgeous Christmas Finds You Don't Want to Miss!",
-          "Target Dollar Spot is STOCKED! Don't Miss These NEW Self-Care & Gift Finds"
+          "I Found Stupid-Good Tool Deals Across Lowe’s, Home Depot & Amazon! 💰⚡",
+          "TOP Home Depot Tool Gifts You CAN'T Miss For Holiday 2026"
         ],
-        "views": 12156
+        "views": 33197
+      },
+      {
+        "term": "goodwill",
+        "now": 3,
+        "prev": 0,
+        "delta": 3,
+        "lift": 4.0,
+        "queries": [
+          "amazon home decor finds",
+          "amazon furniture finds",
+          "walmart home finds"
+        ],
+        "examples": [
+          "COME THRIFT WITH US AT GOODWILL FOR THRIFTED CHRISTMAS HOME DECOR FINDS IN HOLLY MICHIGAN!",
+          "THRIFT WITH ME  while I get ready to *host* | Thrift + Decorate | Goodwill Thrift HAUL"
+        ],
+        "views": 114929
       },
       {
         "term": "homeview",
@@ -2234,100 +2236,80 @@
         "delta": 3,
         "lift": 4.0,
         "queries": [
-          "amazon new arrivals home"
+          "amazon new arrivals home",
+          "tiktok made me buy it home"
         ],
         "examples": [
-          "Apple HomeView 1 Month Later: Did They Fix It?",
-          "Your Apple Home Questions: Home Collection, HomeView & More | Apple Home Talk LIVE"
+          "Your Apple Home Questions: Home Collection, HomeView & More | Apple Home Talk LIVE",
+          "Apple HomeView 1 Month Later Review: Did Apple Fix It?"
         ],
-        "views": 77293
+        "views": 119612
       },
       {
-        "term": "me let chaos",
+        "term": "my dream",
         "now": 3,
         "prev": 0,
         "delta": 3,
         "lift": 4.0,
         "queries": [
-          "amazon home decor finds",
-          "home organization ideas",
-          "amazon organizing hacks"
+          "amazon bedroom decor",
+          "tiktok made me buy it home",
+          "walmart home finds"
         ],
         "examples": [
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*"
+          "Building My DREAM Gaming Setup/ Room",
+          "My Dream Kitchen Is Nowhere Near Ready & I'm Hosting in 48 Hours!"
         ],
-        "views": 59391
+        "views": 72085
       },
       {
-        "term": "organize me let",
-        "now": 3,
-        "prev": 0,
+        "term": "ahmadhomegadget",
+        "now": 4,
+        "prev": 1,
         "delta": 3,
-        "lift": 4.0,
+        "lift": 2.5,
         "queries": [
-          "amazon home decor finds",
-          "home organization ideas",
-          "amazon organizing hacks"
+          "amazon kitchen gadgets"
         ],
         "examples": [
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*"
+          "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget",
+          "Amazon 149 gadget home kitchen gadget kitchen gadget home gadgets #ahmadhomegadget"
         ],
-        "views": 59391
+        "views": 4946
       },
       {
-        "term": "pantry",
-        "now": 3,
-        "prev": 0,
+        "term": "gadget",
+        "now": 4,
+        "prev": 1,
         "delta": 3,
-        "lift": 4.0,
+        "lift": 2.5,
         "queries": [
-          "small apartment organization",
-          "home organization ideas",
-          "amazon organizing hacks"
+          "amazon kitchen gadgets"
         ],
         "examples": [
-          "Slow Living After 50| Swapping Seasonal Dishes & Small Pantry Organization",
-          "SMALL PANTRY MAKEOVER on a BUDGET :: Affordable Cabinet Pantry Organization Ideas for a Family"
+          "Amazon 150 gadget home kitchen gadget kitchen gadgets home gadget #ahmadhomegadget",
+          "Amazon 149 gadget home kitchen gadget kitchen gadget home gadgets #ahmadhomegadget"
         ],
-        "views": 39592
+        "views": 4946
       },
       {
-        "term": "thrift organize me",
-        "now": 3,
-        "prev": 0,
+        "term": "vintage",
+        "now": 4,
+        "prev": 1,
         "delta": 3,
-        "lift": 4.0,
+        "lift": 2.5,
         "queries": [
-          "amazon home decor finds",
-          "home organization ideas",
-          "amazon organizing hacks"
+          "amazon wall decor",
+          "walmart home finds"
         ],
         "examples": [
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*"
+          "XiZoDinia Vintage 3D Dinosaur Nursery Wall Art - Amazon",
+          "Vintage Look Golden Hummingbird Trio Wall Decor"
         ],
-        "views": 59391
+        "views": 3327
       },
       {
-        "term": "storage",
-        "now": 7,
-        "prev": 4,
-        "delta": 3,
-        "lift": 1.6,
-        "queries": [
-          "small apartment organization",
-          "small space hacks"
-        ],
-        "examples": [
-          "Small Apartment Storage Ideas: Room by Room",
-          "Small Entryway Storage Ideas for Apartments With No Closet | Step-by-Step Guide"
-        ],
-        "views": 140
-      },
-      {
-        "term": "didn know",
+        "term": "appliances",
         "now": 3,
         "prev": 1,
         "delta": 2,
@@ -2335,30 +2317,13 @@
         "queries": [
           "amazon kitchen gadgets",
           "amazon kitchen finds",
-          "small apartment organization"
-        ],
-        "examples": [
-          "65 Amazon Kitchen Gadgets & Home Finds You Didn't Know You Needed (2027)",
-          "65 Amazon Kitchen Gadgets & Home Finds You Didn't Know You Needed (2027)"
-        ],
-        "views": 267
-      },
-      {
-        "term": "items",
-        "now": 3,
-        "prev": 1,
-        "delta": 2,
-        "lift": 2.0,
-        "queries": [
-          "amazon kitchen gadgets",
-          "amazon cleaning gadgets",
-          "tiktok made me buy it home"
+          "viral amazon products"
         ],
         "examples": [
           "Amazon Kitchen Items😍New Gadgets, Smart Appliances, Kitchen Utensils|Amazon Smart Appliances",
-          "Amazon Kitchen Items😍New Gadgets, Smart Appliances, Kitchen Utensils|Amazon Smart Appliances"
+          "1. Best Amazon Kitchen Finds 2026 (Viral Appliances Worth Buying)"
         ],
-        "views": 10438
+        "views": 5578
       },
       {
         "term": "meesho",
@@ -2367,58 +2332,58 @@
         "delta": 2,
         "lift": 2.0,
         "queries": [
+          "amazon home decor finds",
           "amazon wall decor",
           "home decor on a budget"
         ],
         "examples": [
           "MEESHO Home Decor Haul | SIMPLIFY Your SPACE with Best Planters be it Ceramic, wooden, wall plan",
-          "MEESHO Home Decor Haul | HOME DECORATING TIPS AND IDEAS | Affordable Collection Starting @ Rs 80"
+          "MEESHO Home Decor Haul | SIMPLIFY Your SPACE with Best Planters be it Ceramic, wooden, wall plan"
         ],
-        "views": 10411
+        "views": 18955
       },
       {
-        "term": "organize me",
-        "now": 4,
-        "prev": 2,
+        "term": "pantry",
+        "now": 3,
+        "prev": 1,
         "delta": 2,
-        "lift": 1.67,
+        "lift": 2.0,
         "queries": [
-          "amazon home decor finds",
           "home organization ideas",
           "amazon organizing hacks"
         ],
         "examples": [
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*"
+          "SMALL PANTRY MAKEOVER on a BUDGET :: Affordable Cabinet Pantry Organization Ideas for a Family",
+          "7 Pantry Organization Essentials Everyone Is Buying Right Now"
         ],
-        "views": 84365
+        "views": 39541
       }
     ],
     "videos": [
-      {
-        "title": "I Tried 15 Viral Holiday Hacks - Here's what ACTUALLY works 🎄",
-        "url": "https://www.youtube.com/watch?v=SJ0cHkNyQd8",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 222373,
-        "channel": "Clutterbug",
-        "query": "amazon organizing hacks"
-      },
       {
         "title": "Dmart Spar clearance sale 80%off buy1get2, new variety & useful kitchen-ware, household & organisers",
         "url": "https://www.youtube.com/watch?v=O1x8JtOiy14",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 95590,
+        "views": 95640,
         "channel": "Happy Indian mommy",
         "query": "amazon new arrivals home"
+      },
+      {
+        "title": "I Tried Sephora’s Most Hyped Beauty Products…",
+        "url": "https://www.youtube.com/watch?v=fk1JSeE0fqQ",
+        "published": "1d ago",
+        "age_days": 1.0,
+        "views": 94958,
+        "channel": "Tina Yong",
+        "query": "viral amazon products"
       },
       {
         "title": "THRIFT WITH ME  while I get ready to *host* | Thrift + Decorate | Goodwill Thrift HAUL",
         "url": "https://www.youtube.com/watch?v=hQmel9gPUO4",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 92202,
+        "views": 92253,
         "channel": "LaurenManz",
         "query": "amazon furniture finds"
       },
@@ -2427,16 +2392,25 @@
         "url": "https://www.youtube.com/watch?v=CFiBl4JXpNU",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 81074,
+        "views": 81132,
         "channel": "Hannah's Happy Home",
         "query": "home organization ideas"
+      },
+      {
+        "title": "FOOD PREP & PARTY ORGANIZATION IDEAS!!💙 DECORATE WITH ME | DECORATING & HOSTING MOTIVATION",
+        "url": "https://www.youtube.com/watch?v=CFiBl4JXpNU",
+        "published": "2d ago",
+        "age_days": 2.0,
+        "views": 81132,
+        "channel": "Hannah's Happy Home",
+        "query": "amazon organizing hacks"
       },
       {
         "title": "Testing Every Viral Drugstore Product So You Don't Have To....",
         "url": "https://www.youtube.com/watch?v=kT9q6tLkI9g",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 70731,
+        "views": 70815,
         "channel": "Laura Lee",
         "query": "viral amazon products"
       },
@@ -2445,25 +2419,34 @@
         "url": "https://www.youtube.com/watch?v=_jSfVW5T_vQ",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 58480,
+        "views": 58492,
         "channel": "Aimee Michelle",
         "query": "amazon gift ideas home"
+      },
+      {
+        "title": "Apple HomeView 1 Month Later Review: Did Apple Fix It?",
+        "url": "https://www.youtube.com/watch?v=xEfhrhcqIuU",
+        "published": "1d ago",
+        "age_days": 1.0,
+        "views": 57962,
+        "channel": "Shane Whatley",
+        "query": "amazon new arrivals home"
       },
       {
         "title": "Apple HomeView 1 Month Later: Did They Fix It?",
         "url": "https://www.youtube.com/watch?v=xEfhrhcqIuU",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 57847,
+        "views": 57962,
         "channel": "Shane Whatley",
-        "query": "amazon new arrivals home"
+        "query": "tiktok made me buy it home"
       },
       {
         "title": "Apple + LG Smart Home: Worth the Price?",
         "url": "https://www.youtube.com/watch?v=vEwS6Z-6OJM",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 55794,
+        "views": 55857,
         "channel": "Stephen Robles",
         "query": "amazon new arrivals home"
       },
@@ -2472,7 +2455,7 @@
         "url": "https://www.youtube.com/watch?v=wsNsXH09-bs",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 53792,
+        "views": 53874,
         "channel": "Vermax",
         "query": "amazon bedroom decor"
       },
@@ -2481,9 +2464,18 @@
         "url": "https://www.youtube.com/watch?v=JC1DwmUPwT0",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 52471,
+        "views": 52514,
         "channel": "Best deal price 1",
         "query": "amazon new arrivals home"
+      },
+      {
+        "title": "20 Things to Remove for a Clutter-Free Home | Home Decluttering Tips",
+        "url": "https://www.youtube.com/watch?v=MJ51NHNtp8o",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 50578,
+        "channel": "Nurturing The Minds",
+        "query": "home organization ideas"
       },
       {
         "title": "I Tested 10 Amazon Chainsaw Accessories - Watch This First!",
@@ -2499,34 +2491,43 @@
         "url": "https://www.youtube.com/watch?v=6yuAYaBflV0",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 39513,
+        "views": 39539,
         "channel": "This Crazy Life",
         "query": "home organization ideas"
       },
       {
-        "title": "THRIFT AND ANTIQUE SHOP WITH ME || HOLIDAY DECORATING IDEAS AND TIPS || CREATING A COZY CURATED HOME",
-        "url": "https://www.youtube.com/watch?v=dm3vJWUKTCI",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 37027,
-        "channel": "Jenna Pierce",
-        "query": "cozy living room ideas"
+        "title": "New Chapter in Life | Moving to a New Country, New Kitchen Setup & Everything In Between",
+        "url": "https://www.youtube.com/watch?v=QT87HYuiVaw",
+        "published": "18h ago",
+        "age_days": 0.75,
+        "views": 36533,
+        "channel": "Talking Mom",
+        "query": "amazon organizing hacks"
       },
       {
         "title": "SERIOUSLY GENIUS (& affordable) DIY Hacks To Upgrade Your Home | lamps, furniture & more",
         "url": "https://www.youtube.com/watch?v=Rx_vcsGQx-0",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 36233,
+        "views": 36258,
         "channel": "Tales of Maria ",
         "query": "ikea hacks home"
+      },
+      {
+        "title": "Lowe's Holiday Tool Gift Guide: Best Tool Gifts You Need to See",
+        "url": "https://www.youtube.com/watch?v=MfO8nz1wcVA",
+        "published": "2d ago",
+        "age_days": 2.0,
+        "views": 32756,
+        "channel": "DIY Crasher",
+        "query": "amazon gift ideas home"
       },
       {
         "title": "My 100-Year-Old House Was Hiding Another Surprise!",
         "url": "https://www.youtube.com/watch?v=HHjYQ5f6YOg",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 31440,
+        "views": 31448,
         "channel": "Joel Wood",
         "query": "tiktok made me buy it home"
       },
@@ -2535,81 +2536,45 @@
         "url": "https://www.youtube.com/watch?v=Y8gLZNrB6do",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 29340,
+        "views": 29405,
         "channel": "DIY Crasher",
         "query": "amazon gift ideas home"
-      },
-      {
-        "title": "Awkward Space Design Mistakes and How to Fix Them!",
-        "url": "https://www.youtube.com/watch?v=72zF_L_GYJg",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 28834,
-        "channel": "Kiva Brent",
-        "query": "small space hacks"
       },
       {
         "title": "TESTING VIRAL BEAUTY GADGETS... IS THE TIKTOK HYPE REAL?",
         "url": "https://www.youtube.com/watch?v=RgiD-5B2q5Y",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 26703,
+        "views": 26732,
         "channel": "Roxxsaurus",
         "query": "tiktok made me buy it home"
       },
       {
-        "title": "TESTING TIKTOK VIRAL BEAUTY GADGETS! ARE THEY WORTH THE HYPE!?",
+        "title": "TESTING VIRAL BEAUTY GADGETS... IS TIKTOK LYING TO US!?",
         "url": "https://www.youtube.com/watch?v=RgiD-5B2q5Y",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 26703,
+        "views": 26732,
         "channel": "Roxxsaurus",
         "query": "viral amazon products"
-      },
-      {
-        "title": "DECLUTTERING EVERYTHING BEFORE 2027! | DECLUTTER, CLEAN AND ORGANIZE WITH ME",
-        "url": "https://www.youtube.com/watch?v=-v-tEoxC_os",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 24974,
-        "channel": "Aleah Martins",
-        "query": "amazon organizing hacks"
       },
       {
         "title": "Useful Ideas to Organise & Upgrade Your Home | DIY Kitchen Organisers & Home Decor",
         "url": "https://www.youtube.com/watch?v=_DiV9GMKBzE",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 24266,
+        "views": 24281,
         "channel": "Homemaking with Roma",
         "query": "home organization ideas"
-      },
-      {
-        "title": "COZY CHRISTMAS HOME TOUR 2026 | CHRISTMAS DECORATING IDEAS",
-        "url": "https://www.youtube.com/watch?v=oVzXWVyerlA",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 22462,
-        "channel": "Crystal Tara",
-        "query": "cozy living room ideas"
       },
       {
         "title": "HOMELAB TOUR + Upgrades for 2027",
         "url": "https://www.youtube.com/watch?v=Mnq0bSSbwGY",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 21239,
+        "views": 21301,
         "channel": "SpaceRex",
         "query": "amazon home upgrades"
-      },
-      {
-        "title": "An Amazon Haul with NO Gift Ideas!! Just GOOD Stuff!",
-        "url": "https://www.youtube.com/watch?v=f_CNiPM23zE",
-        "published": "15h ago",
-        "age_days": 0.625,
-        "views": 21025,
-        "channel": "Marnie Goldberg",
-        "query": "amazon gift ideas home"
       }
     ],
     "errors": []
