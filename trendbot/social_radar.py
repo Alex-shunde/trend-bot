@@ -83,6 +83,7 @@ buy buys buying bought purchase purchases worth affordable expensive price price
 shop shopping store stores everyone everybody everything anything something wish sooner like unlike
 before after during while until since glowing glow elevate elevated upgrade upgrades reset hosting
 essentials beautiful pretty cute gorgeous stunning collection collections
+don won doesn isn aren wasn weren couldn shouldn wouldn
 """.split())
 
 _STOPWORDS = set(rising_radar.STOPWORDS) | EXTRA_STOPWORDS
@@ -213,8 +214,9 @@ def extract_videos(page_html):
 
 
 def search_url(query):
-    # sp=EgIIAw==：YouTube「本周」筛选（urlencode 会编码成 EgIIAw%3D%3D）
-    return "https://www.youtube.com/results?" + urlencode({"search_query": query, "sp": "EgIIAw=="})
+    # sp=EgIIAw==：YouTube「本周」筛选（urlencode 会编码成 EgIIAw%3D%3D）；gl/hl 偏美国英语区
+    return "https://www.youtube.com/results?" + urlencode(
+        {"search_query": query, "sp": "EgIIAw==", "hl": "en", "gl": "US"})
 
 
 def _http_get(url, timeout=PAGE_TIMEOUT):
@@ -230,17 +232,26 @@ def _http_get(url, timeout=PAGE_TIMEOUT):
 
 
 def _grams(title):
-    words = [w for w in _TOKEN_RE.sub(" ", str(title or "").lower()).split()
-             if len(w) > 1 and not any(ch.isdigit() for ch in w) and w not in _STOPWORDS]
+    """按停用词/数字/短词切段，只在段内拼 1~3 词词组，避免跨过被删词拼出假词组。"""
+    tokens = _TOKEN_RE.sub(" ", str(title or "").lower()).split()
+    segments, cur = [], []
+    for word in tokens:
+        if len(word) <= 1 or any(ch.isdigit() for ch in word) or word in _STOPWORDS:
+            if cur:
+                segments.append(cur)
+                cur = []
+        else:
+            cur.append(word)
+    if cur:
+        segments.append(cur)
     out = set()
-    for size in (1, 2, 3):
-        for idx in range(len(words) - size + 1):
-            gram = words[idx:idx + size]
-            if gram[0] in _STOPWORDS or gram[-1] in _STOPWORDS:
-                continue
-            if size == 1 and len(gram[0]) < 5:
-                continue
-            out.add(" ".join(gram))
+    for seg in segments:
+        for size in (1, 2, 3):
+            for idx in range(len(seg) - size + 1):
+                gram = seg[idx:idx + size]
+                if size == 1 and len(gram[0]) < 5:
+                    continue
+                out.add(" ".join(gram))
     return out
 
 
