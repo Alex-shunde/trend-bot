@@ -384,20 +384,6 @@
     "monthly_volume": 74000
   },
   {
-    "keyword": "Heated eye mask",
-    "source": "Exploding Topics",
-    "site": "US",
-    "type": "长尾",
-    "competition": "",
-    "volume": 33100,
-    "note": "12 个月 +9% · 近 6 个月 -5% · 月搜 33,100 · 更新 2026-12-04",
-    "link": "https://explodingtopics.com/topic/heated-eye-mask",
-    "description": "A heated eye mask is a device designed to provide relief from dry eyes and other eye conditions by applying gentle heat to the eye area. These masks often featu",
-    "growth_12m": 9,
-    "recent_6m": -5,
-    "monthly_volume": 33100
-  },
-  {
     "keyword": "Adhd chair",
     "source": "Exploding Topics",
     "site": "US",
@@ -522,6 +508,20 @@
     "growth_12m": -9,
     "recent_6m": -9,
     "monthly_volume": 301000
+  },
+  {
+    "keyword": "Mold Paint Primer",
+    "source": "Exploding Topics",
+    "site": "US",
+    "type": "长尾",
+    "competition": "",
+    "volume": 4400,
+    "note": "12 个月 -12% · 近 6 个月 -39% · 月搜 4,400 · 更新 2026-12-16",
+    "link": "https://explodingtopics.com/topic/mold-paint-primer",
+    "description": "This is a specialized type of primer used in painting projects to prevent mold and mildew growth on surfaces. It is typically used in areas that are prone to mo",
+    "growth_12m": -12,
+    "recent_6m": -39,
+    "monthly_volume": 4400
   },
   {
     "keyword": "Book nook",

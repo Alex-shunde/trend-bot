@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T12:04:51+0800",
-  "date": "2026-12-18",
+  "generated_at": "2026-12-21T11:03:48+0800",
+  "date": "2026-12-21",
   "counts": {
     "keywords": 197,
-    "news": 60,
+    "news": 57,
     "etsy_regions": 1,
     "tiktok_shop": 19,
     "tiktok_hashtags": 0,
-    "charts": 12
+    "charts": 11
   },
   "keywords_by_source": {
     "Etsy": 20,
@@ -15,10 +15,10 @@
     "Pinterest Predicts 2026": 141
   },
   "news_by_source": {
-    "知无不言": 12,
     "雨果网": 12,
     "亿邦动力": 12,
-    "AMZ123 早报": 10,
+    "知无不言": 12,
+    "AMZ123 早报": 7,
     "AMZ123": 12,
     "Amazon 卖家公告": 1,
     "采集脚本": 1
@@ -49,8 +49,8 @@
     {
       "name": "Amazon 榜单",
       "status": "成功",
-      "count": 360,
-      "note": "12 个榜 × 前 30 名"
+      "count": 330,
+      "note": "畅销榜 · 家居厨房总榜：页面里没有 gridItemRoot（可能是验证码页或结构改版，收到 3781 字符）"
     },
     {
       "name": "Exploding Topics",
@@ -91,14 +91,14 @@
     {
       "name": "AMZ123",
       "status": "成功",
-      "count": 26,
-      "note": "跨境快讯 26 条"
+      "count": 19,
+      "note": "跨境快讯 19 条"
     },
     {
       "name": "知无不言",
       "status": "成功",
       "count": 12,
-      "note": "社区首页 12 条（其中出口美国相关 3 条）"
+      "note": "社区首页 12 条（其中出口美国相关 5 条）"
     },
     {
       "name": "Amazon 卖家公告",
