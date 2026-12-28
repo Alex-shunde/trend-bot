@@ -2,47 +2,73 @@
   {
     "keyword": "bathroom vanity",
     "normalized_keyword": "bathroom vanity",
-    "evidence_count": 13,
+    "evidence_count": 14,
     "evidence_ids": [
+      "3bb93b4bcbffe2763344",
       "07fabb0343a753be538a",
       "92b5623c5e0227de1ee5",
-      "69daa5ef9927fe868ca6",
       "d841d60c3e779f9676fe",
-      "7e62e5905b9d9d3641f0",
+      "69daa5ef9927fe868ca6",
       "d209a40c261e2b5c19d1",
-      "3bb93b4bcbffe2763344",
       "30e8d8a8b38d74e47d62",
-      "494f2dc3434fc5ec8c48",
+      "7e62e5905b9d9d3641f0",
       "c3dc84c85f77ff288d94",
+      "494f2dc3434fc5ec8c48",
       "50b0200839c46d31e3b3",
-      "3753e1e90048a0072d81",
-      "443533143324f8557ee2"
+      "443533143324f8557ee2",
+      "922ac4ab46e5ae59e0c7",
+      "3753e1e90048a0072d81"
     ],
     "urls": [
+      "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=47a6-npFll8",
       "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
       "https://www.youtube.com/watch?v=jRCINnARzzw",
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+      "https://www.youtube.com/watch?v=qscjLD6stuc",
       "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-      "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "https://www.youtube.com/watch?v=KgdWFgrkrs4",
-      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
       "https://www.youtube.com/watch?v=oea8F9oskvE",
+      "https://www.youtube.com/watch?v=BXRmffsRt9Y",
       "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-      "https://www.youtube.com/watch?v=cp6nkroaS_0",
-      "https://www.youtube.com/watch?v=VOI1zzFYBuk"
+      "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+      "https://www.youtube.com/watch?v=-Y_mMg18tFY",
+      "https://www.youtube.com/watch?v=cp6nkroaS_0"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
+      "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
       "How to Build a Bathroom Vanity That Fits the Wall",
-      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+      "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot"
     ],
     "category": "use_case_or_scenario",
-    "count": 13,
+    "count": 14,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "bathroom vanity mirror",
+    "normalized_keyword": "bathroom vanity mirror",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "50b0200839c46d31e3b3",
+      "922ac4ab46e5ae59e0c7"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=7EqU4u5pNTg",
+      "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "examples": [
+      "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
+      "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+    ],
+    "category": "use_case_or_scenario",
+    "count": 2,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
   },
@@ -51,19 +77,19 @@
     "normalized_keyword": "bathroom vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "7e62e5905b9d9d3641f0",
-      "30e8d8a8b38d74e47d62"
+      "30e8d8a8b38d74e47d62",
+      "7e62e5905b9d9d3641f0"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -75,19 +101,19 @@
     "normalized_keyword": "dolton bathroom",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -99,19 +125,19 @@
     "normalized_keyword": "dolton bathroom vanity",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -123,19 +149,19 @@
     "normalized_keyword": "selections dolton",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -147,19 +173,19 @@
     "normalized_keyword": "selections dolton bathroom",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -171,19 +197,19 @@
     "normalized_keyword": "selections dolton bathroom vanity",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "use_case_or_scenario",
     "count": 2,
@@ -195,19 +221,19 @@
     "normalized_keyword": "style selections dolton",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
@@ -219,21 +245,45 @@
     "normalized_keyword": "style selections dolton bathroom",
     "evidence_count": 2,
     "evidence_ids": [
-      "69daa5ef9927fe868ca6",
-      "d841d60c3e779f9676fe"
+      "d841d60c3e779f9676fe",
+      "69daa5ef9927fe868ca6"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=qscjLD6stuc",
-      "https://www.youtube.com/watch?v=jRCINnARzzw"
+      "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "https://www.youtube.com/watch?v=qscjLD6stuc"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
-      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+      "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
     ],
     "category": "use_case_or_scenario",
+    "count": 2,
+    "platform_count": 1,
+    "signal_strength": "repeated_evidence"
+  },
+  {
+    "keyword": "vanity mirror",
+    "normalized_keyword": "vanity mirror",
+    "evidence_count": 2,
+    "evidence_ids": [
+      "50b0200839c46d31e3b3",
+      "922ac4ab46e5ae59e0c7"
+    ],
+    "urls": [
+      "https://www.youtube.com/watch?v=7EqU4u5pNTg",
+      "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+    ],
+    "platforms": [
+      "youtube"
+    ],
+    "examples": [
+      "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
+      "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+    ],
+    "category": "product_or_need_phrase",
     "count": 2,
     "platform_count": 1,
     "signal_strength": "repeated_evidence"
@@ -243,19 +293,19 @@
     "normalized_keyword": "vanity sizes",
     "evidence_count": 2,
     "evidence_ids": [
-      "7e62e5905b9d9d3641f0",
-      "30e8d8a8b38d74e47d62"
+      "30e8d8a8b38d74e47d62",
+      "7e62e5905b9d9d3641f0"
     ],
     "urls": [
-      "https://www.youtube.com/watch?v=SsFG5xW5yu4",
-      "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+      "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "https://www.youtube.com/watch?v=SsFG5xW5yu4"
     ],
     "platforms": [
       "youtube"
     ],
     "examples": [
-      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
-      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+      "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s"
     ],
     "category": "product_or_need_phrase",
     "count": 2,
