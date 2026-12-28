@@ -80,22 +80,34 @@ def parse_bing(text):
     return [term for term in (_clean_term(x) for x in data[1]) if term]
 
 
-def parse_google_trends(text):
-    """Parse Google's public autocomplete response, including its anti-XSSI prefix."""
+def _google_trends_default(text):
+    """Decode the public autocomplete payload after removing Google's anti-XSSI prefix."""
     if not text:
-        return []
+        return {}
     body = str(text).lstrip()
     if body.startswith(")]}'"):
         body = body[4:].lstrip(" \\t\\r\\n,")
     try:
         data = json.loads(body)
     except (TypeError, ValueError):
-        return []
-    default = data.get("default") or {}
+        return {}
+    return data.get("default") or {}
+
+
+def parse_google_trends(text):
+    """Return related search queries only; topics are kept in a separate field."""
+    default = _google_trends_default(text)
     values = []
     for item in (default.get("queries") or []):
         if isinstance(item, dict):
             values.append(item.get("query") or item.get("name"))
+    return [term for term in (_clean_term(x) for x in values) if term]
+
+
+def parse_google_trends_topics(text):
+    """Return Google Trends topic/entity suggestions separately from search queries."""
+    default = _google_trends_default(text)
+    values = []
     for item in (default.get("topics") or []):
         if isinstance(item, dict):
             values.append(item.get("title"))
@@ -167,11 +179,15 @@ def collect_google_trends(session, keyword, timeout=10):
         response = session.get(_url_for("google_trends", prefix), timeout=timeout,
                                headers={"accept": "application/json,text/plain,*/*"})
         response.raise_for_status()
-        terms = parse_google_trends(getattr(response, "text", ""))
-        provider["status"] = "成功" if terms else "无结果"
+        body = getattr(response, "text", "")
+        terms = parse_google_trends(body)
+        topics = parse_google_trends_topics(body)
+        provider["status"] = "成功" if (terms or topics) else "无结果"
         provider["count"] = len(terms)
-        if not terms:
-            provider["error"] = "Google Trends autocomplete returned no related queries"
+        provider["topic_count"] = len(topics)
+        provider["topics"] = topics
+        if not terms and not topics:
+            provider["error"] = "Google Trends autocomplete returned no related queries or topics"
         return terms, provider
     except Exception as exc:
         provider["error"] = "{}: {}".format(type(exc).__name__, str(exc)[:120])
