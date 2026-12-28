@@ -86,7 +86,7 @@ def parse_google_trends(text):
         return []
     body = str(text).lstrip()
     if body.startswith(")]}'"):
-        body = body.split("\n", 1)[1] if "\n" in body else body[4:]
+        body = body[4:].lstrip(" \\t\\r\\n,")
     try:
         data = json.loads(body)
     except (TypeError, ValueError):
