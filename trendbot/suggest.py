@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""搜索下拉词采集：Amazon / eBay / Bing 三个公开的搜索建议接口。
+"""搜索意图词采集：Amazon / eBay / Bing 搜索建议 + Google Trends 相关查询（免费公开入口）。
 
 为什么单独做这一层：
   · 下拉词是用户在搜索框里**亲手敲进去**的词，比榜单、比帖子都更靠前——
@@ -29,6 +29,7 @@ AMAZON_URL = ("https://completion.amazon.com/api/2017/suggestions"
               "?mid=ATVPDKIKX0DER&alias=aps&prefix={prefix}")
 EBAY_URL = "https://autosug.ebay.com/autosug?kwd={prefix}&sId=0&fmt=json"
 BING_URL = "https://api.bing.com/osjson.aspx?query={prefix}"
+GOOGLE_TRENDS_URL = "https://trends.google.com/trends/api/autocomplete/{prefix}?hl=en-US&tz=360"
 
 
 def _clean_term(value):
@@ -79,16 +80,41 @@ def parse_bing(text):
     return [term for term in (_clean_term(x) for x in data[1]) if term]
 
 
+def parse_google_trends(text):
+    """Parse Google's public autocomplete response, including its anti-XSSI prefix."""
+    if not text:
+        return []
+    body = str(text).lstrip()
+    if body.startswith(")]}'"):
+        body = body.split("\n", 1)[1] if "\n" in body else body[4:]
+    try:
+        data = json.loads(body)
+    except (TypeError, ValueError):
+        return []
+    default = data.get("default") or {}
+    values = []
+    for item in (default.get("queries") or []):
+        if isinstance(item, dict):
+            values.append(item.get("query") or item.get("name"))
+    for item in (default.get("topics") or []):
+        if isinstance(item, dict):
+            values.append(item.get("title"))
+    return [term for term in (_clean_term(x) for x in values) if term]
+
+
 def _url_for(provider_key, prefix):
     encoded = quote_plus(prefix)
     if provider_key == "amazon":
         return AMAZON_URL.format(prefix=encoded)
     if provider_key == "ebay":
         return EBAY_URL.format(prefix=encoded)
+    if provider_key == "google_trends":
+        return GOOGLE_TRENDS_URL.format(prefix=encoded)
     return BING_URL.format(prefix=encoded)
 
 
-PARSERS = {"amazon": parse_amazon, "ebay": parse_ebay, "bing": parse_bing}
+PARSERS = {"amazon": parse_amazon, "ebay": parse_ebay, "bing": parse_bing,
+           "google_trends": parse_google_trends}
 
 
 def _fetch_terms(session, provider_key, prefix, timeout=10, attempts=2):
@@ -127,6 +153,29 @@ def _fetch_terms(session, provider_key, prefix, timeout=10, attempts=2):
             break  # 4xx 明确不可重试，直接返回
         time.sleep(1.2)
     return [], last
+
+
+def collect_google_trends(session, keyword, timeout=10):
+    """One keyless Google Trends autocomplete request; failure never blocks the task."""
+    prefix = _clean_term(keyword)
+    provider = {"key": "google_trends", "label": "Google Trends 相关查询",
+                "status": "失败", "count": 0, "error": "", "prefix": prefix, "depth": "related"}
+    if not prefix:
+        provider["error"] = "keyword is required"
+        return [], provider
+    try:
+        response = session.get(_url_for("google_trends", prefix), timeout=timeout,
+                               headers={"accept": "application/json,text/plain,*/*"})
+        response.raise_for_status()
+        terms = parse_google_trends(getattr(response, "text", ""))
+        provider["status"] = "成功" if terms else "无结果"
+        provider["count"] = len(terms)
+        if not terms:
+            provider["error"] = "Google Trends autocomplete returned no related queries"
+        return terms, provider
+    except Exception as exc:
+        provider["error"] = "{}: {}".format(type(exc).__name__, str(exc)[:120])
+        return [], provider
 
 
 def collect(session, keyword, expand=True, timeout=10, max_sub_expansions=2,
@@ -213,10 +262,11 @@ def collect(session, keyword, expand=True, timeout=10, max_sub_expansions=2,
         "generated_at": generated_at,
         "count": len(rows),
         "cross_platform_count": sum(1 for item in rows if item["provider_count"] >= 2),
+        "cross_source_count": sum(1 for item in rows if item["provider_count"] >= 2),
         "providers": provider_stats,
         "terms": rows,
         "seconds": round(time.time() - started, 1),
         "method": ("Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；"
-                   "逐平台保留原始排名，跨平台同词按出现平台数排序。下拉词只反映搜索意图，"
+                   "逐来源保留原始排名，跨来源同词按出现来源数排序。下拉词只反映搜索意图，"
                    "不代表实际销量或搜索量级。"),
     }
