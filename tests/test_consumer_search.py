@@ -458,7 +458,7 @@ class GoogleTrendsAutocompleteTests(unittest.TestCase):
             "queries": [{"query": "small bathroom storage"}, {"query": "bathroom vanity ideas"}],
             "topics": [{"title": "Bathroom"}],
         }}
-        body = ")]}'\\n" + json.dumps(payload)
+        body = ")]}'\n" + json.dumps(payload)
         self.assertEqual(
             suggest.parse_google_trends(body),
             ["small bathroom storage", "bathroom vanity ideas", "Bathroom"],
@@ -467,7 +467,7 @@ class GoogleTrendsAutocompleteTests(unittest.TestCase):
     def test_google_trends_collector_is_free_and_non_fatal(self):
         from trendbot import suggest
         payload = {"default": {"queries": [{"query": "bathroom vanity ideas"}], "topics": []}}
-        session = FakeSession([FakeResponse(b")]}'\\n" + json.dumps(payload).encode())])
+        session = FakeSession([FakeResponse(b")]}'\n" + json.dumps(payload).encode())])
         terms, provider = suggest.collect_google_trends(session, "bathroom vanity")
         self.assertEqual(terms, ["bathroom vanity ideas"])
         self.assertEqual(provider["status"], "成功")
