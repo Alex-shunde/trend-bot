@@ -2,14 +2,6 @@ name: consumer-demand-search
 
 # 按工作台提交的关键词执行一次性搜索；不做每日自动抓取。
 on:
-  push:
-    paths:
-      - "search_consumer_task.py"
-      - ".github/workflows/consumer-demand.yml"
-      - "tests/test_consumer_search.py"
-      - "trendbot/suggest.py"
-      - "trendbot/consumer_trends.py"
-      - "tests/test_consumer_trends.py"
   workflow_dispatch:
     inputs:
       keyword:
@@ -89,7 +81,7 @@ jobs:
                   if git push origin HEAD:main; then exit 0; fi
                 else
                   # Keep this run's complete outputs when concurrent main runs collide.
-                  for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json; do
+                  for f in output/consumer/latest_task.json output/workbench/latest_consumer_keywords.json output/workbench/latest_search_demand.json output/workbench/latest_consumer_trends.json output/consumer/trend_history/*.json; do
                     if git checkout --theirs -- "$f" 2>/dev/null; then git add "$f"; fi
                   done
                   if ! GIT_EDITOR=true git rebase --continue; then git rebase --abort || true; fi
