@@ -266,7 +266,7 @@ def collect(session, keyword, expand=True, timeout=10, max_sub_expansions=2,
         "providers": provider_stats,
         "terms": rows,
         "seconds": round(time.time() - started, 1),
-        "method": ("Amazon completion / eBay autosug / Bing osjson 三个公开搜索建议接口；"
+        "method": ("Amazon completion / eBay autosug / Bing osjson 搜索建议 + Google Trends 公开 autocomplete 相关查询；"
                    "逐来源保留原始排名，跨来源同词按出现来源数排序。下拉词只反映搜索意图，"
                    "不代表实际销量或搜索量级。"),
     }
