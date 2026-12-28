@@ -1288,6 +1288,7 @@ def run() -> dict:
             search_demand = suggest_channel.collect(session, keyword)
             google_terms, google_provider = suggest_channel.collect_google_trends(session, keyword)
             search_demand.setdefault("providers", []).append(google_provider)
+            search_demand["google_trends_topics"] = google_provider.get("topics", [])
             by_term = {str(row.get("term", "")).casefold(): row for row in search_demand.get("terms", [])}
             for term in google_terms:
                 key = term.casefold()
