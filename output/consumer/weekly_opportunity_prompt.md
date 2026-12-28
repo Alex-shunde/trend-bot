@@ -1,4 +1,4 @@
-# Consumer Demand Radar — 2026-W51
+# Consumer Demand Radar — 2026-W52
 
 本周收集到 0 条公开内容。请严格基于以下原始证据分析。
 

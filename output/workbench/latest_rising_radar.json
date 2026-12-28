@@ -1,129 +1,187 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T11:03:50+0800",
-  "current_updated": "2026-12-21 11:03",
-  "previous_updated": "2026-12-15 11:15",
-  "previous_date": "20261215",
-  "gap_days": 5,
+  "generated_at": "2026-12-28T09:38:18+0800",
+  "current_updated": "2026-12-28 09:38",
+  "previous_updated": "2026-12-21 11:03",
+  "previous_date": "20261221",
+  "gap_days": 6,
   "compared": true,
   "summary": {
-    "boards_compared": 11,
-    "new_entries": 82,
-    "risers": 38,
+    "boards_compared": 12,
+    "new_entries": 96,
+    "risers": 41,
     "rising_keywords": 40
   },
   "boards": [
+    {
+      "key": "bestsellers_home",
+      "name": "畅销榜 · 家居厨房总榜",
+      "kind": "bestsellers",
+      "new": [
+        {
+          "rank": 1,
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+          "asin": "B0CP9Z56SW",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "211,687",
+          "url": "https://www.amazon.com/dp/B0CP9Z56SW"
+        },
+        {
+          "rank": 2,
+          "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-fre",
+          "asin": "B0H4WB5B3G",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "23,316",
+          "url": "https://www.amazon.com/dp/B0H4WB5B3G"
+        },
+        {
+          "rank": 3,
+          "title": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
+          "asin": "B0BQR2BQYZ",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "47,341",
+          "url": "https://www.amazon.com/dp/B0BQR2BQYZ"
+        },
+        {
+          "rank": 4,
+          "title": "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterproof Zippered Bag with Carry Handles - Protects Artificial Trees from Dust, Insects and Moisture - D",
+          "asin": "B00Q98YPBM",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "44,858",
+          "url": "https://www.amazon.com/dp/B00Q98YPBM"
+        },
+        {
+          "rank": 5,
+          "title": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
+          "asin": "B00FXNABPI",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "241,814",
+          "url": "https://www.amazon.com/dp/B00FXNABPI"
+        },
+        {
+          "rank": 6,
+          "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Bed Sheet Set, Wrinkle Resistant with 14-Inch Deep Pockets, Queen, Black, Solid",
+          "asin": "B06X9PS779",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "19,861",
+          "url": "https://www.amazon.com/dp/B06X9PS779"
+        },
+        {
+          "rank": 7,
+          "title": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free S",
+          "asin": "B01M16WBW1",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "469,329",
+          "url": "https://www.amazon.com/dp/B01M16WBW1"
+        },
+        {
+          "rank": 8,
+          "title": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifier for Home Baby Nursery & Plants, Auto Shut-off",
+          "asin": "B0C2C9NHZW",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "61,219",
+          "url": "https://www.amazon.com/dp/B0C2C9NHZW"
+        }
+      ],
+      "risers": []
+    },
     {
       "key": "new-releases_home",
       "name": "新品榜 · 家居厨房总榜",
       "kind": "new-releases",
       "new": [
         {
-          "rank": 1,
-          "title": "Hat Organizer for Baseball Cap 2Pack, Hold up to 20 Hat Adhensive for Wall | Hat Rack Hanger Display for Door Closet, Cap Organizer Storage Multilayer Adhesive or Screw Mount, Spac",
-          "asin": "B0DHCTWWRG",
+          "rank": 4,
+          "title": "2027 Heated Shawl Wraps For Women,Zip Up USB Wearable Warm Heating Blanket | Zip Up Portable USB Heated Blanket Shawl,Home Outdoor Office Use Electric Cape For Winter,Christmas Hol",
+          "asin": "B0HVNR7HM2",
           "price": "",
-          "rating": "4.1",
-          "reviews": "5,504",
-          "url": "https://www.amazon.com/dp/B0DHCTWWRG"
+          "rating": "5.0",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HVNR7HM2"
         },
         {
-          "rank": 3,
-          "title": "Alpha Grillers Meat Thermometer Digital Stocking Stuffers Gifts for Men Dad | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof (IP67), Pre-Calibrated & R",
-          "asin": "B0F6F4W5JW",
+          "rank": 5,
+          "title": "2 Pack Square Cake Pans, Baking Pans for Cakes, Brownies and Lasagna, Medium, Black lid",
+          "asin": "B0HHYQP52B",
           "price": "",
-          "rating": "4.7",
-          "reviews": "1,504",
-          "url": "https://www.amazon.com/dp/B0F6F4W5JW"
+          "rating": "3.6",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HHYQP52B"
         },
         {
           "rank": 6,
-          "title": "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/8H Auto-Off 10 Heat Levels Overheat Protection Flannel Sherpa,for Cold AC ",
-          "asin": "B0HN5CWMY1",
+          "title": "Lisa Frank x Kitsch Satin Pillowcase with Zipper – Zoomer™ & Zorbit™ | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine ",
+          "asin": "B0HFTDPF8N",
           "price": "",
-          "rating": "4.4",
-          "reviews": "35",
-          "url": "https://www.amazon.com/dp/B0HN5CWMY1"
+          "rating": "4.8",
+          "reviews": "5,222",
+          "url": "https://www.amazon.com/dp/B0HFTDPF8N"
         },
         {
           "rank": 7,
-          "title": "Ninja Pod and Grounds Coffee Maker, Amazon Exclusive Bone & Champagne | Brews, Compact Design, Built-in Milk Frother, 56 Ounces Reservoir, 6 Ounces Cup to 24 Ounces Mug Sizes, ",
-          "asin": "B0H8B9F9MT",
+          "title": "Herb Scissors with 5 Thickened Sharp Blades for Chives, Parsley and Basil,1 | Five Parallel Stainless Steel Blades, Multiple Cuts per Snip, Easy-Grip Loops, Riveted Joint, Blade Co",
+          "asin": "B0HV7ZQQ8M",
           "price": "",
-          "rating": "4.3",
-          "reviews": "11,643",
-          "url": "https://www.amazon.com/dp/B0H8B9F9MT"
+          "rating": "5.0",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HV7ZQQ8M"
         },
         {
           "rank": 8,
-          "title": "Heated Blanket Electric Throw, 50\"x60\" Soft Flannel Heating Blanket with 8 Hours Auto Off 10 Fast Heating Levels Machine Washable Sherpa Heated Throw Blanket with Overhea",
-          "asin": "B0HV89485D",
+          "title": "YFXCVSL Storage Bins with Lid - 4 Tier 23.1qt Plastic Stackable Storage Bin | Closet Organizers Box for Bedroom, Living Room, 23 QT Folding Box with Magnetic door",
+          "asin": "B0HMVWJF3S",
           "price": "",
-          "rating": "4.2",
-          "reviews": "1,324",
-          "url": "https://www.amazon.com/dp/B0HV89485D"
+          "rating": "4.4",
+          "reviews": "8,029",
+          "url": "https://www.amazon.com/dp/B0HMVWJF3S"
         },
         {
           "rank": 9,
-          "title": "Babys First Christmas Ornament 2026 Boy Girl - Baby's First Christmas Frame | Wooden, 3.5x3.5 Inches, Baby's First Christmas Keepsake, Photo Ornament for Boy, Girl",
-          "asin": "B0HL8K94MP",
+          "title": "PGVCWL Heated Blanket 50\"x60\",Electric Blanket with Preheat Function,Gray | Flannel Heated Throw Blanket,Adjustable Heat Levels,Auto Shut-Off,Machine Washable,ETL Certifi",
+          "asin": "B0HMH3WFWT",
           "price": "",
-          "rating": "4.2",
-          "reviews": "97",
-          "url": "https://www.amazon.com/dp/B0HL8K94MP"
+          "rating": "4.4",
+          "reviews": "302",
+          "url": "https://www.amazon.com/dp/B0HMH3WFWT"
         },
         {
-          "rank": 15,
-          "title": "EUIRIO 24 Piece Black Silverware Set with Steak Knives Stainless Steel Black Flatware Set for 4 Cutlery Utensil Sets Includes Knife Spoon and Fork Mirror Polished Dishwasher Safe f",
-          "asin": "B0H82ZS8ZW",
+          "rank": 11,
+          "title": "5-Piece Stainless Steel Food Storage Containers with Lids, 135 oz Stackable Round Lunch Bowls for Meal Prep, Office, Dorm, Refrigerator and Pantry, Assorted Color Lids",
+          "asin": "B0HSQNR7FY",
           "price": "",
-          "rating": "4.6",
-          "reviews": "723",
-          "url": "https://www.amazon.com/dp/B0H82ZS8ZW"
+          "rating": "",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HSQNR7FY"
         },
         {
-          "rank": 16,
-          "title": "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boys & Girls, Watching, Reading & Playing, Removable Washable Cover, Green Dino",
-          "asin": "B0DPJWHHM8",
+          "rank": 12,
+          "title": "Shark Navigator 2-in-1 Robot Vacuum & Mop, AVA111S1 | 2-in-1 Vacuum & Mop, 4X Stronger Pickup, 2X Stain Cleaning, SmartPath Nav, Matrix Clean, 30-Day Self-Empty Base, Floor",
+          "asin": "B0GW11SK19",
           "price": "",
-          "rating": "4.6",
-          "reviews": "1,032",
-          "url": "https://www.amazon.com/dp/B0DPJWHHM8"
+          "rating": "4.4",
+          "reviews": "3,875",
+          "url": "https://www.amazon.com/dp/B0GW11SK19"
         }
       ],
       "risers": [
         {
-          "rank": 14,
-          "title": "Stapava 30 Piece Silverware Set for 6, Food-Grade Stainless Steel Flatware Set Mirror Polished Cutlery Utensil Sets Include Dinner Knives Spoons and Forks Set Dishwasher Safe for H",
-          "asin": "B0HKMQBFWY",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "2,385",
-          "url": "https://www.amazon.com/dp/B0HKMQBFWY",
-          "prev_rank": 28,
-          "delta": 14
-        },
-        {
-          "rank": 10,
-          "title": "49ers Gifts for Women / Men - Smells like a 49ers Win Candle, USA Made | Inspired by Scent of 49ers Sandalwood & Coconut Soy Candle, 50Hour Clean Burn, Football Themed Merch/Ge",
-          "asin": "B0HGNKNC5V",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "87",
-          "url": "https://www.amazon.com/dp/B0HGNKNC5V",
-          "prev_rank": 19,
-          "delta": 9
-        },
-        {
-          "rank": 12,
+          "rank": 3,
           "title": "BugMD Vamoose! Pro Mouse and Rat Repellent Pouches, Mineral Pumice | No Corn or Grain Fill, Nothing for Mice to Eat - Rodent Deterrent for Car Engine, RV, Garage, Attic, Pantry - 4",
           "asin": "B0H81WQBHR",
           "price": "",
           "rating": "3.9",
-          "reviews": "5,361",
+          "reviews": "5,463",
           "url": "https://www.amazon.com/dp/B0H81WQBHR",
-          "prev_rank": 17,
-          "delta": 5
+          "prev_rank": 12,
+          "delta": 9
         }
       ]
     },
@@ -133,84 +191,100 @@
       "kind": "bestsellers",
       "new": [
         {
-          "rank": 7,
-          "title": "N-GEN GAMING Gaming Chair, Lumbar Support with Breathable Fabric, Black | Ergonomic Design with Linkage Armrests, Adjustable Height and High-Density Foam, Comfort for Adults and Ev",
-          "asin": "B0FHQ53C14",
+          "rank": 12,
+          "title": "6 Packs Large Toy Storage Bags with Labels Reusable Clear Toy Organizer | Transparent PVC, Sturdy Zipper, Waterproof Organizer Bags for Building Blocks, Puzzle, Board Games Travel ",
+          "asin": "B0CN2DCP5J",
           "price": "",
-          "rating": "4.4",
-          "reviews": "640",
-          "url": "https://www.amazon.com/dp/B0FHQ53C14"
+          "rating": "4.6",
+          "reviews": "1,399",
+          "url": "https://www.amazon.com/dp/B0CN2DCP5J"
         },
         {
-          "rank": 21,
-          "title": "Best Choice Products 360° Swivel Gaming Floor Chair Rocker - Black/Blue | Floor Chair with Back Support, Armrest Handles & Adjustable Foldable Backrest for Reading, TV & Vi",
-          "asin": "B08FCSNPV3",
+          "rank": 15,
+          "title": "Large Stuffed Animal Storage Hammock 1 Pack | Holds 12 lbs | Corner Stuffed Animal Organizer | Plushie Net for Stuffed Animals | Stuffy Storage, Cute Bedroom, Room Decor | White | ",
+          "asin": "B01CO8HI1O",
           "price": "",
-          "rating": "4.3",
-          "reviews": "11,320",
-          "url": "https://www.amazon.com/dp/B08FCSNPV3"
+          "rating": "4.6",
+          "reviews": "48,834",
+          "url": "https://www.amazon.com/dp/B01CO8HI1O"
         },
         {
-          "rank": 26,
-          "title": "Zinus 6 Inch Twin Green Tea Memory Foam Mattress, Medium Firm Feel | Pressure-Relieving Comfort & Full-Body Support, Naturally Fresh, CertiPUR-US & OEKO-TEX Certified Safe ",
-          "asin": "B0CKYZCVXK",
+          "rank": 16,
+          "title": "Tesuko 6 Pack Clear Toy Storage Bag with Name Tag& Manual Pocket, Waterproof Transparent PVC Toy Organizer Case for Lego Bricks, Board Games, Building Blocks, Puzzles (Large Ca",
+          "asin": "B0D9JGFW7R",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "754",
+          "url": "https://www.amazon.com/dp/B0D9JGFW7R"
+        },
+        {
+          "rank": 20,
+          "title": "Furinno PASIR 3-Tier Book Shelf, Plain White | 9.7 x 23.7 x 31.5, Storage Shelves, Bookshelf, Bookcase, for Living Room, Bedroom, Home Office",
+          "asin": "B08XX3XYBB",
           "price": "",
           "rating": "4.3",
-          "reviews": "20,759",
-          "url": "https://www.amazon.com/dp/B0CKYZCVXK"
+          "reviews": "37,323",
+          "url": "https://www.amazon.com/dp/B08XX3XYBB"
+        },
+        {
+          "rank": 24,
+          "title": "Mounting Dream Tilting TV Wall Mount for Most 37-90 Inch TVs up to 132lbs | Low Profile TV Mount Fits 16\", 18\", 24\" Studs, Max VESA 600x400mm, Wall Mount TV Bracket ",
+          "asin": "B00NKYYMAW",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "121,368",
+          "url": "https://www.amazon.com/dp/B00NKYYMAW"
+        },
+        {
+          "rank": 25,
+          "title": "monTEK Full Motion Small TV Wall Mount for 13-43 Inch TVs up to 44 lb | ±90° Swivel, +5°/-15° Tilt, Landscape/Portrait Rotation, Extends 14.6 in, 4X Load Tested, VESA 200x200 mm, S",
+          "asin": "B0D6GGF9M4",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "2,638",
+          "url": "https://www.amazon.com/dp/B0D6GGF9M4"
         },
         {
           "rank": 27,
-          "title": "DEIOVWXS Makeup Mirror, Rechargeable Vanity Mirror with 3 Lights, 1X/10X | Adjustable Brightness, 3000mAh, Double-Sided, Gift for Mom, Women, Wife, Girls, Dorm Room Essential",
-          "asin": "B0BCPYMBNK",
+          "title": "UVIAHOMI 20-30 Pairs Over the Door Shoe Organizer with Side Mesh Pockets | Black 10-Tier Hanging Shoe Storage for Closet, Breathable Door Shoe Rack Holds Sneakers, Boots, Heels &am",
+          "asin": "B0GYFC6H1H",
           "price": "",
-          "rating": "4.3",
-          "reviews": "9,544",
-          "url": "https://www.amazon.com/dp/B0BCPYMBNK"
+          "rating": "4.6",
+          "reviews": "325",
+          "url": "https://www.amazon.com/dp/B0GYFC6H1H"
         },
         {
-          "rank": 30,
-          "title": "Travel Makeup Mirror with Lights, 1X/30X Double-Sided Magnifying Mirror | Velmelle Foldable Lighted Makeup Mirror with 2000mAh Rechargeable, 3 Lighting Modes, Dimmable Touch Screen",
-          "asin": "B0HJ958TZ5",
+          "rank": 28,
+          "title": "Furinno JUST Toolless 3-Tier Side Table, Open Shelf, Columbia Walnut | Soft-Corner, End Table, Night Stand, Bedside Table, for Living Room, Bedroom, Bathroom",
+          "asin": "B07FKX3H1H",
           "price": "",
-          "rating": "4.4",
-          "reviews": "334",
-          "url": "https://www.amazon.com/dp/B0HJ958TZ5"
+          "rating": "4.5",
+          "reviews": "73,203",
+          "url": "https://www.amazon.com/dp/B07FKX3H1H"
         }
       ],
       "risers": [
         {
-          "rank": 5,
-          "title": "Amazon Basics Full Motion Articulating TV Wall Mount, with Swivel and Tilt, for 26\" to 55\" TVs and Flat Panels up to 80 Lbs, VESA Compatible, Single Stud, Black",
-          "asin": "B01KBEOL5E",
+          "rank": 19,
+          "title": "IWORKBOARD 50 55 65 inch Full Motion TV Wall Mount for 32-70 inch TV Bracket,Dual articulating Arms Mount, Tilt Swivel Extension Level, Max VESA 400x400mm, 16\" Studs, 110 lbs,",
+          "asin": "B0DBHTMLQ6",
           "price": "",
           "rating": "4.6",
-          "reviews": "62,467",
-          "url": "https://www.amazon.com/dp/B01KBEOL5E",
-          "prev_rank": 12,
-          "delta": 7
+          "reviews": "3,612",
+          "url": "https://www.amazon.com/dp/B0DBHTMLQ6",
+          "prev_rank": 29,
+          "delta": 10
         },
         {
-          "rank": 23,
-          "title": "Foldable Plastic Step Stool, 9 Inch, Built-in Carry Handle, Black, Pack 1 | Textured Surface and Rubber feet Enhance Grip and Stability, While the 300 lbs Capacity Offers Reliable ",
-          "asin": "B071JB9SC8",
+          "rank": 9,
+          "title": "Furinno LUDER Book Shelf, 5-Tier Bookshelf, Bookcase with Open Shelves, 9.4 x 15.8 x 52, Easy Assembly, for Living Room, Bedroom, Home Office, White",
+          "asin": "B074NHT1SM",
           "price": "",
-          "rating": "4.7",
-          "reviews": "31,009",
-          "url": "https://www.amazon.com/dp/B071JB9SC8",
-          "prev_rank": 30,
-          "delta": 7
-        },
-        {
-          "rank": 18,
-          "title": "6 Feet Foldable Table with Built in Handle & Steel Legs | 6FT Heavy Duty Folding Portable | Perfect for Party, Dining, Wedding, Events, Picnic Indoor, Outdoor, Camping, Utility",
-          "asin": "B0D8K66FZJ",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "5,173",
-          "url": "https://www.amazon.com/dp/B0D8K66FZJ",
-          "prev_rank": 23,
-          "delta": 5
+          "rating": "4.3",
+          "reviews": "103,239",
+          "url": "https://www.amazon.com/dp/B074NHT1SM",
+          "prev_rank": 15,
+          "delta": 6
         }
       ]
     },
@@ -221,110 +295,165 @@
       "new": [
         {
           "rank": 1,
-          "title": "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boys & Girls, Watching, Reading & Playing, Removable Washable Cover, Green Dino",
-          "asin": "B0DPJWHHM8",
+          "title": "Garvee Shoe Cabinet with 4 Flip Drawers, Wooden Shoe Organizer Cabinet with Adjustable Shelf, Shoe Storage for Entryway, Hidden Shoe Cabinet for Hallway, Living Room",
+          "asin": "B0HPSBMLXL",
           "price": "",
-          "rating": "4.6",
-          "reviews": "1,032",
-          "url": "https://www.amazon.com/dp/B0DPJWHHM8"
-        },
-        {
-          "rank": 2,
-          "title": "Video Gaming Chair for Adults with Footrest, Ergonomic Computer Chair,Black | 21-Inch Wide Seat, 330 lb Heavy Duty Load Capacity, Headrest, Adjustable Height, Reclining Backrest fo",
-          "asin": "B0HRY9XJ4P",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "204",
-          "url": "https://www.amazon.com/dp/B0HRY9XJ4P"
-        },
-        {
-          "rank": 4,
-          "title": "NEO CHAIR Office Desk Chair with Lumbar Support, Flip-Up Arms, Black | Ergonomic Mid Back with Cushioned Comfort, Diamond-Stitched Finish, Space-Saving Chair for Work, Study, and E",
-          "asin": "B0HP9PHXCV",
-          "price": "",
-          "rating": "4.8",
+          "rating": "1.0",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HP9PHXCV"
+          "url": "https://www.amazon.com/dp/B0HPSBMLXL"
         },
         {
           "rank": 5,
-          "title": "Fluffy Bean Bag Chair for Kids, 2.5FT Round Memory Foam Filled Bean Bag for Teens & Kids, Ultra Soft Faux Fur Fabric Bean Bag Chairs for Playroom, Living Room, Bedroom, Lavende",
-          "asin": "B0FG8CVDYQ",
+          "title": "Huuger 78.7\" Console Table with Outlets, 22.8\"-33.3\" Height Adjustable | Behind Couch Table with 2 Power Stations & USB-C Ports, Extra Long Sofa Table, Slim Entr",
+          "asin": "B0HGX92MD4",
           "price": "",
-          "rating": "4.3",
-          "reviews": "1,179",
-          "url": "https://www.amazon.com/dp/B0FG8CVDYQ"
+          "rating": "4.4",
+          "reviews": "134",
+          "url": "https://www.amazon.com/dp/B0HGX92MD4"
+        },
+        {
+          "rank": 6,
+          "title": "DUMOS 5-Tier Bookshelf, Tall Bookcase, Book Shelf Storage Organizer | Tall Display Shelves in Living Room/Home/Office, Storage Organizer for CDs/Books/Movies, Rustic Brown",
+          "asin": "B0HLKNYD9B",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "2,005",
+          "url": "https://www.amazon.com/dp/B0HLKNYD9B"
         },
         {
           "rank": 7,
-          "title": "NEO CHAIR Vanity Chair with Wheels, Small Desk Seat Armless, Blush Pink | Soft Fleece Fabric with Supportive Curved Back, 360° Swivel, Cozy Comfort for Makeup, Computer, Office or ",
-          "asin": "B0HNR6X2FJ",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "162",
-          "url": "https://www.amazon.com/dp/B0HNR6X2FJ"
-        },
-        {
-          "rank": 11,
-          "title": "NewMolly Queen Size Mattress,10 Inch Gel Memory Foam Mattress,Medium Firm | Pressure Relief, Comfort Support, Bed in a Box, CertiPUR-US Certified Foam Mattress for Bedroom, Removab",
-          "asin": "B0HQHXTPZT",
-          "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HQHXTPZT"
-        },
-        {
-          "rank": 12,
-          "title": "N-GEN GAMING Big and Tall Gaming Chair, Reclining Video Game Chairs, Black | Comfortable Office Desk Chair with Lumbar Support and Wide Seat, Ergonomic Computer Gaming Chairs for A",
-          "asin": "B0HPPFP3WQ",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "210",
-          "url": "https://www.amazon.com/dp/B0HPPFP3WQ"
-        },
-        {
-          "rank": 18,
-          "title": "Haewon Vanity Desk with LED Mirror, Storage Chair, White Makeup Vanity Set | Built-in Charging Station, 9 Light Bulbs, 3 Lighting Modes, 4 Drawers for Bedroom",
-          "asin": "B0HP9QP7G3",
+          "title": "LUCKLIFE 8-Cube Storage Organizer, Modular Bookcase Shelf with Vertical or Horizontal Use, Fits 11×11\" Bins, Optional Back Panels, for Living Room, Office, Cream",
+          "asin": "B0HQGVMP48",
           "price": "",
           "rating": "4.4",
-          "reviews": "97",
-          "url": "https://www.amazon.com/dp/B0HP9QP7G3"
+          "reviews": "197",
+          "url": "https://www.amazon.com/dp/B0HQGVMP48"
+        },
+        {
+          "rank": 10,
+          "title": "LUNESTRY 4 Inch Cooling Memory Foam Mattress Topper Queen, Back Pain Relief | 4 Inch, Cloud-Like Comfort, 21\" Deep Pocket, Rayon Derived from Bamboo, Pillow Top Mattress Pad, ",
+          "asin": "B0HLCNL36H",
+          "price": "",
+          "rating": "4.9",
+          "reviews": "45",
+          "url": "https://www.amazon.com/dp/B0HLCNL36H"
+        },
+        {
+          "rank": 17,
+          "title": "5 Inch King Mattress Topper, Breathable Bamboo Viscose Air Layer,2000 GSM | King Mattress Topper Filled with Gel Memory Foam,Extra Thick 5 Inch Pillow Top Mattress Pad,Back Pain Re",
+          "asin": "B0HJPR2KNX",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "107",
+          "url": "https://www.amazon.com/dp/B0HJPR2KNX"
+        },
+        {
+          "rank": 20,
+          "title": "UniPon Medium Firm Queen Mattress 12 inch for Back Pain and Pressure Relief, Cooling Hybrid Hotel Style Queen Size Mattress with Extra Back and Lumbar Hip Support, 365 Nights Trial",
+          "asin": "B0HSTHSRTN",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "663",
+          "url": "https://www.amazon.com/dp/B0HSTHSRTN"
+        },
+        {
+          "rank": 22,
+          "title": "UltraLegend Shoe Small Mat, Natural Rubber Boot Tray with Lip, Waterproof, Multi-Purpose, Heavy Duty Shoe Tray for Entryway Indoor or Outdoor Use 16\" X 22.4\" Fits 2-3 Pai",
+          "asin": "B0HGFH2J9R",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "441",
+          "url": "https://www.amazon.com/dp/B0HGFH2J9R"
         }
       ],
       "risers": [
         {
-          "rank": 13,
-          "title": "GTPLAYER Gaming Chair with Foot Rest & Pocket Spring Cushion, Ergonomic High Back Computer Desk Chair with Headrest & Lumbar Support for Back Pain Relief, Breathable Fabric",
-          "asin": "B0HP1DSWZY",
+          "rank": 3,
+          "title": "DUMOS 5-Tier Bookshelf, 53 Inch Tall Open Bookcase, Rustic Brown | Freestanding Wood Book Case, Bedroom Storage, Modern Display Shelf for Living Room, Industrial Book Shelf for Hom",
+          "asin": "B0HLKNJMLY",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "223",
+          "url": "https://www.amazon.com/dp/B0HLKNJMLY",
+          "prev_rank": 29,
+          "delta": 26
+        },
+        {
+          "rank": 4,
+          "title": "DUMOS Nightstand with 2 Fabric Drawers, Small Bedside Table for Bedroom | 2 Drawers Fabric Storage Chest, Fabric Bedside Storage Furniture for Closet, Bedroom, Matte Black",
+          "asin": "B0HMVQDJDR",
           "price": "",
           "rating": "4.5",
-          "reviews": "629",
-          "url": "https://www.amazon.com/dp/B0HP1DSWZY",
-          "prev_rank": 23,
-          "delta": 10
+          "reviews": "1,085",
+          "url": "https://www.amazon.com/dp/B0HMVQDJDR",
+          "prev_rank": 24,
+          "delta": 20
         },
         {
           "rank": 15,
+          "title": "3IngSeagulls 2-Tier Expandable Rolling Pantry Cart with Wheels, Adjustable Floor Organizer for Kitchen Pantry, Can Organizer for Pantry, Storage Cart for Snack, Food, Vegetables, B",
+          "asin": "B0FXZWMXCC",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "495",
+          "url": "https://www.amazon.com/dp/B0FXZWMXCC",
+          "prev_rank": 30,
+          "delta": 15
+        },
+        {
+          "rank": 2,
+          "title": "VASAGLE Queen Bed Frame, Heavy Duty Metal Platform, Matte Black | Headboard Compatible, 79.9 x 60.2 x 14 in, Noise-Free, Under-Bed Storage, Bedroom, Conner Collection URMB751B101S",
+          "asin": "B0HMRPHKB6",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "135",
+          "url": "https://www.amazon.com/dp/B0HMRPHKB6",
+          "prev_rank": 14,
+          "delta": 12
+        },
+        {
+          "rank": 18,
+          "title": "GTPLAYER Big & Tall Gaming Chair, Wide Seat with Footrest, Soft Black | Ergonomic Video Game Chair for Adults, Comfort Padded Seat with Lumbar Support Armrests Recliner & H",
+          "asin": "B0HMC6Z5SL",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "3,206",
+          "url": "https://www.amazon.com/dp/B0HMC6Z5SL",
+          "prev_rank": 26,
+          "delta": 8
+        },
+        {
+          "rank": 9,
           "title": "DOWNCOOL 5 Inch Queen Mattress Topper, Breathable Bamboo Viscose Air Layer | Cooling Memory Foam Mattress Topper for Back Pain Relief, 2000 GSM Fill, Deep Pocket Fits 8–18 Inch, Bl",
           "asin": "B0HNJNK5MS",
           "price": "",
           "rating": "4.4",
-          "reviews": "2,859",
+          "reviews": "2,791",
           "url": "https://www.amazon.com/dp/B0HNJNK5MS",
-          "prev_rank": 24,
-          "delta": 9
+          "prev_rank": 15,
+          "delta": 6
         },
         {
-          "rank": 17,
-          "title": "OLIXIS Video Game Chair, Ergonomic Computer Desk Chair, Lumbar Support | High Back PU Leather, Headrest Linkage Armrest, Height Adjustable 360 Swivel, Adults, Pink",
-          "asin": "B0HMRQHVGS",
+          "rank": 14,
+          "title": "Pamray Small Computer Desk with Monitor Stand and Drawer for Gaming Study | Small Gaming Desk, for Bedroom Small Spaces, Home Office, Dorm and Apartment, for Writing and Working",
+          "asin": "B0HDSFBR4K",
           "price": "",
-          "rating": "4.8",
-          "reviews": "14",
-          "url": "https://www.amazon.com/dp/B0HMRQHVGS",
-          "prev_rank": 25,
-          "delta": 8
+          "rating": "4.6",
+          "reviews": "1,171",
+          "url": "https://www.amazon.com/dp/B0HDSFBR4K",
+          "prev_rank": 20,
+          "delta": 6
+        },
+        {
+          "rank": 11,
+          "title": "OLIXIS Criss Cross Chair with Wheels, Vanity Chair, Home Office Desk | Faux Leather, Wide Seat Armless, Height Adjustable Swivel Rolling, Home Computer Task Seating for Bedroom Stu",
+          "asin": "B0HMJX34F6",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "2,340",
+          "url": "https://www.amazon.com/dp/B0HMJX34F6",
+          "prev_rank": 16,
+          "delta": 5
         }
       ]
     },
@@ -334,121 +463,121 @@
       "kind": "bestsellers",
       "new": [
         {
-          "rank": 12,
-          "title": "Airscent Hotel Diffuser Oil No. 1014 - Iconic 5-Star Hotel Blend - 10 mL | Lemon Bergamot Sea Breeze - Coastal Hotel Scent - Fragrance Oil for Ultrasonic and Waterless Diffusers an",
-          "asin": "B0D5RMVMWF",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "12,932",
-          "url": "https://www.amazon.com/dp/B0D5RMVMWF"
-        },
-        {
-          "rank": 17,
-          "title": "Night Light for Kids, 93 Lighting+3 Films Star Projector, Gift for 3-5 | with Remote Control, Dimmable, 1/2/4hrs Timer, Silent Rotation, Stay All Night, for Kids 3-4, Christmas Pro",
-          "asin": "B0CWVJL456",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "2,565",
-          "url": "https://www.amazon.com/dp/B0CWVJL456"
-        },
-        {
           "rank": 18,
-          "title": "StarYou Dinosaur Toys, Remote+ 3Films+ 93Effects Dinosaur Toys for Kids 3-5 | for kids 2-4 & 3-5 & 5-7, birthday gift for boys ages 2-7, 3 timer+5 brightness, soothing boy ",
-          "asin": "B0D62WVRQH",
+          "title": "Linen Total Blackout Curtains for Bedroom Living Room 84 Inch, Cream | 100% Blackout Shield Linen Textured Back Tab/Rod Pocket Drapes, Thermal Insulated Blackout Curtains 2 Panels ",
+          "asin": "B0BR3STN87",
           "price": "",
-          "rating": "4.6",
-          "reviews": "1,470",
-          "url": "https://www.amazon.com/dp/B0D62WVRQH"
+          "rating": "4.5",
+          "reviews": "9,656",
+          "url": "https://www.amazon.com/dp/B0BR3STN87"
         },
         {
           "rank": 19,
-          "title": "Ambient Lighting, 16 Colors Led Lights for Bedroom,Teen & Women Gift,Decor | 3-in-1 Sunset/Ocean/Northern, Remote, 6 Brightness, 1 Hr Timer, Made of Glass & Wood, Bedroom, ",
-          "asin": "B0DG92NWYG",
+          "title": "YaFex Curtain Rods 32-144 Inch, Heavy Duty 1 Inch Adjustable Curtain Rod for Windows, Black Extra Long Window Treatment Rods, Modern Design, Easy Installation",
+          "asin": "B0F6LM95F2",
           "price": "",
-          "rating": "4.3",
-          "reviews": "1,483",
-          "url": "https://www.amazon.com/dp/B0DG92NWYG"
+          "rating": "4.6",
+          "reviews": "6,317",
+          "url": "https://www.amazon.com/dp/B0F6LM95F2"
         },
         {
-          "rank": 23,
-          "title": "FIXSMITH 8x10 Picture Frame Set of 2, Photo Frame with HD Plexiglass, Display Pictures 5x7 with Mat or 8x10 Without Mat Multi Picture Frames Collage for Tabletop or Wall Display, B",
-          "asin": "B0D476HH7J",
+          "rank": 20,
+          "title": "MIULEE Blackout Curtains for Bedroom 2 Panels 40 x 63 Inch Long Black | Thermal Insulated, Living Room Darkening Grommet Drapes, Noise Reducing, Light Blocking Kitchen Window Treat",
+          "asin": "B0F332CCLK",
           "price": "",
-          "rating": "4.3",
-          "reviews": "8,551",
-          "url": "https://www.amazon.com/dp/B0D476HH7J"
+          "rating": "4.6",
+          "reviews": "8,755",
+          "url": "https://www.amazon.com/dp/B0F332CCLK"
+        },
+        {
+          "rank": 22,
+          "title": "Lootkell Black Curtain Rods for Windows 48 to 84 Inches Adjustable Heavy Duty 1\" Diameter Window Curtain Rod with Decorative Finials for Outdoor Farmhouse Bedroom Kitchen Livi",
+          "asin": "B0DSFV43VJ",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "2,084",
+          "url": "https://www.amazon.com/dp/B0DSFV43VJ"
+        },
+        {
+          "rank": 24,
+          "title": "GORILLA GRIP® Extra Long Rug Grippers for Hardwood Floor, Reusable, Black | Dual-Sided Adhesives Pads Keep Area Rugs Corners Flat, Holds Down Carpet on Hard Wood, Tile Floors, Rent",
+          "asin": "B0815BLNX1",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "33,146",
+          "url": "https://www.amazon.com/dp/B0815BLNX1"
         },
         {
           "rank": 25,
-          "title": "Amazon Echo Show 15, Full HD 15.6\" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+",
-          "asin": "B0C5DPSW5Y",
+          "title": "upsimples 12x16 Poster Frame, Easy Slide-In Assembly, Black, 3 Pack | Gallery Wall 12 x 16 Picture Frames Set for Family, Wedding, Christmas, Easy to Change Photos",
+          "asin": "B0C5349DR4",
           "price": "",
-          "rating": "4.4",
-          "reviews": "7,007",
-          "url": "https://www.amazon.com/dp/B0C5DPSW5Y"
+          "rating": "4.1",
+          "reviews": "9,060",
+          "url": "https://www.amazon.com/dp/B0C5349DR4"
         },
         {
           "rank": 26,
-          "title": "Marycele Candle Warmer Lamp with Timer, Vintage Home Decor, Gifts for Women | 4-Level Dimmer, Adjustable Height for Jar Candles, 2/4/8H Auto-Off, Elegant Room Decor, 2 GU10 Bulbs, ",
-          "asin": "B0BWJRJYS7",
+          "title": "MCS Studio Gallery Poster Frame, 18x24, Black Woodgrain, 1-Pack | Studio Gallery Poster Frame For Photos & Art Prints, 18x24 Inch, Black Woodgrain Engineered Wood, 1-Pack",
+          "asin": "B0817D3QS8",
           "price": "",
           "rating": "4.6",
-          "reviews": "6,035",
-          "url": "https://www.amazon.com/dp/B0BWJRJYS7"
+          "reviews": "40,858",
+          "url": "https://www.amazon.com/dp/B0817D3QS8"
         },
         {
           "rank": 27,
-          "title": "Auelife Candles for Men Gift Set, 4 Pack Soy Wax, Masculine | Men's Aromatherapy Candles; Home Scented ; Long Lasting 200-hr Burn Total; Smoke&Vanilla, Leather,Oak,Lavende",
-          "asin": "B0CC5Q5QRR",
+          "title": "Plush Throw Pillows, Decorative Cushion Insert, 18x18 Inch 500g Virgin Fill | Extra Filled Pillow Inserts with Fluffy Fiber Fill for beds Sofas couches and Chairs. Suitable for Ind",
+          "asin": "B0714K41PB",
           "price": "",
-          "rating": "4.0",
-          "reviews": "2,900",
-          "url": "https://www.amazon.com/dp/B0CC5Q5QRR"
+          "rating": "4.6",
+          "reviews": "130,108",
+          "url": "https://www.amazon.com/dp/B0714K41PB"
         }
       ],
       "risers": [
         {
-          "rank": 5,
-          "title": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn",
-          "asin": "B0F3DQSZKT",
+          "rank": 16,
+          "title": "Rabenda Rug Tape Gripper for Hardwood Floors No Damage, 12 Pcs Carpet Tape | Double Sided Rug Stickers for Wood Floor, Non Slip Rug Pads for Area Rugs, Reusable, Keeps Corners Flat",
+          "asin": "B092VC7VK2",
           "price": "",
-          "rating": "4.6",
-          "reviews": "2,562",
-          "url": "https://www.amazon.com/dp/B0F3DQSZKT",
-          "prev_rank": 21,
-          "delta": 16
+          "rating": "4.4",
+          "reviews": "42,842",
+          "url": "https://www.amazon.com/dp/B092VC7VK2",
+          "prev_rank": 29,
+          "delta": 13
         },
         {
           "rank": 14,
-          "title": "Star Projector for Kids, 3 Films+93 Colors Kids Projector Night Light, Gift | 360° Rotating All Night, Remote+Dimmable+Timer, 3,4,5 Year Old Girl Gifts, Birthday, Bedroom, Christma",
-          "asin": "B0DFPZH8LR",
+          "title": "2x6 Hallway Washable Runner Rug : Vintage Soft Kitchen Laundry Runner with Non Slip Backing Farmhouse Entryway Living Room Floor Mat Stain Resistant Carpet for Bedroom Bathroom Dis",
+          "asin": "B0D89V1RX1",
           "price": "",
-          "rating": "4.4",
-          "reviews": "707",
-          "url": "https://www.amazon.com/dp/B0DFPZH8LR",
-          "prev_rank": 29,
-          "delta": 15
+          "rating": "4.6",
+          "reviews": "12,343",
+          "url": "https://www.amazon.com/dp/B0D89V1RX1",
+          "prev_rank": 24,
+          "delta": 10
         },
         {
-          "rank": 22,
-          "title": "Read This When Bible Verses Jar – Christmas Gift for Women, Christian Gifts, Birthday Gifts for Women, White Elephant Gift for Adults, Christmas Stocking Stuffer",
-          "asin": "B0D3LM83KH",
+          "rank": 7,
+          "title": "BAYKA Black Floating Shelves 15.7in, Set of 3, Wall Mount Wood Shelf | Easy Install, Space Saving, Hidden Bracket, Wall Shelving for Lego Plant Dorm Laundry Display, Over The Toile",
+          "asin": "B0BQHV84H6",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "12,294",
+          "url": "https://www.amazon.com/dp/B0BQHV84H6",
+          "prev_rank": 16,
+          "delta": 9
+        },
+        {
+          "rank": 15,
+          "title": "Candle Warmer Lamp with Timer & Dimmer, Birthday Gifts for Women Home Decor | Stepless Dimmable Candle Warmer, Height Adjustable Wax Melts Warmer, House Warming Gifts New Home,",
+          "asin": "B0CFLS7VHR",
           "price": "",
           "rating": "4.7",
-          "reviews": "5,413",
-          "url": "https://www.amazon.com/dp/B0D3LM83KH",
-          "prev_rank": 30,
-          "delta": 8
-        },
-        {
-          "rank": 20,
-          "title": "OLANLY Area Rugs for Living Room and Bedroom, Machine Washable, 4x5.9 ft | Soft Fluffy Shaggy Bedside Rug, Indoor Floor Carpet for Kids, Girls and Boys, Dorms, Aesthetic Home Decor",
-          "asin": "B0D9GFYJBV",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "13,411",
-          "url": "https://www.amazon.com/dp/B0D9GFYJBV",
-          "prev_rank": 26,
+          "reviews": "3,256",
+          "url": "https://www.amazon.com/dp/B0CFLS7VHR",
+          "prev_rank": 21,
           "delta": 6
         }
       ]
@@ -459,111 +588,122 @@
       "kind": "new-releases",
       "new": [
         {
-          "rank": 7,
-          "title": "Personalized Christmas Ornaments, Custom Photo Crystal Ornament with Text | Made in USA Upload a Photo for a Custom Holiday Ornament with Text Ready to Hang on Christmas Trees or G",
-          "asin": "B0HMX4QNK1",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "17",
-          "url": "https://www.amazon.com/dp/B0HMX4QNK1"
-        },
-        {
-          "rank": 8,
-          "title": "7 Inch Mini Desk Goose Outfits, New Years Desk Goose Clothes Accessories | New Years Decor for Desktop Goose Statues Garden Yard Office and Home Table, Happy New Year's Party ",
-          "asin": "B0HQZ1SR2T",
+          "rank": 2,
+          "title": "Tea Lights Candles 100 Pack, 6-7 Hours Long Burning Unscented Candle Set | Natural Palm Wax Tealight, Clean Burn Long Lasting Emergency Candle, for Home Decor, Christmas Dinner Tab",
+          "asin": "B0H93B7G6K",
           "price": "",
           "rating": "4.8",
-          "reviews": "451",
-          "url": "https://www.amazon.com/dp/B0HQZ1SR2T"
+          "reviews": "343",
+          "url": "https://www.amazon.com/dp/B0H93B7G6K"
         },
         {
-          "rank": 10,
-          "title": "Rdogeia 2026 New Mystery Giant Dumpling Plush Stuffed with Steamer,Cute Rainbow Dumpling Bun Pillow Toys,Christmas Stocking Stuffer Gift",
-          "asin": "B0HLT8BN1P",
+          "rank": 4,
+          "title": "Fabornus 12 x 20 Inch Lumbar Throw Pillow Insert, White, Pack of 1 | Rectangular 12x20 Pillow Form with Polyester fiberfill for Decorative Lumbar Covers on Sofas, beds, and Accent ",
+          "asin": "B0HVG6QG45",
           "price": "",
-          "rating": "4.4",
-          "reviews": "208",
-          "url": "https://www.amazon.com/dp/B0HLT8BN1P"
+          "rating": "4.6",
+          "reviews": "169",
+          "url": "https://www.amazon.com/dp/B0HVG6QG45"
+        },
+        {
+          "rank": 6,
+          "title": "Hallmark Keepsake Microsoft Halo Christmas Ornament (UNSC Warthog)",
+          "asin": "B0GK34HZDM",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "169",
+          "url": "https://www.amazon.com/dp/B0GK34HZDM"
         },
         {
           "rank": 11,
-          "title": "PixieCrush Unicorn Cat Plushie - Mommy Cat Unicorn with 4 Baby Kittens - Magical Pillow Plushies for Girls Ages 3-8 - Big Stuffed Animals - Ideal Gift for Girls 5 x 10 x 8 inches",
-          "asin": "B08T23MBV6",
+          "title": "BOOVO Large Jewelry Boxes For Women (White and Gold, 5 Layer) | 6 Layers Jewelry Organizer Box With Cosmetic Storage Drawer, Necklace Ring Jewelry Organizer Box For Girls",
+          "asin": "B0HLVGQC72",
           "price": "",
-          "rating": "4.7",
-          "reviews": "9,179",
-          "url": "https://www.amazon.com/dp/B08T23MBV6"
+          "rating": "4.6",
+          "reviews": "1,119",
+          "url": "https://www.amazon.com/dp/B0HLVGQC72"
         },
         {
-          "rank": 14,
-          "title": "Personalized Christmas Ornaments 2026, Custom Photo Crystal Ornament | Printed in USA, Custom Ornaments for Christmas Tree, Customized Keepsake Gifts for Mom Dad Family Grandparent",
-          "asin": "B0HR8N7YFK",
+          "rank": 13,
+          "title": "Calminity Frequency Machine 7.83Hz for Healing, Sound Device | Schumann Resonance Frequency Generator 0.01-100000Hz Sine Wave, LCD, Earphones, Carry Case - Meditation & Deep Sl",
+          "asin": "B0HVCLTXFJ",
           "price": "",
-          "rating": "4.2",
-          "reviews": "65",
-          "url": "https://www.amazon.com/dp/B0HR8N7YFK"
+          "rating": "3.0",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HVCLTXFJ"
         },
         {
           "rank": 17,
-          "title": "SHEHIM Christmas Nativity Ornament Holy Family Birch Bark Resin Wooden 4'' | Rustic Religious Christian Ornament Christmas Tree Decorations Holiday Xmas Gift for Women Ma",
-          "asin": "B0H7641XJD",
+          "title": "OESINS Forest Animal Christmas Tree Decor, Relief Resin Ornament (Fox) | Animal Christmas Ornament, Fox Decor for Home, for Friends, Colleagues and Parents Christmas Decorations (3",
+          "asin": "B0HK48BY2T",
           "price": "",
-          "rating": "4.6",
-          "reviews": "253",
-          "url": "https://www.amazon.com/dp/B0H7641XJD"
+          "rating": "3.5",
+          "reviews": "159",
+          "url": "https://www.amazon.com/dp/B0HK48BY2T"
         },
         {
           "rank": 18,
-          "title": "Bird Ornaments, Scandinavian Folk Art Decor, Farmhouse Christmas Ornaments | Blue Songbird Gifts for Bird Lovers, Tulip and Berry Floral Nordic Style, Cottagecore Mom Grandma Gift,",
-          "asin": "B0HMR28NHF",
+          "title": "16PCS Grippers of Rug Pad, Non-Slip Rug Tape for Hardwood & Tile | Washable Reusable Rug Tape, Residue-Free, flattens Curled Carpet Corners, Safe for Hardwood, Tile and Marble ",
+          "asin": "B0HPBN46MY",
           "price": "",
-          "rating": "4.3",
-          "reviews": "22",
-          "url": "https://www.amazon.com/dp/B0HMR28NHF"
+          "rating": "5.0",
+          "reviews": "23",
+          "url": "https://www.amazon.com/dp/B0HPBN46MY"
         },
         {
           "rank": 19,
-          "title": "DUMOS 59\"x16\" Arched Full Length Mirror, Full Body Floor Mirror with Stand | Free Standing or Wall Mount, Nano Glass Aluminum Frame, Hanging or Leaning, Modern Simple Hom",
-          "asin": "B0HN1R56T7",
+          "title": "PEIVOAN Burgundy Taper Candles, 10\" x 0.9\", 6 Pack | Approx. 5-7 Hours Each. Color Throughout the Wax. Hand-Poured, unscented Tapered Candles.",
+          "asin": "B0HL47R3LX",
           "price": "",
-          "rating": "4.8",
-          "reviews": "579",
-          "url": "https://www.amazon.com/dp/B0HN1R56T7"
+          "rating": "5.0",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HL47R3LX"
         }
       ],
       "risers": [
         {
-          "rank": 6,
-          "title": "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer Lover Gifts for Boys, Girls; Soccer Ball Ornament; Trending Gifts for Soccer Coaches",
-          "asin": "B0HLDZDFB5",
+          "rank": 7,
+          "title": "Rabenda Extra Large Rug Tape Gripper for Hardwood Floors,4Pack Carpet Tape | Double Sided Rug Stickers, Non-Slip Rug Pads for Area Rugs, Keeps Corners Flat on Tile & Vinyl, Reu",
+          "asin": "B0HJH3WZCX",
           "price": "",
-          "rating": "4.5",
-          "reviews": "116",
-          "url": "https://www.amazon.com/dp/B0HLDZDFB5",
-          "prev_rank": 21,
-          "delta": 15
+          "rating": "4.6",
+          "reviews": "149",
+          "url": "https://www.amazon.com/dp/B0HJH3WZCX",
+          "prev_rank": 20,
+          "delta": 13
         },
         {
-          "rank": 2,
-          "title": "Babys First Christmas Ornament 2026 Boy Girl - Baby's First Christmas Frame | Wooden, 3.5x3.5 Inches, Baby's First Christmas Keepsake, Photo Ornament for Boy, Girl",
-          "asin": "B0HL8K94MP",
+          "rank": 9,
+          "title": "Drift Scenting Stone Starter Kit with Stone Base - Home Freshener - Amber",
+          "asin": "B0HMS3TMPR",
           "price": "",
-          "rating": "4.2",
-          "reviews": "97",
-          "url": "https://www.amazon.com/dp/B0HL8K94MP",
-          "prev_rank": 10,
-          "delta": 8
+          "rating": "4.3",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HMS3TMPR",
+          "prev_rank": 22,
+          "delta": 13
         },
         {
-          "rank": 12,
-          "title": "Personalized Pet Photo Christmas Ornaments, Custom Crystal Dog Ornament | Dog Memorial Gifts for Loss of Dog, Customized Pet Memorial Ornament with Picture, Christmas Keepsake Gift",
-          "asin": "B0HQ41F4FS",
+          "rank": 10,
+          "title": "DUMOS 59\"x16\" Arched Full Length Mirror, Full Body Floor Mirror with Stand | Free Standing or Wall Mount, Nano Glass Aluminum Frame, Hanging or Leaning, Modern Simple Hom",
+          "asin": "B0HN1R56T7",
           "price": "",
-          "rating": "4.0",
-          "reviews": "29",
-          "url": "https://www.amazon.com/dp/B0HQ41F4FS",
+          "rating": "4.1",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HN1R56T7",
           "prev_rank": 19,
-          "delta": 7
+          "delta": 9
+        },
+        {
+          "rank": 8,
+          "title": "Upgraded Astronaut Galaxy Projector for Bedroom Decor Birthday Gifts | Ceiling Space Star Night Light Projector for Kids Room Decor Aesthetic, Adults Teen Girl Gifts Ambient Lighti",
+          "asin": "B0HHD4JPQR",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "105",
+          "url": "https://www.amazon.com/dp/B0HHD4JPQR",
+          "prev_rank": 13,
+          "delta": 5
         }
       ]
     },
@@ -573,112 +713,121 @@
       "kind": "bestsellers",
       "new": [
         {
-          "rank": 7,
-          "title": "Catalonia Oversized Wearable Blanket Hoodie Sweatshirt for Adults | Warm Pullover Blanket for Reading, Watching TV and Relaxing, Christmas and Birthday Gift for Women and Men",
-          "asin": "B07JHN77L3",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "29,314",
-          "url": "https://www.amazon.com/dp/B07JHN77L3"
-        },
-        {
-          "rank": 9,
-          "title": "Waitu Wearable Blanket Sweatshirt Gifts for Women and Men, Warm and Cozy Giant Blanket Hoodie, Thick Flannel Hooded Blanket with Sleeves and Giant Pocket - Dark Gray",
-          "asin": "B07Z5LGZJM",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "29,541",
-          "url": "https://www.amazon.com/dp/B07Z5LGZJM"
-        },
-        {
-          "rank": 22,
-          "title": "BEDELITE Satin Pillowcases, Queen Size 20x30 Inch, Dark Grey, Set of 2 | Similar to Silk Pillow Cases, Soft and Cooling, Reduces Friction, Gentle on Hair and Skin, Envelope Closure",
-          "asin": "B087JJ3M15",
+          "rank": 11,
+          "title": "Queen Fitted Sheet, Ultra Soft Fits Up to 15 Inch Deep Pocket, Grey | Hotel Comfort, Cooling & Breathable Cotton Like Polyester, Easy Fit, Wrinkle & Fade Resistant, Snug Fi",
+          "asin": "B01IE7P2VW",
           "price": "",
           "rating": "4.6",
-          "reviews": "60,631",
-          "url": "https://www.amazon.com/dp/B087JJ3M15"
+          "reviews": "116,303",
+          "url": "https://www.amazon.com/dp/B01IE7P2VW"
+        },
+        {
+          "rank": 12,
+          "title": "Nuzzle Pillow Standard Adjustable Neck Pillow,Soft Luxury Hotel Feel | Bed Pillows Standard with Adjustable Height & Firm Feel for Side, Back and Stomach Sleepers–Gift for Wome",
+          "asin": "B0DX793MV8",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "8,811",
+          "url": "https://www.amazon.com/dp/B0DX793MV8"
+        },
+        {
+          "rank": 17,
+          "title": "PlushDeluxe Bamboo Waterproof Mattress Protector, King Size, Ultra Soft | Breathable, Noiseless, Hypoallergenic, Washable, 76x80\" Up to 18\" Deep, Viscose Derived from Bam",
+          "asin": "B07H71SBC4",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "44,585",
+          "url": "https://www.amazon.com/dp/B07H71SBC4"
+        },
+        {
+          "rank": 20,
+          "title": "Bedsure Queen Comforter Set, Prewashed Bedding Beige | 3-Piece, 90\"x90\", GentleSoft, Built to Last, All Season, Bedding, Comforter Set, Warm Yet Light, Gift Choice, Oeko-",
+          "asin": "B0CGLP3QSF",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "14,794",
+          "url": "https://www.amazon.com/dp/B0CGLP3QSF"
+        },
+        {
+          "rank": 25,
+          "title": "Pillow Cases Queen Set of 4, Ultra Soft Comfy Pillow Covers, Grey | Soft Pillowcases for Kids, Men & Women, Envelope Closure, Breathable Fabric, Fade & Shrink Resistant, Ma",
+          "asin": "B07RZSGV99",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "75,552",
+          "url": "https://www.amazon.com/dp/B07RZSGV99"
         },
         {
           "rank": 26,
-          "title": "California Design Den Soft 100% Cotton Sheets Queen Bed Sheet Set, White | Soft 400 Thread Count Cotton Sateen Queen Sheet Set, Deep Pocket Fitted Sheet, All Around Elastic, Durabl",
-          "asin": "B06XS1P6NG",
+          "title": "LANE LINEN Queen Sheets 100% Organic Cotton 4pc Percale Cooling - White | Queen Sheet Set, GOTS Certified Organic Cotton Percale - Crisp, Cool & Breathable, for Hot Sleepers, A",
+          "asin": "B07RY59C3W",
           "price": "",
-          "rating": "4.5",
-          "reviews": "91,614",
-          "url": "https://www.amazon.com/dp/B06XS1P6NG"
+          "rating": "4.3",
+          "reviews": "36,641",
+          "url": "https://www.amazon.com/dp/B07RY59C3W"
         },
         {
           "rank": 27,
-          "title": "Premium Hotel Gusset Bed Pillows for Sleeping, Cotton Blended Cover, Queen | Fluffy Down Alternative Pillows for Sleeping, Extra Plush Comfort for Back, Side & Stomach Sleepers",
-          "asin": "B08DTH86Q2",
+          "title": "GENIANI Heating Pad - Soft Microplush Electric Heated Throw with 3 Heat Settings, 2-Hour Auto Shut Off, Machine Washable, Cozy for Women",
+          "asin": "B07T85CNX2",
           "price": "",
-          "rating": "4.5",
-          "reviews": "81,462",
-          "url": "https://www.amazon.com/dp/B08DTH86Q2"
-        },
-        {
-          "rank": 28,
-          "title": "Wearable Blanket for Adult Christmas Gift for Women Blanket Shawl,Dust Blue | Birthday gifts for women and men,gift for mom, blanket shawl,blanket wrap,blanket poncho,cozy sherpa f",
-          "asin": "B0DJ8QHGV9",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "732",
-          "url": "https://www.amazon.com/dp/B0DJ8QHGV9"
+          "rating": "4.3",
+          "reviews": "66,289",
+          "url": "https://www.amazon.com/dp/B07T85CNX2"
         },
         {
           "rank": 29,
-          "title": "Wearable Blanket Sherpa Fleece Shawl Blanket with Pockets Blanket Poncho Cape for Adults, Cozy Shawl TV Throw Blankets",
-          "asin": "B0DJBGMMCP",
+          "title": "Ultra Soft Pillow Protectors with Zipper - Standard Size - Set of 4 - White | 100% Protection Against Stains, Dust & Dirt, Breathable Pillow Covers, Machine Washable",
+          "asin": "B078R3NDPH",
           "price": "",
-          "rating": "4.5",
-          "reviews": "868",
-          "url": "https://www.amazon.com/dp/B0DJBGMMCP"
+          "rating": "4.7",
+          "reviews": "28,149",
+          "url": "https://www.amazon.com/dp/B078R3NDPH"
         }
       ],
       "risers": [
         {
-          "rank": 18,
-          "title": "Bedsure GentleSoft Heated Blanket Throw - Soft Ribbed Flannel Electric Blanket, Gifts for Grandma (50x60 inches, Grey)",
-          "asin": "B0BZSCS613",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "5,085",
-          "url": "https://www.amazon.com/dp/B0BZSCS613",
-          "prev_rank": 28,
-          "delta": 10
-        },
-        {
-          "rank": 11,
-          "title": "Utopia Bedding Soft Warm Fleece Bed Blanket Queen Size Grey (90x90 Inches) | Christmas Blanket Holiday Gifts for Women and Men, Breathable Microfiber Cozy Plush Warm Lightweight, W",
-          "asin": "B073H8STZ7",
+          "rank": 14,
+          "title": "Premium Hotel Gusset Bed Pillows for Sleeping, Cotton Blended Cover, Queen | Fluffy Down Alternative Pillows for Sleeping, Extra Plush Comfort for Back, Side & Stomach Sleepers",
+          "asin": "B08DTH86Q2",
           "price": "",
           "rating": "4.5",
-          "reviews": "95,556",
-          "url": "https://www.amazon.com/dp/B073H8STZ7",
-          "prev_rank": 20,
-          "delta": 9
+          "reviews": "81,645",
+          "url": "https://www.amazon.com/dp/B08DTH86Q2",
+          "prev_rank": 27,
+          "delta": 13
+        },
+        {
+          "rank": 8,
+          "title": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, Washable, 100% Cotton Washable Cover, Comfy, 20x28, Oeko-TEX",
+          "asin": "B01LYNW421",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "266,746",
+          "url": "https://www.amazon.com/dp/B01LYNW421",
+          "prev_rank": 16,
+          "delta": 8
         },
         {
           "rank": 23,
-          "title": "CozyLux Queen Comforter Set 88\"x88\" Dark Grey - 7 Piece Bed in a Bag | Fits Mattresses up to 14in, Sheets & Shams Included, OEKO-TEX Certified, 240GSM All-Season Fill",
-          "asin": "B08CRJYM55",
+          "title": "King Pillow Cases Set of 2 - Ultra Soft Cozy Pillowcase Covers - White | Hotel Quality, Comfortable Bedding for Kids, Machine Washable Pillow Protectors, 2 Piece Set, King Size",
+          "asin": "B01M0AGUPO",
           "price": "",
-          "rating": "4.5",
-          "reviews": "31,082",
-          "url": "https://www.amazon.com/dp/B08CRJYM55",
-          "prev_rank": 29,
-          "delta": 6
+          "rating": "4.6",
+          "reviews": "62,582",
+          "url": "https://www.amazon.com/dp/B01M0AGUPO",
+          "prev_rank": 30,
+          "delta": 7
         },
         {
-          "rank": 13,
-          "title": "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper | Viscose Bamboo, Stretchable Pockets Fit 6”-18”, Breathable Mattress Topper for Back Pain Relief and Hot Sleepers(D",
-          "asin": "B0D3D5LKG9",
+          "rank": 16,
+          "title": "Extra Deep King Sheet Set - 6 Piece Breathable and Cooling Sheets - White | Hotel Luxury Bed Sheets Set, Easy & Secure Fit, Ultra-Soft, Wrinkle & Fade Free, Comfy Sheets Se",
+          "asin": "B07F91D1Z3",
           "price": "",
           "rating": "4.4",
-          "reviews": "18,243",
-          "url": "https://www.amazon.com/dp/B0D3D5LKG9",
-          "prev_rank": 18,
+          "reviews": "108,258",
+          "url": "https://www.amazon.com/dp/B07F91D1Z3",
+          "prev_rank": 21,
           "delta": 5
         }
       ]
@@ -690,110 +839,143 @@
       "new": [
         {
           "rank": 2,
-          "title": "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/8H Auto-Off 10 Heat Levels Overheat Protection Flannel Sherpa,for Cold AC ",
-          "asin": "B0HN5CWMY1",
+          "title": "Lisa Frank x Kitsch Satin Pillowcase with Zipper – Zoomer™ & Zorbit™ | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine ",
+          "asin": "B0HFTDPF8N",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "5,222",
+          "url": "https://www.amazon.com/dp/B0HFTDPF8N"
+        },
+        {
+          "rank": 3,
+          "title": "PGVCWL Heated Blanket 50\"x60\",Electric Blanket with Preheat Function,Gray | Flannel Heated Throw Blanket,Adjustable Heat Levels,Auto Shut-Off,Machine Washable,ETL Certifi",
+          "asin": "B0HMH3WFWT",
           "price": "",
           "rating": "4.4",
-          "reviews": "35",
-          "url": "https://www.amazon.com/dp/B0HN5CWMY1"
+          "reviews": "302",
+          "url": "https://www.amazon.com/dp/B0HMH3WFWT"
+        },
+        {
+          "rank": 4,
+          "title": "SMRISS Double Sided Thick Ruched Faux Fur Throw Blanket,50x60 CaramelCream | 1000GSM Cozy Plush, Thick Warm Mink Blanket for Couch and Bed,Luxury Creamy Room Decor, Christmas Birth",
+          "asin": "B0HPNM4X6V",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "124",
+          "url": "https://www.amazon.com/dp/B0HPNM4X6V"
         },
         {
           "rank": 8,
-          "title": "San Francisco Throw Blanket Custom Football Blanket Gifts for Men Boy Women | Personalized Football Blanket with Name and Number, Soft Flannel Sports Blanket, Football Gifts for Ki",
-          "asin": "B0HQC4NT35",
+          "title": "Fabornus 12 x 20 Inch Lumbar Throw Pillow Insert, White, Pack of 1 | Rectangular 12x20 Pillow Form with Polyester fiberfill for Decorative Lumbar Covers on Sofas, beds, and Accent ",
+          "asin": "B0HVG6QG45",
           "price": "",
-          "rating": "4.3",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HQC4NT35"
+          "rating": "4.6",
+          "reviews": "169",
+          "url": "https://www.amazon.com/dp/B0HVG6QG45"
         },
         {
           "rank": 9,
-          "title": "Wellfeel Heated Blanket Electric Heating Throw 50\"x60\" Soft Flannel Sherpa | ETL Certified 2/4/6/8H Auto-Off 10 Heat Levels Overheat Protection Machine Washable,for Cold ",
-          "asin": "B0HN4WTCN1",
+          "title": "Cervical Neck Pillow for Pain Relief - Ergonomic Memory Foam Pillows (Grey) | Dual Height Contour Pillow for Sleeping, Side Sleeper Pillow for Neck Support, Bed Pillow for Side Bac",
+          "asin": "B0HMHSCDNH",
           "price": "",
-          "rating": "4.8",
-          "reviews": "24",
-          "url": "https://www.amazon.com/dp/B0HN4WTCN1"
+          "rating": "4.9",
+          "reviews": "85",
+          "url": "https://www.amazon.com/dp/B0HMHSCDNH"
         },
         {
           "rank": 10,
+          "title": "Heated Blanket Full 72\"x84\" Soft Warming Electric Blanket Flannel Grey | 10 Heating Levels & 9 Timer Function Fast Heating Overheat Protection Flannel Machine Washabl",
+          "asin": "B0HKM31RK7",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "121",
+          "url": "https://www.amazon.com/dp/B0HKM31RK7"
+        },
+        {
+          "rank": 18,
+          "title": "DOWNCOOL 5 Inch Queen Mattress Topper, Breathable Bamboo Viscose Air Layer | Cooling Memory Foam Mattress Topper for Back Pain Relief, 2000 GSM Fill, Deep Pocket Fits 8–18 Inch, Bl",
+          "asin": "B0HNJNK5MS",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "2,791",
+          "url": "https://www.amazon.com/dp/B0HNJNK5MS"
+        },
+        {
+          "rank": 19,
+          "title": "PZMQSLTG 2027 New Heated Shawl Wraps for Women, USB Wearable Heated Blanket with 3 Heat Settings & Fast Heating, Zip-Front Heated Poncho Cape, Portable Heating Wrap for Home, O",
+          "asin": "B0HSN38K7Q",
+          "price": "",
+          "rating": "4.9",
+          "reviews": "102",
+          "url": "https://www.amazon.com/dp/B0HSN38K7Q"
+        }
+      ],
+      "risers": [
+        {
+          "rank": 12,
+          "title": "Duskstory Electric Heated Blanket Full Size-72\"x84\" (Grey) | Heating Blanket with 8H Auto-Off Overheat Protection, Fast Heating Soft Sherpa with ETL Certification for Cou",
+          "asin": "B0HMRL2V8T",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "32",
+          "url": "https://www.amazon.com/dp/B0HMRL2V8T",
+          "prev_rank": 27,
+          "delta": 15
+        },
+        {
+          "rank": 6,
+          "title": "Wellfeel Heated Electric Blanket Twin-62\"x84\" Heating Throw Blanket | Fast Heating with 10 Heating Levels Over-Heated Protection 8 Hours Auto Off Soft Flannel Warm Winter",
+          "asin": "B0HN5DLXMZ",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "44",
+          "url": "https://www.amazon.com/dp/B0HN5DLXMZ",
+          "prev_rank": 18,
+          "delta": 12
+        },
+        {
+          "rank": 5,
+          "title": "Everlasting Comfort Memory Foam Knee Pillow for Side Sleepers – Sciatica Pain Relief Pillow, Removable Strap Support – Leg Pillows for Sleeping Alignment, Knees, Back & Hip Cus",
+          "asin": "B0H2WZXHPC",
+          "price": "",
+          "rating": "4.3",
+          "reviews": "24,612",
+          "url": "https://www.amazon.com/dp/B0H2WZXHPC",
+          "prev_rank": 15,
+          "delta": 10
+        },
+        {
+          "rank": 15,
+          "title": "Satin Pillowcases Queen Set of 2, Similar to Silk - Pink | Silky Pillow Case for Hair and Skin, Envelope Closure Pillow Cases, Soft Pillow Cases, Pillow Case Covers, Bed Pillow Cov",
+          "asin": "B0GSSZH83S",
+          "price": "",
+          "rating": "4.2",
+          "reviews": "30",
+          "url": "https://www.amazon.com/dp/B0GSSZH83S",
+          "prev_rank": 25,
+          "delta": 10
+        },
+        {
+          "rank": 1,
           "title": "2027 Heated Shawl Wraps For Women,Zip Up USB Wearable Warm Heating Blanket | Zip Up Portable USB Heated Blanket Shawl,Home Outdoor Office Use Electric Cape For Winter,Christmas Hol",
           "asin": "B0HVNR7HM2",
           "price": "",
           "rating": "5.0",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HVNR7HM2"
+          "url": "https://www.amazon.com/dp/B0HVNR7HM2",
+          "prev_rank": 10,
+          "delta": 9
         },
         {
           "rank": 11,
-          "title": "Rdogeia 2026 New Mystery Giant Dumpling Plush Stuffed with Steamer,Cute Rainbow Dumpling Bun Pillow Toys,Christmas Stocking Stuffer Gift",
-          "asin": "B0HLT8BN1P",
+          "title": "Heated Shawl Wrap, USB Wearable Heated Blanket Poncho，Beige | USB Powered, Wearable Design, Poncho Style, Shawl Wrap",
+          "asin": "B0HS7S7MD2",
           "price": "",
-          "rating": "4.4",
-          "reviews": "208",
-          "url": "https://www.amazon.com/dp/B0HLT8BN1P"
-        },
-        {
-          "rank": 12,
-          "title": "PixieCrush Unicorn Cat Plushie - Mommy Cat Unicorn with 4 Baby Kittens - Magical Pillow Plushies for Girls Ages 3-8 - Big Stuffed Animals - Ideal Gift for Girls 5 x 10 x 8 inches",
-          "asin": "B08T23MBV6",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "9,179",
-          "url": "https://www.amazon.com/dp/B08T23MBV6"
-        },
-        {
-          "rank": 13,
-          "title": "HAMYODO Reading Pillow for Bed Sitting up, Backrest with Armrests(Gray) | One-piece Ergonomic Memory Foam | Oeko-TEX & CertiPUR-US Certified | Removable Cover | Reading, Workin",
-          "asin": "B0HML62CJJ",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "90",
-          "url": "https://www.amazon.com/dp/B0HML62CJJ"
-        },
-        {
-          "rank": 14,
-          "title": "SHOUREN Large Long Body Pillow,Long Bed Pillow for Sleeping | Breathable,Sweat-Absorbing,Skin-Friendly,Medium Firmness for Side Sleepers,Multiple Application",
-          "asin": "B0HKMGJWYY",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "1,664",
-          "url": "https://www.amazon.com/dp/B0HKMGJWYY"
-        }
-      ],
-      "risers": [
-        {
-          "rank": 3,
-          "title": "Heated Blanket Electric Throw, 50\"x60\" Soft Flannel Heating Blanket with 8 Hours Auto Off 10 Fast Heating Levels Machine Washable Sherpa Heated Throw Blanket with Overhea",
-          "asin": "B0HV89485D",
-          "price": "",
-          "rating": "4.2",
-          "reviews": "1,324",
-          "url": "https://www.amazon.com/dp/B0HV89485D",
-          "prev_rank": 24,
-          "delta": 21
-        },
-        {
-          "rank": 20,
-          "title": "Smart Queen Weighted Blanket for Adults, 60\" × 80\", 15 lbs, with 3D Sleep Mask, Breathable & Comfortable Weighted Blanket, Machine Washable, with Tight Stitching &",
-          "asin": "B0HN1GSQ3Z",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "804",
-          "url": "https://www.amazon.com/dp/B0HN1GSQ3Z",
-          "prev_rank": 27,
-          "delta": 7
-        },
-        {
-          "rank": 15,
-          "title": "Everlasting Comfort Memory Foam Knee Pillow for Side Sleepers – Sciatica Pain Relief Pillow, Removable Strap Support – Leg Pillows for Sleeping Alignment, Knees, Back & Hip Cus",
-          "asin": "B0H2WZXHPC",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "24,566",
-          "url": "https://www.amazon.com/dp/B0H2WZXHPC",
-          "prev_rank": 21,
-          "delta": 6
+          "rating": "",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HS7S7MD2",
+          "prev_rank": 19,
+          "delta": 8
         }
       ]
     },
@@ -804,70 +986,132 @@
       "new": [
         {
           "rank": 16,
-          "title": "Fullstar Pro Original Vegetable Chopper & Spiralizer, All-in-1 Kitchen Tool | Multi-Blade Veggie Chopper, 5-Cup Container Onion & Food Cutter Dicer Spiralizer Dishwasher Sa",
-          "asin": "B0764HS4SL",
+          "title": "Amazon Brand - Presto! Ultra-Strong Premium Paper Towels, 158 Sheet Huge Roll - Flex-a-Size, 12 Rolls (2 Packs of 6), Equivalent to 38 Regular Rolls, White",
+          "asin": "B074CR89QG",
           "price": "",
-          "rating": "4.5",
-          "reviews": "123,092",
-          "url": "https://www.amazon.com/dp/B0764HS4SL"
+          "rating": "4.6",
+          "reviews": "115,674",
+          "url": "https://www.amazon.com/dp/B074CR89QG"
         },
         {
-          "rank": 20,
-          "title": "Keurig K-Express Compact Single Serve Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods",
-          "asin": "B09715G57M",
+          "rank": 19,
+          "title": "Owala SmoothSip Slider Insulated Travel Coffee Cup 20 oz Vanilla Bean | Stainless Steel | 100% Leakproof Lid | Cup Holder Friendly | Reusable Coffee Cup | Hot & Cold Triple-Wal",
+          "asin": "B0DF49ML4P",
           "price": "",
-          "rating": "4.3",
-          "reviews": "54,235",
-          "url": "https://www.amazon.com/dp/B09715G57M"
+          "rating": "4.6",
+          "reviews": "17,831",
+          "url": "https://www.amazon.com/dp/B0DF49ML4P"
         },
         {
-          "rank": 21,
-          "title": "STANLEY Quencher ProTour Flipstraw Tumbler, 30 oz, Honeydew Garden | Built-In Straw & Handle | Cupholder Compatible for Travel | Leakproof Insulated Stainless Steel Cup | BPA-F",
-          "asin": "B0H1YJ7D42",
+          "rank": 24,
+          "title": "MED PRIDE Blue Nitrile Exam Gloves Latex & Powder-Free, Medium, 100 Count | Medical Gloves, Non-Sterile, Textured Fingertips, Ambidextrous, for Healthcare, Dental, Tattoo &",
+          "asin": "B00GS8W3T4",
           "price": "",
           "rating": "4.7",
-          "reviews": "23,300",
-          "url": "https://www.amazon.com/dp/B0H1YJ7D42"
+          "reviews": "105,915",
+          "url": "https://www.amazon.com/dp/B00GS8W3T4"
+        },
+        {
+          "rank": 25,
+          "title": "Meat Thermometer Digital, 1-2 Sec Instant Read, Stocking Stuffers for Men | Bright Backlit Display, Waterproof for Food, Cooking, Grilling, Air Fryer, Smoker, Candy, Kitchen Gadget",
+          "asin": "B0GVM8N2CK",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "4,006",
+          "url": "https://www.amazon.com/dp/B0GVM8N2CK"
+        },
+        {
+          "rank": 26,
+          "title": "Peet's Coffee Coffee Pods, Dark Roast, Major Dickason's Blend, 75 K Cups",
+          "asin": "B01N2KFHRS",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "46,350",
+          "url": "https://www.amazon.com/dp/B01N2KFHRS"
         },
         {
           "rank": 27,
-          "title": "STANLEY IceFlow 2.0 Flip Straw Tumbler, 30 oz, Black 2.0 | Easy Carry Handle | Twist On Lid and Flip Up Straw | Leak Resistant Water Bottle | Insulated Stainless Steel | BPA-Free",
-          "asin": "B0DR9PMK1W",
+          "title": "Starbucks K-Cup Coffee Pods, Dark Roast Hot or Iced Coffee, French Roast, 96 Keurig Pods",
+          "asin": "B006H7YDU8",
           "price": "",
           "rating": "4.7",
-          "reviews": "21,402",
-          "url": "https://www.amazon.com/dp/B0DR9PMK1W"
+          "reviews": "24,648",
+          "url": "https://www.amazon.com/dp/B006H7YDU8"
         },
         {
           "rank": 28,
-          "title": "Sparkle Tear-A-Square Paper Towels, 12 Double Rolls - Strong 2-Ply Towels for Kitchen Cleanup and Everyday Messes",
-          "asin": "B0FN5154SV",
+          "title": "Amazon Basics Everyday Paper Plates, 10 Inch, Disposable, 150 Count, Packaging May Vary",
+          "asin": "B0C2CZJ1TK",
           "price": "",
           "rating": "4.7",
-          "reviews": "58,562",
-          "url": "https://www.amazon.com/dp/B0FN5154SV"
+          "reviews": "25,089",
+          "url": "https://www.amazon.com/dp/B0C2CZJ1TK"
         },
         {
           "rank": 29,
-          "title": "Crock-Pot Oval Manual Slow Cooker, Stainless Steel, 7-Quart | 7-Quart Capacity, Serves 8+ People, High/Low Cook Settings, Warm Setting, Removable Oval Stoneware",
-          "asin": "B003OAJGJO",
+          "title": "Etekcity Food Kitchen Scale, Digital Grams and Ounces, 11lb | Tare Function, Ideal for Baking, Weight Loss, Keto, Meal prep, Packages, Liquids and Jewelry, 304 Stainless Steel",
+          "asin": "B0113UZJE2",
           "price": "",
           "rating": "4.6",
-          "reviews": "63,746",
-          "url": "https://www.amazon.com/dp/B003OAJGJO"
+          "reviews": "179,390",
+          "url": "https://www.amazon.com/dp/B0113UZJE2"
         }
       ],
       "risers": [
         {
           "rank": 13,
-          "title": "Astercook Bamboo Cutting Boards for Kitchen | Reversible boards with wood storage stand, juice grooves and easy-grip handles for chopping and charcuterie.",
-          "asin": "B0FH6YL3XC",
+          "title": "Sparkle Pick-A-Size Paper Towels, 2-Ply, 6 Double Rolls, 660 Sheets | Strong, absorbent kitchen paper towels for wiping spills and quick cleanups, kitchen towels for everyday clean",
+          "asin": "B09NW92T8Q",
           "price": "",
-          "rating": "4.5",
-          "reviews": "4,155",
-          "url": "https://www.amazon.com/dp/B0FH6YL3XC",
-          "prev_rank": 27,
-          "delta": 14
+          "rating": "4.7",
+          "reviews": "58,502",
+          "url": "https://www.amazon.com/dp/B09NW92T8Q",
+          "prev_rank": 25,
+          "delta": 12
+        },
+        {
+          "rank": 15,
+          "title": "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)",
+          "asin": "B07NYQ6ML7",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "19,460",
+          "url": "https://www.amazon.com/dp/B07NYQ6ML7",
+          "prev_rank": 26,
+          "delta": 11
+        },
+        {
+          "rank": 21,
+          "title": "Dixie Ultra Large Paper Plates 10 Inch, Heavy Duty Disposable Plates, 172ct | Large paper plates: microwave-safe; sturdy disposable dinner plates; durable, soak-proof, cut resistan",
+          "asin": "B099BWGZBP",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "41,589",
+          "url": "https://www.amazon.com/dp/B099BWGZBP",
+          "prev_rank": 30,
+          "delta": 9
+        },
+        {
+          "rank": 9,
+          "title": "Brawny Tear-A-Square 3-Ply Paper Towels, 12 XL Family Rolls = 30 Regular | Strong, absorbent, and durable to tackle any tough mess",
+          "asin": "B0F5Z1W4Y1",
+          "price": "",
+          "rating": "4.8",
+          "reviews": "10,002",
+          "url": "https://www.amazon.com/dp/B0F5Z1W4Y1",
+          "prev_rank": 15,
+          "delta": 6
+        },
+        {
+          "rank": 22,
+          "title": "Sparkle Tear-A-Square Paper Towels, 12 Double Rolls - Strong 2-Ply Towels for Kitchen Cleanup and Everyday Messes",
+          "asin": "B0FN5154SV",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "58,895",
+          "url": "https://www.amazon.com/dp/B0FN5154SV",
+          "prev_rank": 28,
+          "delta": 6
         }
       ]
     },
@@ -878,110 +1122,99 @@
       "new": [
         {
           "rank": 1,
-          "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Clay | Ceramic-lined, triple wall vacuum insulated, leak-resistant flip straw, soft-touch swivel handle, BPA-free, dish",
-          "asin": "B0HKYDQWMP",
+          "title": "Owala Marvel FreeSip Sway Water Bottle 30 oz Marvel Comic Book",
+          "asin": "B0HFYC9RPL",
           "price": "",
-          "rating": "4.5",
-          "reviews": "7,816",
-          "url": "https://www.amazon.com/dp/B0HKYDQWMP"
+          "rating": "4.8",
+          "reviews": "1,939",
+          "url": "https://www.amazon.com/dp/B0HFYC9RPL"
         },
         {
           "rank": 3,
-          "title": "Hydro Flask Micro Bottle - Insulated Mini Leak Proof Flask for Purse or Pocket in 6.7 Oz Gloss Ivory",
-          "asin": "B0HCPLFRPM",
+          "title": "2 Pack Square Cake Pans, Baking Pans for Cakes, Brownies and Lasagna, Medium, Black lid",
+          "asin": "B0HHYQP52B",
           "price": "",
-          "rating": "4.6",
-          "reviews": "3,002",
-          "url": "https://www.amazon.com/dp/B0HCPLFRPM"
+          "rating": "3.6",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HHYQP52B"
         },
         {
-          "rank": 4,
-          "title": "Alpha Grillers Meat Thermometer Digital Stocking Stuffers Gifts for Men Dad | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof (IP67), Pre-Calibrated & R",
-          "asin": "B0F6F4W5JW",
+          "rank": 6,
+          "title": "Herb Scissors with 5 Thickened Sharp Blades for Chives, Parsley and Basil,1 | Five Parallel Stainless Steel Blades, Multiple Cuts per Snip, Easy-Grip Loops, Riveted Joint, Blade Co",
+          "asin": "B0HV7ZQQ8M",
           "price": "",
-          "rating": "4.7",
-          "reviews": "1,504",
-          "url": "https://www.amazon.com/dp/B0F6F4W5JW"
+          "rating": "5.0",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HV7ZQQ8M"
         },
         {
-          "rank": 5,
-          "title": "YETI Rambler 18 oz Leakproof Bottle with Flip Chug Cap, Riverhead Green, Riverhead Green",
-          "asin": "B0HC41ZFB4",
+          "rank": 8,
+          "title": "5-Piece Stainless Steel Food Storage Containers with Lids, 135 oz Stackable Round Lunch Bowls for Meal Prep, Office, Dorm, Refrigerator and Pantry, Assorted Color Lids",
+          "asin": "B0HSQNR7FY",
+          "price": "",
+          "rating": "",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HSQNR7FY"
+        },
+        {
+          "rank": 13,
+          "title": "Kitchen Tongs, 11-Inch Stainless Steel Cooking Tweezers with Textured Grip | Slim tips help place garnishes, lift pasta and turn small pieces of food on the grill.",
+          "asin": "B0HQZJHN1S",
           "price": "",
           "rating": "4.5",
-          "reviews": "584",
-          "url": "https://www.amazon.com/dp/B0HC41ZFB4"
-        },
-        {
-          "rank": 7,
-          "title": "Ninja Pod and Grounds Coffee Maker, Amazon Exclusive Bone & Champagne | Brews, Compact Design, Built-in Milk Frother, 56 Ounces Reservoir, 6 Ounces Cup to 24 Ounces Mug Sizes, ",
-          "asin": "B0H8B9F9MT",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "11,643",
-          "url": "https://www.amazon.com/dp/B0H8B9F9MT"
-        },
-        {
-          "rank": 9,
-          "title": "YETI Rambler 18 oz Water Bottle with Straw - Vacuum Insulated | Riverhead Green, BPA-Free, Stainless Steel, DuraCoat Finish, Dishwasher Safe, Leakproof When Closed, Cup Holder Fit",
-          "asin": "B0HC3YMZ93",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "10,642",
-          "url": "https://www.amazon.com/dp/B0HC3YMZ93"
+          "reviews": "118",
+          "url": "https://www.amazon.com/dp/B0HQZJHN1S"
         },
         {
           "rank": 16,
-          "title": "HOPEPOP Wireless Meat Thermometer Digital for Grilling with 2 Meat Probes | 800FT Meat Probes, Dual Base & APP Control, 0.5s Instant Read Food Thermometer for Cooking, Gifts fo",
-          "asin": "B0HDPHG8JH",
+          "title": "EiPibaibyi Happy New Year Napkins, White and Gold, 100 Count, 6.5 in | cocktail napkins for New Year's Eve family dinners, gold clocks and fireworks Design, for drinks,Gold co",
+          "asin": "B0HPNHW4WK",
           "price": "",
-          "rating": "5.0",
-          "reviews": "29",
-          "url": "https://www.amazon.com/dp/B0HDPHG8JH"
+          "rating": "",
+          "reviews": "",
+          "url": "https://www.amazon.com/dp/B0HPNHW4WK"
+        },
+        {
+          "rank": 18,
+          "title": "Simple Modern Insulated Water Bottle with Straw | 30oz | Tortoise | Summit Stainless Steel Water Bottles, Metal Cup | Leak Proof for School, Gym, Travel, Sports | Tortoise",
+          "asin": "B0HNR3F2WM",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "9,182",
+          "url": "https://www.amazon.com/dp/B0HNR3F2WM"
         },
         {
           "rank": 19,
-          "title": "Mug Warmer with 3- Temp Settings,Coffee Warmer for Desk with 2-12H Timer | Coffee Mug Warmer,Stainless Steel Coffee Cup Warmer Auto Shut Off,Mug Warmer for Desk with Digital Displa",
-          "asin": "B0HMQR51HB",
+          "title": "STANLEY Everyday Suburban Mug with Lid, 16 oz, Sugar Plum Night Sky | Insulated Stainless Steel Coffee Mug | Ergonomic Handle | Cup Holder Compatible for Travel | Splash Resistant ",
+          "asin": "B0HJ9Y35W3",
           "price": "",
-          "rating": "4.5",
-          "reviews": "1,834",
-          "url": "https://www.amazon.com/dp/B0HMQR51HB"
+          "rating": "4.2",
+          "reviews": "960",
+          "url": "https://www.amazon.com/dp/B0HJ9Y35W3"
         }
       ],
       "risers": [
         {
-          "rank": 18,
-          "title": "Baketivity Gingerbread House Kit, Edible Christmas Baking Kit for Kids | Bake, Build & Decorate An Edible Christmas Gingerbread House with Pre-Measured Ingredients, Candy, Cutt",
-          "asin": "B0HK61TM8S",
+          "rank": 11,
+          "title": "Maxwell House Original Roast Medium Roast K-Cup® Coffee Pods, 84 ct Box",
+          "asin": "B0HC9TVNJR",
           "price": "",
-          "rating": "3.4",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HK61TM8S",
-          "prev_rank": 28,
-          "delta": 10
+          "rating": "4.8",
+          "reviews": "161",
+          "url": "https://www.amazon.com/dp/B0HC9TVNJR",
+          "prev_rank": 27,
+          "delta": 16
         },
         {
-          "rank": 13,
-          "title": "EUIRIO 24 Piece Black Silverware Set with Steak Knives Stainless Steel Black Flatware Set for 4 Cutlery Utensil Sets Includes Knife Spoon and Fork Mirror Polished Dishwasher Safe f",
-          "asin": "B0H82ZS8ZW",
+          "rank": 12,
+          "title": "8 Pieces Food Storage Container Set, with Clear Lids, Silver",
+          "asin": "B0HS3TQJB9",
           "price": "",
-          "rating": "4.6",
-          "reviews": "723",
-          "url": "https://www.amazon.com/dp/B0H82ZS8ZW",
-          "prev_rank": 18,
-          "delta": 5
-        },
-        {
-          "rank": 25,
-          "title": "Greenloom 21 PCS Khaki Mixing Bowls with Lids Set, Stainless Steel Bowls | Size 4.5, 4, 3.5, 2.1, 1.5, 1.1 QT for Mixing, Kitchen Bowls with Non-Slip Silicone Base and Grater Attac",
-          "asin": "B0HP94BYMB",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "369",
-          "url": "https://www.amazon.com/dp/B0HP94BYMB",
-          "prev_rank": 30,
-          "delta": 5
+          "rating": "4.5",
+          "reviews": "10",
+          "url": "https://www.amazon.com/dp/B0HS3TQJB9",
+          "prev_rank": 24,
+          "delta": 12
         }
       ]
     },
@@ -991,157 +1224,79 @@
       "kind": "bestsellers",
       "new": [
         {
-          "rank": 18,
-          "title": "IDOLUSTER Superstar Messi Signed Poster for Kids Fans Room Bedroom Wall Decor-American Soccer Posters Canvas Art Prints Picture for Teen Boy Birthday Gifts",
-          "asin": "B0F5PVJC8V",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "130",
-          "url": "https://www.amazon.com/dp/B0F5PVJC8V"
-        },
-        {
-          "rank": 19,
-          "title": "inteluck Katseye Merch Katseye Poster 8x12 Inch Music Album Cover Posters Birthday Decorations for Room Bedroom Aesthetic Wall Art for Teens Room Decor Gifts (Set of 6 Unframed)",
-          "asin": "B0H5Z8NF17",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "35",
-          "url": "https://www.amazon.com/dp/B0H5Z8NF17"
-        },
-        {
-          "rank": 20,
-          "title": "WHZKCYH American Football Sports Vikings Poster For Kids Fun Teen Birthday Christmas Gifts Justin Jefferson Rugby Star Posters Canvas Wall Art Print Picture For Room Decor",
-          "asin": "B0DM2N75LH",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "300",
-          "url": "https://www.amazon.com/dp/B0DM2N75LH"
-        },
-        {
-          "rank": 23,
-          "title": "Religious wall decor for prayer room Christian wall art for Christmas decorations indoor Jesus and Lamb canvas wall prints Je",
-          "asin": "B0CQ5DJ1VP",
-          "price": "",
-          "rating": "4.8",
-          "reviews": "1,130",
-          "url": "https://www.amazon.com/dp/B0CQ5DJ1VP"
-        },
-        {
-          "rank": 25,
-          "title": "Hypebeast Posters Trendy Wall Decor Sneakerhead Room Decor For Teen Boys Room Girl Wall Collage Art Prints Glass Effect Painting 9pcs set 8x10 inch",
-          "asin": "B0DZCYD1D9",
-          "price": "",
-          "rating": "4.6",
-          "reviews": "262",
-          "url": "https://www.amazon.com/dp/B0DZCYD1D9"
-        },
-        {
-          "rank": 27,
-          "title": "Official IMDb Top 100 Movies Scratch Off Poster | Premium Bucket List - Made in USA | 16.5x23.4 Inches | Unique Gift for Men and Women Film Lovers | Movie Night Supplies and Room D",
-          "asin": "B08PJM51F8",
-          "price": "",
-          "rating": "4.7",
-          "reviews": "1,503",
-          "url": "https://www.amazon.com/dp/B08PJM51F8"
-        },
-        {
-          "rank": 28,
-          "title": "MENKARWHY Stephen Curry Signed Poster For Kids Room Bedroom Wall Decor-Basketball Superstar Posters Canvas Art Print Picture For Teen Boy Fans Birthday D3gifts",
-          "asin": "B0FP2MYCQT",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "61",
-          "url": "https://www.amazon.com/dp/B0FP2MYCQT"
-        },
-        {
-          "rank": 29,
-          "title": "Michcel Jackson Poster Music Legend Wall Art for Bedroom Home Decor",
-          "asin": "B0HBB2SWTJ",
-          "price": "",
-          "rating": "3.8",
-          "reviews": "21",
-          "url": "https://www.amazon.com/dp/B0HBB2SWTJ"
-        }
-      ],
-      "risers": [
-        {
-          "rank": 17,
-          "title": "DSHFG Motivational Inspirational Office Wall Art Decor Prints Set of 4 | Black Office Motivational Wall Decor Trendy Retro Positive Affirmations Quotes Wall Decor Gym Posters, 8x10",
-          "asin": "B0DRL9L9NM",
-          "price": "",
-          "rating": "4.4",
-          "reviews": "341",
-          "url": "https://www.amazon.com/dp/B0DRL9L9NM",
-          "prev_rank": 27,
-          "delta": 10
-        },
-        {
           "rank": 7,
-          "title": "Palettes and Prints US National Parks Scratch Off Poster - Park Gifts | 12”x16” National Park Posters - Scratch-Off Travel Map - National Park Decor - Map - Wall Art - Track Your J",
-          "asin": "B0CJVHVW7D",
+          "title": "Custom Posters Print, Upload Your Images/Photos - Personalized Pictures Customized Photo (24L x 36W)",
+          "asin": "B0F1C28WLL",
           "price": "",
-          "rating": "4.8",
-          "reviews": "328",
-          "url": "https://www.amazon.com/dp/B0CJVHVW7D",
-          "prev_rank": 15,
-          "delta": 8
-        },
-        {
-          "rank": 21,
-          "title": "HK Studio Hippie Decor, Posters for Room Aesthetic - Botanical Wall Art, Record Decor, 4pcs 12\"",
-          "asin": "B0D98F4278",
-          "price": "",
-          "rating": "4.3",
-          "reviews": "530",
-          "url": "https://www.amazon.com/dp/B0D98F4278",
-          "prev_rank": 28,
-          "delta": 7
-        },
-        {
-          "rank": 8,
-          "title": "WEGA Custom Canvas Prints with Your Photos (11X14 Framed) Upload Your Image/Photo Customized Personalized Photo Gifts to Canvas,Wall Art Canvas Print Christmas for Pets Family Baby",
-          "asin": "B0DMT7D98K",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "1,105",
-          "url": "https://www.amazon.com/dp/B0DMT7D98K",
-          "prev_rank": 14,
-          "delta": 6
+          "rating": "4.6",
+          "reviews": "665",
+          "url": "https://www.amazon.com/dp/B0F1C28WLL"
         },
         {
           "rank": 14,
-          "title": "FGFK Everything Is Figureoutable Positive Affirmations Wall Art Poster Hanger Frame, Retro Pink and Green Inspirational Canvas Prints Framed Wall Decor for Office Classroom Home Be",
-          "asin": "B0FN7HLBRY",
+          "title": "Black and White Bathroom Wall Art You Look So Good Framed Black Striped Bathroom Decor Modern Minimalist Canvas Print Painting Artworks for Wall",
+          "asin": "B0GDQGKJBK",
           "price": "",
-          "rating": "4.8",
-          "reviews": "258",
-          "url": "https://www.amazon.com/dp/B0FN7HLBRY",
-          "prev_rank": 20,
-          "delta": 6
+          "rating": "4.7",
+          "reviews": "168",
+          "url": "https://www.amazon.com/dp/B0GDQGKJBK"
         },
         {
-          "rank": 1,
-          "title": "Custom Canvas Prints With Your Photos Personalized Framed Canvas Wall Art | Canvas Print Home Decor Customized Canvas Picture Gifts for Couple Boyfriend Girlfriend Pet Dog Kid Fami",
-          "asin": "B0FKRCCMZY",
+          "rank": 15,
+          "title": "JIMUJIA Custom Canvas Art Print (24L x 36W), Personalized Photo Wall Decor | Unframed Canvas Print (Optional Frames) Customizable Photo Portrait Gift for Living Room, Bedroom, Offi",
+          "asin": "B0DRJX2VYH",
           "price": "",
-          "rating": "4.6",
-          "reviews": "456",
-          "url": "https://www.amazon.com/dp/B0FKRCCMZY",
-          "prev_rank": 6,
-          "delta": 5
+          "rating": "4.5",
+          "reviews": "549",
+          "url": "https://www.amazon.com/dp/B0DRJX2VYH"
         },
         {
-          "rank": 12,
-          "title": "Death Note Poster Light Yagami Merch Anime Cool Wall Art Print Poster 12x18",
-          "asin": "B0B3KPGZQP",
+          "rank": 16,
+          "title": "\"Give It to God and Go to Sleep\" Vibrant God Canvas Art Print – Unframed Christian Wall Decor for Bedroom & Living Room, Faith-Inspired Christian Home Decoration, 30 ",
+          "asin": "B0DPFX49QY",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "323",
+          "url": "https://www.amazon.com/dp/B0DPFX49QY"
+        },
+        {
+          "rank": 17,
+          "title": "Benjia 18x24 Poster Frame, Magnetic Wood Frame Frames for Photo Picture Canvas Artwork Wall Hanging (18\", Black)",
+          "asin": "B07BRX8KDC",
           "price": "",
           "rating": "4.6",
-          "reviews": "229",
-          "url": "https://www.amazon.com/dp/B0B3KPGZQP",
-          "prev_rank": 17,
-          "delta": 5
+          "reviews": "13,904",
+          "url": "https://www.amazon.com/dp/B07BRX8KDC"
+        },
+        {
+          "rank": 18,
+          "title": "Photo Prints - Luster (Semi-Gloss) - 4x6 - Standard Size",
+          "asin": "B0GP97F5DL",
+          "price": "",
+          "rating": "4.7",
+          "reviews": "70",
+          "url": "https://www.amazon.com/dp/B0GP97F5DL"
+        },
+        {
+          "rank": 19,
+          "title": "Custom Framed Canvas Prints With Your Photos - Picture To Canvas Wall Art | Gift Wrapping Service,Floating Frames Available,Ready To Hang,Mockup Preview,Rush Order Service,Same-Day",
+          "asin": "B09DCMBQ4W",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "5,938",
+          "url": "https://www.amazon.com/dp/B09DCMBQ4W"
+        },
+        {
+          "rank": 21,
+          "title": "Linnea Design 2027 Poster Calendar 11 x 14\" Artwork by Johanna Riley and Linnea Riley",
+          "asin": "B0H8181SK2",
+          "price": "",
+          "rating": "5.0",
+          "reviews": "36",
+          "url": "https://www.amazon.com/dp/B0H8181SK2"
         }
-      ]
+      ],
+      "risers": []
     },
     {
       "key": "new-releases_wall",
@@ -1149,747 +1304,817 @@
       "kind": "new-releases",
       "new": [
         {
-          "rank": 8,
-          "title": "HNIDBWRIB Phoebe Bridgers 1 Canvas Poster Wall Decorative Art Painting Living Room Bedroom Decoration Gift Unframe-style8 L X 12\" W",
-          "asin": "B0HPCHS835",
+          "rank": 7,
+          "title": "Partyreal 28PCS Anime OP Wanted Posters 11.2 × 8.3 inches New Bounty Edition 28-Piece Anime Wall Decor Set",
+          "asin": "B0HSTCGTTJ",
           "price": "",
-          "rating": "1.0",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HPCHS835"
+          "rating": "4.8",
+          "reviews": "1,157",
+          "url": "https://www.amazon.com/dp/B0HSTCGTTJ"
         },
         {
-          "rank": 12,
-          "title": "Avengers Doomsday - Movie Poster (Regular Style - Dr. Victor Von Doom) (Size: 24\" x 36\")",
-          "asin": "B0HTW1RPGR",
+          "rank": 8,
+          "title": "Avengers Doomsday Superhero Movie Poster For Fans Kids Room Bedroom Wall Decor – Superhero Canvas Prints Wall Art Picture For Teen Boys Girls Gifts",
+          "asin": "B0HV4BZZS2",
           "price": "",
           "rating": "",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HTW1RPGR"
+          "url": "https://www.amazon.com/dp/B0HV4BZZS2"
         },
         {
-          "rank": 13,
-          "title": "Christmas Sled Wall Art Decor,Gold Vintage Framed Holiday Print.12 x 9.5 in | Cozy Holiday Christmas Artwork for Wall Decor,Child Pulling Sleigh Pine Tree Picture Xmas Decor for Li",
-          "asin": "B0HLKWT3K8",
+          "rank": 10,
+          "title": "Framed Cute Dachshund Wall Art, Funny Abstract Dog Pictures Wall Decor, Whimsical Animal Paintings Canvas Prints Minimalist Home Decor for Living Room Bedroom Bathroom 12x16 Inch R",
+          "asin": "B0HMQQ47V2",
           "price": "",
-          "rating": "4.4",
-          "reviews": "106",
-          "url": "https://www.amazon.com/dp/B0HLKWT3K8"
+          "rating": "4.7",
+          "reviews": "10",
+          "url": "https://www.amazon.com/dp/B0HMQQ47V2"
+        },
+        {
+          "rank": 12,
+          "title": "Framed Orchid Wall Art, Black and White Zebra Print Floral Canvas Wall Decor, Burgundy Flower Pictures Paintings Maximalist Home Decor Aesthetic for Living Room Bedroom Bathroom Of",
+          "asin": "B0HN3YKN4X",
+          "price": "",
+          "rating": "4.5",
+          "reviews": "49",
+          "url": "https://www.amazon.com/dp/B0HN3YKN4X"
         },
         {
           "rank": 14,
-          "title": "B.B.F MAKE Framed Gallery Poster Canvas for Nirvana Band Decor | Made in the USA on 1.25\" solid pine, delivering Kurt Cobain 90s grunge wall art to college dorms and bedrooms.",
-          "asin": "B0HQRCY958",
+          "title": "B.B.F MAKE Framed Gallery Poster Canvas for Frank Ocean Decor | Made in the USA with 1.25\" solid wood depth, adding minimalist Blond album cover art to modern bedrooms and dor",
+          "asin": "B0HQS1K2BJ",
           "price": "",
           "rating": "5.0",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HQRCY958"
+          "url": "https://www.amazon.com/dp/B0HQS1K2BJ"
         },
         {
-          "rank": 18,
-          "title": "Set 6 Anime Posters Canvas 8x12 inch Unframed for Gril Boy Room Bedroom Aesthetic Wall Art Decor Death Note Poster Merch Birthday Gifts",
-          "asin": "B0HMLK5H1P",
+          "rank": 15,
+          "title": "WOLAVELA Trendy Black White Canvas Prints Wall Art Set of 9 Unframed 8X10in | Luxury Money Hair Rollers Girl Heels Posters Picture Wall Decor Pink Red Lips for Teen Bathroom Dorm B",
+          "asin": "B0HPSPJVGJ",
           "price": "",
-          "rating": "5.0",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HMLK5H1P"
+          "rating": "4.7",
+          "reviews": "23",
+          "url": "https://www.amazon.com/dp/B0HPSPJVGJ"
+        },
+        {
+          "rank": 17,
+          "title": "TEXTURE OF DREAMS Custom Canvas Prints with Your Photos, Personalized Framed Photo Wall Art, Family Wedding Pet Gifts, Black Wood, 11x14 Inches",
+          "asin": "B0HN3DB869",
+          "price": "",
+          "rating": "4.6",
+          "reviews": "14",
+          "url": "https://www.amazon.com/dp/B0HN3DB869"
         },
         {
           "rank": 19,
-          "title": "Framed Black Woman Wall Art, Funny Bathroom Reading Book Lover Wall Decor | African American Woman on Toilet Canvas Print, Afro Hair Reading Portrait Artwork for Bathroom Restroom",
-          "asin": "B0HKRX6W2V",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "25",
-          "url": "https://www.amazon.com/dp/B0HKRX6W2V"
-        },
-        {
-          "rank": 21,
-          "title": "Fishing Gifts for Men Fresh Water Gamefish Fishing Decor Poster 16x25 In | Fishing Gifts for Boys Men Fisherman Fishing Lover Lake House Cabin Hunting Room Boys Room Man Cave Wall ",
-          "asin": "B0HKMX7J5F",
+          "title": "Framed Inspirational Quote Wall Art, What A Privilege It Is Text Print | Black Beige Striped Background Canvas Wall Decor, Neutral Rustic Poster Artwork for Living Room Bedroom Rea",
+          "asin": "B0HL7M96KN",
           "price": "",
           "rating": "4.8",
-          "reviews": "25",
-          "url": "https://www.amazon.com/dp/B0HKMX7J5F"
-        },
-        {
-          "rank": 22,
-          "title": "inteluck 6 PCS Def Poster Music Merch 8x12 inch Canvas Unframed Posters Set for Deftones Gril Boy Bedroom Wall Art Decor Gifts",
-          "asin": "B0HRPT2ZX5",
-          "price": "",
-          "rating": "4.5",
-          "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HRPT2ZX5"
+          "reviews": "26",
+          "url": "https://www.amazon.com/dp/B0HL7M96KN"
         }
       ],
       "risers": [
         {
-          "rank": 7,
-          "title": "Naruto Posters for Room Decor 12 Pc Bundle - Posters for Kids Teens Adults | 8.5\" x 11\" Shippuden Anime Wall Art Posters Set Plus Stickers - Naruto Decorations for Bedroo",
-          "asin": "B0HQ5HKJGR",
+          "rank": 5,
+          "title": "Personalized Photo Prints 4x6 5x7 6×8 8×10 Custom Picture prints with your Photos Glossy Finish Standard Size UNFRAMED - Gift Wrapping Same Day Pick Up Great Personalized Gift Idea",
+          "asin": "B0HR4T6BXG",
           "price": "",
-          "rating": "5.0",
+          "rating": "3.0",
+          "reviews": "13",
+          "url": "https://www.amazon.com/dp/B0HR4T6BXG",
+          "prev_rank": 15,
+          "delta": 10
+        },
+        {
+          "rank": 13,
+          "title": "inteluck 6 PCS Def Poster Music Merch 8x12 inch Canvas Unframed Posters Set for Deftones Gril Boy Bedroom Wall Art Decor Gifts",
+          "asin": "B0HRPT2ZX5",
+          "price": "",
+          "rating": "4.6",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HQ5HKJGR",
-          "prev_rank": 14,
-          "delta": 7
+          "url": "https://www.amazon.com/dp/B0HRPT2ZX5",
+          "prev_rank": 22,
+          "delta": 9
+        },
+        {
+          "rank": 2,
+          "title": "8x10 Inch Lymphatic Drainage Massage Poster – Face & Body Lymph Flow Technique Guide Chart, Self-Care Spa & Esthetician Office Decor (No Frame)",
+          "asin": "B0HN25D88K",
+          "price": "",
+          "rating": "4.4",
+          "reviews": "10",
+          "url": "https://www.amazon.com/dp/B0HN25D88K",
+          "prev_rank": 10,
+          "delta": 8
         },
         {
           "rank": 4,
-          "title": "6PC KATSEYE Singer Album Poster Set, Music Album Cover Wall Art, Pop Star Poster Prints, Aesthetic Room Decor for Bedroom, Living Room and Music Fans",
-          "asin": "B0HRYWWMJY",
+          "title": "Trends International Marvel Avengers: Doomsday (2026) - Doom in Smoke One Sheet Wall Poster, 34L x 22.4W, Unframed Version",
+          "asin": "B0HM1RZ7S9",
           "price": "",
-          "rating": "",
+          "rating": "4.7",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HRYWWMJY",
-          "prev_rank": 10,
-          "delta": 6
-        },
-        {
-          "rank": 6,
-          "title": "16 PCS Soccer Posters for Boys Bedroom,11x14In,Soccer Wall Decor Posters | Includes Yamal,Messi,Ronaldo, Haaland,Mbappe,Kane,Gifts Ideal for Boys Soccer Fans,Soccer wall art,Unfram",
-          "asin": "B0HLQCZHM4",
-          "price": "",
-          "rating": "4.9",
-          "reviews": "11",
-          "url": "https://www.amazon.com/dp/B0HLQCZHM4",
+          "url": "https://www.amazon.com/dp/B0HM1RZ7S9",
           "prev_rank": 11,
-          "delta": 5
+          "delta": 7
         },
         {
-          "rank": 17,
-          "title": "Trends International Marvel Avengers: Doomsday (2026) - Stained Glass Doom Wall Poster, 34L x 22.4W, Unframed Version",
-          "asin": "B0HM22M479",
+          "rank": 9,
+          "title": "Personalized Custom Canvas Prints with Your Photos 8 x 10, Ship Next Day | Custom Canvas Wall Art, Ready to Hang, Gallery Wrapped Picture Print Gifts for Mom Dad Baby Couples Pets ",
+          "asin": "B0HSRS2Z7W",
           "price": "",
           "rating": "5.0",
           "reviews": "",
-          "url": "https://www.amazon.com/dp/B0HM22M479",
-          "prev_rank": 22,
-          "delta": 5
+          "url": "https://www.amazon.com/dp/B0HSRS2Z7W",
+          "prev_rank": 16,
+          "delta": 7
         }
       ]
     }
   ],
   "keywords": [
     {
-      "term": "merch",
-      "now": 7,
-      "prev": 2,
-      "delta": 5,
-      "lift": 2.67,
+      "term": "storage",
+      "now": 27,
+      "prev": 13,
+      "delta": 14,
+      "lift": 2.0,
       "boards": [
+        "bestsellers_home",
         "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_decor",
+        "new-releases_kitchen"
+      ],
+      "examples": [
+        "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterproof Zippered Ba",
+        "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tree Bag, Waterpro"
+      ]
+    },
+    {
+      "term": "living room",
+      "now": 28,
+      "prev": 14,
+      "delta": 14,
+      "lift": 1.93,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_decor",
+        "new-releases_decor",
         "bestsellers_wall",
         "new-releases_wall"
       ],
       "examples": [
-        "49ers Gifts for Women / Men - Smells like a 49ers Win Candle, USA Made | Inspired by Scent of 49",
-        "Death Note Poster Light Yagami Merch Anime Cool Wall Art Print Poster 12x18"
+        "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Di",
+        "YFXCVSL Storage Bins with Lid - 4 Tier 23.1qt Plastic Stackable Storage Bin | Closet Organizers "
       ]
     },
     {
-      "term": "removable",
-      "now": 10,
-      "prev": 5,
-      "delta": 5,
-      "lift": 1.83,
+      "term": "living",
+      "now": 29,
+      "prev": 15,
+      "delta": 14,
+      "lift": 1.88,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_decor",
+        "new-releases_decor",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Di",
+        "YFXCVSL Storage Bins with Lid - 4 Tier 23.1qt Plastic Stackable Storage Bin | Closet Organizers "
+      ]
+    },
+    {
+      "term": "pillow",
+      "now": 31,
+      "prev": 19,
+      "delta": 12,
+      "lift": 1.6,
       "boards": [
         "new-releases_home",
         "bestsellers_furniture",
         "new-releases_furniture",
-        "new-releases_bedding",
-        "bestsellers_kitchen",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boy",
-        "FDW | 5 Inch Twin Mattress | Medium Firm | Gel Memory Foam | White | Dual Construction | Pressur"
-      ]
-    },
-    {
-      "term": "poster music",
-      "now": 5,
-      "prev": 1,
-      "delta": 4,
-      "lift": 3.0,
-      "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "inteluck Katseye Merch Katseye Poster 8x12 Inch Music Album Cover Posters Birthday Decorations f",
-        "Michcel Jackson Poster Music Legend Wall Art for Bedroom Home Decor"
-      ]
-    },
-    {
-      "term": "posters canvas",
-      "now": 5,
-      "prev": 1,
-      "delta": 4,
-      "lift": 3.0,
-      "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "IDOLUSTER Superstar Messi Signed Poster for Kids Fans Room Bedroom Wall Decor-American Soccer Po",
-        "WHZKCYH American Football Sports Vikings Poster For Kids Fun Teen Birthday Christmas Gifts Justi"
-      ]
-    },
-    {
-      "term": "christian",
-      "now": 6,
-      "prev": 2,
-      "delta": 4,
-      "lift": 2.33,
-      "boards": [
         "bestsellers_decor",
         "new-releases_decor",
-        "bestsellers_wall"
+        "bestsellers_bedding",
+        "new-releases_bedding"
       ],
       "examples": [
-        "Read This When Bible Verses Jar – Christmas Gift for Women, Christian Gifts, Birthday Gifts for ",
-        "SHEHIM Christmas Nativity Ornament Holy Family Birch Bark Resin Wooden 4'' | Rustic Religious Ch"
+        "Lisa Frank x Kitsch Satin Pillowcase with Zipper – Zoomer™ & Zorbit™ | Softer Than Silk Pillow C",
+        "Everlasting Comfort Memory Foam Knee Pillow for Side Sleepers – Sciatica Pain Relief Pillow, Rem"
       ]
     },
     {
-      "term": "painting",
-      "now": 7,
+      "term": "waterproof",
+      "now": 13,
       "prev": 3,
-      "delta": 4,
-      "lift": 2.0,
+      "delta": 10,
+      "lift": 3.5,
       "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "Drimiler Retro Black And White Newspaper Poster What If It All Works Out Canvas Wall Art Positiv",
-        "CSLGQGV Car Poster Vintage Racing Car Wall Art Supercar Canvas Prints Painting For Men Room Pict"
-      ]
-    },
-    {
-      "term": "music",
-      "now": 8,
-      "prev": 4,
-      "delta": 4,
-      "lift": 1.8,
-      "boards": [
-        "new-releases_furniture",
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "Tourpear White Vanity Set with Tempered Glass Top, Smart RGB Drawer & Chair | 31.5\"W, APP+Remote",
-        "inteluck Katseye Merch Katseye Poster 8x12 Inch Music Album Cover Posters Birthday Decorations f"
-      ]
-    },
-    {
-      "term": "acrylic",
-      "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
-      "boards": [
+        "bestsellers_home",
         "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "new-releases_decor",
+        "bestsellers_bedding"
+      ],
+      "examples": [
+        "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterproof Zippered Ba",
+        "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tree Bag, Waterpro"
+      ]
+    },
+    {
+      "term": "organizer",
+      "now": 14,
+      "prev": 4,
+      "delta": 10,
+      "lift": 3.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
         "new-releases_decor"
       ],
       "examples": [
-        "Soccer Ornaments for Christmas Tree 2026 - Soccer Ornament for Boys, Girls | 2D Acrylic, Soccer ",
-        "New York City Christmas Ornament for Christmas Tree Decorations 2026 | Acrylic 4x 3.8\", Iconic N"
+        "Vtopmart 25 Pack Clear Plastic Drawer Organizers with Non-slip Rubber Pads | 4-Size Versatile Ma",
+        "Garvee Shoe Cabinet with 4 Flip Drawers, Wooden Shoe Organizer Cabinet with Adjustable Shelf, Sh"
       ]
     },
     {
-      "term": "adjustable height",
-      "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
+      "term": "photos",
+      "now": 18,
+      "prev": 8,
+      "delta": 10,
+      "lift": 2.11,
       "boards": [
+        "bestsellers_decor",
+        "new-releases_decor",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "upsimples 12x16 Poster Frame, Easy Slide-In Assembly, Black, 3 Pack | Gallery Wall 12 x 16 Pictu",
+        "MCS Studio Gallery Poster Frame, 18x24, Black Woodgrain, 1-Pack | Studio Gallery Poster Frame Fo"
+      ]
+    },
+    {
+      "term": "electric",
+      "now": 20,
+      "prev": 11,
+      "delta": 9,
+      "lift": 1.75,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_bedding",
+        "new-releases_bedding",
+        "new-releases_kitchen"
+      ],
+      "examples": [
+        "DREO Space Heater, Portable Electric Heaters for Indoor Use with Thermostat | 2026 Upgraded, 34d",
+        "Zulay Kitchen Milk Frother Handheld, Coffee Frother Drink Mixer Wand, Black | Electric Whisk, Co"
+      ]
+    },
+    {
+      "term": "bathroom",
+      "now": 15,
+      "prev": 7,
+      "delta": 8,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "bestsellers_decor",
+        "new-releases_decor",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, R",
+        "BigFoot Clear Shower Curtain - 72x72 Odorless Plastic with Magnets, Washable Long Bathroom Curta"
+      ]
+    },
+    {
+      "term": "canvas prints",
+      "now": 18,
+      "prev": 10,
+      "delta": 8,
+      "lift": 1.73,
+      "boards": [
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Ship Next Day Custom Canvas Prints with Your Photos (Framed 10x8) Customized Picture Gifts Photo",
+        "Personalized Custom Canvas Prints: Photo On Canvas (Framed 11X14) Transform Your Photos into Stu"
+      ]
+    },
+    {
+      "term": "curtain",
+      "now": 7,
+      "prev": 0,
+      "delta": 7,
+      "lift": 8.0,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_decor",
+        "new-releases_decor"
+      ],
+      "examples": [
+        "2 Pack Gold Tinsel Backdrop, 3.28 FT x 7.05 FT Metallic Fringe Curtain, Gold Color Graduation Ba",
+        "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, R"
+      ]
+    },
+    {
+      "term": "living room bedroom",
+      "now": 11,
+      "prev": 4,
+      "delta": 7,
+      "lift": 2.4,
+      "boards": [
+        "bestsellers_furniture",
+        "bestsellers_decor",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Furinno LUDER Book Shelf, 5-Tier Bookshelf, Bookcase with Open Shelves, 9.4 x 15.8 x 52, Easy As",
+        "Furinno PASIR 3-Tier Book Shelf, Plain White | 9.7 x 23.7 x 31.5, Storage Shelves, Bookshelf, Bo"
+      ]
+    },
+    {
+      "term": "pocket",
+      "now": 15,
+      "prev": 8,
+      "delta": 7,
+      "lift": 1.78,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_decor",
+        "new-releases_decor",
+        "bestsellers_bedding",
+        "new-releases_kitchen"
+      ],
+      "examples": [
+        "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from ",
+        "Tesuko 6 Pack Clear Toy Storage Bag with Name Tag& Manual Pocket, Waterproof Transparent PVC Toy"
+      ]
+    },
+    {
+      "term": "shelf",
+      "now": 10,
+      "prev": 4,
+      "delta": 6,
+      "lift": 2.2,
+      "boards": [
+        "new-releases_home",
         "bestsellers_furniture",
         "new-releases_furniture",
         "bestsellers_decor"
       ],
       "examples": [
-        "N-GEN GAMING Gaming Chair, Lumbar Support with Breathable Fabric, Black | Ergonomic Design with ",
-        "BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black | with Lumbar Suppor"
+        "Garvee Shoe Cabinet with 4 Flip Drawers, Wooden Shoe Organizer Cabinet with Adjustable Shelf, Sh",
+        "5 Pack Closet Organizers and Storage, Reinforced Stackable Closet 16.73\" in | Foldable Closet St"
       ]
     },
     {
-      "term": "american",
+      "term": "protection",
+      "now": 9,
+      "prev": 4,
+      "delta": 5,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Amazon Basics Ceramic Space Heater, Portable Indoor Heating Solution, With Overheat and Tip-Over",
+        "Wellfeel Heated Electric Blanket Twin-62\"x84\" Heating Throw Blanket | Fast Heating with 10 Heati"
+      ]
+    },
+    {
+      "term": "pain relief",
+      "now": 12,
+      "prev": 7,
+      "delta": 5,
+      "lift": 1.62,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Everlasting Comfort Memory Foam Knee Pillow for Side Sleepers – Sciatica Pain Relief Pillow, Rem",
+        "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from "
+      ]
+    },
+    {
+      "term": "sheet",
+      "now": 12,
+      "prev": 7,
+      "delta": 5,
+      "lift": 1.62,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_bedding",
+        "new-releases_bedding",
+        "bestsellers_kitchen",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Be",
+        "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Shee"
+      ]
+    },
+    {
+      "term": "artwork living",
       "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
       "boards": [
         "bestsellers_wall",
         "new-releases_wall"
       ],
       "examples": [
-        "WHZKCYH American Football Christian McCaffrey Signed Poster For Kids Boys Gitfs-Canvas Prints Po",
-        "IDOLUSTER Superstar Messi Signed Poster for Kids Fans Room Bedroom Wall Decor-American Soccer Po"
+        "Framed Vintage Monet Canvas Wall Art, Pink Water Lilies Floral Pictures Wall Decor, Impressionis",
+        "Framed Inspirational Quote Wall Art, What A Privilege It Is Text Print | Black Beige Striped Bac"
       ]
     },
     {
-      "term": "digital",
+      "term": "artwork living room",
       "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
       "boards": [
-        "new-releases_home",
-        "bestsellers_kitchen"
+        "bestsellers_wall",
+        "new-releases_wall"
       ],
       "examples": [
-        "Alpha Grillers Meat Thermometer Digital Stocking Stuffers Gifts for Men Dad | 1-2 Second Ultra-F",
-        "HOPEPOP Wireless Meat Thermometer Digital for Grilling with 2 Meat Probes | 800FT Meat Probes, D"
+        "Framed Vintage Monet Canvas Wall Art, Pink Water Lilies Floral Pictures Wall Decor, Impressionis",
+        "Framed Inspirational Quote Wall Art, What A Privilege It Is Text Print | Black Beige Striped Bac"
       ]
     },
     {
-      "term": "hair skin",
+      "term": "curtain rod",
       "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
       "boards": [
-        "bestsellers_bedding",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, ",
-        "Bedsure Satin Pillowcases Queen Set of 2, Similar to Silk Pillow Case White | Silky Pillowcase f"
-      ]
-    },
-    {
-      "term": "lovers",
-      "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
-      "boards": [
-        "new-releases_decor",
-        "bestsellers_wall"
-      ],
-      "examples": [
-        "Bird Ornaments, Scandinavian Folk Art Decor, Farmhouse Christmas Ornaments | Blue Songbird Gifts",
-        "Pilates Christmas Ornament - Gifts for Pilates Lovers, Instructors, Teacher | Merry Pilates Acry"
-      ]
-    },
-    {
-      "term": "reclining",
-      "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "N-GEN GAMING Video Gaming Chair with Ergonomic Lumbar Support, Dark Black | Computer Desk Chair ",
-        "Video Gaming Chair for Adults with Footrest, Ergonomic Computer Chair,Black | 21-Inch Wide Seat,"
-      ]
-    },
-    {
-      "term": "tree decorations",
-      "now": 4,
-      "prev": 1,
-      "delta": 3,
-      "lift": 2.5,
-      "boards": [
+        "bestsellers_decor",
         "new-releases_decor"
       ],
       "examples": [
-        "SHEHIM Christmas Nativity Ornament Holy Family Birch Bark Resin Wooden 4'' | Rustic Religious Ch",
-        "OESINS Woodland Animal Ornaments, Animal Christmas Tree Decorations (Cat) | Relief Lightweight C"
+        "YaFex Curtain Rods 32-144 Inch, Heavy Duty 1 Inch Adjustable Curtain Rod for Windows, Black Extr",
+        "Lootkell Black Curtain Rods for Windows 48 to 84 Inches Adjustable Heavy Duty 1\" Diameter Window"
       ]
     },
     {
-      "term": "twin mattress",
+      "term": "curtain rods",
+      "now": 4,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
+      "boards": [
+        "bestsellers_decor",
+        "new-releases_decor"
+      ],
+      "examples": [
+        "YaFex Curtain Rods 32-144 Inch, Heavy Duty 1 Inch Adjustable Curtain Rod for Windows, Black Extr",
+        "Lootkell Black Curtain Rods for Windows 48 to 84 Inches Adjustable Heavy Duty 1\" Diameter Window"
+      ]
+    },
+    {
+      "term": "paintings",
+      "now": 4,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
+      "boards": [
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Framed Vintage Monet Canvas Wall Art, Pink Water Lilies Floral Pictures Wall Decor, Impressionis",
+        "Framed Cute Dachshund Wall Art, Funny Abstract Dog Pictures Wall Decor, Whimsical Animal Paintin"
+      ]
+    },
+    {
+      "term": "storage bag",
+      "now": 4,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_furniture"
+      ],
+      "examples": [
+        "Handy Laundry Christmas Tree Storage Bag - Fits Up to 7.5 Ft Trees, Red | Waterproof Zippered Ba",
+        "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tree Bag, Waterpro"
+      ]
+    },
+    {
+      "term": "window",
+      "now": 4,
+      "prev": 0,
+      "delta": 4,
+      "lift": 5.0,
+      "boards": [
+        "bestsellers_decor",
+        "new-releases_decor"
+      ],
+      "examples": [
+        "YaFex Curtain Rods 32-144 Inch, Heavy Duty 1 Inch Adjustable Curtain Rod for Windows, Black Extr",
+        "MIULEE Blackout Curtains for Bedroom 2 Panels 40 x 63 Inch Long Black | Thermal Insulated, Livin"
+      ]
+    },
+    {
+      "term": "animal",
+      "now": 6,
+      "prev": 2,
+      "delta": 4,
+      "lift": 2.33,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_decor",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Large Stuffed Animal Storage Hammock 1 Pack | Holds 12 lbs | Corner Stuffed Animal Organizer | P",
+        "Stuffed Animal Storage Hammock Net for Plushie - Large Corner Toy Hammock Net for Plush Stuffed "
+      ]
+    },
+    {
+      "term": "bedroom bathroom",
+      "now": 6,
+      "prev": 2,
+      "delta": 4,
+      "lift": 2.33,
+      "boards": [
+        "new-releases_home",
+        "bestsellers_furniture",
+        "bestsellers_decor",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Dehumidifier for Home, 1000 Sq Ft Dehumidifier with 95oz Tank Auto Shutoff | Quiet for Bedroom, ",
+        "Furinno JUST Toolless 3-Tier Side Table, Open Shelf, Columbia Walnut | Soft-Corner, End Table, N"
+      ]
+    },
+    {
+      "term": "hours",
+      "now": 6,
+      "prev": 2,
+      "delta": 4,
+      "lift": 2.33,
+      "boards": [
+        "new-releases_home",
+        "new-releases_decor",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "Tea Lights Candles 100 Pack, 6-7 Hours Long Burning Unscented Candle Set | Natural Palm Wax Teal",
+        "Wellfeel Heated Electric Blanket Twin-62\"x84\" Heating Throw Blanket | Fast Heating with 10 Heati"
+      ]
+    },
+    {
+      "term": "blanket electric",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "new-releases_home",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "PGVCWL Heated Blanket 50\"x60\",Electric Blanket with Preheat Function,Gray | Flannel Heated Throw",
+        "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/"
+      ]
+    },
+    {
+      "term": "covers",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_decor",
+        "new-releases_decor",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "MIULEE Corduroy Decorative Throw Pillow Covers 18x18 Cream White Pack of 2 | Soft Boho Striped P",
+        "Fabornus 12 x 20 Inch Lumbar Throw Pillow Insert, White, Pack of 1 | Rectangular 12x20 Pillow Fo"
+      ]
+    },
+    {
+      "term": "heated blanket electric",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "new-releases_home",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "PGVCWL Heated Blanket 50\"x60\",Electric Blanket with Preheat Function,Gray | Flannel Heated Throw",
+        "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/"
+      ]
+    },
+    {
+      "term": "standard",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_bedding",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, R",
+        "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, "
+      ]
+    },
+    {
+      "term": "wrinkle",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_bedding"
+      ],
+      "examples": [
+        "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Be",
+        "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Shee"
+      ]
+    },
+    {
+      "term": "zipper",
+      "now": 7,
+      "prev": 3,
+      "delta": 4,
+      "lift": 2.0,
+      "boards": [
+        "bestsellers_home",
+        "new-releases_home",
+        "bestsellers_furniture",
+        "bestsellers_bedding",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "ZOBER Christmas Tree Storage Bag for Artificial Trees, Red | 7.5 Ft Christmas Tree Bag, Waterpro",
+        "Lisa Frank x Kitsch Satin Pillowcase with Zipper – Zoomer™ & Zorbit™ | Softer Than Silk Pillow C"
+      ]
+    },
+    {
+      "term": "carpet",
+      "now": 8,
+      "prev": 4,
+      "delta": 4,
+      "lift": 1.8,
+      "boards": [
+        "bestsellers_home",
+        "bestsellers_decor",
+        "new-releases_decor"
+      ],
+      "examples": [
+        "BISSELL Little Green Multi-Purpose Portable Carpet Cleaner, 1400B | Multi-surface upholstery cle",
+        "2x6 Hallway Washable Runner Rug : Vintage Soft Kitchen Laundry Runner with Non Slip Backing Farm"
+      ]
+    },
+    {
+      "term": "levels",
+      "now": 8,
+      "prev": 4,
+      "delta": 4,
+      "lift": 1.8,
+      "boards": [
+        "new-releases_home",
+        "new-releases_bedding"
+      ],
+      "examples": [
+        "PGVCWL Heated Blanket 50\"x60\",Electric Blanket with Preheat Function,Gray | Flannel Heated Throw",
+        "Wellfeel Heated Electric Blanket Twin-62\"x84\" Heating Throw Blanket | Fast Heating with 10 Heati"
+      ]
+    },
+    {
+      "term": "back pain",
+      "now": 9,
+      "prev": 5,
+      "delta": 4,
+      "lift": 1.67,
+      "boards": [
+        "bestsellers_furniture",
+        "new-releases_furniture",
+        "bestsellers_bedding"
+      ],
+      "examples": [
+        "Niagara Sleep Solution Queen Ultra Soft Mattress Topper — Back Pain Relief | Rayon Derived from ",
+        "BEDLORE Queen Mattress Topper, Thick Soft Pillow Top Bed Topper | Viscose Bamboo, Stretchable Po"
+      ]
+    },
+    {
+      "term": "canvas prints photos",
+      "now": 9,
+      "prev": 5,
+      "delta": 4,
+      "lift": 1.67,
+      "boards": [
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "Ship Next Day Custom Canvas Prints with Your Photos (Framed 10x8) Customized Picture Gifts Photo",
+        "Personalized Photo to Canvas Print - Canvas Prints With Your Photos on Custom Wall Art for Bedro"
+      ]
+    },
+    {
+      "term": "modern",
+      "now": 9,
+      "prev": 5,
+      "delta": 4,
+      "lift": 1.67,
+      "boards": [
+        "new-releases_home",
+        "new-releases_furniture",
+        "bestsellers_decor",
+        "new-releases_decor",
+        "new-releases_kitchen",
+        "bestsellers_wall",
+        "new-releases_wall"
+      ],
+      "examples": [
+        "DUMOS 5-Tier Bookshelf, 53 Inch Tall Open Bookcase, Rustic Brown | Freestanding Wood Book Case, ",
+        "DUMOS 31.5 Inch Small Computer Desk, Home Office Desks for Bedroom, Black | Modern Writing Work "
+      ]
+    },
+    {
+      "term": "corner",
       "now": 4,
       "prev": 1,
       "delta": 3,
       "lift": 2.5,
       "boards": [
         "bestsellers_furniture",
-        "new-releases_furniture"
+        "bestsellers_bedding"
       ],
       "examples": [
-        "EGO 2 Inch Twin Mattress Topper Gel Memory Foam for Pressure Relief | Cooling Gel Infused, Dorm ",
-        "FDW | 5 Inch Twin Mattress | Medium Firm | Gel Memory Foam | White | Dual Construction | Pressur"
+        "Large Stuffed Animal Storage Hammock 1 Pack | Holds 12 lbs | Corner Stuffed Animal Organizer | P",
+        "Furinno JUST Toolless 3-Tier Side Table, Open Shelf, Columbia Walnut | Soft-Corner, End Table, N"
       ]
     },
     {
-      "term": "blanket shawl",
-      "now": 5,
-      "prev": 2,
+      "term": "dark roast",
+      "now": 4,
+      "prev": 1,
       "delta": 3,
-      "lift": 2.0,
+      "lift": 2.5,
       "boards": [
-        "new-releases_home",
-        "bestsellers_bedding",
-        "new-releases_bedding"
+        "bestsellers_kitchen"
       ],
       "examples": [
-        "Zaucet 2027 New Portable Heated Shawl, Heated Shawl Wraps for Women, Khaki | Portable USB Heated",
-        "Heated Shawl Wraps for Women, Portable USB Heated Blanket Shawl with 3 Heat Settings & Fast Heat"
-      ]
-    },
-    {
-      "term": "chair lumbar",
-      "now": 5,
-      "prev": 2,
-      "delta": 3,
-      "lift": 2.0,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture"
-      ],
-      "examples": [
-        "N-GEN GAMING Gaming Chair, Lumbar Support with Breathable Fabric, Black | Ergonomic Design with ",
-        "DUMOS Ergonomic Office Chair, Executive Desk Chair with Lumbar Support | Fixed Armrest, Mid Back"
-      ]
-    },
-    {
-      "term": "chair lumbar support",
-      "now": 5,
-      "prev": 2,
-      "delta": 3,
-      "lift": 2.0,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture"
-      ],
-      "examples": [
-        "N-GEN GAMING Gaming Chair, Lumbar Support with Breathable Fabric, Black | Ergonomic Design with ",
-        "DUMOS Ergonomic Office Chair, Executive Desk Chair with Lumbar Support | Fixed Armrest, Mid Back"
-      ]
-    },
-    {
-      "term": "leak resistant",
-      "now": 5,
-      "prev": 2,
-      "delta": 3,
-      "lift": 2.0,
-      "boards": [
-        "new-releases_home",
-        "bestsellers_kitchen",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "650ml Insulated Food Jar with Handle, Stainless Steel Thermal Lunch Container for Hot and Cold F",
-        "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, trip"
-      ]
-    },
-    {
-      "term": "football",
-      "now": 6,
-      "prev": 3,
-      "delta": 3,
-      "lift": 1.75,
-      "boards": [
-        "new-releases_home",
-        "new-releases_bedding",
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "49ers Gifts for Women / Men - Smells like a 49ers Win Candle, USA Made | Inspired by Scent of 49",
-        "San Francisco Throw Blanket Custom Football Blanket Gifts for Men Boy Women | Personalized Footb"
-      ]
-    },
-    {
-      "term": "certipur",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "EGOHOME Full Size Memory Foam Mattress 8 Inch, Green Tea, Medium Firm | Bed Mattress in A Box, C",
-        "EGO 2 Inch Twin Mattress Topper Gel Memory Foam for Pressure Relief | Cooling Gel Infused, Dorm "
-      ]
-    },
-    {
-      "term": "certipur us",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "EGOHOME Full Size Memory Foam Mattress 8 Inch, Green Tea, Medium Firm | Bed Mattress in A Box, C",
-        "EGO 2 Inch Twin Mattress Topper Gel Memory Foam for Pressure Relief | Cooling Gel Infused, Dorm "
-      ]
-    },
-    {
-      "term": "foldable",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "new-releases_home",
-        "bestsellers_furniture"
-      ],
-      "examples": [
-        "Airpanda Comfy Kids Sofa Chair, 2-in-1 Fold Out Couch with Blanket | Foldable Kids Couch for Boy",
-        "6 Feet Foldable Table with Built in Handle & Steel Legs | 6FT Heavy Duty Folding Portable | Perf"
-      ]
-    },
-    {
-      "term": "straw",
-      "now": 7,
-      "prev": 4,
-      "delta": 3,
-      "lift": 1.6,
-      "boards": [
-        "bestsellers_kitchen",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position",
-        "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Freshly Pick'd | Ceramic-lined, trip"
-      ]
-    },
-    {
-      "term": "album",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "inteluck Katseye Merch Katseye Poster 8x12 Inch Music Album Cover Posters Birthday Decorations f",
-        "Lidy Set of 6 Drake Poster Music Album Cover Posters Set Merch Wall Art Decor Canvas Poster Gift"
-      ]
-    },
-    {
-      "term": "album cover",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "inteluck Katseye Merch Katseye Poster 8x12 Inch Music Album Cover Posters Birthday Decorations f",
-        "Lidy Set of 6 Drake Poster Music Album Cover Posters Set Merch Wall Art Decor Canvas Poster Gift"
-      ]
-    },
-    {
-      "term": "armless",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "new-releases_furniture"
-      ],
-      "examples": [
-        "NEO CHAIR Vanity Chair with Wheels, Small Desk Seat Armless, Blush Pink | Soft Fleece Fabric wit",
-        "Sweetcrispy Small Armless Desk Chair, Mesh Rolling Office Chairs | Adjustable Ergonomic Lumbar S"
-      ]
-    },
-    {
-      "term": "art print",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_wall"
-      ],
-      "examples": [
-        "Death Note Poster Light Yagami Merch Anime Cool Wall Art Print Poster 12x18",
-        "Custom Star Map Art Print - Fully Personalized (Your Details, Size, Color, Framing) | Gift for M"
-      ]
-    },
-    {
-      "term": "bedroom wall",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "WHZKCYH American Football Christian McCaffrey Signed Poster For Kids Boys Gitfs-Canvas Prints Po",
-        "IDOLUSTER Superstar Messi Signed Poster for Kids Fans Room Bedroom Wall Decor-American Soccer Po"
-      ]
-    },
-    {
-      "term": "cases",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_bedding",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, ",
-        "BEDELITE Satin Pillowcases, Queen Size 20x30 Inch, Dark Grey, Set of 2 | Similar to Silk Pillow "
-      ]
-    },
-    {
-      "term": "certipur us certified",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "EGOHOME Full Size Memory Foam Mattress 8 Inch, Green Tea, Medium Firm | Bed Mattress in A Box, C",
-        "EGO 2 Inch Twin Mattress Topper Gel Memory Foam for Pressure Relief | Cooling Gel Infused, Dorm "
-      ]
-    },
-    {
-      "term": "decorations room",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_bedding",
-        "bestsellers_wall",
-        "new-releases_wall"
-      ],
-      "examples": [
-        "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Va",
-        "Bedsure Fleece Bed Blankets Queen Size Grey - Soft Cozy Warm Winter Blanket Christmas Decoration"
-      ]
-    },
-    {
-      "term": "desk chair lumbar",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "new-releases_furniture"
-      ],
-      "examples": [
-        "DUMOS Ergonomic Office Chair, Executive Desk Chair with Lumbar Support | Fixed Armrest, Mid Back",
-        "NEO CHAIR Office Desk Chair with Lumbar Support, Flip-Up Arms, Black | Ergonomic Mid Back with C"
-      ]
-    },
-    {
-      "term": "dorm room",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_furniture",
-        "bestsellers_wall"
-      ],
-      "examples": [
-        "HUONUL 2X/3X/10X Magnifying Vanity Mirror with Light, Trifold Makeup Mirror | Touch Dimming, Dua",
-        "EGO 2 Inch Twin Mattress Topper Gel Memory Foam for Pressure Relief | Cooling Gel Infused, Dorm "
-      ]
-    },
-    {
-      "term": "flannel sherpa",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "new-releases_home",
-        "bestsellers_bedding",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/",
-        "Wellfeel Heated Blanket Electric Heating Throw 50\"x60\" Soft Flannel Sherpa | ETL Certified 2/4/6"
-      ]
-    },
-    {
-      "term": "heating blanket",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "new-releases_home",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "Wellfeel Heated Blanket Electric Throw 50\"x60\" Heating Blanket ETL Cert | ETL Certified 1/2/4/6/",
-        "Heated Blanket Electric Throw, 50\"x60\" Soft Flannel Heating Blanket with 8 Hours Auto Off 10 Fas"
-      ]
-    },
-    {
-      "term": "mattress firm",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_furniture",
-        "new-releases_furniture"
-      ],
-      "examples": [
-        "FDW | 5 Inch Twin Mattress | Medium Firm | Gel Memory Foam | White | Dual Construction | Pressur",
-        "Zinus 6 Inch Twin Green Tea Memory Foam Mattress, Medium Firm Feel | Pressure-Relieving Comfort "
-      ]
-    },
-    {
-      "term": "meat thermometer",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "new-releases_home",
-        "bestsellers_kitchen",
-        "new-releases_kitchen"
-      ],
-      "examples": [
-        "Alpha Grillers Meat Thermometer Digital Stocking Stuffers Gifts for Men Dad | 1-2 Second Ultra-F",
-        "HOPEPOP Wireless Meat Thermometer Digital for Grilling with 2 Meat Probes | 800FT Meat Probes, D"
-      ]
-    },
-    {
-      "term": "pillow cases",
-      "now": 4,
-      "prev": 2,
-      "delta": 2,
-      "lift": 1.67,
-      "boards": [
-        "bestsellers_bedding",
-        "new-releases_bedding"
-      ],
-      "examples": [
-        "Kitsch Satin Pillowcase with Zipper - Standard Size, Haze Blue | Softer Than Silk Pillow Cases, ",
-        "BEDELITE Satin Pillowcases, Queen Size 20x30 Inch, Dark Grey, Set of 2 | Similar to Silk Pillow "
+        "Nespresso Vertuo Coffee Pods, 30 Count, 7.8 oz | Capsules, Variety Pack, Medium and Dark Roast",
+        "Amazon Saver Dark Roast Coffee Pods 100 CT (Previously Happy Belly)"
       ]
     }
   ],
   "social": {
     "schema_version": "1.0",
     "source": "youtube",
-    "generated_at": "2026-12-21T11:04:20+0800",
+    "generated_at": "2026-12-28T09:38:47+0800",
     "window_days": 7,
     "recent_days": 3,
     "prev_days": 7,
@@ -1923,167 +2148,99 @@
     "stats": {
       "queries_total": 25,
       "queries_ok": 25,
-      "videos_scanned": 295,
-      "recent": 164,
-      "prev": 131,
-      "keywords": 21
+      "videos_scanned": 262,
+      "recent": 139,
+      "prev": 123,
+      "keywords": 16
     },
     "keywords": [
       {
-        "term": "gadget",
-        "now": 5,
+        "term": "clearance",
+        "now": 9,
         "prev": 0,
-        "delta": 5,
-        "lift": 6.0,
-        "queries": [
-          "amazon kitchen gadgets",
-          "amazon kitchen finds"
-        ],
-        "examples": [
-          "Satisfying Kitchen Gadget Tests: Amazon Best-Sellers Put to the Real Test 📦🔥",
-          "Satisfying Kitchen Gadget Tests: Do These Amazon Best-Sellers Actually Work? 📦"
-        ],
-        "views": 13340
-      },
-      {
-        "term": "links below",
-        "now": 5,
-        "prev": 0,
-        "delta": 5,
-        "lift": 6.0,
-        "queries": [
-          "amazon home finds",
-          "amazon kitchen finds",
-          "amazon furniture finds",
-          "amazon home upgrades"
-        ],
-        "examples": [
-          "🔗SHOP HERE: Amazon BEST SELLING⭐️Home + Storage + Kitchen Finds! (LINKS BELOW)👇| Amazon Finds 20",
-          "🔗SHOP HERE: Amazon BEST SELLING⭐️Home + Storage + Kitchen Finds! (LINKS BELOW)👇| Amazon Finds 20"
-        ],
-        "views": 7716
-      },
-      {
-        "term": "satisfying",
-        "now": 5,
-        "prev": 0,
-        "delta": 5,
-        "lift": 6.0,
-        "queries": [
-          "amazon kitchen gadgets",
-          "amazon kitchen finds",
-          "amazon cleaning gadgets"
-        ],
-        "examples": [
-          "Satisfying Kitchen Gadget Tests: Amazon Best-Sellers Put to the Real Test 📦🔥",
-          "Satisfying Kitchen Gadget Tests: Do These Amazon Best-Sellers Actually Work? 📦"
-        ],
-        "views": 13845
-      },
-      {
-        "term": "sellers",
-        "now": 5,
-        "prev": 0,
-        "delta": 5,
-        "lift": 6.0,
-        "queries": [
-          "amazon home decor finds",
-          "amazon kitchen gadgets",
-          "amazon kitchen finds"
-        ],
-        "examples": [
-          "20 Amazon Home Decor Finds That Look Expensive (Best Sellers + Honest Tips)",
-          "Satisfying Kitchen Gadget Tests: Amazon Best-Sellers Put to the Real Test 📦🔥"
-        ],
-        "views": 12934
-      },
-      {
-        "term": "gadget tests",
-        "now": 4,
-        "prev": 0,
-        "delta": 4,
-        "lift": 5.0,
-        "queries": [
-          "amazon kitchen gadgets",
-          "amazon kitchen finds"
-        ],
-        "examples": [
-          "Satisfying Kitchen Gadget Tests: Amazon Best-Sellers Put to the Real Test 📦🔥",
-          "Satisfying Kitchen Gadget Tests: Do These Amazon Best-Sellers Actually Work? 📦"
-        ],
-        "views": 12667
-      },
-      {
-        "term": "spring",
-        "now": 4,
-        "prev": 0,
-        "delta": 4,
-        "lift": 5.0,
+        "delta": 9,
+        "lift": 10.0,
         "queries": [
           "amazon new arrivals home",
-          "target home finds"
-        ],
-        "examples": [
-          "ARE WE READY? HOBBY LOBBY SPRING 2027 IS HERE! Stunning New Home Decor Finds HOBBY LOBBY",
-          "Target 🎯 JUST DROPPED the BEST Hearth & Hand spring collection EVER! 🤯"
-        ],
-        "views": 40926
-      },
-      {
-        "term": "thrift",
-        "now": 4,
-        "prev": 0,
-        "delta": 4,
-        "lift": 5.0,
-        "queries": [
-          "amazon new arrivals home",
-          "home decor trends",
-          "home organization ideas",
-          "target home finds"
-        ],
-        "examples": [
-          "PARIS TO ITALY VINTAGE TRIP! Flea Market Finds + Huge Art Haul | Thrift With Me",
-          "9 Living Room Trends for 2027 I’d Look for at the Thrift Store First"
-        ],
-        "views": 208032
-      },
-      {
-        "term": "vlogmas",
-        "now": 4,
-        "prev": 0,
-        "delta": 4,
-        "lift": 5.0,
-        "queries": [
-          "amazon new arrivals home",
-          "small apartment organization",
-          "amazon gift ideas home",
+          "target home finds",
           "walmart home finds"
         ],
         "examples": [
-          "new home decor, bedroom updates, fragrance collection, girls night out | VLOGMAS",
-          "Organizing My Apartment After Crafting Until 4AM | Vlogmas EP 3"
+          "🔥D MART SPAR /Cheapest price Clearance sale!! Under ₹78/offers upto 85% off kitchen steel househ",
+          "COSTCO 70+ NEW FINDS, HOT DEALS, CLEARANCE & MARKDOWNS |  CLOTHING, FURNITURE & HOUSEHOLD ESSENT"
         ],
-        "views": 11410
+        "views": 69263
       },
       {
-        "term": "space saving",
+        "term": "dollar tree",
         "now": 8,
-        "prev": 4,
-        "delta": 4,
-        "lift": 1.8,
+        "prev": 1,
+        "delta": 7,
+        "lift": 4.5,
         "queries": [
-          "amazon kitchen finds",
-          "amazon furniture finds",
-          "small apartment organization",
+          "amazon new arrivals home",
           "home organization ideas",
           "amazon organizing hacks",
-          "small space hacks"
+          "small space hacks",
+          "target home finds"
         ],
         "examples": [
-          "20 Space-Saving Amazon Kitchen Finds You NEED for a More Organized Kitchen!",
-          "25 New AMAZON FINDS For Tiny Apartment | Smart Space Saving Furniture Ideas[With Prices]"
+          "🚨 DOLLAR TREE IS NOT PLAYING! 😱 VALENTINE’S & EASTER 2027 ARRIVALS ARE INSANE! 💕🐰",
+          "Dollar Tree Organization *GENIUS* Hacks to Get Your Home Organized FAST this 2027!"
         ],
-        "views": 16780
+        "views": 127907
+      },
+      {
+        "term": "arrivals",
+        "now": 9,
+        "prev": 3,
+        "delta": 6,
+        "lift": 2.5,
+        "queries": [
+          "amazon new arrivals home",
+          "target home finds",
+          "walmart home finds"
+        ],
+        "examples": [
+          "30 Amazon NEW Arrivals That Just Got WAY CHEAPER (After-Christmas Deals Up to 75% OFF)",
+          "COSTCO ONLINE NEW ARRIVALS & GREAT DEALS for DECEMBER 2026!🛒🎉(12/24)"
+        ],
+        "views": 74323
+      },
+      {
+        "term": "organized",
+        "now": 4,
+        "prev": 0,
+        "delta": 4,
+        "lift": 5.0,
+        "queries": [
+          "home organization ideas",
+          "ikea hacks home"
+        ],
+        "examples": [
+          "Dollar Tree Organization *GENIUS* Hacks to Get Your Home Organized FAST this 2027!",
+          "10 Lists For an Organized Home & Life In 2027 🌿 | Every Homemaker Should Make | Part 1"
+        ],
+        "views": 139777
+      },
+      {
+        "term": "luxury",
+        "now": 5,
+        "prev": 1,
+        "delta": 4,
+        "lift": 3.0,
+        "queries": [
+          "amazon home decor finds",
+          "amazon home finds",
+          "amazon wall decor",
+          "amazon furniture finds",
+          "home decor trends"
+        ],
+        "examples": [
+          "27 Luxury Amazon Home Gadgets You Won't Believe Exist!",
+          "27 Luxury Amazon Home Decor Finds That Look Unreal!"
+        ],
+        "views": 14676
       },
       {
         "term": "chaos",
@@ -2092,415 +2249,397 @@
         "delta": 3,
         "lift": 4.0,
         "queries": [
-          "small apartment organization",
           "home organization ideas",
-          "walmart home finds"
+          "amazon organizing hacks",
+          "small space hacks"
         ],
         "examples": [
-          "Why Our Bedroom Felt Stressful (And How We Fixed It) | Chaos To Calm Ep.1",
-          "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*"
+          "🔥PURE GENIUS Dollar Tree ORGANIZATION HACKS!✨Fix the chaos in 5 minutes! Try these in 2027!",
+          "🔥PURE GENIUS Dollar Tree ORGANIZATION HACKS!✨Fix the chaos in 5 minutes! Try these in 2027!"
         ],
-        "views": 133411
+        "views": 42561
       },
       {
-        "term": "hearth",
+        "term": "clothing",
         "now": 3,
         "prev": 0,
         "delta": 3,
         "lift": 4.0,
         "queries": [
-          "target home finds"
+          "amazon new arrivals home",
+          "viral amazon products",
+          "walmart home finds"
         ],
         "examples": [
-          "Target 🎯 JUST DROPPED the BEST Hearth & Hand spring collection EVER! 🤯",
-          "NEW Hearth and Hand Spring Collection Just Dropped at TARGET!!"
+          "COSTCO 70+ NEW FINDS, HOT DEALS, CLEARANCE & MARKDOWNS |  CLOTHING, FURNITURE & HOUSEHOLD ESSENT",
+          "2026 FAVORITES ⭐️ my top viral products, clothing, beauty, books, TV & more!"
         ],
-        "views": 35907
+        "views": 21621
       },
       {
-        "term": "selling",
+        "term": "easter",
+        "now": 3,
+        "prev": 0,
+        "delta": 3,
+        "lift": 4.0,
+        "queries": [
+          "amazon new arrivals home",
+          "walmart home finds"
+        ],
+        "examples": [
+          "🚨 DOLLAR TREE IS NOT PLAYING! 😱 VALENTINE’S & EASTER 2027 ARRIVALS ARE INSANE! 💕🐰",
+          "WALMART JUST UNLOADED😱WALMART VALENTINE'S, SPRING & EASTER NEW ARRIVALS SHOP W/ME #walmart"
+        ],
+        "views": 5895
+      },
+      {
+        "term": "friendly",
+        "now": 3,
+        "prev": 0,
+        "delta": 3,
+        "lift": 4.0,
+        "queries": [
+          "amazon kitchen finds",
+          "home decor on a budget"
+        ],
+        "examples": [
+          "Amazon Kitchen Finds You’ll Love! 😍 | Useful & Budget-Friendly Kitchen Essentials | Amazon Haul",
+          "Christmas Home Tour - Decorating With Vintage Thrift Decor - Budget Friendly Luxe Style"
+        ],
+        "views": 69787
+      },
+      {
+        "term": "links",
         "now": 3,
         "prev": 0,
         "delta": 3,
         "lift": 4.0,
         "queries": [
           "amazon home finds",
-          "amazon kitchen finds",
-          "amazon furniture finds"
-        ],
-        "examples": [
-          "🔗SHOP HERE: Amazon BEST SELLING⭐️Home + Storage + Kitchen Finds! (LINKS BELOW)👇| Amazon Finds 20",
-          "🔗SHOP HERE: Amazon BEST SELLING⭐️Home + Storage + Kitchen Finds! (LINKS BELOW)👇| Amazon Finds 20"
-        ],
-        "views": 4158
-      },
-      {
-        "term": "elegant",
-        "now": 4,
-        "prev": 1,
-        "delta": 3,
-        "lift": 2.5,
-        "queries": [
-          "home decor on a budget",
-          "cozy living room ideas"
-        ],
-        "examples": [
-          "After Christmas Decor Reset | Elegant DIY Home Decor on a Budget #diy #craft",
-          "Living Room Inspiration 2027 ✨ | Elegant, Modern & Cozy Living Room Ideas"
-        ],
-        "views": 4573
-      },
-      {
-        "term": "spaces",
-        "now": 4,
-        "prev": 1,
-        "delta": 3,
-        "lift": 2.5,
-        "queries": [
           "amazon furniture finds",
+          "amazon organizing hacks"
+        ],
+        "examples": [
+          "Best Amazon Home Finds 2026 — 5 Gadget Links",
+          "🔗SHOP HERE: Amazon BEST + Trendy Home Finds You NEED! (LINKS BELOW)👇| Amazon Finds | Kitchen | T"
+        ],
+        "views": 4659
+      },
+      {
+        "term": "minutes try",
+        "now": 3,
+        "prev": 0,
+        "delta": 3,
+        "lift": 4.0,
+        "queries": [
           "home organization ideas",
+          "amazon organizing hacks",
           "small space hacks"
         ],
         "examples": [
-          "25 Best Amazon Furniture Finds for Studio Apartments & Small Spaces | 2027 Must-Haves [With Pric",
-          "25 NEW Amazon Space-Saving Furniture Finds for Small Spaces, Tiny Homes & Apartments [With Price"
+          "🔥PURE GENIUS Dollar Tree ORGANIZATION HACKS!✨Fix the chaos in 5 minutes! Try these in 2027!",
+          "🔥PURE GENIUS Dollar Tree ORGANIZATION HACKS!✨Fix the chaos in 5 minutes! Try these in 2027!"
         ],
-        "views": 6673
+        "views": 42561
       },
       {
-        "term": "studio",
-        "now": 4,
-        "prev": 1,
-        "delta": 3,
-        "lift": 2.5,
-        "queries": [
-          "amazon furniture finds",
-          "small apartment organization",
-          "ikea hacks home"
-        ],
-        "examples": [
-          "25 Best Amazon Furniture Finds for Studio Apartments & Small Spaces | 2027 Must-Haves [With Pric",
-          "Decluttering a Studio Apartment for Visual Change 👀"
-        ],
-        "views": 120380
-      },
-      {
-        "term": "vintage",
-        "now": 5,
-        "prev": 2,
-        "delta": 3,
-        "lift": 2.0,
-        "queries": [
-          "amazon home decor finds",
-          "amazon furniture finds",
-          "amazon new arrivals home",
-          "cozy living room ideas"
-        ],
-        "examples": [
-          "Antique Shopping & HAUL | Vintage Furniture & Home Decor Finds",
-          "Antique Shopping & HAUL | Vintage Furniture & Home Decor Finds"
-        ],
-        "views": 102859
-      },
-      {
-        "term": "minute",
-        "now": 6,
-        "prev": 3,
-        "delta": 3,
-        "lift": 1.75,
-        "queries": [
-          "amazon organizing hacks",
-          "small space hacks",
-          "amazon gift ideas home",
-          "walmart home finds"
-        ],
-        "examples": [
-          "The BEST Last-Minute Christmas Gifts That EVERYONE Will Love!",
-          "Space-Saving Hacks & DIY Storage Ideas | 45-Minute Organization Guide"
-        ],
-        "views": 125131
-      },
-      {
-        "term": "luxury",
+        "term": "cleaning gadgets",
         "now": 3,
         "prev": 1,
         "delta": 2,
         "lift": 2.0,
         "queries": [
-          "amazon furniture finds",
-          "home decor trends"
+          "amazon cleaning gadgets"
         ],
         "examples": [
-          "Amazon Luxury Accent Chair Finds 2026 | Cozy Oversized & Swivel Chairs for Your Home #AmazonHome",
-          "5 Luxury Amazon Accent Chair Finds 🤎 Neutral Swivel & Oversized Chairs for a Chic Home #AmazonHo"
+          "10 Amazon Cleaning Gadgets That Actually Work (2027)",
+          "5 Genius Cleaning Gadgets You NEED To See! 😲 Best Amazon, Temu & AliExpress Finds"
         ],
-        "views": 2815
+        "views": 36
       },
       {
-        "term": "today",
+        "term": "december",
         "now": 3,
         "prev": 1,
         "delta": 2,
         "lift": 2.0,
-        "queries": [
-          "amazon new arrivals home",
-          "home decor on a budget",
-          "walmart home finds"
-        ],
-        "examples": [
-          "Apple's Home Collection Goes on Sale Today Amazon's Echo Show 16 Ships, and a $179 AI Clip Sells",
-          "25+Amazing Meesho Home Decor Find starts at rs.80| Meesho Budget Home Decor Haul |Today Meesho H"
-        ],
-        "views": 7664
-      },
-      {
-        "term": "apartments",
-        "now": 4,
-        "prev": 2,
-        "delta": 2,
-        "lift": 1.67,
-        "queries": [
-          "amazon furniture finds",
-          "small apartment organization"
-        ],
-        "examples": [
-          "25 Best Amazon Furniture Finds for Studio Apartments & Small Spaces | 2027 Must-Haves [With Pric",
-          "25 NEW Amazon Space-Saving Furniture Finds for Small Spaces, Tiny Homes & Apartments [With Price"
-        ],
-        "views": 1394
-      },
-      {
-        "term": "apple",
-        "now": 4,
-        "prev": 2,
-        "delta": 2,
-        "lift": 1.67,
         "queries": [
           "amazon new arrivals home"
         ],
         "examples": [
-          "New Apple Home Collection: Why Buy Them and Why You Should Not!",
-          "Apple Home Devices, HomeView Apps and Q&A Livestream"
+          "COSTCO ONLINE NEW ARRIVALS & GREAT DEALS for DECEMBER 2026!🛒🎉(12/24)",
+          "Costco Aisles Just Got RESTOCKED in December 2026 — 33 Fresh Arrivals You Need To See!"
         ],
-        "views": 47328
+        "views": 48250
+      },
+      {
+        "term": "elegant",
+        "now": 3,
+        "prev": 1,
+        "delta": 2,
+        "lift": 2.0,
+        "queries": [
+          "amazon new arrivals home",
+          "cozy living room ideas"
+        ],
+        "examples": [
+          "HOMEGOODS NEW SPRING ARRIVALS 🌸 BEAUTIFUL TABLEWARE, ELEGANT FURNITURE | AOGLLATI VANITY #AOGLLA",
+          "❄️ Ultimate After Christmas Winter Decorate With Me| Elegant & Neutral Winter Decor Ideas"
+        ],
+        "views": 44640
+      },
+      {
+        "term": "spring",
+        "now": 4,
+        "prev": 2,
+        "delta": 2,
+        "lift": 1.67,
+        "queries": [
+          "amazon new arrivals home",
+          "target home finds",
+          "walmart home finds"
+        ],
+        "examples": [
+          "Walmart Pre-Spring NEW ARRIVALS You Can't Miss!",
+          "HOMEGOODS NEW SPRING ARRIVALS 🌸 BEAUTIFUL TABLEWARE, ELEGANT FURNITURE | AOGLLATI VANITY #AOGLLA"
+        ],
+        "views": 16466
+      },
+      {
+        "term": "useful",
+        "now": 4,
+        "prev": 2,
+        "delta": 2,
+        "lift": 1.67,
+        "queries": [
+          "amazon kitchen finds",
+          "amazon new arrivals home",
+          "amazon home upgrades",
+          "home organization ideas"
+        ],
+        "examples": [
+          "Amazon Kitchen Finds You’ll Love! 😍 | Useful & Budget-Friendly Kitchen Essentials | Amazon Haul",
+          "Dmart clearance sale 80%off, buy1get1 offers, new variety, useful kitchenware, household organis"
+        ],
+        "views": 21994
       }
     ],
     "videos": [
       {
-        "title": "I Bought the VIRAL Ai Vanity.. then made a REAL one",
-        "url": "https://www.youtube.com/watch?v=ObTvps1ARgE",
-        "published": "1d ago",
+        "title": "12 Cheap Design Trends For 2027 That Make a House Look Like It Cost Twice as Much",
+        "url": "https://www.youtube.com/watch?v=Nhpb-_JpEdA",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 342668,
+        "channel": "The Interior Edit",
+        "query": "home decor trends"
+      },
+      {
+        "title": "AMAZON HAUL: everything I bought recently💳 / Mridul Sharma",
+        "url": "https://www.youtube.com/watch?v=MNIUb2Rh_oM",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 212346,
+        "channel": "Mridul Sharma",
+        "query": "amazon home must haves"
+      },
+      {
+        "title": "😳🔥Don't Waste Your Money! The Truth About 10 Viral Ayurvedic Products | Skincare & Haircare Malay...",
+        "url": "https://www.youtube.com/watch?v=DP8lGgQYHuo",
+        "published": "2d ago",
+        "age_days": 2.0,
+        "views": 192957,
+        "channel": "SimplyMyStyle!! unni",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "Man ARMED w/ DOG & METAL Pole SMASHES Parents Home on Christmas",
+        "url": "https://www.youtube.com/watch?v=-dTzm1aQKSw",
+        "published": "Streamed 1d ago",
         "age_days": 1.0,
-        "views": 1512198,
-        "channel": "HopeScope",
+        "views": 122641,
+        "channel": "iCkEdMeL",
         "query": "tiktok made me buy it home"
       },
       {
-        "title": "Nobody Wants This Old Bookcase… Until You See This DIY Coffee Bar Makeover | Lemons To Lemonade Home",
-        "url": "https://www.youtube.com/watch?v=xWQPYJdsjVY",
+        "title": "86 Brilliant IKEA & Organization Hacks 😱 For a More Organized New Year! | DIY & Home",
+        "url": "https://www.youtube.com/watch?v=g7RBnkD0y6I",
+        "published": "19h ago",
+        "age_days": 0.7916666666666666,
+        "views": 66951,
+        "channel": "mamiblock",
+        "query": "ikea hacks home"
+      },
+      {
+        "title": "Dollar Tree Organization *GENIUS* Hacks to Get Your Home Organized FAST this 2027!",
+        "url": "https://www.youtube.com/watch?v=ADOBYjQmsIg",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 259599,
+        "views": 65924,
+        "channel": "Bargain Bethany",
+        "query": "home organization ideas"
+      },
+      {
+        "title": "Fine, Amazon. I'm Impressed.",
+        "url": "https://www.youtube.com/watch?v=iClCCP4Z3z4",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 65297,
+        "channel": "Snazzy Labs",
+        "query": "amazon new arrivals home"
+      },
+      {
+        "title": "Fine, Amazon. I'm Impressed.",
+        "url": "https://www.youtube.com/watch?v=iClCCP4Z3z4",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 65297,
+        "channel": "Snazzy Labs",
+        "query": "amazon gift ideas home"
+      },
+      {
+        "title": "Christmas Home Tour - Decorating With Vintage Thrift Decor - Budget Friendly Luxe Style",
+        "url": "https://www.youtube.com/watch?v=bV9dCDMcBks",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 63736,
+        "channel": "Vintage Bombshell",
+        "query": "home decor on a budget"
+      },
+      {
+        "title": "Painted MCM Dresser Makeover: Was It Worth Saving? | Mid Furniture Flip | Lemons To Lemonade Home",
+        "url": "https://www.youtube.com/watch?v=jCXVDx2cs6k",
+        "published": "1d ago",
+        "age_days": 1.0,
+        "views": 51441,
         "channel": "Lemons To Lemonade Home",
         "query": "tiktok made me buy it home"
       },
       {
-        "title": "2027 Interior Design Trends I Am Excited About ❤️",
-        "url": "https://www.youtube.com/watch?v=HiWlwZNJ91I",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 140491,
-        "channel": "Nick Lewis",
-        "query": "home decor trends"
+        "title": "We Opened 3 of the Hottest Amazon Mystery Bags",
+        "url": "https://www.youtube.com/watch?v=1s0uQJ9dOqU",
+        "published": "2d ago",
+        "age_days": 2.0,
+        "views": 46467,
+        "channel": "Flippin The Mitten",
+        "query": "viral amazon products"
       },
       {
-        "title": "THRIFT & ORGANIZE WITH ME to RESET OUR HOME FOR 2027! 🧺✨ *let's make the chaos cute*",
-        "url": "https://www.youtube.com/watch?v=2LOjhhgbpOE",
+        "title": "COSTCO ONLINE NEW ARRIVALS & GREAT DEALS for DECEMBER 2026!🛒🎉(12/24)",
+        "url": "https://www.youtube.com/watch?v=UZibpvYPpAA",
         "published": "3d ago",
         "age_days": 3.0,
-        "views": 126915,
-        "channel": "Haley's Corner",
-        "query": "home organization ideas"
+        "views": 38679,
+        "channel": "Gina's Shopping Life",
+        "query": "amazon new arrivals home"
       },
       {
-        "title": "Decluttering a Studio Apartment for Visual Change 👀",
-        "url": "https://www.youtube.com/watch?v=N4B9U03CB94",
-        "published": "17h ago",
-        "age_days": 0.7083333333333333,
-        "views": 118976,
-        "channel": "Space Maker Method",
-        "query": "small apartment organization"
+        "title": "I Let My Chat Order Me Amazon Products..",
+        "url": "https://www.youtube.com/watch?v=I33myQZw844",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 36135,
+        "channel": "Krishna Sahay Live",
+        "query": "viral amazon products"
       },
       {
-        "title": "Interior Design Trends Going OUT in 2027 (And What’s Replacing Them)",
-        "url": "https://www.youtube.com/watch?v=YM_ORi43YaQ",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 92362,
-        "channel": "Reynard Lowell",
+        "title": "8 Home Trends Worth Stealing in 2027",
+        "url": "https://www.youtube.com/watch?v=p3eZujV8Mp8",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 35744,
+        "channel": "Luxe For Less",
         "query": "home decor trends"
       },
       {
-        "title": "The BEST Last-Minute Christmas Gifts That EVERYONE Will Love!",
-        "url": "https://www.youtube.com/watch?v=GKlCqxArzXo",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 91615,
-        "channel": "Clutterbug",
-        "query": "amazon organizing hacks"
+        "title": "❄️ Ultimate After Christmas Winter Decorate With Me| Elegant & Neutral Winter Decor Ideas",
+        "url": "https://www.youtube.com/watch?v=dS2eM3IvZtw",
+        "published": "3d ago",
+        "age_days": 3.0,
+        "views": 34638,
+        "channel": "Heart Towards Home",
+        "query": "cozy living room ideas"
       },
       {
-        "title": "7 Useful Winter Gadgets for Your Home | Smart Amazon Winter Finds",
-        "url": "https://www.youtube.com/watch?v=Cd8cQGCUM-8",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 90193,
-        "channel": "Simplify Your Space",
-        "query": "amazon home finds"
+        "title": "33 New IKEA Items for 2027 🩵 Not Just Pretty — Plus Handy Finds I Bought",
+        "url": "https://www.youtube.com/watch?v=DWOpaOtnJ58",
+        "published": "2d ago",
+        "age_days": 2.0,
+        "views": 31723,
+        "channel": "SANU Loves IKEA",
+        "query": "ikea hacks home"
       },
       {
-        "title": "7 Useful Winter Gadgets for Your Home | Smart Amazon Winter Finds",
-        "url": "https://www.youtube.com/watch?v=Cd8cQGCUM-8",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 90193,
-        "channel": "Simplify Your Space",
-        "query": "amazon cleaning gadgets"
+        "title": "My Top 10 Interior Design Trends for 2027 (And How to Get the Look!)",
+        "url": "https://www.youtube.com/watch?v=LDxa5tX7lwU",
+        "published": "7h ago",
+        "age_days": 0.29166666666666663,
+        "views": 29689,
+        "channel": "Ashley Childers",
+        "query": "home decor trends"
       },
       {
-        "title": "How the Wealthiest People in the World Buy Clothes!",
-        "url": "https://www.youtube.com/watch?v=Q01n5VyTn2Y",
+        "title": "The Brutal Reality of Buying a House in the UK",
+        "url": "https://www.youtube.com/watch?v=NCcmbXxv_NI",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 84006,
-        "channel": "Enes Yilmazer",
+        "views": 22464,
+        "channel": "Nur",
         "query": "tiktok made me buy it home"
       },
       {
-        "title": "PARIS TO ITALY VINTAGE TRIP! Flea Market Finds + Huge Art Haul | Thrift With Me",
-        "url": "https://www.youtube.com/watch?v=kzFFQozHABY",
+        "title": "रसोई और घर के समान पर भारी सेल शुरू | Amazon Home & Kitchen Items Sabse Bada Sale Sasta Bazaar",
+        "url": "https://www.youtube.com/watch?v=X2F2i2y20dc",
         "published": "2d ago",
         "age_days": 2.0,
-        "views": 71223,
-        "channel": "Laura Caldwell",
-        "query": "amazon new arrivals home"
+        "views": 22388,
+        "channel": "Zeeshan Ali Vlogs",
+        "query": "viral amazon products"
       },
       {
-        "title": "WOW! These 2027 Interior Design Trends are SO Refreshing",
-        "url": "https://www.youtube.com/watch?v=Lx_NjWJHtzc",
+        "title": "MAJOR Target Christmas Clearance 🚨 WATCH & RUN 🤯✨ #target #christmas #clearance",
+        "url": "https://www.youtube.com/watch?v=bRclKjkvscM",
         "published": "1d ago",
         "age_days": 1.0,
-        "views": 55905,
-        "channel": "Cozy DIY Home",
-        "query": "home decor trends"
-      },
-      {
-        "title": "WOW! These 2027 Interior Design Trends are SO Refreshing",
-        "url": "https://www.youtube.com/watch?v=Lx_NjWJHtzc",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 55905,
-        "channel": "Cozy DIY Home",
-        "query": "cozy living room ideas"
-      },
-      {
-        "title": "Dmart clearance sale 80%off, buy1get1 offers, new variety, useful kitchenware, household organisers",
-        "url": "https://www.youtube.com/watch?v=FXKwAPkgw6w",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 52751,
-        "channel": "Happy Indian mommy",
-        "query": "amazon new arrivals home"
-      },
-      {
-        "title": "An Amazon Haul with NO Gift Ideas!! Just GOOD Stuff!",
-        "url": "https://www.youtube.com/watch?v=f_CNiPM23zE",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 42159,
-        "channel": "Marnie Goldberg",
-        "query": "amazon gift ideas home"
-      },
-      {
-        "title": "I Had to Put My Husband Out Before the Holidays!",
-        "url": "https://www.youtube.com/watch?v=-Ms4Bs0pt1I",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 39616,
-        "channel": "AtHomeWithNikki",
-        "query": "home organization ideas"
-      },
-      {
-        "title": "10 OUTDATED INTERIOR DESIGN TRENDS FOR 2027 | HOW TO UPDATE YOUR HOME",
-        "url": "https://www.youtube.com/watch?v=IpYhp4Le5iA",
-        "published": "8h ago",
-        "age_days": 0.3333333333333333,
-        "views": 28934,
-        "channel": "Kristen McGowan",
-        "query": "home decor trends"
-      },
-      {
-        "title": "Christmas Home Tour 2026 with Mollie Openshaw",
-        "url": "https://www.youtube.com/watch?v=9UZwxJGxeuQ",
-        "published": "1d ago",
-        "age_days": 1.0,
-        "views": 24627,
-        "channel": "Design Loves Detail",
-        "query": "cozy living room ideas"
-      },
-      {
-        "title": "COTTAGE CHRISTMAS DECORATE WITH ME 2026 | cottage Christmas decorating ideas 🎄",
-        "url": "https://www.youtube.com/watch?v=ewO9JFj-T74",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 23391,
-        "channel": "Maranda Christine",
-        "query": "amazon home decor finds"
-      },
-      {
-        "title": "COTTAGE CHRISTMAS DECORATE WITH ME 2026 | cottage Christmas decorating ideas 🎄",
-        "url": "https://www.youtube.com/watch?v=ewO9JFj-T74",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 23391,
-        "channel": "Maranda Christine",
-        "query": "home decor trends"
-      },
-      {
-        "title": "LG Indoor Cam Review: The Best Camera for Apple Home?",
-        "url": "https://www.youtube.com/watch?v=qepLazw8Nlw",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 22928,
-        "channel": "AppleInsider",
-        "query": "amazon new arrivals home"
-      },
-      {
-        "title": "New Apple Home Collection: Why Buy Them and Why You Should Not!",
-        "url": "https://www.youtube.com/watch?v=toFl0xVgbjg",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 22802,
-        "channel": "Craig's Tech Talk",
-        "query": "amazon new arrivals home"
-      },
-      {
-        "title": "NEW Hearth and Hand Spring Collection Just Dropped at TARGET!!",
-        "url": "https://www.youtube.com/watch?v=uIml38dfkfw",
-        "published": "2d ago",
-        "age_days": 2.0,
-        "views": 22207,
-        "channel": "Stephanie Critelli",
+        "views": 22047,
+        "channel": "Sway’s Deals",
         "query": "target home finds"
       },
       {
-        "title": "My Cozy Christmas House Tour 2026 | Living Room, Kitchen & More",
-        "url": "https://www.youtube.com/watch?v=bxPsuMlNLlE",
-        "published": "3d ago",
-        "age_days": 3.0,
-        "views": 20805,
-        "channel": "Samantha Home Aesthetic",
-        "query": "cozy living room ideas"
+        "title": "Decorating My Bedroom with Cheap Thrift Finds Turned Into High-End Decor",
+        "url": "https://www.youtube.com/watch?v=sx9PaUQchcY",
+        "published": "11h ago",
+        "age_days": 0.4583333333333333,
+        "views": 18924,
+        "channel": "Tina Le",
+        "query": "amazon bedroom decor"
+      },
+      {
+        "title": "Decorating My Bedroom with Cheap Thrift Finds Turned Into High-End Decor",
+        "url": "https://www.youtube.com/watch?v=sx9PaUQchcY",
+        "published": "11h ago",
+        "age_days": 0.4583333333333333,
+        "views": 18924,
+        "channel": "Tina Le",
+        "query": "amazon furniture finds"
+      },
+      {
+        "title": "2026 FAVORITES ⭐️ my top viral products, clothing, beauty, books, TV & more!",
+        "url": "https://www.youtube.com/watch?v=gy1C15crV3s",
+        "published": "8h ago",
+        "age_days": 0.3333333333333333,
+        "views": 18901,
+        "channel": "Carrie Dayton",
+        "query": "viral amazon products"
+      },
+      {
+        "title": "🔥D MART SPAR /Cheapest price Clearance sale!! Under ₹78/offers upto 85% off kitchen steel household",
+        "url": "https://www.youtube.com/watch?v=kGuBstFH9Vw",
+        "published": "16h ago",
+        "age_days": 0.6666666666666666,
+        "views": 17501,
+        "channel": "Best deal price 1",
+        "query": "amazon new arrivals home"
       }
     ],
     "errors": []
