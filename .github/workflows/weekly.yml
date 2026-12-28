@@ -13,6 +13,9 @@ on:
       - "search_consumer_task.py"
       - ".github/workflows/consumer-demand.yml"
       - "tests/test_consumer_search.py"
+      - "trendbot/suggest.py"
+      - "trendbot/consumer_trends.py"
+      - "tests/test_consumer_trends.py"
   schedule:
     - cron: "0 0 * * 1"
   workflow_dispatch:
