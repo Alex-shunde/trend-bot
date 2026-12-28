@@ -1280,12 +1280,40 @@ def run() -> dict:
             source["cache_source_task_id"] = cached_task_id
             source["note"] = "本次实时检索未取得新结果；复用24小时内同关键词的历史平台内容。原始采集时间保留，发布日期未核验的记录仍标记为未核验。"
 
-    # 搜索下拉词（Amazon / eBay / Bing 的搜索框建议）：用户主动敲进搜索框的词，
-    # 是最靠前的需求表达。只在 all 模式下采，失败只记录不拖垮主任务。
+    # 搜索意图词：Amazon / eBay / Bing 搜索框建议 + Google Trends 相关查询。
+    # 这是需求发现线索，不是搜索量；Google Trends 单独失败不拖垮其它来源。
     search_demand = None
     if platform == "all" and suggest_channel is not None:
         try:
             search_demand = suggest_channel.collect(session, keyword)
+            google_terms, google_provider = suggest_channel.collect_google_trends(session, keyword)
+            search_demand.setdefault("providers", []).append(google_provider)
+            by_term = {str(row.get("term", "")).casefold(): row for row in search_demand.get("terms", [])}
+            for term in google_terms:
+                key = term.casefold()
+                if key == keyword.casefold():
+                    continue
+                row = by_term.get(key)
+                if row is None:
+                    row = {"term": term, "keyword": term, "providers": [], "provider_count": 0,
+                           "best_rank": 999, "depths": ["google_trends_related"],
+                           "contains_keyword": keyword.casefold() in key}
+                    search_demand.setdefault("terms", []).append(row)
+                    by_term[key] = row
+                if "google_trends" not in row.setdefault("providers", []):
+                    row["providers"].append("google_trends")
+                row["provider_count"] = len(row["providers"])
+            search_demand["terms"].sort(key=lambda row: (
+                -int(row.get("provider_count", 0)),
+                int(row.get("best_rank", 999)),
+                str(row.get("term", "")).casefold()))
+            for rank, row in enumerate(search_demand["terms"], start=1):
+                row["rank"] = rank
+            search_demand["count"] = len(search_demand["terms"])
+            search_demand["cross_platform_count"] = sum(
+                1 for row in search_demand["terms"] if int(row.get("provider_count", 0)) >= 2)
+            search_demand["cross_source_count"] = search_demand["cross_platform_count"]
+            search_demand["google_trends_status"] = google_provider.get("status")
         except Exception as exc:
             search_demand = {"keyword": keyword, "count": 0, "terms": [], "providers": [],
                              "error": (type(exc).__name__ + ": " + str(exc))[:180]}
@@ -1308,7 +1336,7 @@ def run() -> dict:
                 "No retailer/manufacturer pages are substituted when social-platform results are unavailable.",
             ],
         },
-        "method": "Reddit public archive API and YouTube Data API v3 (when YOUTUBE_API_KEY is set) or public YouTube search page; Tavily (when TAVILY_API_KEY is set) and Google HTML are public search-index fallbacks; strict platform-native URL/path validation; index dates and relative YouTube dates remain estimated; undated records are excluded from verified trend windows; cache disabled by default; autocomplete is a separate search-intent layer.",
+        "method": "Reddit public archive API and YouTube Data API v3 (when YOUTUBE_API_KEY is set) or public YouTube search page; Tavily (when TAVILY_API_KEY is set) and Google HTML are public search-index fallbacks; strict platform-native URL/path validation; index dates and relative YouTube dates remain estimated; undated records are excluded from verified trend windows; cache disabled by default; Amazon/eBay/Bing autocomplete plus Google Trends related queries form a separate search-intent layer.",
         "freshness_policy": {"generated_at":generated_at,"cache_enabled":allow_cache,
                              "undated_excluded_from_time_windows":True,
                              "estimated_dates_excluded_from_verified_growth":True,
