@@ -449,3 +449,34 @@ class SuggestChannelTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GoogleTrendsAutocompleteTests(unittest.TestCase):
+    def test_google_trends_parser_handles_anti_xssi_and_topics(self):
+        from trendbot import suggest
+        payload = {"default": {
+            "queries": [{"query": "small bathroom storage"}, {"query": "bathroom vanity ideas"}],
+            "topics": [{"title": "Bathroom"}],
+        }}
+        body = ")]}'\\n" + json.dumps(payload)
+        self.assertEqual(
+            suggest.parse_google_trends(body),
+            ["small bathroom storage", "bathroom vanity ideas", "Bathroom"],
+        )
+
+    def test_google_trends_collector_is_free_and_non_fatal(self):
+        from trendbot import suggest
+        payload = {"default": {"queries": [{"query": "bathroom vanity ideas"}], "topics": []}}
+        session = FakeSession([FakeResponse(b")]}'\\n" + json.dumps(payload).encode())])
+        terms, provider = suggest.collect_google_trends(session, "bathroom vanity")
+        self.assertEqual(terms, ["bathroom vanity ideas"])
+        self.assertEqual(provider["status"], "成功")
+        self.assertEqual(provider["key"], "google_trends")
+        self.assertIn("trends.google.com/trends/api/autocomplete/", session.calls[0])
+
+    def test_google_trends_failure_returns_status_instead_of_raising(self):
+        from trendbot import suggest
+        terms, provider = suggest.collect_google_trends(FakeSession([RuntimeError("blocked")]), "bathroom")
+        self.assertEqual(terms, [])
+        self.assertEqual(provider["status"], "失败")
+        self.assertIn("blocked", provider["error"])
