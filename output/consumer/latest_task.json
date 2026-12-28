@@ -1,12 +1,12 @@
 {
   "schema_version": "3.4",
-  "task_id": "52203598255",
+  "task_id": "52205545875",
   "status": "completed",
   "keyword": "bathroom vanity",
   "platform": "all",
   "period_days": 30,
-  "generated_at": "2026-12-28T01:38:41Z",
-  "count": 16,
+  "generated_at": "2026-12-28T01:55:32Z",
+  "count": 13,
   "items": [
     {
       "record_id": "92b5623c5e0227de1ee5",
@@ -24,10 +24,10 @@
       "title": "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
       "url": "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
       "canonical_url": "https://youtube.com/watch?v=9bkJ6qFRF2Y",
-      "published_at": "2026-12-07T01:38:34Z",
+      "published_at": "2026-12-07T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -35,36 +35,6 @@
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
       "published_label": "3w ago",
-      "source_provider": "youtube_public_search_page",
-      "collection_mode": "native_public_page"
-    },
-    {
-      "record_id": "d841d60c3e779f9676fe",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-      "url": "https://www.youtube.com/watch?v=jRCINnARzzw",
-      "canonical_url": "https://youtube.com/watch?v=jRCINnARzzw",
-      "published_at": "2026-12-25T01:38:34Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-      "published_date_precision": "relative_estimate",
-      "published_label": "3d ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -84,10 +54,10 @@
       "title": "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
       "url": "https://www.youtube.com/watch?v=qscjLD6stuc",
       "canonical_url": "https://youtube.com/watch?v=qscjLD6stuc",
-      "published_at": "2026-11-28T01:38:34Z",
+      "published_at": "2026-11-28T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -95,6 +65,36 @@
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
       "published_label": "1mo ago",
+      "source_provider": "youtube_public_search_page",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "d841d60c3e779f9676fe",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
+      "url": "https://www.youtube.com/watch?v=jRCINnARzzw",
+      "canonical_url": "https://youtube.com/watch?v=jRCINnARzzw",
+      "published_at": "2026-12-25T01:55:25Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-28T01:55:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "3d ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -114,10 +114,10 @@
       "title": "How to Build a Bathroom Vanity That Fits the Wall",
       "url": "https://www.youtube.com/watch?v=47a6-npFll8",
       "canonical_url": "https://youtube.com/watch?v=47a6-npFll8",
-      "published_at": "2026-12-18T01:38:34Z",
+      "published_at": "2026-12-18T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -144,10 +144,10 @@
       "title": "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot",
       "url": "https://www.youtube.com/watch?v=GwUbxQtfABw",
       "canonical_url": "https://youtube.com/watch?v=GwUbxQtfABw",
-      "published_at": "2026-12-07T01:38:34Z",
+      "published_at": "2026-12-07T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -155,36 +155,6 @@
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
       "published_label": "3w ago",
-      "source_provider": "youtube_public_search_page",
-      "collection_mode": "native_public_page"
-    },
-    {
-      "record_id": "36e38394f89389057b9c",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Top 12 Bathroom Cabinet Hardware Ideas",
-      "url": "https://www.youtube.com/watch?v=0rhIiCdfA6w",
-      "canonical_url": "https://youtube.com/watch?v=0rhIiCdfA6w",
-      "published_at": "2026-12-14T01:38:34Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-      "published_date_precision": "relative_estimate",
-      "published_label": "2w ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -204,40 +174,10 @@
       "title": "Home Decorators Collection Autumn Bathroom Vanity – Weathered Tan | 24\", 30\", 36\" & 48\" -Home Depot",
       "url": "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
       "canonical_url": "https://youtube.com/watch?v=Yq_cGmbSl3E",
-      "published_at": "2026-12-07T01:38:34Z",
+      "published_at": "2026-12-07T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-      "published_date_precision": "relative_estimate",
-      "published_label": "3w ago",
-      "source_provider": "youtube_public_search_page",
-      "collection_mode": "native_public_page"
-    },
-    {
-      "record_id": "494f2dc3434fc5ec8c48",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "We Tried DWIL Epoxy On Our 1980s Bathroom Vanity Sink | Mistakes Were Made",
-      "url": "https://www.youtube.com/watch?v=BXRmffsRt9Y",
-      "canonical_url": "https://youtube.com/watch?v=BXRmffsRt9Y",
-      "published_at": "2026-12-07T01:38:34Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -264,10 +204,10 @@
       "title": "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
       "url": "https://www.youtube.com/watch?v=SsFG5xW5yu4",
       "canonical_url": "https://youtube.com/watch?v=SsFG5xW5yu4",
-      "published_at": "2026-11-28T01:38:34Z",
+      "published_at": "2026-11-28T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -275,6 +215,36 @@
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
       "published_label": "1mo ago",
+      "source_provider": "youtube_public_search_page",
+      "collection_mode": "native_public_page"
+    },
+    {
+      "record_id": "30e8d8a8b38d74e47d62",
+      "platform": "youtube",
+      "source_domain": "youtube.com",
+      "is_platform_verified": true,
+      "content_type": "search_result",
+      "evidence_type": "public_platform_index_result",
+      "evidence_strength": "unverified_search_snippet",
+      "quality_flags": [
+        "platform_domain_verified",
+        "public_index_snippet_only",
+        "author_and_context_not_verified"
+      ],
+      "title": "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot",
+      "url": "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+      "canonical_url": "https://youtube.com/watch?v=KgdWFgrkrs4",
+      "published_at": "2026-11-30T01:55:25Z",
+      "raw_text": "",
+      "search_keyword": "bathroom vanity",
+      "collected_at": "2026-12-28T01:55:25Z",
+      "views": "",
+      "likes": "",
+      "comments": "",
+      "rights_basis": "public_search_index_snippet",
+      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
+      "published_date_precision": "relative_estimate",
+      "published_label": "4w ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -294,10 +264,10 @@
       "title": "Glacier Bay Lyton Bathroom Vanity – Sand Finish - Compact 18\" & 24\" - Single Sink | Home Depot",
       "url": "https://www.youtube.com/watch?v=oea8F9oskvE",
       "canonical_url": "https://youtube.com/watch?v=oea8F9oskvE",
-      "published_at": "2026-12-07T01:38:34Z",
+      "published_at": "2026-12-07T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -309,7 +279,7 @@
       "collection_mode": "native_public_page"
     },
     {
-      "record_id": "b02d967ddec9ef042bde",
+      "record_id": "36e38394f89389057b9c",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -321,50 +291,20 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "IDEALHOUSE Floating Bathroom Vanity with Sink 30 inch, Black - Modern Bathroom Sink Cabinet Review",
-      "url": "https://www.youtube.com/watch?v=65CwTV5tkRE",
-      "canonical_url": "https://youtube.com/watch?v=65CwTV5tkRE",
-      "published_at": "2026-12-27T01:38:34Z",
+      "title": "Top 12 Bathroom Cabinet Hardware Ideas",
+      "url": "https://www.youtube.com/watch?v=0rhIiCdfA6w",
+      "canonical_url": "https://youtube.com/watch?v=0rhIiCdfA6w",
+      "published_at": "2026-12-14T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
-      "published_label": "1d ago",
-      "source_provider": "youtube_public_search_page",
-      "collection_mode": "native_public_page"
-    },
-    {
-      "record_id": "3965e28bf5890a0cb8e7",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "18 Small Bathroom Vanity Ideas That Work for Two People",
-      "url": "https://www.youtube.com/watch?v=bCc_vqIP-as",
-      "canonical_url": "https://youtube.com/watch?v=bCc_vqIP-as",
-      "published_at": "2026-12-27T15:38:34Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-      "published_date_precision": "relative_estimate",
-      "published_label": "10h ago",
+      "published_label": "2w ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -384,10 +324,10 @@
       "title": "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
       "url": "https://www.youtube.com/watch?v=7EqU4u5pNTg",
       "canonical_url": "https://youtube.com/watch?v=7EqU4u5pNTg",
-      "published_at": "2026-12-17T01:38:34Z",
+      "published_at": "2026-12-17T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -395,36 +335,6 @@
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
       "published_label": "11d ago",
-      "source_provider": "youtube_public_search_page",
-      "collection_mode": "native_public_page"
-    },
-    {
-      "record_id": "3753e1e90048a0072d81",
-      "platform": "youtube",
-      "source_domain": "youtube.com",
-      "is_platform_verified": true,
-      "content_type": "search_result",
-      "evidence_type": "public_platform_index_result",
-      "evidence_strength": "unverified_search_snippet",
-      "quality_flags": [
-        "platform_domain_verified",
-        "public_index_snippet_only",
-        "author_and_context_not_verified"
-      ],
-      "title": "Replacing a Bathroom Vanity Light Over the Mirror? Watch This First",
-      "url": "https://www.youtube.com/watch?v=cp6nkroaS_0",
-      "canonical_url": "https://youtube.com/watch?v=cp6nkroaS_0",
-      "published_at": "2026-12-22T01:38:34Z",
-      "raw_text": "",
-      "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
-      "views": "",
-      "likes": "",
-      "comments": "",
-      "rights_basis": "public_search_index_snippet",
-      "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
-      "published_date_precision": "relative_estimate",
-      "published_label": "6d ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     },
@@ -444,10 +354,10 @@
       "title": "Bathroom Makeover | My New White Bathroom Vanity from Lowe’s",
       "url": "https://www.youtube.com/watch?v=VOI1zzFYBuk",
       "canonical_url": "https://youtube.com/watch?v=VOI1zzFYBuk",
-      "published_at": "2026-12-14T01:38:34Z",
+      "published_at": "2026-12-14T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
@@ -459,7 +369,7 @@
       "collection_mode": "native_public_page"
     },
     {
-      "record_id": "922ac4ab46e5ae59e0c7",
+      "record_id": "3753e1e90048a0072d81",
       "platform": "youtube",
       "source_domain": "youtube.com",
       "is_platform_verified": true,
@@ -471,20 +381,20 @@
         "public_index_snippet_only",
         "author_and_context_not_verified"
       ],
-      "title": "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror",
-      "url": "https://www.youtube.com/watch?v=-Y_mMg18tFY",
-      "canonical_url": "https://youtube.com/watch?v=-Y_mMg18tFY",
-      "published_at": "2026-12-21T01:38:34Z",
+      "title": "How to Replace a Bathroom Vanity Light Fixture",
+      "url": "https://www.youtube.com/watch?v=cp6nkroaS_0",
+      "canonical_url": "https://youtube.com/watch?v=cp6nkroaS_0",
+      "published_at": "2026-12-22T01:55:25Z",
       "raw_text": "",
       "search_keyword": "bathroom vanity",
-      "collected_at": "2026-12-28T01:38:34Z",
+      "collected_at": "2026-12-28T01:55:25Z",
       "views": "",
       "likes": "",
       "comments": "",
       "rights_basis": "public_search_index_snippet",
       "note": "仅为搜索引擎公开索引标题/摘要；域名已校验，但作者身份、完整上下文和真实使用经历未核验。",
       "published_date_precision": "relative_estimate",
-      "published_label": "7d ago",
+      "published_label": "6d ago",
       "source_provider": "youtube_public_search_page",
       "collection_mode": "native_public_page"
     }
@@ -531,7 +441,7 @@
               "rows": 0,
               "pages": 0,
               "mode": "newest_fallback",
-              "error": "500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=HomeD"
+              "error": "Exceeded 30 redirects."
             },
             {
               "subreddit": "interiordecorating",
@@ -552,7 +462,7 @@
               "rows": 0,
               "pages": 0,
               "mode": "newest_fallback",
-              "error": "500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=Desig"
+              "error": "Exceeded 30 redirects."
             },
             {
               "subreddit": "malelivingspace",
@@ -566,7 +476,7 @@
               "rows": 0,
               "pages": 0,
               "mode": "newest_fallback",
-              "error": "Exceeded 30 redirects."
+              "error": "500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=femal"
             },
             {
               "subreddit": "CozyPlaces",
@@ -598,7 +508,7 @@
           "feed_titles": []
         }
       ],
-      "note": "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; HomeDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; interiordecorating: Exceeded 30 redirects.; InteriorDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; DesignMyRoom: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; malelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; femalelivingspace: Exceeded 30 redirects.; CozyPlaces: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; AmateurRoomPorn: Exceeded 30 redirects."
+      "note": "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; HomeDecorating: Exceeded 30 redirects.; interiordecorating: Exceeded 30 redirects.; InteriorDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; DesignMyRoom: Exceeded 30 redirects.; malelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; femalelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; CozyPlaces: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; AmateurRoomPorn: Exceeded 30 redirects."
     },
     {
       "source": "facebook",
@@ -687,53 +597,53 @@
       "rejected_samples": [
         {
           "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=29966886b36eea06fde946cc35931ad621293e315c00373e7bef88149077f434JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MWE1YjIzZjZjNGZlNjUyOTNjNzAzYmNiYzViOTY0ZTQ&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
           "title": "Bathroom Vanities - The Home Depot",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=cdf9a08b4b57d0374270f365e5220b1bd266fbf701521a4747f1487f75c1f9a9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=46af32679721e2e234c6561a633d4d3e21c83b549235008a101f12443385708aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=4e6c885147eac472613aa4dd23033adeaeb927a030c6a2442ee3510ea9138ca9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=2f2e70430d78e6c65ac1d513ceb7b4231a4941cfe89af91cc1eea7c8ec88fc8dJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0xZjdjNWMxNThlNjQ2NzUzMTljNTQ0Mjg4ZmQwNjZkMQ&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=f88523c78a5bdc576b5970aebdb55d2921496921356a1fc88b7acf62b6787b1cJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MWY3YzVjMTU4ZTY0Njc1MzE5YzU0NDI4OGZkMDY2ZDE&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - Costco Wholesale",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=34d807401a3f5f1b56a140b9c2367811be9a6b8dc71dc3dc0dd97fc184762f33JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=972814c48ad11c7b643642c066bd3fb99c228c40cf009e6c24c822aacf07d19dJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1"
         },
         {
           "engine": "bing_public_index",
-          "title": "Bathroom Vanities: Single & Double Sink Vanities | Pottery Barn",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=816323f88c6a91847c5ca2d90a06a36591d82413e3fe11f4fd230dea7a3989f0JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cucG90dGVyeWJhcm4uY29tL3Nob3AvYmF0aC9iYXRocm9vbS12YW5pdGllcy8_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=dc49aff0ae15e0c4daac84aff9369a09264e88f7d41962d8fd1fe03d17f78c35JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1"
+          "title": "Bathroom Vanities for Your Modern Home | West Elm",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=89dd41de4e76d20c75a8db562f80f32201198edc3f779a4fc197544e2208959aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cud2VzdGVsbS5jb20vc2hvcC9iYXRoL2JhdGhyb29tLXZhbml0aWVzLz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - Affordable & Modern Vanities - IKEA",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=18bc44e3e842b372c871eafe5db2ff70a76e0cc8d3a8dbaa99cfba8f22a7dbb2JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vY2F0L2JhdGhyb29tLXZhbml0aWVzLTIwNzE5Lz9tc29ja2lkPTFhNWIyM2Y2YzRmZTY1MjkzYzcwM2JjYmM1Yjk2NGU0&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities & Tops at Menards®",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=7b142445f3ed6938dae112bd5a038c6998be53ee5bbae01dc22844009caaf880JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cubWVuYXJkcy5jb20vbWFpbi9iYXRoL2JhdGhyb29tLXZhbml0aWVzLXRvcHMvYy01ODk4Lmh0bQ&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=d98538e91219d521ecddf73fa790b02f453135333c094750f2e994188ae471e6JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTFhNWIyM2Y2YzRmZTY1MjkzYzcwM2JjYmM1Yjk2NGU0&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=18294b8ce0347de4c29275ce481059afa2d92cad35832a1344c91dfa0a12155cJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vY2F0L2JhdGhyb29tLXZhbml0aWVzLTIwNzE5Lz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - Floor & Decor",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=3f07f299c36c984061781b42642b2569c0fcf1f659bdcad0800b3b820e558c9fJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=e2751c4d5c40f321de79115b795130e9c648b0865975d5b5493b880b95b3e5c5JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0xZjdjNWMxNThlNjQ2NzUzMTljNTQ0Mjg4ZmQwNjZkMQ&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=d12248ecff069eda696ead7d7c352273dd211b2262c8cdca037fb22efe76c383JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=9e0fcc3c0e7d312d9219278e10c8491810cbc73dbf4daa2644abb4187f2af3c5JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=35864d93ee5166edb3fb07832ed518c5c73dcdbd8d049605d13604f8438f2530JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1"
         }
       ],
       "request_samples": [
@@ -756,9 +666,9 @@
           "query_domain": "tiktok.com",
           "request_url": "https://www.bing.com/search?q=site%3Atiktok.com%2Fvideo%2F+%22bathroom+vanity%22&count=20&setlang=en-us",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - The Home Depot",
             "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - Costco Wholesale"
           ]
         },
@@ -775,13 +685,13 @@
     {
       "source": "youtube",
       "status": "成功",
-      "count": 16,
-      "candidate_count": 16,
+      "count": 13,
+      "candidate_count": 13,
       "collection_mode": "public_page",
-      "native_count": 16,
+      "native_count": 13,
       "search_index_count": 0,
       "exact_date_count": 0,
-      "estimated_date_count": 16,
+      "estimated_date_count": 13,
       "undated_count": 0,
       "providers": [
         {
@@ -807,7 +717,7 @@
         {
           "provider": "youtube_public_search_page",
           "status": "success",
-          "count": 16,
+          "count": 13,
           "collection_mode": "native_public_page"
         }
       ],
@@ -818,8 +728,8 @@
           "request_url": "https://www.youtube.com/results?search_query=bathroom+vanity&sp=EgIIBA%3D%3D",
           "feed_titles": [
             "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
             "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
             "How to Build a Bathroom Vanity That Fits the Wall",
             "Home Decorators Collection Tupelo Bathroom Vanity – 24\" & 30\" | Home Depot"
           ]
@@ -849,7 +759,7 @@
     },
     {
       "source": "instagram",
-      "status": "搜索源受限",
+      "status": "无合格结果",
       "count": 0,
       "candidate_count": 20,
       "collection_mode": "public_search_index",
@@ -889,8 +799,10 @@
         },
         {
           "provider": "google",
-          "status": "blocked_or_failed",
-          "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag",
+          "status": "no_qualified_results",
+          "http_status": 200,
+          "candidate_count": 0,
+          "count": 0,
           "query_domain": "instagram.com"
         },
         {
@@ -913,63 +825,63 @@
       "rejected_samples": [
         {
           "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=29966886b36eea06fde946cc35931ad621293e315c00373e7bef88149077f434JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MWE1YjIzZjZjNGZlNjUyOTNjNzAzYmNiYzViOTY0ZTQ&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
           "title": "Bathroom Vanities - The Home Depot",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=cdf9a08b4b57d0374270f365e5220b1bd266fbf701521a4747f1487f75c1f9a9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=46af32679721e2e234c6561a633d4d3e21c83b549235008a101f12443385708aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=4e6c885147eac472613aa4dd23033adeaeb927a030c6a2442ee3510ea9138ca9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities - Costco Wholesale",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=34d807401a3f5f1b56a140b9c2367811be9a6b8dc71dc3dc0dd97fc184762f33JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities: Single & Double Sink Vanities | Pottery Barn",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=816323f88c6a91847c5ca2d90a06a36591d82413e3fe11f4fd230dea7a3989f0JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cucG90dGVyeWJhcm4uY29tL3Nob3AvYmF0aC9iYXRocm9vbS12YW5pdGllcy8_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=dc49aff0ae15e0c4daac84aff9369a09264e88f7d41962d8fd1fe03d17f78c35JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities - Affordable & Modern Vanities - IKEA",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=18bc44e3e842b372c871eafe5db2ff70a76e0cc8d3a8dbaa99cfba8f22a7dbb2JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vY2F0L2JhdGhyb29tLXZhbml0aWVzLTIwNzE5Lz9tc29ja2lkPTFhNWIyM2Y2YzRmZTY1MjkzYzcwM2JjYmM1Yjk2NGU0&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities & Tops at Menards®",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=7b142445f3ed6938dae112bd5a038c6998be53ee5bbae01dc22844009caaf880JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cubWVuYXJkcy5jb20vbWFpbi9iYXRoL2JhdGhyb29tLXZhbml0aWVzLXRvcHMvYy01ODk4Lmh0bQ&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=d98538e91219d521ecddf73fa790b02f453135333c094750f2e994188ae471e6JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTFhNWIyM2Y2YzRmZTY1MjkzYzcwM2JjYmM1Yjk2NGU0&ntb=1"
-        },
-        {
-          "engine": "bing_public_index",
-          "title": "Bathroom Vanities - Floor & Decor",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=3f07f299c36c984061781b42642b2569c0fcf1f659bdcad0800b3b820e558c9fJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0xYTViMjNmNmM0ZmU2NTI5M2M3MDNiY2JjNWI5NjRlNA&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=2f2e70430d78e6c65ac1d513ceb7b4231a4941cfe89af91cc1eea7c8ec88fc8dJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0xZjdjNWMxNThlNjQ2NzUzMTljNTQ0Mjg4ZmQwNjZkMQ&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=29966886b36eea06fde946cc35931ad621293e315c00373e7bef88149077f434JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MWE1YjIzZjZjNGZlNjUyOTNjNzAzYmNiYzViOTY0ZTQ&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=f88523c78a5bdc576b5970aebdb55d2921496921356a1fc88b7acf62b6787b1cJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cud2F5ZmFpci5jb20vaG9tZS1pbXByb3ZlbWVudC9zYjAvYmF0aHJvb20tdmFuaXRpZXMtYzUyNzA1OC5odG1sP21zb2NraWQ9MWY3YzVjMTU4ZTY0Njc1MzE5YzU0NDI4OGZkMDY2ZDE&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities - Costco Wholesale",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=972814c48ad11c7b643642c066bd3fb99c228c40cf009e6c24c822aacf07d19dJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuY29zdGNvLmNvbS92YW5pdGllcy5odG1s&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities for Your Modern Home | West Elm",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=89dd41de4e76d20c75a8db562f80f32201198edc3f779a4fc197544e2208959aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cud2VzdGVsbS5jb20vc2hvcC9iYXRoL2JhdGhyb29tLXZhbml0aWVzLz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities - Affordable & Modern Vanities - IKEA",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=18294b8ce0347de4c29275ce481059afa2d92cad35832a1344c91dfa0a12155cJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vY2F0L2JhdGhyb29tLXZhbml0aWVzLTIwNzE5Lz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities - Floor & Decor",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=e2751c4d5c40f321de79115b795130e9c648b0865975d5b5493b880b95b3e5c5JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuZmxvb3JhbmRkZWNvci5jb20vYmF0aHJvb20tdmFuaXRpZXM_bXNvY2tpZD0xZjdjNWMxNThlNjQ2NzUzMTljNTQ0Mjg4ZmQwNjZkMQ&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities | Vanity Tops, Floating & More | KOHLER",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=d12248ecff069eda696ead7d7c352273dd211b2262c8cdca037fb22efe76c383JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cua29obGVyLmNvbS9lbi9wcm9kdWN0cy92YW5pdGllcz9tc29ja2lkPTFmN2M1YzE1OGU2NDY3NTMxOWM1NDQyODhmZDA2NmQx&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Vanity Cabinet - Bathroom Vanities - The Home Depot",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=9e0fcc3c0e7d312d9219278e10c8491810cbc73dbf4daa2644abb4187f2af3c5JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvVmFuaXR5LUNhYmluZXQvTi01eWMxdlpjZnYzWjF6MThzbW0&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities | Amazon.com | Kitchen & Bath Fixtures - Bathroom ...",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=35864d93ee5166edb3fb07832ed518c5c73dcdbd8d049605d13604f8438f2530JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuYW1hem9uLmNvbS9CYXRocm9vbS1WYW5pdGllcy9iP25vZGU9NjgxMDIwMjAxMQ&ntb=1"
         },
         {
           "engine": "bing_public_index",
           "title": "Bathroom Vanities - The Home Depot",
-          "resolved_url": "https://www.bing.com/ck/a?!&&p=cdf9a08b4b57d0374270f365e5220b1bd266fbf701521a4747f1487f75c1f9a9JmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1a5b23f6-c4fe-6529-3c70-3bcbc5b964e4&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=46af32679721e2e234c6561a633d4d3e21c83b549235008a101f12443385708aJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cuaG9tZWRlcG90LmNvbS9iL0JhdGgtQmF0aHJvb20tVmFuaXRpZXMvTi01eWMxdlpjZnYz&ntb=1"
+        },
+        {
+          "engine": "bing_public_index",
+          "title": "Bathroom Vanities - Functional & Stylish | Lowe's",
+          "resolved_url": "https://www.bing.com/ck/a?!&&p=2f2e70430d78e6c65ac1d513ceb7b4231a4941cfe89af91cc1eea7c8ec88fc8dJmltdHM9MTc5ODMyOTYwMA&ptn=3&ver=2&hsh=4&fclid=1f7c5c15-8e64-6753-19c5-44288fd066d1&u=a1aHR0cHM6Ly93d3cubG93ZXMuY29tL3BsL2JhdGhyb29tLXZhbml0aWVzLXZhbml0eS10b3BzL2JhdGhyb29tLXZhbml0aWVzLzQyOTQ2ODQ0NjE_bXNvY2tpZD0xZjdjNWMxNThlNjQ2NzUzMTljNTQ0Mjg4ZmQwNjZkMQ&ntb=1"
         }
       ],
       "request_samples": [
@@ -992,9 +904,9 @@
           "query_domain": "instagram.com",
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com%2Fp%2F+%22bathroom+vanity%22&count=20&setlang=en-us",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - The Home Depot",
             "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - Costco Wholesale"
           ]
         },
@@ -1006,14 +918,21 @@
           "feed_titles": []
         },
         {
+          "engine": "google",
+          "http_status": 200,
+          "query_domain": "instagram.com",
+          "request_url": "https://www.google.com/search?q=site%3Ainstagram.com%2Freel%2F+%22bathroom+vanity%22&num=20&filter=0",
+          "feed_titles": []
+        },
+        {
           "engine": "bing",
           "http_status": 200,
           "query_domain": "instagram.com",
           "request_url": "https://www.bing.com/search?q=site%3Ainstagram.com%2Freel%2F+%22bathroom+vanity%22&count=20&setlang=en-us",
           "feed_titles": [
-            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - The Home Depot",
             "Bathroom Vanities - Functional & Stylish | Lowe's",
+            "Bathroom Vanities | Contemporary Bathroom Vanities & Vanity Cab",
             "Bathroom Vanities - Costco Wholesale"
           ]
         },
@@ -1025,7 +944,7 @@
           "feed_titles": []
         }
       ],
-      "note": "google/instagram.com: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag"
+      "note": "本平台没有取得合格公开内容；这不代表市场没有需求。"
     },
     {
       "source": "pinterest",
@@ -1066,72 +985,66 @@
     {
       "keyword": "bathroom vanity",
       "normalized_keyword": "bathroom vanity",
-      "evidence_count": 15,
+      "evidence_count": 12,
       "evidence_ids": [
         "92b5623c5e0227de1ee5",
-        "d841d60c3e779f9676fe",
         "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe",
         "07fabb0343a753be538a",
         "3bb93b4bcbffe2763344",
         "d209a40c261e2b5c19d1",
-        "494f2dc3434fc5ec8c48",
         "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62",
         "c3dc84c85f77ff288d94",
-        "b02d967ddec9ef042bde",
-        "3965e28bf5890a0cb8e7",
         "50b0200839c46d31e3b3",
-        "3753e1e90048a0072d81",
         "443533143324f8557ee2",
-        "922ac4ab46e5ae59e0c7"
+        "3753e1e90048a0072d81"
       ],
       "urls": [
         "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
         "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw",
         "https://www.youtube.com/watch?v=47a6-npFll8",
         "https://www.youtube.com/watch?v=GwUbxQtfABw",
         "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-        "https://www.youtube.com/watch?v=BXRmffsRt9Y",
         "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4",
         "https://www.youtube.com/watch?v=oea8F9oskvE",
-        "https://www.youtube.com/watch?v=65CwTV5tkRE",
-        "https://www.youtube.com/watch?v=bCc_vqIP-as",
         "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-        "https://www.youtube.com/watch?v=cp6nkroaS_0",
         "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-        "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+        "https://www.youtube.com/watch?v=cp6nkroaS_0"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
         "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
-      "count": 15,
+      "count": 12,
       "platform_count": 1,
       "signal_strength": "repeated_evidence"
     },
     {
-      "keyword": "bathroom vanity mirror",
-      "normalized_keyword": "bathroom vanity mirror",
+      "keyword": "bathroom vanity sizes",
+      "normalized_keyword": "bathroom vanity sizes",
       "evidence_count": 2,
       "evidence_ids": [
-        "50b0200839c46d31e3b3",
-        "922ac4ab46e5ae59e0c7"
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-        "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
-        "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+        "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1143,19 +1056,19 @@
       "normalized_keyword": "dolton bathroom",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1167,19 +1080,19 @@
       "normalized_keyword": "dolton bathroom vanity",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1191,19 +1104,19 @@
       "normalized_keyword": "selections dolton",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "product_or_need_phrase",
       "count": 2,
@@ -1215,19 +1128,19 @@
       "normalized_keyword": "selections dolton bathroom",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1239,19 +1152,19 @@
       "normalized_keyword": "selections dolton bathroom vanity",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1263,19 +1176,19 @@
       "normalized_keyword": "style selections dolton",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "product_or_need_phrase",
       "count": 2,
@@ -1287,19 +1200,19 @@
       "normalized_keyword": "style selections dolton bathroom",
       "evidence_count": 2,
       "evidence_ids": [
-        "d841d60c3e779f9676fe",
-        "69daa5ef9927fe868ca6"
+        "69daa5ef9927fe868ca6",
+        "d841d60c3e779f9676fe"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=jRCINnARzzw",
-        "https://www.youtube.com/watch?v=qscjLD6stuc"
+        "https://www.youtube.com/watch?v=qscjLD6stuc",
+        "https://www.youtube.com/watch?v=jRCINnARzzw"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+        "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+        "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
       ],
       "category": "use_case_or_scenario",
       "count": 2,
@@ -1307,23 +1220,23 @@
       "signal_strength": "repeated_evidence"
     },
     {
-      "keyword": "vanity mirror",
-      "normalized_keyword": "vanity mirror",
+      "keyword": "vanity sizes",
+      "normalized_keyword": "vanity sizes",
       "evidence_count": 2,
       "evidence_ids": [
-        "50b0200839c46d31e3b3",
-        "922ac4ab46e5ae59e0c7"
+        "7e62e5905b9d9d3641f0",
+        "30e8d8a8b38d74e47d62"
       ],
       "urls": [
-        "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-        "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+        "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+        "https://www.youtube.com/watch?v=KgdWFgrkrs4"
       ],
       "platforms": [
         "youtube"
       ],
       "examples": [
-        "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
-        "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+        "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+        "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
       ],
       "category": "product_or_need_phrase",
       "count": 2,
@@ -1334,7 +1247,7 @@
   "search_demand": {
     "schema_version": "1.0",
     "keyword": "bathroom vanity",
-    "generated_at": "2026-12-28T01:38:41Z",
+    "generated_at": "2026-12-28T01:55:32Z",
     "count": 52,
     "cross_platform_count": 7,
     "cross_source_count": 7,
@@ -2194,7 +2107,7 @@
         "rank": 52
       }
     ],
-    "seconds": 5.6,
+    "seconds": 6.0,
     "method": "Amazon completion / eBay autosug / Bing osjson 搜索建议 + Google Trends 公开 autocomplete 相关查询；逐来源保留原始排名，跨来源同词按出现来源数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。",
     "google_trends_topics": [
       "Bathroom Vanity Light",
@@ -2206,7 +2119,7 @@
     "google_trends_status": "成功"
   },
   "quality_summary": {
-    "unique_records": 16,
+    "unique_records": 13,
     "rejected_records": {
       "wrong_platform_domain": 30,
       "irrelevant": 0,
@@ -2226,7 +2139,7 @@
   },
   "method": "Reddit public archive API and YouTube Data API v3 (when YOUTUBE_API_KEY is set) or public YouTube search page; Tavily (when TAVILY_API_KEY is set) and Google HTML are public search-index fallbacks; strict platform-native URL/path validation; index dates and relative YouTube dates remain estimated; undated records are excluded from verified trend windows; cache disabled by default; Amazon/eBay/Bing autocomplete plus Google Trends related queries form a separate search-intent layer.",
   "freshness_policy": {
-    "generated_at": "2026-12-28T01:38:41Z",
+    "generated_at": "2026-12-28T01:55:32Z",
     "cache_enabled": false,
     "undated_excluded_from_time_windows": true,
     "estimated_dates_excluded_from_verified_growth": true,

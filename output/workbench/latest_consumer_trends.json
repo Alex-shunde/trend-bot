@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-28T01:38:41Z",
-  "task_id": "52203598255",
+  "generated_at": "2026-12-28T01:55:32Z",
+  "task_id": "52205545875",
   "period_days": 30,
   "current": {
-    "task_id": "52203598255",
+    "task_id": "52205545875",
     "keyword": "bathroom vanity",
     "keyword_key": "bathroom vanity",
-    "generated_at": "2026-12-28T01:38:41Z",
+    "generated_at": "2026-12-28T01:55:32Z",
     "date": "2026-12-28",
     "period_days": 30,
     "date_policy_version": "exact_only_v2",
-    "total_items": 16,
-    "live_items": 16,
+    "total_items": 13,
+    "live_items": 13,
     "cached_items": 0,
     "dated_items": 0,
-    "estimated_dated_items": 16,
+    "estimated_dated_items": 13,
     "undated_items": 0,
     "platforms": {
       "facebook": {
@@ -53,7 +53,7 @@
         ]
       },
       "instagram": {
-        "status": "搜索源受限",
+        "status": "无合格结果",
         "candidate_count": 20,
         "collection_mode": "public_search_index",
         "providers": [
@@ -87,8 +87,10 @@
           },
           {
             "provider": "google",
-            "status": "blocked_or_failed",
-            "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag",
+            "status": "no_qualified_results",
+            "http_status": 200,
+            "candidate_count": 0,
+            "count": 0,
             "query_domain": "instagram.com"
           },
           {
@@ -120,7 +122,7 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "google/instagram.com: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Ainstag"
+          "本平台没有取得合格公开内容；这不代表市场没有需求。"
         ]
       },
       "pinterest": {
@@ -184,7 +186,7 @@
         "latest_published_at": "",
         "latest_estimated_published_at": "",
         "errors": [
-          "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; HomeDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; interiordecorating: Exceeded 30 redirects.; InteriorDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; DesignMyRoom: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; malelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; femalelivingspace: Exceeded 30 redirects.; CozyPlaces: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; AmateurRoomPorn: Exceeded 30 redirects."
+          "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; HomeDecorating: Exceeded 30 redirects.; interiordecorating: Exceeded 30 redirects.; InteriorDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; DesignMyRoom: Exceeded 30 redirects.; malelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; femalelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; CozyPlaces: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; AmateurRoomPorn: Exceeded 30 redirects."
         ]
       },
       "tiktok": {
@@ -238,7 +240,7 @@
       },
       "youtube": {
         "status": "成功",
-        "candidate_count": 16,
+        "candidate_count": 13,
         "collection_mode": "public_page",
         "providers": [
           {
@@ -264,21 +266,21 @@
           {
             "provider": "youtube_public_search_page",
             "status": "success",
-            "count": 16,
+            "count": 13,
             "collection_mode": "native_public_page"
           }
         ],
-        "native_count": 16,
+        "native_count": 13,
         "search_index_count": 0,
         "exact_date_count": 0,
-        "estimated_date_count": 16,
-        "live_count": 16,
+        "estimated_date_count": 13,
+        "live_count": 13,
         "cached_count": 0,
         "dated_count": 0,
-        "estimated_dated_count": 16,
+        "estimated_dated_count": 13,
         "undated_count": 0,
         "latest_published_at": "",
-        "latest_estimated_published_at": "2026-12-27T15:38:34Z",
+        "latest_estimated_published_at": "2026-12-25T01:55:25Z",
         "errors": [
           "结果通过平台域名与内容路径校验；搜索索引发现不等于平台原生 API。"
         ]
@@ -288,14 +290,14 @@
       "7": {
         "available": true,
         "verified_live_count": 0,
-        "estimated_live_count": 4,
+        "estimated_live_count": 2,
         "cached_count": 0,
         "undated_count": 0
       },
       "30": {
         "available": true,
         "verified_live_count": 0,
-        "estimated_live_count": 14,
+        "estimated_live_count": 11,
         "cached_count": 0,
         "undated_count": 0
       },
@@ -308,7 +310,7 @@
       }
     },
     "search_demand": {
-      "generated_at": "2026-12-28T01:38:41Z",
+      "generated_at": "2026-12-28T01:55:32Z",
       "count": 52,
       "cross_platform_count": 7,
       "providers": [
@@ -1120,72 +1122,66 @@
       {
         "keyword": "bathroom vanity",
         "normalized_keyword": "bathroom vanity",
-        "evidence_count": 15,
+        "evidence_count": 12,
         "evidence_ids": [
           "92b5623c5e0227de1ee5",
-          "d841d60c3e779f9676fe",
           "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe",
           "07fabb0343a753be538a",
           "3bb93b4bcbffe2763344",
           "d209a40c261e2b5c19d1",
-          "494f2dc3434fc5ec8c48",
           "7e62e5905b9d9d3641f0",
+          "30e8d8a8b38d74e47d62",
           "c3dc84c85f77ff288d94",
-          "b02d967ddec9ef042bde",
-          "3965e28bf5890a0cb8e7",
           "50b0200839c46d31e3b3",
-          "3753e1e90048a0072d81",
           "443533143324f8557ee2",
-          "922ac4ab46e5ae59e0c7"
+          "3753e1e90048a0072d81"
         ],
         "urls": [
           "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
           "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw",
           "https://www.youtube.com/watch?v=47a6-npFll8",
           "https://www.youtube.com/watch?v=GwUbxQtfABw",
           "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
-          "https://www.youtube.com/watch?v=BXRmffsRt9Y",
           "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4",
           "https://www.youtube.com/watch?v=oea8F9oskvE",
-          "https://www.youtube.com/watch?v=65CwTV5tkRE",
-          "https://www.youtube.com/watch?v=bCc_vqIP-as",
           "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-          "https://www.youtube.com/watch?v=cp6nkroaS_0",
           "https://www.youtube.com/watch?v=VOI1zzFYBuk",
-          "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+          "https://www.youtube.com/watch?v=cp6nkroaS_0"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
           "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
-        "count": 15,
+        "count": 12,
         "platform_count": 1,
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "bathroom vanity mirror",
-        "normalized_keyword": "bathroom vanity mirror",
+        "keyword": "bathroom vanity sizes",
+        "normalized_keyword": "bathroom vanity sizes",
         "evidence_count": 2,
         "evidence_ids": [
-          "50b0200839c46d31e3b3",
-          "922ac4ab46e5ae59e0c7"
+          "7e62e5905b9d9d3641f0",
+          "30e8d8a8b38d74e47d62"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-          "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
-          "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+          "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1197,19 +1193,19 @@
         "normalized_keyword": "dolton bathroom",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1221,19 +1217,19 @@
         "normalized_keyword": "dolton bathroom vanity",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1245,19 +1241,19 @@
         "normalized_keyword": "selections dolton",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -1269,19 +1265,19 @@
         "normalized_keyword": "selections dolton bathroom",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1293,19 +1289,19 @@
         "normalized_keyword": "selections dolton bathroom vanity",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1317,19 +1313,19 @@
         "normalized_keyword": "style selections dolton",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -1341,19 +1337,19 @@
         "normalized_keyword": "style selections dolton bathroom",
         "evidence_count": 2,
         "evidence_ids": [
-          "d841d60c3e779f9676fe",
-          "69daa5ef9927fe868ca6"
+          "69daa5ef9927fe868ca6",
+          "d841d60c3e779f9676fe"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's",
-          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's"
+          "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+          "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
         ],
         "category": "use_case_or_scenario",
         "count": 2,
@@ -1361,23 +1357,23 @@
         "signal_strength": "repeated_evidence"
       },
       {
-        "keyword": "vanity mirror",
-        "normalized_keyword": "vanity mirror",
+        "keyword": "vanity sizes",
+        "normalized_keyword": "vanity sizes",
         "evidence_count": 2,
         "evidence_ids": [
-          "50b0200839c46d31e3b3",
-          "922ac4ab46e5ae59e0c7"
+          "7e62e5905b9d9d3641f0",
+          "30e8d8a8b38d74e47d62"
         ],
         "urls": [
-          "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-          "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4"
         ],
         "platforms": [
           "youtube"
         ],
         "examples": [
-          "JONATHAN Y Pax - Backlit Bathroom Vanity Mirror - The Truth Revealed!",
-          "TETOTE LED Bathroom Mirror, Brighter Lighted Bathroom Vanity Mirror, STUNNING! Beautiful mirror"
+          "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+          "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
         ],
         "category": "product_or_need_phrase",
         "count": 2,
@@ -29729,6 +29725,1384 @@
           "signal_strength": "repeated_evidence"
         }
       ]
+    },
+    {
+      "task_id": "52205545875",
+      "keyword": "bathroom vanity",
+      "keyword_key": "bathroom vanity",
+      "generated_at": "2026-12-28T01:55:32Z",
+      "date": "2026-12-28",
+      "period_days": 30,
+      "date_policy_version": "exact_only_v2",
+      "total_items": 13,
+      "live_items": 13,
+      "cached_items": 0,
+      "dated_items": 0,
+      "estimated_dated_items": 13,
+      "undated_items": 0,
+      "platforms": {
+        "facebook": {
+          "status": "无合格结果",
+          "candidate_count": 0,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "facebook.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "本平台没有取得合格公开内容；这不代表市场没有需求。"
+          ]
+        },
+        "instagram": {
+          "status": "无合格结果",
+          "candidate_count": 20,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "instagram.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "instagram.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "本平台没有取得合格公开内容；这不代表市场没有需求。"
+          ]
+        },
+        "pinterest": {
+          "status": "搜索源受限",
+          "candidate_count": 0,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "blocked_or_failed",
+              "error": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinter",
+              "query_domain": "pinterest.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "google/pinterest.com: 429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.google.com/search%3Fq%3Dsite%253Apinter"
+          ]
+        },
+        "reddit": {
+          "status": "搜索源受限",
+          "candidate_count": 0,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "reddit.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=bathroom+vanity&sort=new&t=month&limit=100&raw_json=1; HomeDecorating: Exceeded 30 redirects.; interiordecorating: Exceeded 30 redirects.; InteriorDecorating: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; DesignMyRoom: Exceeded 30 redirects.; malelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; femalelivingspace: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; CozyPlaces: 500 Server Error: Internal Server Error for url: https://arctic-shift.photon-reddit.com/api/posts/se; AmateurRoomPorn: Exceeded 30 redirects."
+          ]
+        },
+        "tiktok": {
+          "status": "无合格结果",
+          "candidate_count": 10,
+          "collection_mode": "public_search_index",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            },
+            {
+              "provider": "bing",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 10,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            },
+            {
+              "provider": "duckduckgo",
+              "status": "no_qualified_results",
+              "http_status": 202,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "tiktok.com"
+            }
+          ],
+          "native_count": 0,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 0,
+          "live_count": 0,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 0,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "",
+          "errors": [
+            "本平台没有取得合格公开内容；这不代表市场没有需求。"
+          ]
+        },
+        "youtube": {
+          "status": "成功",
+          "candidate_count": 13,
+          "collection_mode": "public_page",
+          "providers": [
+            {
+              "provider": "tavily",
+              "status": "not_configured"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "youtube.com"
+            },
+            {
+              "provider": "google",
+              "status": "no_qualified_results",
+              "http_status": 200,
+              "candidate_count": 0,
+              "count": 0,
+              "query_domain": "youtu.be"
+            },
+            {
+              "provider": "youtube_public_search_page",
+              "status": "success",
+              "count": 13,
+              "collection_mode": "native_public_page"
+            }
+          ],
+          "native_count": 13,
+          "search_index_count": 0,
+          "exact_date_count": 0,
+          "estimated_date_count": 13,
+          "live_count": 13,
+          "cached_count": 0,
+          "dated_count": 0,
+          "estimated_dated_count": 13,
+          "undated_count": 0,
+          "latest_published_at": "",
+          "latest_estimated_published_at": "2026-12-25T01:55:25Z",
+          "errors": [
+            "结果通过平台域名与内容路径校验；搜索索引发现不等于平台原生 API。"
+          ]
+        }
+      },
+      "windows": {
+        "7": {
+          "available": true,
+          "verified_live_count": 0,
+          "estimated_live_count": 2,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "30": {
+          "available": true,
+          "verified_live_count": 0,
+          "estimated_live_count": 11,
+          "cached_count": 0,
+          "undated_count": 0
+        },
+        "90": {
+          "available": false,
+          "verified_live_count": 0,
+          "estimated_live_count": 0,
+          "cached_count": 0,
+          "undated_count": 0
+        }
+      },
+      "search_demand": {
+        "generated_at": "2026-12-28T01:55:32Z",
+        "count": 52,
+        "cross_platform_count": 7,
+        "providers": [
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity",
+            "depth": "base"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity ",
+            "depth": "next_word"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity with sink ",
+            "depth": "long_tail"
+          },
+          {
+            "key": "amazon",
+            "label": "Amazon 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity light ",
+            "depth": "long_tail"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity",
+            "depth": "base"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity s",
+            "depth": "letter"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity w",
+            "depth": "letter"
+          },
+          {
+            "key": "ebay",
+            "label": "eBay 搜索框",
+            "status": "成功",
+            "count": 10,
+            "error": "",
+            "prefix": "bathroom vanity d",
+            "depth": "letter"
+          },
+          {
+            "key": "bing",
+            "label": "Bing 搜索框",
+            "status": "失败",
+            "count": 0,
+            "error": "HTTP 204",
+            "prefix": "bathroom vanity",
+            "depth": "base"
+          },
+          {
+            "key": "google_trends",
+            "label": "Google Trends 相关查询",
+            "status": "成功",
+            "count": 0,
+            "error": "",
+            "prefix": "bathroom vanity",
+            "depth": "related",
+            "topic_count": 5,
+            "topics": [
+              "Bathroom Vanity Light",
+              "Bathroom Vanity",
+              "Ariel Hepburn 61 Sink Vanity Carrara White Countertop",
+              "Ariel Hepburn Single Sink Base Cabinet",
+              "Kohler Charlemont Bathroom Vanity Cabinet with Sink and Quartz Top"
+            ]
+          }
+        ],
+        "terms": [
+          {
+            "term": "bathroom vanity with sink",
+            "normalized_term": "bathroom vanity with sink",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 1,
+            "best_rank": 1,
+            "depths": [
+              "base",
+              "next_word",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 30 inch",
+            "normalized_term": "bathroom vanity with sink 30 inch",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 2,
+            "best_rank": 1,
+            "depths": [
+              "next_word",
+              "long_tail",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light",
+            "normalized_term": "bathroom vanity light",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 3,
+            "best_rank": 2,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom vanity mirror",
+            "normalized_term": "bathroom vanity mirror",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 4,
+            "best_rank": 3,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 24",
+            "normalized_term": "bathroom vanity with sink 24",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 5,
+            "best_rank": 5,
+            "depths": [
+              "long_tail",
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 60",
+            "normalized_term": "bathroom vanity with sink 60",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 6,
+            "best_rank": 5,
+            "depths": [
+              "long_tail",
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink and faucet",
+            "normalized_term": "bathroom vanity with sink and faucet",
+            "providers": [
+              "amazon",
+              "ebay"
+            ],
+            "provider_count": 2,
+            "rank": 7,
+            "best_rank": 7,
+            "depths": [
+              "long_tail",
+              "letter"
+            ]
+          },
+          {
+            "term": "72 inch double sink bathroom vanity",
+            "normalized_term": "72 inch double sink bathroom vanity",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 8,
+            "best_rank": 1,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light bulbs",
+            "normalized_term": "bathroom vanity light bulbs",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 9,
+            "best_rank": 1,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity sink cabinet sets",
+            "normalized_term": "bathroom vanity sink cabinet sets",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 10,
+            "best_rank": 1,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "60 inch double sink bathroom vanity",
+            "normalized_term": "60 inch double sink bathroom vanity",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 11,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light fixtures",
+            "normalized_term": "bathroom vanity light fixtures",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 12,
+            "best_rank": 2,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity solid wood",
+            "normalized_term": "bathroom vanity solid wood",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 13,
+            "best_rank": 2,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 36",
+            "normalized_term": "bathroom vanity with sink 36",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 14,
+            "best_rank": 2,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 36 inch",
+            "normalized_term": "bathroom vanity with sink 36 inch",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 15,
+            "best_rank": 2,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity light black",
+            "normalized_term": "bathroom vanity light black",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 16,
+            "best_rank": 3,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity sink",
+            "normalized_term": "bathroom vanity sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 17,
+            "best_rank": 3,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 24 inch",
+            "normalized_term": "bathroom vanity with sink 24 inch",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 18,
+            "best_rank": 3,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 30",
+            "normalized_term": "bathroom vanity with sink 30",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 19,
+            "best_rank": 3,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "double sink bathroom vanity",
+            "normalized_term": "double sink bathroom vanity",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 20,
+            "best_rank": 3,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light bar",
+            "normalized_term": "bathroom vanity light bar",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 21,
+            "best_rank": 4,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity organizer",
+            "normalized_term": "bathroom vanity organizer",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 22,
+            "best_rank": 4,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 48",
+            "normalized_term": "bathroom vanity with sink 48",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 23,
+            "best_rank": 4,
+            "depths": [
+              "base",
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 48 inch",
+            "normalized_term": "bathroom vanity with sink 48 inch",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 24,
+            "best_rank": 4,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "double sink bathroom vanity 72",
+            "normalized_term": "double sink bathroom vanity 72",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 25,
+            "best_rank": 4,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "60 bathroom vanity double sink",
+            "normalized_term": "60 bathroom vanity double sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 26,
+            "best_rank": 5,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light brushed nickel",
+            "normalized_term": "bathroom vanity light brushed nickel",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 27,
+            "best_rank": 5,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity lights over mirror",
+            "normalized_term": "bathroom vanity lights over mirror",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 28,
+            "best_rank": 5,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "48 inch bathroom vanity with double sink",
+            "normalized_term": "48 inch bathroom vanity with double sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 29,
+            "best_rank": 6,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light gold",
+            "normalized_term": "bathroom vanity light gold",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 30,
+            "best_rank": 6,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity tray",
+            "normalized_term": "bathroom vanity tray",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 31,
+            "best_rank": 6,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 42 inch",
+            "normalized_term": "bathroom vanity with sink 42 inch",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 32,
+            "best_rank": 6,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "3 light bathroom vanity light",
+            "normalized_term": "3 light bathroom vanity light",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 33,
+            "best_rank": 7,
+            "depths": [
+              "next_word"
+            ]
+          },
+          {
+            "term": "double sink bathroom vanity 60",
+            "normalized_term": "double sink bathroom vanity 60",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 34,
+            "best_rank": 7,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "izorro bathroom vanity light fixture",
+            "normalized_term": "izorro bathroom vanity light fixture",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 35,
+            "best_rank": 7,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "36 inch bathroom vanity with sink",
+            "normalized_term": "36 inch bathroom vanity with sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 36,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "72 in. double sink bathroom vanity",
+            "normalized_term": "72 in double sink bathroom vanity",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 37,
+            "best_rank": 8,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light cover",
+            "normalized_term": "bathroom vanity light cover",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 38,
+            "best_rank": 8,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity light fixture",
+            "normalized_term": "bathroom vanity light fixture",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 39,
+            "best_rank": 8,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink traditional",
+            "normalized_term": "bathroom vanity with sink traditional",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 40,
+            "best_rank": 8,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "floating bathroom vanity",
+            "normalized_term": "floating bathroom vanity",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 41,
+            "best_rank": 8,
+            "depths": [
+              "base"
+            ]
+          },
+          {
+            "term": "small bathroom vanity with sink",
+            "normalized_term": "small bathroom vanity with sink",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 42,
+            "best_rank": 8,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "48 inch bathroom vanity with sink",
+            "normalized_term": "48 inch bathroom vanity with sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 43,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "60 double sink bathroom vanity",
+            "normalized_term": "60 double sink bathroom vanity",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 44,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity faucets 3 hole",
+            "normalized_term": "bathroom vanity faucets 3 hole",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 45,
+            "best_rank": 9,
+            "depths": [
+              "base",
+              "next_word"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 42 inches wide",
+            "normalized_term": "bathroom vanity with sink 42 inches wide",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 46,
+            "best_rank": 9,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity with sink 60 inch",
+            "normalized_term": "bathroom vanity with sink 60 inch",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 47,
+            "best_rank": 9,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "led bathroom vanity light fixtures",
+            "normalized_term": "led bathroom vanity light fixtures",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 48,
+            "best_rank": 9,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "30 inch bathroom vanity with sink",
+            "normalized_term": "30 inch bathroom vanity with sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 49,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "bathroom vanity light led",
+            "normalized_term": "bathroom vanity light led",
+            "providers": [
+              "amazon"
+            ],
+            "provider_count": 1,
+            "rank": 50,
+            "best_rank": 10,
+            "depths": [
+              "long_tail"
+            ]
+          },
+          {
+            "term": "bathroom vanity without sink",
+            "normalized_term": "bathroom vanity without sink",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 51,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          },
+          {
+            "term": "double sink bathroom vanity 72 in",
+            "normalized_term": "double sink bathroom vanity 72 in",
+            "providers": [
+              "ebay"
+            ],
+            "provider_count": 1,
+            "rank": 52,
+            "best_rank": 10,
+            "depths": [
+              "letter"
+            ]
+          }
+        ]
+      },
+      "keyword_signals": [
+        {
+          "keyword": "bathroom vanity",
+          "normalized_keyword": "bathroom vanity",
+          "evidence_count": 12,
+          "evidence_ids": [
+            "92b5623c5e0227de1ee5",
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe",
+            "07fabb0343a753be538a",
+            "3bb93b4bcbffe2763344",
+            "d209a40c261e2b5c19d1",
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62",
+            "c3dc84c85f77ff288d94",
+            "50b0200839c46d31e3b3",
+            "443533143324f8557ee2",
+            "3753e1e90048a0072d81"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=9bkJ6qFRF2Y",
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw",
+            "https://www.youtube.com/watch?v=47a6-npFll8",
+            "https://www.youtube.com/watch?v=GwUbxQtfABw",
+            "https://www.youtube.com/watch?v=Yq_cGmbSl3E",
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4",
+            "https://www.youtube.com/watch?v=oea8F9oskvE",
+            "https://www.youtube.com/watch?v=7EqU4u5pNTg",
+            "https://www.youtube.com/watch?v=VOI1zzFYBuk",
+            "https://www.youtube.com/watch?v=cp6nkroaS_0"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Glacier Bay Bannon Bathroom Vanity – Novera | Home Depot",
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 12,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "bathroom vanity sizes",
+          "normalized_keyword": "bathroom vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dolton bathroom",
+          "normalized_keyword": "dolton bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "dolton bathroom vanity",
+          "normalized_keyword": "dolton bathroom vanity",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "selections dolton",
+          "normalized_keyword": "selections dolton",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "selections dolton bathroom",
+          "normalized_keyword": "selections dolton bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "selections dolton bathroom vanity",
+          "normalized_keyword": "selections dolton bathroom vanity",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "style selections dolton",
+          "normalized_keyword": "style selections dolton",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "style selections dolton bathroom",
+          "normalized_keyword": "style selections dolton bathroom",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "69daa5ef9927fe868ca6",
+            "d841d60c3e779f9676fe"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=qscjLD6stuc",
+            "https://www.youtube.com/watch?v=jRCINnARzzw"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Dolton Bathroom Vanity – 24\", 30\", 36\" & 60\" | Lowe's",
+            "Style Selections Dolton Bathroom Vanity Review | 24\", 30\", 36\" & 60\" True White Vanities - Lowe's"
+          ],
+          "category": "use_case_or_scenario",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        },
+        {
+          "keyword": "vanity sizes",
+          "normalized_keyword": "vanity sizes",
+          "evidence_count": 2,
+          "evidence_ids": [
+            "7e62e5905b9d9d3641f0",
+            "30e8d8a8b38d74e47d62"
+          ],
+          "urls": [
+            "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+            "https://www.youtube.com/watch?v=KgdWFgrkrs4"
+          ],
+          "platforms": [
+            "youtube"
+          ],
+          "examples": [
+            "Style Selections Cauley Bathroom Vanity – 24” 30\" 36\" 48\" & 60” Sizes & Colors | Lowe’s",
+            "Glacier Bay Haldone Bathroom Vanity – 25\", 31\", 37\" & 49\" Sizes | Home Depot"
+          ],
+          "category": "product_or_need_phrase",
+          "count": 2,
+          "platform_count": 1,
+          "signal_strength": "repeated_evidence"
+        }
+      ]
     }
   ],
   "lifecycle": {
@@ -30163,8 +31537,8 @@
     },
     "nodes": [
       {
-        "id": "82395854fb82",
-        "label": "bathroom vanity mirror",
+        "id": "c264b048be4a",
+        "label": "bathroom vanity sizes",
         "category": "use_case_or_scenario",
         "evidence_count": 2,
         "platforms": [
@@ -30172,8 +31546,8 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-          "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4"
         ]
       },
       {
@@ -30186,8 +31560,8 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ]
       },
       {
@@ -30200,8 +31574,8 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ]
       },
       {
@@ -30214,8 +31588,8 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ]
       },
       {
@@ -30228,8 +31602,8 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ]
       },
       {
@@ -30242,13 +31616,13 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=jRCINnARzzw",
-          "https://www.youtube.com/watch?v=qscjLD6stuc"
+          "https://www.youtube.com/watch?v=qscjLD6stuc",
+          "https://www.youtube.com/watch?v=jRCINnARzzw"
         ]
       },
       {
-        "id": "5a2d0f5d48e8",
-        "label": "vanity mirror",
+        "id": "f3693a9fae61",
+        "label": "vanity sizes",
         "category": "product_or_need_phrase",
         "evidence_count": 2,
         "platforms": [
@@ -30256,15 +31630,15 @@
         ],
         "platform_count": 1,
         "evidence_urls": [
-          "https://www.youtube.com/watch?v=7EqU4u5pNTg",
-          "https://www.youtube.com/watch?v=-Y_mMg18tFY"
+          "https://www.youtube.com/watch?v=SsFG5xW5yu4",
+          "https://www.youtube.com/watch?v=KgdWFgrkrs4"
         ]
       }
     ],
     "edges": [
       {
         "source": "root",
-        "target": "82395854fb82",
+        "target": "c264b048be4a",
         "relation": "textually_related"
       },
       {
@@ -30294,7 +31668,7 @@
       },
       {
         "source": "root",
-        "target": "5a2d0f5d48e8",
+        "target": "f3693a9fae61",
         "relation": "textually_related"
       }
     ],

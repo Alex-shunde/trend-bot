@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "keyword": "bathroom vanity",
-  "generated_at": "2026-12-28T01:38:41Z",
+  "generated_at": "2026-12-28T01:55:32Z",
   "count": 52,
   "cross_platform_count": 7,
   "cross_source_count": 7,
@@ -861,7 +861,7 @@
       "rank": 52
     }
   ],
-  "seconds": 5.6,
+  "seconds": 6.0,
   "method": "Amazon completion / eBay autosug / Bing osjson 搜索建议 + Google Trends 公开 autocomplete 相关查询；逐来源保留原始排名，跨来源同词按出现来源数排序。下拉词只反映搜索意图，不代表实际销量或搜索量级。",
   "google_trends_topics": [
     "Bathroom Vanity Light",
